@@ -32,3 +32,12 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 
 | B3 whole line | verbatim | ghost-ref-a | Text exact; pitch centre 125 to 163 Hz (reference 104), the highest of the beats. |
 | B7 whole line | verbatim | ghost-ref-a | Text exact. t02 pauses 0.80/0.94/1.22 s; the others run "A room, in London" 0.2 s and "1998" 0.9 s. |
+
+## Ghost, scene 1 (ruminating), 2026-11-30
+
+| Want | Sent as | Result (4 takes each) |
+|---|---|---|
+| slower, weary | direction words alone | Little change in pace or pitch on the long lines. |
+| slower, weary | `<slow>` round the line plus `[pause]`, `[short pause]`, `[long pause]` at thought breaks | "All that we are" 6.8 to 7.3 s, was 4.9 to 5.3. "The world is" 3.2 to 3.9 s, was 2.1 to 2.4. Words intact in all. |
+| stress on "What's" | `<emphasis>What’s</emphasis> not?` | Not measurable here; needs the director's ear. |
+| quoting | direction "quoting", "reading off" | Reads as reciting. Avoid; use "thinking aloud". |
