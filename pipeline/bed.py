@@ -9,7 +9,7 @@ import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True)
-ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-27); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=None, help="time of the word house, s; default 4.18 s into B6"); ap.add_argument("--traffic-db", type=float, default=-27)
+ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-31); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=None, help="time of the word house, s; default 4.18 s into B6"); ap.add_argument("--traffic-db", type=float, default=-27)
 a = ap.parse_args(); SEED, PRE, TAIL = 1998, 5.0, 12.0
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 man = json.loads((a.run / "manifest.json").read_text()); src = a.run / "soliloquy-dry.wav"
@@ -70,29 +70,47 @@ b5e = b6 - gap["B5"]
 env = np.interp(t, [m0, m0 + .6, b5e, b6 - .6, b6 + 1, b7 - .5, len(v) / sr, len(v) / sr + 3, len(v) / sr + 9, n / sr],
                 [0, .22, .35, 1, .6, .55, .7, 1.5, 1.2, 0])
 M *= env[:, None]
-# top line: uplifting piano house. Major triads in 3-3-2 stabs, F to G then Am7 to C, over the unchanged backing.
-# The grid is shared with the kick; the first stab is the one nearest the word "house".
-def st(b0, chords): return [(b0 + x, c, .4) for x, c in zip((0, .75, 1.5, 2.5, 3.25), chords)]
-PHRASE = (st(0, [(65, 69, 72)] * 3 + [(65, 69, 74), (69, 72, 77)]) + st(4, [(67, 71, 74)] * 3 + [(67, 71, 76), (71, 74, 79)])
-          + st(8, [(69, 72, 76)] * 3 + [(69, 72, 79), (72, 76, 79)]) + st(12, [(67, 72, 76)] * 3 + [(67, 74, 79), (72, 76, 79)]))
-grid = lambda rep, b: m0 + (k0 + rep * 16 + b) * beat
-k0 = round((a.melody_at - m0) / beat / 8) * 8; mel = np.zeros(n); first = None
-for rep in range(8):
-    for b, notes, d in PHRASE:
-        when_ = grid(rep, b)
-        if when_ < a.melody_at - .2: continue
-        first = first or when_
-        i = int(when_ * sr); m = int((d * beat + .5) * sr)
-        if i + m > n: continue
-        s_ = np.arange(m) / sr; y = np.zeros(m)
-        for note in notes:  # piano-like: partials that decay at their own rate, two detuned strings
-            for det in (1, 1.003):
-                f = 440 * 2 ** ((note - 69) / 12) * det
-                for h in (1, 2, 3, 4, 5): y += .8 ** h * np.sin(2 * np.pi * f * h * s_) * np.exp(-s_ * (2.2 + .9 * h))
-        mel[i:i + m] += y * np.minimum(1, s_ / .004)
-mw = np.stack([fftconvolve(mel, ir[:, c])[:n] for c in (0, 1)], 1)
-L = lp(mw, 2400) / np.sqrt((mw ** 2).mean()) * .5 + lp(np.stack([mel] * 2, 1), 2400) / np.sqrt((mel ** 2).mean()) * .5
-L = rms(L, a.melody_db) * np.interp(t, [a.melody_at - .3, a.melody_at + .8, b7 + 3, len(v) / sr, n / sr], [0, .45, .5, .5, 0])[:, None]
+# top line: somber melodic-trance swell. A detuned pad on the backing's two chords, no attacks, opening slowly
+# and closing again, with an original long-note line of soft sines inside it. Enters around "house".
+k0 = round((a.melody_at - m0) / beat / 8) * 8; first = a.melody_at - 2.5; pad = np.zeros((n, 2)); lead = np.zeros(n)
+rng3 = np.random.default_rng(SEED + 2)
+hz = lambda note: 440 * 2 ** ((note - 69) / 12)
+def soft(x, up, down):  # raised-cosine in and out, so chords melt into each other
+    m, u, d = len(x), int(up * sr), int(down * sr)
+    e = np.ones(m); e[:u] = .5 - .5 * np.cos(np.pi * np.arange(u) / u); e[-d:] *= .5 + .5 * np.cos(np.pi * np.arange(d) / d)
+    return x * e
+def place(buf, x, at_):
+    i = int(at_ * sr)
+    if i < n: buf[i:i + len(x)] += x[:n - i]
+for k in range(-2, int((n / sr - m0) / beat / 8) - k0 // 8 + 1):  # one chord per 8 beats, as the bass
+    block = k0 // 8 + k
+    if block < 0: continue
+    chord = (45, 57, 64, 71, 72) if block % 2 == 0 else (41, 57, 60, 64, 69)  # Am(add9), Fmaj7
+    m = int((8 * beat + 2.4) * sr); s_ = np.arange(m) / sr
+    for note in chord:
+        for ch in (0, 1):
+            y = np.zeros(m)
+            for _ in range(3):
+                f = hz(note) * (1 + rng3.uniform(-.004, .004)); ph = rng3.uniform(0, 2 * np.pi)
+                y += sum(np.sin(h * (2 * np.pi * f * s_ + ph)) / h for h in range(1, 8) if f * h < 4000)
+            place(pad[:, ch], soft(y, 2.2, 2.4), m0 + block * 8 * beat - 1.2)
+LINE = [(0, 76, 5), (5, 74, 3), (8, 72, 6), (14, 71, 2), (16, 72, 4), (20, 69, 4), (24, 71, 5), (29, 72, 3)]
+for rep in range(4):
+    for b, note, d in LINE:
+        when_ = m0 + (k0 + rep * 32 + b) * beat
+        if when_ < a.melody_at - .6: continue
+        s_ = np.arange(int((d * beat + .9) * sr)) / sr
+        y = np.sin(2 * np.pi * hz(note) * s_ + .25 * np.sin(2 * np.pi * 4.6 * s_) * np.minimum(1, s_)) + .18 * np.sin(4 * np.pi * hz(note) * s_)
+        place(lead, soft(y, .5, .9), when_)
+dark, bright = lp(lp(pad, 350), 350), lp(pad, 1400)
+opening = np.interp(t, [a.melody_at - 2, b7 + 2, len(v) / sr + 2, n / sr], [0, .35, .6, .1])[:, None]
+pad = dark * (1 - opening) + bright * opening
+lead = np.stack([lp(lead, 1600)] * 2, 1)
+wash = np.stack([fftconvolve(pad[:, c] / pad.std() + .35 * lead[:, c] / lead.std(), ir[:, c])[:n] for c in (0, 1)], 1)
+L = wash / wash.std() * .75 + .4 * pad / pad.std() + .1 * lead / lead.std()
+on = (t > a.melody_at + 2) & (t < len(v) / sr + 4)
+L = L / np.sqrt((L[on] ** 2).mean()) * 10 ** (a.melody_db / 20)
+L *= np.interp(t, [a.melody_at - 2.5, a.melody_at + 1.5, b7 + 4, len(v) / sr + 2, n / sr], [0, .7, .85, 1, 0])[:, None]
 # bass: off-beat root notes following the stabs, entering with the swell so B5's gaps keep their air
 bs = np.zeros(n)
 for k in range(int((n / sr - m0) / beat)):
