@@ -1,0 +1,53 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "ambience.wav": {
+      "duration": 180.0,
+      "language_code": "en",
+      "request_id": "e8829365-f4d6-4f29-89c5-9b78a256bcff",
+      "segments": [],
+      "text": "[low volume] [music]"
+    },
+    "stem-bass.wav": {
+      "duration": 180.0,
+      "language_code": "en",
+      "request_id": "c4921c95-e91c-46d1-adb9-baea1b9ba0ec",
+      "segments": [],
+      "text": "[low volume] [heartbeat]"
+    },
+    "stem-horns.wav": {
+      "duration": 180.0,
+      "language_code": "en",
+      "request_id": "7150d621-bd0d-4370-a182-c7b1a9add0b1",
+      "segments": [],
+      "text": "[bell ringing]"
+    },
+    "stem-music.wav": {
+      "duration": 180.0,
+      "language_code": "en",
+      "request_id": "90537849-b97d-4694-8831-a8eff3c1f5c3",
+      "segments": [],
+      "text": "[low volume] [music] [heartbeat]"
+    },
+    "stem-traffic.wav": {
+      "duration": 180.0,
+      "language_code": "en",
+      "request_id": "4d1a0cbb-8805-4453-a682-005f11d664ae",
+      "segments": [],
+      "text": "[sound of the sea]"
+    },
+    "stem-wind.wav": {
+      "duration": 180.0,
+      "language_code": "en",
+      "request_id": "92dc8ad1-7574-4fb7-89a7-e6e0d0872c66",
+      "segments": [],
+      "text": "[low voice] [singing] [echo] [singing in a foreign language]"
+    }
+  }
+}

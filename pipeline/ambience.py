@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
+from wind import moan
 
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser()
@@ -55,6 +56,9 @@ def wind():
 W = np.stack([wind(), wind()], 1)
 W = W / np.sqrt((W[gust > .5] ** 2).mean()) * 10 ** (a.wind_db / 20)
 W += np.stack([rms(lp(hp(rng.standard_normal(n), 100), 300), -50) for _ in (0, 1)], 1)
+
+# the hissing wind above is superseded; its draws are kept so the layers after it do not change
+W, gusts = moan(n, sr, a.wind_db, SEED + 11)
 
 # traffic: swells scattered 12 to 26 s apart, each car panning
 T = np.zeros((n, 2)); c = 8.0; cars = []

@@ -1,0 +1,45 @@
+{
+  "run": "2026-11-30-intro-d",
+  "tool": "pipeline/intro_bed.py",
+  "tool_sha256": "28f69868a477fa036f0bdb41199766cce75f511cd7c0e5be681743fa622eda82",
+  "args": {
+    "verse": "takes/2026-11-30-intro-i1-slow/I1-t04.wav",
+    "title": "takes/2026-11-30-intro-i2/I2-t01.wav",
+    "ambience": "takes/2026-11-30-ambience-b",
+    "soliloquy": "takes/2026-11-30-mix-i",
+    "label": "intro-d",
+    "lead": 5.0,
+    "pause": 2.5,
+    "breathe": 0.5,
+    "tail": 6.0,
+    "overlap": 4.5
+  },
+  "verse": {
+    "file": "takes/2026-11-30-intro-i1-slow/I1-t04.wav",
+    "sha256": "15ee75125b4f4b72be13efb5e69f64410c0219203101c018c545c537ff784998",
+    "pauses_lengthened_at_s": [
+      3.67,
+      8.08,
+      11.11,
+      14.57,
+      16.61,
+      18.75
+    ],
+    "by_s": 0.5
+  },
+  "title": {
+    "file": "takes/2026-11-30-intro-i2/I2-t01.wav",
+    "sha256": "61fd0dd5ea63576edbc9ad9b731300b62c22bfcf5865ab037980fcdffe6442fc",
+    "pauses_lengthened_at_s": [],
+    "by_s": 0
+  },
+  "stems": [
+    "wind",
+    "traffic",
+    "horns"
+  ],
+  "ambience_from": "takes/2026-11-30-ambience-b",
+  "soliloquy_from": "takes/2026-11-30-mix-i",
+  "gain": 0.737,
+  "soliloquy_starts_s": 37.06
+}

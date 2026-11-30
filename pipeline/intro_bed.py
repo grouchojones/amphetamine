@@ -6,6 +6,7 @@ import argparse, datetime, hashlib, json
 from pathlib import Path
 import numpy as np
 import soundfile as sf
+from thunder import peal
 
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser()
@@ -16,6 +17,8 @@ ap.add_argument("--pause", type=float, default=2.5)
 ap.add_argument("--breathe", type=float, default=0.5, help="extra seconds in pauses of 0.45 s or longer")
 ap.add_argument("--tail", type=float, default=4.0)
 ap.add_argument("--overlap", type=float, default=4.5, help="must stay under the soliloquy lead-in, so its voice is never faded")
+ap.add_argument("--thunder-db", type=float, default=None, help="place one distant peal between verse and title")
+ap.add_argument("--thunder-after", type=float, default=.7, help="seconds after the verse ends")
 a = ap.parse_args()
 sr = 44100
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"
@@ -58,6 +61,13 @@ g = json.loads((ROOT / a.soliloquy / "manifest.json").read_text())["overall_gain
 n = len(sp)
 amb = sum(sf.read(ROOT / a.ambience / f"stem-{k}.wav")[0] for k in ("wind", "traffic", "horns"))
 assert len(amb) >= n, "ambience shorter than intro"
+if a.thunder_db is not None:
+    p_ = peal(sr, a.thunder_db, 1851)
+    i = round(a.lead * sr) + len(verse) + round(a.thunder_after * sr)
+    thunder = np.zeros((n, 2)); m = min(len(p_), n - i); thunder[i:i + m] = p_[:m]
+    sf.write(out / "stem-thunder.wav", thunder * g, sr, subtype="PCM_16")
+    amb[:n] += thunder
+    print("thunder", round(i / sr, 2), "title", round((round(a.lead * sr) + len(verse)) / sr + a.pause, 2))
 t = np.arange(n) / sr
 fade = np.minimum(1, t / 2) * np.sin(np.pi / 2 * np.clip((n / sr - t) / a.overlap, 0, 1))  # equal-power out
 x = (amb[:n] * fade[:, None] + sp[:, None]) * g
