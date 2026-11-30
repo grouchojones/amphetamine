@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1h-11",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.46467",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:55:02.086525+00:00",
+      "file": "S1-11-t01.wav",
+      "sha256": "4dd40709395cd9dcc51625b0365b291bcdf14c97d5449bfe617e57123b6db208",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:55:02.498329+00:00",
+      "file": "S1-11-t02.wav",
+      "sha256": "098de3a677ddd362aaaec7484c47dc6505722ab4e085432f2a19c2cabd8b9a0a",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:55:02.907442+00:00",
+      "file": "S1-11-t03.wav",
+      "sha256": "30db638abc38cb290c224b060e022be9f4247c8f37a42812bb44a40c59a5565f",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a tired, worn-down voice, low and quiet, but talking easily at a normal pace, conversational, not slow, not performing, to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:55:03.345126+00:00",
+      "file": "S1-11-t04.wav",
+      "sha256": "66d4d1d3544f426256281f1fedca61c831bb73f6ff261e6a73705c98cbb4456e",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.46467",
+    "package_balance": 250000
+  }
+}

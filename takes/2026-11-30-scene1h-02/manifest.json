@@ -1,0 +1,296 @@
+{
+  "run": "2026-11-30-scene1h-02",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.46467",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:32.647661+00:00",
+      "file": "S1-02-t01.wav",
+      "sha256": "cd58263499270869c00aabe96d8ddad6093b61f27f6ef9606bd1aadb1f954a83",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:33.130260+00:00",
+      "file": "S1-02-t02.wav",
+      "sha256": "6211589fcaed79b0c379a3349bdd6628ffec7dfd652f51e1b65fd42db063a328",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:33.471304+00:00",
+      "file": "S1-02-t03.wav",
+      "sha256": "51ecf740c2af167b2e7f715ea9d401e9aa617807629142d2787133b3161b14f7",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:33.868727+00:00",
+      "file": "S1-02-t04.wav",
+      "sha256": "a40802d112a3fca9f6c617bf45795fb637a153685ef8628bab20b418140ea4dd",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:34.186748+00:00",
+      "file": "S1-02-t05.wav",
+      "sha256": "32dc0a7ebf9b3d593cecc0215607d734dab44dcc52eb27fd22175babd9208bfe",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:34.513569+00:00",
+      "file": "S1-02-t06.wav",
+      "sha256": "12df077fe81113d545fb8bef8535d50666a3364a8eb646c4881bc295202de95b",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:34.848313+00:00",
+      "file": "S1-02-t07.wav",
+      "sha256": "6789f5593164c35d5151fd647386ae8217703586111bafc612a2e049028bd06b",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a quick, low, offhand question, the two words run together as one, whatsnot, rising at the end] <fast>What’s not?</fast>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:54:35.233819+00:00",
+      "file": "S1-02-t08.wav",
+      "sha256": "f974fc577f9428b8d416655f4159d68bb7afa743493a887dda38415dbc0708e1",
+      "input_bytes": 123,
+      "cost_usd_estimated": 0.00123,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.46467",
+    "package_balance": 250000
+  }
+}
