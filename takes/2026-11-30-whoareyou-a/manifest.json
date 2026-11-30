@@ -1,0 +1,226 @@
+{
+  "run": "2026-11-30-whoareyou-a",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.95089",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-09cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, curious, quick] Who're YOU? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:23:31.014168+00:00",
+      "file": "S1-09cue-t01.wav",
+      "sha256": "f7f3ab635af3d98a15ae6f3f508339e108d3c83c17d520e9d7780ec196bdd6e5",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-09cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, curious, quick] Who're YOU? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:23:31.659279+00:00",
+      "file": "S1-09cue-t02.wav",
+      "sha256": "70fb68e4d0a48627a27c6c756d19073f921acee42955a5aeaf6c68d0fe0ef68f",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-09cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, curious, quick] Who're YOU? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:23:32.170470+00:00",
+      "file": "S1-09cue-t03.wav",
+      "sha256": "e724e4afdba28296bc12b69bb77190b223f220e77d3ae2ca3648b56ac48ee732",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-09cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, curious, quick] Who're YOU? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:23:33.162096+00:00",
+      "file": "S1-09cue-t04.wav",
+      "sha256": "eeec4b2482e4d21dccccbcd04eba7c793f2ea542825b21ece5985c03a6de9092",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S1-09cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, curious, quick] Who're YOU? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:23:34.087432+00:00",
+      "file": "S1-09cue-t05.wav",
+      "sha256": "cd3d4cfbf18455e9c2b02a596058d33f2483a315b675565b90a22e906a757c61",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S1-09cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, curious, quick] Who're YOU? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:23:34.884720+00:00",
+      "file": "S1-09cue-t06.wav",
+      "sha256": "03dee79652272850a8abd4bb1eaeee014533f63df48ce5b4d79e91e05046d511",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.95089",
+    "package_balance": 250000
+  }
+}

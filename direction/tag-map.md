@@ -59,3 +59,7 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 |---|---|---|
 | halfway between half-voiced and whisper | `<soft>` + "low breathy murmur, half voice and half breath" | Partial: voicing 40 to 60 percent, a little under direction alone; short lines go further. |
 | same | `<whisper>` + "voiced murmur, not a full whisper" | Mostly a full whisper (0 to 20 percent). "World is" (22 to 50) and one take of "It seemed" (47) landed between. The middle is picked take by take. |
+
+| Want | Sent as | Result (measured) |
+|---|---|---|
+| "Who are *you*?" (Woman) | `Who are <emphasis>you</emphasis>?` | "you" rises above "are" in pitch in 5 of 6 (t05 does not), louder in 4 of 6 (t05 no, t01 level). Best of the three. `Who're YOU?` loses "are" in 2 of 6; capitals plus a direction is heard as angry in 2 of 6. |
