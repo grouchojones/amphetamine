@@ -1,0 +1,127 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-07-t01.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a0b488a6-01e6-448d-868e-77133254d70e",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Thanks"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "Yes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "I"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "would"
+        }
+      ],
+      "text": "Thanks. Yes, I would."
+    },
+    "S1-07-t02.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "83855482-1f8f-42f1-9563-30a42b80c5ff",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Thanks"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "Yes"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "I"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "would"
+        }
+      ],
+      "text": "Thanks. Yes, I would."
+    },
+    "S1-07-t03.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "09c0cfcc-9ff5-4f48-a9a1-58b19476cef5",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Thanks"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "Yes"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "I"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "would"
+        }
+      ],
+      "text": "Thanks. Yes, I would."
+    },
+    "S1-07-t04.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ebef62ba-b270-41dc-bd77-3a12f2e2423d",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Thanks"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "Yes"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "I"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "would"
+        }
+      ],
+      "text": "Thanks. Yes, I would."
+    }
+  }
+}

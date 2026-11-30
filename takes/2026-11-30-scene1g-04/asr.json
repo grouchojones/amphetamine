@@ -1,0 +1,147 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-04-t01.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7fa7b65f-e31b-493b-802b-6d6821bb88be",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "we"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "become"
+        }
+      ],
+      "text": "What we think we become."
+    },
+    "S1-04-t02.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8b0ec5ee-2175-4820-998c-339ad8411ae8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "we"
+        },
+        {
+          "end": 1.52,
+          "start": 0.88,
+          "text": "become"
+        }
+      ],
+      "text": "What we think, we become."
+    },
+    "S1-04-t03.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2b5c362b-5314-499f-904d-b58fb91a214f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "we"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "become"
+        }
+      ],
+      "text": "What we think, we become."
+    },
+    "S1-04-t04.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "28868e6a-97c7-4382-b367-9d8424bed886",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "we"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "become"
+        }
+      ],
+      "text": "What we think, we become."
+    }
+  }
+}

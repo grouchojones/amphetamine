@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1g-07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.52771",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:09.654376+00:00",
+      "file": "S1-07-t01.wav",
+      "sha256": "0b292260ba116902a376e0aa0101992f77c7f01ee630a8b1aa60dd5038150710",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:10.440468+00:00",
+      "file": "S1-07-t02.wav",
+      "sha256": "58d8b8a60136eda54fb021f489a149b22096daf3c2d9c42b48d90ee4cbe1b433",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:11.007603+00:00",
+      "file": "S1-07-t03.wav",
+      "sha256": "06fae1464af11c7a9a56b3dadd4ffabdbfb1c61fc47c92025751043a2f73faa7",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, faint, grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:11.475871+00:00",
+      "file": "S1-07-t04.wav",
+      "sha256": "644970030b550d415f5eeef36835c185eefba21833596c34011db3f048aae445",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.52771",
+    "package_balance": 250000
+  }
+}

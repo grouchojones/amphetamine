@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1g-10",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.52771",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:14.367157+00:00",
+      "file": "S1-10-t01.wav",
+      "sha256": "1e478f868706556e4660ef23959ab11f385776a4a575c9e772a5e47e800ec921",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:14.993320+00:00",
+      "file": "S1-10-t02.wav",
+      "sha256": "2de636e2cf4a903d1a1d25508d5840b369c7bc29feb04349192daf747f919ca4",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:15.609527+00:00",
+      "file": "S1-10-t03.wav",
+      "sha256": "325ddc98288de6bdf47b3287e9473aac9f1847e4bdcf38cfb1f0e42462590a5f",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, hurt and tired, low and quiet, natural conversational pace, not performing, mild] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:26:16.154154+00:00",
+      "file": "S1-10-t04.wav",
+      "sha256": "d211c965108e1b5b1d9e34256bd40c846bcde7d049c05fa688ebf5c80c79e570",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.52771",
+    "package_balance": 250000
+  }
+}
