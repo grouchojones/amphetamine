@@ -54,19 +54,23 @@ def main():
     ap.add_argument("--voice-name", default=None)
     ap.add_argument("--label", required=True)
     ap.add_argument("--tags", action="store_true", help="use direction/tagged-units.json")
+    ap.add_argument("--intro", action="store_true", help="undirected text from direction/intro.json")
     ap.add_argument("--cue", help="send this text verbatim: a sound cue, not script text")
     ap.add_argument("--takes", type=int, default=1)
     a = ap.parse_args()
 
     key = api_key()
-    text, direction = ("", "") if a.cue else unit(a.unit)
+    if a.intro:
+        text, direction = json.loads((ROOT / "direction" / "intro.json").read_text(encoding="utf-8"))[a.unit], ""
+    else:
+        text, direction = ("", "") if a.cue else unit(a.unit)
     tagged = text
     if a.tags:
         tagged = json.loads((ROOT / "direction" / "tagged-units.json").read_text(encoding="utf-8"))[a.unit]
         bare = re.sub(r"\[[^\]]*\]|</?[a-z]+>", "", tagged).strip()
         if bare != text:
             sys.exit(f"tagged {a.unit} changes the script text: {bare!r}")
-    sent = a.cue or f"[{direction}] {tagged}"
+    sent = a.cue or (text if a.intro else f"[{direction}] {tagged}")
     now = datetime.datetime.now(datetime.timezone.utc)
     rate = PROMO_USD_PER_MB if now < PROMO_ENDS else USD_PER_MB
     body = {

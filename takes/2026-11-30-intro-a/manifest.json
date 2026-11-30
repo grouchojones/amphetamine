@@ -1,0 +1,26 @@
+{
+  "run": "2026-11-30-intro-a",
+  "tool": "pipeline/join_intro.py",
+  "parts": [
+    {
+      "part": "verse",
+      "file": "takes/2026-11-30-intro-i1/I1-t02.wav",
+      "sha256": "526645118dbb712d7e4296ed31f88e541764204266a812fe82842390f9f99ee2",
+      "trim_s": [
+        0.03,
+        19.43
+      ],
+      "silence_after_s": 2.0
+    },
+    {
+      "part": "title",
+      "file": "takes/2026-11-30-intro-i2/I2-t01.wav",
+      "sha256": "61fd0dd5ea63576edbc9ad9b731300b62c22bfcf5865ab037980fcdffe6442fc",
+      "trim_s": [
+        0.03,
+        3.36
+      ],
+      "silence_after_s": 0
+    }
+  ]
+}
