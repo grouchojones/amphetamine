@@ -1,0 +1,123 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-07cue-t01.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "67de9272-510c-4e9d-8285-c33012e02e8b",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07cue-t02.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0be21f98-3ce4-4cde-842f-e5eea993b27b",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07cue-t03.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d8ed3474-1438-4fd4-810e-2ded184e0791",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07cue-t04.wav": {
+      "duration": 0.9288125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a64321e8-22ff-48fa-a5cd-71a7d4eb6c99",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07cue-t05.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4b8c5f8f-9f90-4d4e-ad6b-2a3d5413f078",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07cue-t06.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c9ac52b8-d077-400e-bb90-ba06fa3378ab",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07cue-t07.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "eaab0af5-011d-488e-a2cf-41683c6f3ec2",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07cue-t08.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e06d3b3b-e185-461f-9c43-50def8e5b8ac",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    }
+  }
+}

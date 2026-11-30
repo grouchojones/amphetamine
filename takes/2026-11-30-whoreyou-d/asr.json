@@ -1,0 +1,438 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-09cue-t01.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fe05cb97-77a7-4530-837e-acd0d30df7c6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Who"
+        },
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "are"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "Why"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "are"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "you"
+        },
+        {
+          "end": 1.92,
+          "start": 1.36,
+          "text": "spouting"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "it"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "too"
+        }
+      ],
+      "text": "Who are you? Why are you spouting it too?"
+    },
+    "S1-09cue-t02.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b6e278b0-67f0-4098-8f0a-45714d4f5c7b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Who"
+        },
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "are"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "Why"
+        },
+        {
+          "end": 1.28,
+          "start": 1.28,
+          "text": "are"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "you"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "spouting"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "it"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "too"
+        }
+      ],
+      "text": "Who are you? Why are you spouting it too?"
+    },
+    "S1-09cue-t03.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7bd35948-f709-4183-97a9-9308d0ca3ca0",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Who"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "Why"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "are"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "you"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "spouting"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "it"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "too"
+        }
+      ],
+      "text": "Who you? Why are you spouting it too?"
+    },
+    "S1-09cue-t04.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "17dcc291-ee92-4432-97da-3c67ddb98b25",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Who"
+        },
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "are"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "Why"
+        },
+        {
+          "end": 1.28,
+          "start": 1.28,
+          "text": "are"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "you"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "spouting"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "it"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "too"
+        }
+      ],
+      "text": "Who are you? Why are you spouting it too?"
+    },
+    "S1-09cue-t05.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "66e7ef7a-a294-4771-8cdb-192bbe9eff77",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Who"
+        },
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "are"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "Why"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "are"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "you"
+        },
+        {
+          "end": 1.92,
+          "start": 1.36,
+          "text": "spouting"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "it"
+        },
+        {
+          "end": 2.4,
+          "start": 2.0,
+          "text": "too"
+        }
+      ],
+      "text": "Who are you? Why are you spouting it too?"
+    },
+    "S1-09cue-t06.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f19f9b07-5917-47cd-907f-ffef2086a1d4",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "Who"
+        },
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "are"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "Why"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "are"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "you"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "spouting"
+        },
+        {
+          "end": 2.32,
+          "start": 2.16,
+          "text": "it"
+        },
+        {
+          "end": 2.72,
+          "start": 2.32,
+          "text": "too"
+        }
+      ],
+      "text": "Who are you? Why are you spouting it too?"
+    },
+    "S1-09cue-t07.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c35c1b18-e686-4ddc-bd42-cfcc8a3f60fe",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Who"
+        },
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "are"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "Why"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "are"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "you"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "spouting"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "it"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "too"
+        }
+      ],
+      "text": "Who are you? Why are you spouting it too?"
+    },
+    "S1-09cue-t08.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "97561ff0-9adb-4775-aeba-8ee33d905f06",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Who"
+        },
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "are"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "Why"
+        },
+        {
+          "end": 1.52,
+          "start": 1.52,
+          "text": "are"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "you"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "spouting"
+        },
+        {
+          "end": 2.32,
+          "start": 2.16,
+          "text": "it"
+        },
+        {
+          "end": 2.72,
+          "start": 2.32,
+          "text": "too"
+        }
+      ],
+      "text": "Who are you? Why are you spouting it too?"
+    }
+  }
+}
