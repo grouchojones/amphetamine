@@ -1,0 +1,89 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-02cue-t01.wav": {
+      "duration": 1.161,
+      "language_code": "en",
+      "request_id": "577bde12-7e62-48fb-ae69-e31672a5dfee",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Watson"
+        }
+      ],
+      "text": "Watson."
+    },
+    "S1-02cue-t02.wav": {
+      "duration": 1.4396875,
+      "language_code": "en",
+      "request_id": "bc9a60bb-3bce-4986-a86e-b7346b103490",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Watson"
+        }
+      ],
+      "text": "Watson."
+    },
+    "S1-02cue-t03.wav": {
+      "duration": 1.486125,
+      "language_code": "en",
+      "request_id": "d59a230e-99d1-43bf-8eb1-fbc933c90c14",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Watson"
+        }
+      ],
+      "text": "[imitate Sherlock's voice] \"Watson.\""
+    },
+    "S1-02cue-t04.wav": {
+      "duration": 1.0216875,
+      "language_code": "en",
+      "request_id": "2bad3b59-2638-425a-b398-46dc14e27b5e",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Watson"
+        }
+      ],
+      "text": "Watson."
+    },
+    "S1-02cue-t05.wav": {
+      "duration": 1.2075,
+      "language_code": "en",
+      "request_id": "feebc9d0-273c-45cc-a08b-64750992114a",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "Watson"
+        }
+      ],
+      "text": "[imitate the voice of Sherlock Holmes] \"Watson.\""
+    },
+    "S1-02cue-t06.wav": {
+      "duration": 1.579,
+      "language_code": "en",
+      "request_id": "13eb611e-4f5f-49fb-846d-29a6495a0d67",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Watson"
+        }
+      ],
+      "text": "[echo] Watson."
+    }
+  }
+}

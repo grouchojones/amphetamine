@@ -1,0 +1,125 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-02cue-t01.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c3445b03-7880-4862-b749-6b15cac4fed3",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "nut"
+        }
+      ],
+      "text": "What's nut?"
+    },
+    "S1-02cue-t02.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "91ad50b5-10d2-4c8b-a6ff-0abab2dff819",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "nut"
+        }
+      ],
+      "text": "What's nut?"
+    },
+    "S1-02cue-t03.wav": {
+      "duration": 1.0216875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4ff25a5f-0a80-46e3-a129-0d985fa28c57",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "nut"
+        }
+      ],
+      "text": "What's nut?"
+    },
+    "S1-02cue-t04.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0ec21790-e602-4edc-81d6-2242bf74cd46",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "nut"
+        }
+      ],
+      "text": "What's nut?"
+    },
+    "S1-02cue-t05.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a34791ea-1da1-4ef8-9261-dc10b7564376",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "nut"
+        }
+      ],
+      "text": "What's nut?"
+    },
+    "S1-02cue-t06.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a6edb450-b063-4f3e-972f-f0ab123f3edd",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    }
+  }
+}

@@ -45,3 +45,7 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 | Want | Sent as | Result |
 |---|---|---|
 | "What's not?", weight on "What's" only | `<emphasis>`, `<stress>` on the first word; `<soft>` on the second | Unreliable on a two-word line: level difference (What's minus not) ranged from -3.8 to +2.6 dB over 12 takes. `<slow>` round the line lengthens "not" into a second stress. Pick by ear; cut or ride in assembly if needed. |
+
+| Want | Sent as | Result |
+|---|---|---|
+| "What's not?" as one word, weight on "What's" | `--cue` with the spelling `Whatsnot?` after a low/flat/one-word direction | Works. ASR hears "What's not?" in 6 of 6. First vowel leads by 2.7 to 10.7 dB (tags and direction: -1.1 to 7.2). `Whatsnut`, `WHATSnit`, `Whatsn't` change the word. This replaces the earlier dB figures above, which came from coarse ASR timestamps. |

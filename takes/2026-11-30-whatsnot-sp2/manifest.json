@@ -1,0 +1,226 @@
+{
+  "run": "2026-11-30-whatsnot-sp2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.33191",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, flat, tired, depressed, one word, stress on the first syllable, the second syllable swallowed] Whatsnut?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:03:44.347646+00:00",
+      "file": "S1-02cue-t01.wav",
+      "sha256": "82ee1882c133370b9187ba917eabd0995cab6c13a70b474efdce48f39463d633",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, flat, tired, depressed, one word, stress on the first syllable, the second syllable swallowed] Whatsnut?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:03:44.773053+00:00",
+      "file": "S1-02cue-t02.wav",
+      "sha256": "c9f7abd4e085ff845dde3a5de24162a62fe578ab2010ad6b106a6699b4f77a2c",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, flat, tired, depressed, one word, stress on the first syllable, the second syllable swallowed] Whatsnut?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:03:45.203610+00:00",
+      "file": "S1-02cue-t03.wav",
+      "sha256": "4f52699c0c35312e1279e6564728d1557563630ec2bd0eb94b140c077be8fd22",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, flat, tired, depressed, one word, stress on the first syllable, the second syllable swallowed] Whatsnut?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:03:45.786368+00:00",
+      "file": "S1-02cue-t04.wav",
+      "sha256": "1ed2f156cbfef4f2287ced4ab8c8a0e27ffd2773bc74932cf496c5b0ce2b8a45",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, flat, tired, depressed, one word, stress on the first syllable, the second syllable swallowed] Whatsnut?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:03:46.331357+00:00",
+      "file": "S1-02cue-t05.wav",
+      "sha256": "8c77c2dff84df253ba6ed1d0f3b0e2c4982b5ed3ce995044e5047e9b6039ecd4",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, flat, tired, depressed, one word, stress on the first syllable, the second syllable swallowed] Whatsnut?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:03:47.644743+00:00",
+      "file": "S1-02cue-t06.wav",
+      "sha256": "e5fcb2b448de888d8ab6359f8a09693d0e821c2c322ff1b3c840ec337f83436c",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.33191",
+    "package_balance": 250000
+  }
+}

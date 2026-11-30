@@ -1,0 +1,123 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-02cue-t01.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "014f838f-1748-4ffc-8ed2-266df746c2d3",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "knit"
+        }
+      ],
+      "text": "What's knit?"
+    },
+    "S1-02cue-t02.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4e7fc46c-d813-424a-8a4e-ad327e63e250",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "new"
+        }
+      ],
+      "text": "What's new?"
+    },
+    "S1-02cue-t03.wav": {
+      "duration": 1.2075,
+      "language_code": "en",
+      "request_id": "83665f28-de55-428b-9a07-3ff27fbbaad6",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "net"
+        }
+      ],
+      "text": "What's net?"
+    },
+    "S1-02cue-t04.wav": {
+      "duration": 1.6254375,
+      "language_code": "en",
+      "request_id": "e4ec28ef-6af1-4c06-a1cc-e785f161d8ad",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "net"
+        }
+      ],
+      "text": "What's net?"
+    },
+    "S1-02cue-t05.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b0ee8402-230b-4a76-81a9-3f2b6cfe22d1",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "knit"
+        }
+      ],
+      "text": "What's knit?"
+    },
+    "S1-02cue-t06.wav": {
+      "duration": 1.0216875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "700e3803-a839-44bd-ad10-12ce0b585e8e",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "knit"
+        }
+      ],
+      "text": "What's knit?"
+    }
+  }
+}
