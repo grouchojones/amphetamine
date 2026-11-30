@@ -41,3 +41,7 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 | slower, weary | `<slow>` round the line plus `[pause]`, `[short pause]`, `[long pause]` at thought breaks | "All that we are" 6.8 to 7.3 s, was 4.9 to 5.3. "The world is" 3.2 to 3.9 s, was 2.1 to 2.4. Words intact in all. |
 | stress on "What's" | `<emphasis>What’s</emphasis> not?` | Not measurable here; needs the director's ear. |
 | quoting | direction "quoting", "reading off" | Reads as reciting. Avoid; use "thinking aloud". |
+
+| Want | Sent as | Result |
+|---|---|---|
+| "What's not?", weight on "What's" only | `<emphasis>`, `<stress>` on the first word; `<soft>` on the second | Unreliable on a two-word line: level difference (What's minus not) ranged from -3.8 to +2.6 dB over 12 takes. `<slow>` round the line lengthens "not" into a second stress. Pick by ear; cut or ride in assembly if needed. |
