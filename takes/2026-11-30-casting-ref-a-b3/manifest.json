@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-casting-ref-a-b3",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "0.87553",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "B3",
+      "text": "Thirty minutes. Can you believe it?",
+      "direction": "bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.] Thirty minutes. Can you believe it?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:35:56.415593+00:00",
+      "file": "B3-t01.wav",
+      "sha256": "5f2892f0aa5b91d5ee6db6d403d3867b3094396dab51d673f71f2b3549e9a5f3",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "B3",
+      "text": "Thirty minutes. Can you believe it?",
+      "direction": "bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.] Thirty minutes. Can you believe it?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:35:57.152429+00:00",
+      "file": "B3-t02.wav",
+      "sha256": "102369a724639d8edd07620c48d3ada937dc6204e7200513a81b22388fdf5b22",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "B3",
+      "text": "Thirty minutes. Can you believe it?",
+      "direction": "bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.] Thirty minutes. Can you believe it?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:35:57.843558+00:00",
+      "file": "B3-t03.wav",
+      "sha256": "24fdb73ca4bdd2b2176aecae290eb22c22a412af8604be4496876f8ec608fa8d",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "B3",
+      "text": "Thirty minutes. Can you believe it?",
+      "direction": "bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[bright, quick, conspiratorial, direct to the listener. The repetition delighted. The question genuine — he wants an answer he won't get.] Thirty minutes. Can you believe it?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:35:58.558023+00:00",
+      "file": "B3-t04.wav",
+      "sha256": "2ee53d3d63ee40d1d7d749fdf0098bd15b870a70307bbf19f0ee0e997216ae54",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "0.87553",
+    "package_balance": 250000
+  }
+}

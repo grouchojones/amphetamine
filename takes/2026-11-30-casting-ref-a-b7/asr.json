@@ -1,0 +1,267 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B7-t01.wav": {
+      "duration": 6.6409375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8926890d-d278-4e25-9d92-299dbeb30bd5",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "in"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "London"
+        },
+        {
+          "end": 3.12,
+          "start": 1.92,
+          "text": "1998"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "Enter"
+        },
+        {
+          "end": 4.4,
+          "start": 4.32,
+          "text": "a"
+        },
+        {
+          "end": 4.8,
+          "start": 4.4,
+          "text": "girl"
+        },
+        {
+          "end": 4.96,
+          "start": 4.8,
+          "text": "from"
+        },
+        {
+          "end": 5.44,
+          "start": 4.96,
+          "text": "stage"
+        },
+        {
+          "end": 5.92,
+          "start": 5.44,
+          "text": "left"
+        }
+      ],
+      "text": "A room in London, 1998. Enter a girl from stage left."
+    },
+    "B7-t02.wav": {
+      "duration": 7.3375625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fd8dd5ab-d5d6-4c96-a9b3-44123acc6a04",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "in"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "London"
+        },
+        {
+          "end": 3.92,
+          "start": 2.88,
+          "text": "1998"
+        },
+        {
+          "end": 5.36,
+          "start": 5.04,
+          "text": "Enter"
+        },
+        {
+          "end": 5.36,
+          "start": 5.36,
+          "text": "a"
+        },
+        {
+          "end": 5.76,
+          "start": 5.36,
+          "text": "girl"
+        },
+        {
+          "end": 5.92,
+          "start": 5.76,
+          "text": "from"
+        },
+        {
+          "end": 6.32,
+          "start": 5.92,
+          "text": "stage"
+        },
+        {
+          "end": 6.8,
+          "start": 6.32,
+          "text": "left"
+        }
+      ],
+      "text": "A room [pause] in London, 1998. Enter a girl from stage left."
+    },
+    "B7-t03.wav": {
+      "duration": 6.3623125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b5707fed-57d4-4855-a885-7d8c7f12600f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "in"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "London"
+        },
+        {
+          "end": 2.88,
+          "start": 1.76,
+          "text": "1998"
+        },
+        {
+          "end": 4.08,
+          "start": 3.76,
+          "text": "Enter"
+        },
+        {
+          "end": 4.08,
+          "start": 4.08,
+          "text": "a"
+        },
+        {
+          "end": 4.48,
+          "start": 4.08,
+          "text": "girl"
+        },
+        {
+          "end": 4.64,
+          "start": 4.48,
+          "text": "from"
+        },
+        {
+          "end": 5.12,
+          "start": 4.64,
+          "text": "stage"
+        },
+        {
+          "end": 5.6,
+          "start": 5.12,
+          "text": "left"
+        }
+      ],
+      "text": "A room in London, 1998. Enter a girl from stage left."
+    },
+    "B7-t04.wav": {
+      "duration": 6.501625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ecb028ed-6559-4614-a3b0-540f2a6b1a0d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "in"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "London"
+        },
+        {
+          "end": 3.04,
+          "start": 1.92,
+          "text": "1998"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "Enter"
+        },
+        {
+          "end": 4.24,
+          "start": 4.16,
+          "text": "a"
+        },
+        {
+          "end": 4.64,
+          "start": 4.24,
+          "text": "girl"
+        },
+        {
+          "end": 4.8,
+          "start": 4.64,
+          "text": "from"
+        },
+        {
+          "end": 5.28,
+          "start": 4.8,
+          "text": "stage"
+        },
+        {
+          "end": 5.76,
+          "start": 5.28,
+          "text": "left"
+        }
+      ],
+      "text": "A room in London, 1998. Enter a girl from stage left."
+    }
+  }
+}

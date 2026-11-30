@@ -1,0 +1,167 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B3-t01.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "657d8673-e1bb-4ad5-9b3e-5eb7f025f403",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "30"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "minutes"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "Can"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "you"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "believe"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "it"
+        }
+      ],
+      "text": "30 minutes. Can you believe it?"
+    },
+    "B3-t02.wav": {
+      "duration": 3.018625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "081fce17-d210-48a2-9126-2739d692288c",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "30"
+        },
+        {
+          "end": 1.04,
+          "start": 0.4,
+          "text": "minutes"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "Can"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "you"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "believe"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "it"
+        }
+      ],
+      "text": "30 minutes. Can you believe it?"
+    },
+    "B3-t03.wav": {
+      "duration": 2.55425,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f3c72ee9-6eee-4d78-a4f2-3c74f2095755",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "30"
+        },
+        {
+          "end": 1.04,
+          "start": 0.4,
+          "text": "minutes"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "Can"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "you"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "believe"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "it"
+        }
+      ],
+      "text": "30 minutes. Can you believe it?"
+    },
+    "B3-t04.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e23261d3-28be-40fa-8174-0b0657ae7cea",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "30"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "minutes"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "Can"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "you"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "believe"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "it"
+        }
+      ],
+      "text": "30 minutes. Can you believe it?"
+    }
+  }
+}

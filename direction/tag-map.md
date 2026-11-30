@@ -29,3 +29,6 @@ Breath-only units (`generate.py --cue`, ghost-ref-a, text is nothing but the cue
 In-line breath between words (`[long pause] [audible breath in] [long pause]`): mostly near-silence.
 The B5 breath is joined by `pipeline/breath_join.py`, dry, no gain.
 B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousand" (ASR), without "and". `normalize: true` was sent; not yet tried off.
+
+| B3 whole line | verbatim | ghost-ref-a | Text exact; pitch centre 125 to 163 Hz (reference 104), the highest of the beats. |
+| B7 whole line | verbatim | ghost-ref-a | Text exact. t02 pauses 0.80/0.94/1.22 s; the others run "A room, in London" 0.2 s and "1998" 0.9 s. |

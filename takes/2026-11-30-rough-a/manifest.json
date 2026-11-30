@@ -1,0 +1,91 @@
+{
+  "run": "2026-11-30-rough-a",
+  "tool": "pipeline/assemble.py",
+  "selections_sha256": "86fae9438c4e7e5616cd57c4e9a59a032f3c340a26da5253f37b21ae82a70bf8",
+  "parts": [
+    {
+      "unit": "B1",
+      "file": "takes/2026-11-30-casting-ref-a-b1/B1-t02.wav",
+      "status": "placeholder",
+      "sha256": "e769a55a2977d2134503cc0c83dc84ec455c790185d48e26a2e1c980b0f7b49c",
+      "trim_s": [
+        0.03,
+        3.01
+      ],
+      "starts_at_s": 0.0,
+      "silence_after_s": 0.8
+    },
+    {
+      "unit": "B2",
+      "file": "takes/2026-11-30-casting-ref-a-b2/B2-t04.wav",
+      "status": "director",
+      "sha256": "af682eeb497467e11a7006459732353c6c940f78f761bb42b59754ba7cbfe18d",
+      "trim_s": [
+        0.03,
+        19.28
+      ],
+      "starts_at_s": 3.78,
+      "silence_after_s": 0.9
+    },
+    {
+      "unit": "B3",
+      "file": "takes/2026-11-30-casting-ref-a-b3/B3-t02.wav",
+      "status": "placeholder",
+      "sha256": "102369a724639d8edd07620c48d3ada937dc6204e7200513a81b22388fdf5b22",
+      "trim_s": [
+        0.05,
+        2.21
+      ],
+      "starts_at_s": 23.93,
+      "silence_after_s": 1.6
+    },
+    {
+      "unit": "B4",
+      "file": "takes/2026-11-30-casting-ref-a-tags-b4/B4-t01.wav",
+      "status": "placeholder",
+      "sha256": "b4697a9751d9ea92302579733b51663a701aa5eb18a2e6b37014a1fb987df652",
+      "trim_s": [
+        0.02,
+        3.02
+      ],
+      "starts_at_s": 27.69,
+      "silence_after_s": 2.0
+    },
+    {
+      "unit": "B5",
+      "file": "takes/2026-11-30-b5-inhale-joins/join-02.wav",
+      "status": "tentative",
+      "sha256": "77b58e4b69c8b5c41b5fe5a5dff81ead404c2f7fab555f9e063b318d349f3536",
+      "trim_s": [
+        0.02,
+        12.07
+      ],
+      "starts_at_s": 32.69,
+      "silence_after_s": 1.6
+    },
+    {
+      "unit": "B6",
+      "file": "takes/2026-11-30-casting-ref-a-b6/B6-t04.wav",
+      "status": "director",
+      "sha256": "d885a38d9aa095776eafa3d807bc7139b5c180d9066339f41e5253596d357c4f",
+      "trim_s": [
+        0.02,
+        4.99
+      ],
+      "starts_at_s": 46.34,
+      "silence_after_s": 1.4
+    },
+    {
+      "unit": "B7",
+      "file": "takes/2026-11-30-casting-ref-a-b7/B7-t02.wav",
+      "status": "placeholder",
+      "sha256": "3ac8183fcbb88e5f97227a86c5051c1bfba20852dcbd06b34cd760e9276b800e",
+      "trim_s": [
+        0.06,
+        6.83
+      ],
+      "starts_at_s": 52.71,
+      "silence_after_s": 0
+    }
+  ]
+}
