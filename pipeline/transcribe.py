@@ -9,7 +9,7 @@ key = api_key()
 for d in map(Path, sys.argv[1:]):
     out = {"endpoint": f"POST {API}/v1/asr", "model": "transcribe-1-pro",
            "params": {"language": "en", "ignore_timestamps": "false", "diarize": "false"}, "results": {}}
-    for p in sorted(d.glob("*.wav")):
+    for p in sorted(x for x in d.glob("*.wav") if not x.name.startswith("stem-")):  # stems cost money and tell us nothing
         r = requests.post(f"{API}/v1/asr", data=out["params"], timeout=180,
                           headers={"Authorization": f"Bearer {key}", "model": out["model"],
                                    "User-Agent": "python-client"},
