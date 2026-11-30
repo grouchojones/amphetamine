@@ -9,7 +9,7 @@ import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True)
-ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-21); ap.add_argument("--melody-at", type=float, default=57.92, help="time of the word house, s"); ap.add_argument("--traffic-db", type=float, default=-27)
+ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-27); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=57.92, help="time of the word house, s"); ap.add_argument("--traffic-db", type=float, default=-27)
 a = ap.parse_args(); SEED, PRE, TAIL = 1998, 5.0, 12.0
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 man = json.loads((a.run / "manifest.json").read_text()); src = a.run / "soliloquy-dry.wav"
@@ -84,13 +84,42 @@ for rep in range(8):
 mw = np.stack([fftconvolve(mel, ir[:, c])[:n] for c in (0, 1)], 1)
 L = lp(mw, 1800) / np.sqrt((mw ** 2).mean()) * .5 + lp(np.stack([mel] * 2, 1), 1500) / np.sqrt((mel ** 2).mean()) * .5
 L = rms(L, a.melody_db) * np.interp(t, [a.melody_at - .3, a.melody_at + .8, b7 + 3, len(v) / sr, len(v) / sr + 3, n / sr - 2, n / sr], [0, .45, .5, .5, .9, .8, 0])[:, None]
-mix = W + T + M + L; mix[:len(v)] += v[:, None]; g = 0.97 / max(.97, np.abs(mix).max()); mix *= g
+# bass: off-beat root notes following the stabs, entering with the swell so B5's gaps keep their air
+bs = np.zeros(n)
+for k in range(int((n / sr - m0) / beat)):
+    f = 55.0 if (k // 8) % 2 == 0 else 43.65
+    for off, d, vol in ((.5, .42, 1), (.75, .2, .55)):
+        i = int((m0 + (k + off) * beat) * sr); m = int(d * beat * sr)
+        if i + m > n: continue
+        s_ = np.arange(m) / sr; y = np.sin(2 * np.pi * f * s_) + .5 * np.sin(4 * np.pi * f * s_) + .2 * np.sin(6 * np.pi * f * s_)
+        bs[i:i + m] += vol * y * np.minimum(1, s_ / .008) * np.clip((m / sr - s_) / .03, 0, 1)
+B = np.stack([lp(bs, 260)] * 2, 1); B = B / np.sqrt((B ** 2).mean()) * 10 ** (a.bass_db / 20)
+B *= np.interp(t, [b5e, b6 - .6, b6 + 1, b7, len(v) / sr, len(v) / sr + 3, n / sr - 2, n / sr], [0, 1, .65, .6, .75, 1.3, 1.1, 0])[:, None]
+
+# city at dawn, opening only: far horns and a slow engine pass, on their own random source
+rng2 = np.random.default_rng(SEED + 1); ir2 = rng2.standard_normal((int(2.2 * sr), 2)) * np.exp(-np.arange(int(2.2 * sr)) / sr * 2.6)[:, None]
+HORNS = [(.7, .35, (370, 466), .25), (1.25, .16, (370, 466), .25), (3.1, .7, (311, 392), .75), (at["B2"] - .75, .22, (392, 494), .2), (at["B2"] + 4.6 + .3, .4, (330, 415), .8)]
+H = np.zeros((n, 2)); horn_at = []
+for when_, d, fs, pan in HORNS:
+    s_ = np.arange(int(d * sr)) / sr; y = sum(np.sign(np.sin(2 * np.pi * f * s_)) for f in fs) * np.minimum(1, s_ / .03) * np.clip((d - s_) / .06, 0, 1)
+    i = int(when_ * sr); e = np.zeros(n); e[i:i + len(y)] = y[:max(0, n - i)]; horn_at.append(round(when_, 2))
+    far = np.stack([fftconvolve(lp(e, 1100), ir2[:, c])[:n] for c in (0, 1)], 1)
+    H += far * np.array([1 - pan, pan]) * 2
+H = H / np.sqrt((H[np.abs(H).sum(1) > .3 * np.abs(H).sum(1).max()] ** 2).mean()) * 10 ** (a.horn_db / 20)
+E = np.zeros((n, 2))
+for c, w, f0 in [(2.2, 1.6, 52), (6.2, 2.2, 44)]:
+    f = f0 * (1 - .04 * np.tanh((t - c) / w)); ph = 2 * np.pi * np.cumsum(f) / sr
+    y = lp(sum(np.sin(k * ph) / k for k in range(1, 9)), 330) * np.exp(-((t - c) / w) ** 2); pan = np.clip(.5 + .25 * (t - c) / w, .15, .85)
+    E += np.stack([y * np.sqrt(1 - pan), y * np.sqrt(pan)], 1)
+E = E / np.sqrt((E[np.abs(E).sum(1) > .3 * np.abs(E).sum(1).max()] ** 2).mean()) * 10 ** (a.engine_db / 20)
+mix = W + T + M + L + B + H + E; mix[:len(v)] += v[:, None]; g = 0.97 / max(.97, np.abs(mix).max()); mix *= g
 sf.write(out / "soliloquy-bed.wav", mix, sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/bed.py", "assembly": man["run"],
     "assembly_sha256": hashlib.sha256(src.read_bytes()).hexdigest(), "seed": SEED, "wind_db": a.wind_db, "music_db": a.music_db,
-    "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "melody_db": a.melody_db, "melody_first_note_s": round(m0 + (k0 + .5) * beat, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
+    "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(m0 + (k0 + .5) * beat, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
 r = lambda x: round(float(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)), 1)
 s = lambda a_, b_: slice(int(a_ * sr), int(b_ * sr))
 print("gain", round(g, 3), "dur", round(n / sr, 1), "b6", b6, "b7", b7, "gusts", gusts, "traffic", [round(float(c), 1) for c in centres])
 print("wind lulls/gusts p10,p90 1s", np.percentile([r(W[s(i, i + 1)]) for i in range(int(n / sr) - 4)], [10, 90]), "traffic open", r(T[s(1, 4)]), "music swell", r(M[s(b6 - 1.5, b6)]), "under B6", r(M[s(b6 + 1, b7 - 1)]), "tail", r(M[s(len(v) / sr + 1, len(v) / sr + 6)]), "voice B6", r(v[s(b6, b6 + 4.5)]))
 print("music in", round(m0, 2), "melody first note", round(m0 + (k0 + .5) * beat, 2), "melody under B6 end", r(L[s(b6 + 4, b7)]), "music under B5", r(M[s(m0 + 1, b5e)]), "tail", r(L[s(len(v) / sr + 1, len(v) / sr + 6)]))
+print("melody end B6", r(L[s(b6 + 4, b7)]), "bass B6", r(B[s(b6 + 1, b7)]), "bass tail", r(B[s(len(v) / sr + 1, len(v) / sr + 6)]), "horn", horn_at, r(H[s(3, 4)]), "engine", r(E[s(1, 4)]), "B1 voice", r(v[s(at["B1"], at["B1"] + 2.9)]))
