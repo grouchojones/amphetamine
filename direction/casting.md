@@ -16,6 +16,7 @@ Top rule: **a living voice**. Nothing in any timbre confirms death or asserts th
 - Upward snap: cut-glass precision when sharp, prim, or correcting. Script-marked: "(Primly.)", "Shut up, you know nothing at all," "It's not a hood, dear, it's a manor."
 - Age: late twenties to thirties. Young enough for the room, old enough to be the money.
 - Energy: quick, wry, forceful. Laughs often, not always kindly. One seductive beat, one frightened beat, one serious beat.
+- Touchstone (qualities, not imitation target): Rachel Weisz in The Favourite — the money, love under the cruelty; her natural cultured North London instrument is the base register. The street end of the dial is deliberately absent from the touchstone: the Woman's street is borrowed, never owned.
 - Audition lines:
   1. "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn." — the whole dial in one line: prim "dear," street vocabulary, cut-glass correction.
   2. The space-cadet speech ("He blasts his way into the spiritual world… How can we have enlightenment without suffering?") — the playing stops; someone serious is audible underneath.

@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-woman-low-wa1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.90975",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:05.834903+00:00",
+      "file": "WA1-t01.wav",
+      "sha256": "80e8156f69f3d1451cb608932df9a92a7e6cabda534160693b6916caa2ca2d3a",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:06.609968+00:00",
+      "file": "WA1-t02.wav",
+      "sha256": "d443f88cc6894b70aa33c596e8638ed9837a7318722236e32a7a187df7901091",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:07.270485+00:00",
+      "file": "WA1-t03.wav",
+      "sha256": "4ad82b1abfd4a1e9f9fc7c719b1dae7cc18396a2fb87f244a54b8ff7a2061a84",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, confiding, as if it costs her something to start] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:07.909350+00:00",
+      "file": "WA1-t04.wav",
+      "sha256": "50fde1b305e0ee913fe217f8268fa1d47b35412c170da7497b062f93713578eb",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.90975",
+    "package_balance": 250000
+  }
+}

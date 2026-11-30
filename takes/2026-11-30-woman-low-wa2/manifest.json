@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-woman-low-wa2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.90975",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:13.079135+00:00",
+      "file": "WA2-t01.wav",
+      "sha256": "d076c31f646ff194171b143d300eb3b4e671bebe6d159144ad0b37a8f377181a",
+      "input_bytes": 229,
+      "cost_usd_estimated": 0.00229,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:14.059104+00:00",
+      "file": "WA2-t02.wav",
+      "sha256": "4b7d972b45221e4d8c0059f6d581808ed0f1aaef7b7f67d336a57c4d243ed13a",
+      "input_bytes": 229,
+      "cost_usd_estimated": 0.00229,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:14.978433+00:00",
+      "file": "WA2-t03.wav",
+      "sha256": "fe4279abf3347a6f6bca4c350ffb7a978fbd1cae5f285ea79cf3185e9bee9989",
+      "input_bytes": 229,
+      "cost_usd_estimated": 0.00229,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, too tired to mock, the correction almost kind] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:06:15.833423+00:00",
+      "file": "WA2-t04.wav",
+      "sha256": "2205eaa6c1396539ad17105166b14db3e15bd56e0f000cd7a15a7786717beadb",
+      "input_bytes": 229,
+      "cost_usd_estimated": 0.00229,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.90975",
+    "package_balance": 250000
+  }
+}
