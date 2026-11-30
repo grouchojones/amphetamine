@@ -1,0 +1,66 @@
+{
+  "run": "2026-11-30-b5-inhale-joins",
+  "tool": "pipeline/breath_join.py",
+  "joins": [
+    {
+      "file": "join-01.wav",
+      "breath": "takes/2026-11-30-breath-e/B5breath-t01.wav",
+      "breath_sha256": "68c3843606d5e716538c531ae38b6fd2d205207e0abbae2d2df11b66382023fc",
+      "cut_s": [
+        0.02,
+        0.84
+      ],
+      "breath_peak_dbfs": -22.5,
+      "take": "takes/2026-11-30-casting-ref-a-tags-b5/B5-t03.wav",
+      "take_sha256": "e4a959b9e012de55312d763d9456fd90eaf38d957650ae7ed127a4b422993bfd",
+      "gap_s": 0.18,
+      "gain_db": 0,
+      "sha256": "cbf37b8229eb7806a1c41ad7b6f638ee5e8c78b56f6b684f677c0bdb7086e223"
+    },
+    {
+      "file": "join-02.wav",
+      "breath": "takes/2026-11-30-breath-e/B5breath-t02.wav",
+      "breath_sha256": "331310bf51b81b6c691164f818dbe8826de307d2e6e23bc80d0c036008726a85",
+      "cut_s": [
+        0.04,
+        0.58
+      ],
+      "breath_peak_dbfs": -32.2,
+      "take": "takes/2026-11-30-casting-ref-a-tags-b5/B5-t03.wav",
+      "take_sha256": "e4a959b9e012de55312d763d9456fd90eaf38d957650ae7ed127a4b422993bfd",
+      "gap_s": 0.18,
+      "gain_db": 0,
+      "sha256": "77b58e4b69c8b5c41b5fe5a5dff81ead404c2f7fab555f9e063b318d349f3536"
+    },
+    {
+      "file": "join-03.wav",
+      "breath": "takes/2026-11-30-breath-d/B5breath-t02.wav",
+      "breath_sha256": "bc981f657c68a76d0d78450c792d4379060bbce3aaea5885b20a5507f9b50662",
+      "cut_s": [
+        0.06,
+        0.82
+      ],
+      "breath_peak_dbfs": -27.0,
+      "take": "takes/2026-11-30-casting-ref-a-tags-b5/B5-t03.wav",
+      "take_sha256": "e4a959b9e012de55312d763d9456fd90eaf38d957650ae7ed127a4b422993bfd",
+      "gap_s": 0.18,
+      "gain_db": 0,
+      "sha256": "aa7fd000ec7162273f5a8023a781d39bfc65e5e2e03c541d08600e6b015ec2ac"
+    },
+    {
+      "file": "join-04.wav",
+      "breath": "takes/2026-11-30-breath-d/B5breath-t03.wav",
+      "breath_sha256": "574469e5bd0a6fb07ce9cc8a8a665acac17fce9651df158767873d4e15d7cae7",
+      "cut_s": [
+        0.02,
+        0.78
+      ],
+      "breath_peak_dbfs": -29.3,
+      "take": "takes/2026-11-30-casting-ref-a-tags-b5/B5-t03.wav",
+      "take_sha256": "e4a959b9e012de55312d763d9456fd90eaf38d957650ae7ed127a4b422993bfd",
+      "gap_s": 0.18,
+      "gain_db": 0,
+      "sha256": "12e3cdcc321a9d085d8a969ed61b0f6de7a93fcdbf1b6c8a8bac5262288ae3bc"
+    }
+  ]
+}

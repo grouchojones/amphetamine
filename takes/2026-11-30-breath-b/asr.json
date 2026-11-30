@@ -1,0 +1,60 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B5breath-t01.wav": {
+      "duration": 1.486125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "10bc9242-8786-4b9a-9e01-efdf9513e559",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "はあ"
+        }
+      ],
+      "text": "[ため息]はあ…"
+    },
+    "B5breath-t02.wav": {
+      "duration": 1.2075,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "3ede1fbc-eaa0-4472-8d5a-3ebc9d7fc847",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "はぁ"
+        }
+      ],
+      "text": "[ため息]はぁ…"
+    },
+    "B5breath-t03.wav": {
+      "duration": 3.4365625,
+      "language_code": "en",
+      "request_id": "161f49f1-eaf0-41bb-ba7b-a5301d4815d8",
+      "segments": [],
+      "text": "[sigh] [panting]"
+    },
+    "B5breath-t04.wav": {
+      "duration": 1.0216875,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "81a82e8d-c5e5-4fc5-ad20-a638827e009e",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.0,
+          "text": "はぁ"
+        }
+      ],
+      "text": "[ため息]はぁ…"
+    }
+  }
+}

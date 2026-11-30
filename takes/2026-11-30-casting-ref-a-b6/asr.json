@@ -1,0 +1,327 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B6-t01.wav": {
+      "duration": 5.7585625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3cef04b8-c5ff-4b6a-bd8f-9578a71aebb0",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "In"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "London"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "before"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "dawn"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "you"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "can"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "always"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "hear"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "the"
+        },
+        {
+          "end": 3.52,
+          "start": 3.12,
+          "text": "sound"
+        },
+        {
+          "end": 3.76,
+          "start": 3.52,
+          "text": "of"
+        },
+        {
+          "end": 4.32,
+          "start": 3.76,
+          "text": "distant"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "house"
+        },
+        {
+          "end": 5.04,
+          "start": 4.56,
+          "text": "music"
+        }
+      ],
+      "text": "In London, before dawn, you can always hear the sound of distant house music."
+    },
+    "B6-t02.wav": {
+      "duration": 5.7585625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2861daf0-dfd7-479a-a3e9-c240aa6ffb95",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "In"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "London"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "before"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "dawn"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "you"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "can"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "always"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "hear"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "the"
+        },
+        {
+          "end": 3.52,
+          "start": 3.12,
+          "text": "sound"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "of"
+        },
+        {
+          "end": 4.16,
+          "start": 3.68,
+          "text": "distant"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "house"
+        },
+        {
+          "end": 4.96,
+          "start": 4.48,
+          "text": "music"
+        }
+      ],
+      "text": "In London, before dawn, you can always hear the sound of distant house music."
+    },
+    "B6-t03.wav": {
+      "duration": 5.5728125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "376d5e39-e177-412d-a07e-661a93b0b2cc",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "In"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "London"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "before"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "dawn"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "you"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "can"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "always"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "hear"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "the"
+        },
+        {
+          "end": 3.44,
+          "start": 2.96,
+          "text": "sound"
+        },
+        {
+          "end": 3.6,
+          "start": 3.44,
+          "text": "of"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "distant"
+        },
+        {
+          "end": 4.32,
+          "start": 4.08,
+          "text": "house"
+        },
+        {
+          "end": 4.88,
+          "start": 4.32,
+          "text": "music"
+        }
+      ],
+      "text": "In London, before dawn, you can always hear the sound of distant house music."
+    },
+    "B6-t04.wav": {
+      "duration": 5.8514375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "00b8dcd6-bd67-4e40-9ec4-5f80e6abb8a1",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "In"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "London"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "before"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "dawn"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "you"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "can"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "always"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "hear"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "the"
+        },
+        {
+          "end": 3.44,
+          "start": 3.04,
+          "text": "sound"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "of"
+        },
+        {
+          "end": 4.16,
+          "start": 3.68,
+          "text": "distant"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "house"
+        },
+        {
+          "end": 4.96,
+          "start": 4.48,
+          "text": "music"
+        }
+      ],
+      "text": "In London, before dawn, you can always hear the sound of distant house music."
+    }
+  }
+}

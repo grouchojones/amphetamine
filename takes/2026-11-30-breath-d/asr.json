@@ -1,0 +1,39 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B5breath-t01.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "6ed1b4d5-45a8-4a9f-afe4-87dad6b1daf7",
+      "segments": [],
+      "text": "[sigh]"
+    },
+    "B5breath-t02.wav": {
+      "duration": 0.882375,
+      "language_code": "en",
+      "request_id": "214480b3-a34a-46b2-a2d7-2f7581bfe8f0",
+      "segments": [],
+      "text": "[深呼吸]"
+    },
+    "B5breath-t03.wav": {
+      "duration": 0.7895,
+      "language_code": "en",
+      "request_id": "bf9d625e-36d2-4019-bc7b-21a32c7552c2",
+      "segments": [],
+      "text": "[深呼吸]"
+    },
+    "B5breath-t04.wav": {
+      "duration": 0.9288125,
+      "language_code": "en",
+      "request_id": "5a944f58-bcbb-4233-9585-727a808fe422",
+      "segments": [],
+      "text": "[吸気音]"
+    }
+  }
+}

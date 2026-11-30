@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-casting-ref-a-b2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "0.93035",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "B2",
+      "text": "Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+      "direction": "even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.] Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:26:15.305419+00:00",
+      "file": "B2-t01.wav",
+      "sha256": "5ad76eb4a1dd45ecaf6b4e8d00548676d77f28713f6de091cdd7e57c19020e6e",
+      "input_bytes": 399,
+      "cost_usd_estimated": 0.00399,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "B2",
+      "text": "Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+      "direction": "even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.] Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:26:17.361321+00:00",
+      "file": "B2-t02.wav",
+      "sha256": "0585d19389d304dde476cc83384f81345a746f686e66738670d8bc78ea8fcff8",
+      "input_bytes": 399,
+      "cost_usd_estimated": 0.00399,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "B2",
+      "text": "Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+      "direction": "even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.] Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:26:19.593397+00:00",
+      "file": "B2-t03.wav",
+      "sha256": "faddbebdcdf5dc7ee0c3db68a6f62746427d94babbdedc7770ddb5c86bc48ab4",
+      "input_bytes": 399,
+      "cost_usd_estimated": 0.00399,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "B2",
+      "text": "Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+      "direction": "even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[even recitation, relished. Three facts as three courses, micro-pause between each. Savour the precision of \"1,748,000.\" \"Thirty minutes\" laid down like a card. No irony — he rates this material.] Pope Benedict IX was eleven years old on his ascension to the throne of St Peter. At Nishapur, in 1221, Genghis Khan killed 1,748,000 people in a single hour. The orgasm of a pig lasts thirty minutes.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:26:23.021395+00:00",
+      "file": "B2-t04.wav",
+      "sha256": "af682eeb497467e11a7006459732353c6c940f78f761bb42b59754ba7cbfe18d",
+      "input_bytes": 399,
+      "cost_usd_estimated": 0.00399,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "0.93035",
+    "package_balance": 250000
+  }
+}

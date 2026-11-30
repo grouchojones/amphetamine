@@ -16,3 +16,16 @@ Syntax per Fish docs, fetched 2026-11-30: free-form `[...]` at the head of the t
 Breath and slow were sent together, so their effects on B5 are not separable.
 Not yet tried: breath placed mid-line, `<soft>`, `<stress>`, splitting B5 into sentences.
 Tagged text lives in `tagged-units.json`; `generate.py --tags` refuses any tagging that changes the script's words.
+
+Breath-only units (`generate.py --cue`, ghost-ref-a, text is nothing but the cue):
+
+| Cue | Result |
+|---|---|
+| `[shaky breath]` | Panting or repeated breaths, 1 to 3 s. Not usable as one breath. |
+| `[a slow, close, audible intake of breath before speaking]` | Single breath in 3/4, but the ASR calls it a sigh. |
+| `[inhales]` | 3/4 read as inhale or deep breath, 0.8 to 0.9 s. |
+| `[quick quiet inhale through the nose]` | 2/4 read as inhale, 1 deep breath, 1 sigh. |
+
+In-line breath between words (`[long pause] [audible breath in] [long pause]`): mostly near-silence.
+The B5 breath is joined by `pipeline/breath_join.py`, dry, no gain.
+B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousand" (ASR), without "and". `normalize: true` was sent; not yet tried off.

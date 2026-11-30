@@ -1,0 +1,927 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B2-t01.wav": {
+      "duration": 17.879375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9cc81d62-3368-4cbd-86b9-20f66cbef26e",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Pope"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "Benedict"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "the"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "Ninth"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "was"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "11"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "years"
+        },
+        {
+          "end": 2.32,
+          "start": 2.0,
+          "text": "old"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "on"
+        },
+        {
+          "end": 2.56,
+          "start": 2.48,
+          "text": "his"
+        },
+        {
+          "end": 3.12,
+          "start": 2.56,
+          "text": "ascension"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "to"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.68,
+          "start": 3.28,
+          "text": "throne"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "of"
+        },
+        {
+          "end": 4.08,
+          "start": 3.76,
+          "text": "Saint"
+        },
+        {
+          "end": 4.48,
+          "start": 4.08,
+          "text": "Peter"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "At"
+        },
+        {
+          "end": 6.32,
+          "start": 5.6,
+          "text": "Nishapur"
+        },
+        {
+          "end": 6.48,
+          "start": 6.4,
+          "text": "in"
+        },
+        {
+          "end": 7.52,
+          "start": 6.48,
+          "text": "1221"
+        },
+        {
+          "end": 8.48,
+          "start": 8.08,
+          "text": "Genghis"
+        },
+        {
+          "end": 8.96,
+          "start": 8.48,
+          "text": "Khan"
+        },
+        {
+          "end": 9.28,
+          "start": 8.96,
+          "text": "killed"
+        },
+        {
+          "end": 9.52,
+          "start": 9.28,
+          "text": "one"
+        },
+        {
+          "end": 9.92,
+          "start": 9.6,
+          "text": "million"
+        },
+        {
+          "end": 10.4,
+          "start": 10.0,
+          "text": "seven"
+        },
+        {
+          "end": 10.72,
+          "start": 10.4,
+          "text": "hundred"
+        },
+        {
+          "end": 11.04,
+          "start": 10.72,
+          "text": "forty"
+        },
+        {
+          "end": 11.28,
+          "start": 11.04,
+          "text": "eight"
+        },
+        {
+          "end": 11.84,
+          "start": 11.28,
+          "text": "thousand"
+        },
+        {
+          "end": 12.16,
+          "start": 11.84,
+          "text": "people"
+        },
+        {
+          "end": 12.32,
+          "start": 12.24,
+          "text": "in"
+        },
+        {
+          "end": 12.4,
+          "start": 12.32,
+          "text": "a"
+        },
+        {
+          "end": 12.88,
+          "start": 12.4,
+          "text": "single"
+        },
+        {
+          "end": 13.36,
+          "start": 12.88,
+          "text": "hour"
+        },
+        {
+          "end": 14.4,
+          "start": 14.32,
+          "text": "The"
+        },
+        {
+          "end": 14.96,
+          "start": 14.4,
+          "text": "orgasm"
+        },
+        {
+          "end": 15.04,
+          "start": 14.96,
+          "text": "of"
+        },
+        {
+          "end": 15.12,
+          "start": 15.04,
+          "text": "a"
+        },
+        {
+          "end": 15.6,
+          "start": 15.12,
+          "text": "pig"
+        },
+        {
+          "end": 16.16,
+          "start": 15.68,
+          "text": "lasts"
+        },
+        {
+          "end": 16.56,
+          "start": 16.16,
+          "text": "30"
+        },
+        {
+          "end": 17.2,
+          "start": 16.56,
+          "text": "minutes"
+        }
+      ],
+      "text": "Pope Benedict the Ninth was 11 years old on his ascension to the throne of Saint Peter. At Nishapur in 1221, Genghis Khan killed one million seven hundred forty-eight thousand people in a single hour. The orgasm of a pig lasts 30 minutes."
+    },
+    "B2-t02.wav": {
+      "duration": 18.0186875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7fb82950-e13b-4b5b-9845-a7479ae2280d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Pope"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "Benedict"
+        },
+        {
+          "end": 0.8,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "Ninth"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "was"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "11"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "years"
+        },
+        {
+          "end": 2.48,
+          "start": 2.16,
+          "text": "old"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "on"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "his"
+        },
+        {
+          "end": 3.28,
+          "start": 2.72,
+          "text": "ascension"
+        },
+        {
+          "end": 3.36,
+          "start": 3.36,
+          "text": "to"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "the"
+        },
+        {
+          "end": 3.92,
+          "start": 3.52,
+          "text": "throne"
+        },
+        {
+          "end": 4.0,
+          "start": 3.92,
+          "text": "of"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "Saint"
+        },
+        {
+          "end": 4.72,
+          "start": 4.32,
+          "text": "Peter"
+        },
+        {
+          "end": 5.76,
+          "start": 5.6,
+          "text": "At"
+        },
+        {
+          "end": 6.48,
+          "start": 5.76,
+          "text": "Nishapur"
+        },
+        {
+          "end": 6.64,
+          "start": 6.48,
+          "text": "in"
+        },
+        {
+          "end": 7.28,
+          "start": 6.64,
+          "text": "1221"
+        },
+        {
+          "end": 8.48,
+          "start": 8.16,
+          "text": "Genghis"
+        },
+        {
+          "end": 8.96,
+          "start": 8.48,
+          "text": "Khan"
+        },
+        {
+          "end": 9.36,
+          "start": 8.96,
+          "text": "killed"
+        },
+        {
+          "end": 9.6,
+          "start": 9.36,
+          "text": "one"
+        },
+        {
+          "end": 10.08,
+          "start": 9.68,
+          "text": "million"
+        },
+        {
+          "end": 10.48,
+          "start": 10.08,
+          "text": "seven"
+        },
+        {
+          "end": 10.8,
+          "start": 10.48,
+          "text": "hundred"
+        },
+        {
+          "end": 11.2,
+          "start": 10.8,
+          "text": "forty"
+        },
+        {
+          "end": 11.44,
+          "start": 11.2,
+          "text": "eight"
+        },
+        {
+          "end": 12.0,
+          "start": 11.44,
+          "text": "thousand"
+        },
+        {
+          "end": 12.48,
+          "start": 12.0,
+          "text": "people"
+        },
+        {
+          "end": 12.64,
+          "start": 12.48,
+          "text": "in"
+        },
+        {
+          "end": 12.64,
+          "start": 12.64,
+          "text": "a"
+        },
+        {
+          "end": 13.12,
+          "start": 12.64,
+          "text": "single"
+        },
+        {
+          "end": 13.6,
+          "start": 13.12,
+          "text": "hour"
+        },
+        {
+          "end": 14.64,
+          "start": 14.48,
+          "text": "The"
+        },
+        {
+          "end": 15.2,
+          "start": 14.64,
+          "text": "orgasm"
+        },
+        {
+          "end": 15.28,
+          "start": 15.2,
+          "text": "of"
+        },
+        {
+          "end": 15.36,
+          "start": 15.28,
+          "text": "a"
+        },
+        {
+          "end": 15.84,
+          "start": 15.36,
+          "text": "pig"
+        },
+        {
+          "end": 16.48,
+          "start": 16.0,
+          "text": "lasts"
+        },
+        {
+          "end": 16.88,
+          "start": 16.48,
+          "text": "30"
+        },
+        {
+          "end": 17.52,
+          "start": 16.88,
+          "text": "minutes"
+        }
+      ],
+      "text": "Pope Benedict the Ninth was 11 years old on his ascension to the throne of Saint Peter. At Nishapur in 1221, Genghis Khan killed one million seven hundred forty-eight thousand people in a single hour. The orgasm of a pig lasts 30 minutes."
+    },
+    "B2-t03.wav": {
+      "duration": 18.297375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ae44baed-74da-4f1d-bfb4-9c531b2802ed",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Pope"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "Benedict"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "Ninth"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "was"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "11"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "years"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "old"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "on"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "his"
+        },
+        {
+          "end": 3.2,
+          "start": 2.72,
+          "text": "ascension"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "to"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "the"
+        },
+        {
+          "end": 3.76,
+          "start": 3.36,
+          "text": "throne"
+        },
+        {
+          "end": 3.84,
+          "start": 3.76,
+          "text": "of"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "Saint"
+        },
+        {
+          "end": 4.56,
+          "start": 4.16,
+          "text": "Peter"
+        },
+        {
+          "end": 5.68,
+          "start": 5.52,
+          "text": "At"
+        },
+        {
+          "end": 6.4,
+          "start": 5.68,
+          "text": "Nishapur"
+        },
+        {
+          "end": 6.56,
+          "start": 6.4,
+          "text": "in"
+        },
+        {
+          "end": 7.2,
+          "start": 6.56,
+          "text": "1221"
+        },
+        {
+          "end": 8.48,
+          "start": 8.08,
+          "text": "Genghis"
+        },
+        {
+          "end": 8.88,
+          "start": 8.48,
+          "text": "Khan"
+        },
+        {
+          "end": 9.2,
+          "start": 8.88,
+          "text": "killed"
+        },
+        {
+          "end": 9.6,
+          "start": 9.2,
+          "text": "one"
+        },
+        {
+          "end": 10.0,
+          "start": 9.6,
+          "text": "million"
+        },
+        {
+          "end": 10.64,
+          "start": 10.24,
+          "text": "seven"
+        },
+        {
+          "end": 10.96,
+          "start": 10.64,
+          "text": "hundred"
+        },
+        {
+          "end": 11.44,
+          "start": 10.96,
+          "text": "forty"
+        },
+        {
+          "end": 11.6,
+          "start": 11.44,
+          "text": "eight"
+        },
+        {
+          "end": 12.24,
+          "start": 11.6,
+          "text": "thousand"
+        },
+        {
+          "end": 12.72,
+          "start": 12.24,
+          "text": "people"
+        },
+        {
+          "end": 13.04,
+          "start": 12.96,
+          "text": "in"
+        },
+        {
+          "end": 13.12,
+          "start": 13.04,
+          "text": "a"
+        },
+        {
+          "end": 13.6,
+          "start": 13.12,
+          "text": "single"
+        },
+        {
+          "end": 14.08,
+          "start": 13.6,
+          "text": "hour"
+        },
+        {
+          "end": 15.2,
+          "start": 15.12,
+          "text": "The"
+        },
+        {
+          "end": 15.76,
+          "start": 15.2,
+          "text": "orgasm"
+        },
+        {
+          "end": 15.92,
+          "start": 15.76,
+          "text": "of"
+        },
+        {
+          "end": 15.92,
+          "start": 15.92,
+          "text": "a"
+        },
+        {
+          "end": 16.48,
+          "start": 15.92,
+          "text": "pig"
+        },
+        {
+          "end": 17.04,
+          "start": 16.48,
+          "text": "lasts"
+        },
+        {
+          "end": 17.44,
+          "start": 17.04,
+          "text": "30"
+        },
+        {
+          "end": 18.0,
+          "start": 17.44,
+          "text": "minutes"
+        }
+      ],
+      "text": "Pope Benedict the Ninth was 11 years old on his ascension to the throne of Saint Peter. At Nishapur in 1221, Genghis Khan killed one million, seven hundred forty-eight thousand people in a single hour. The orgasm of a pig lasts 30 minutes."
+    },
+    "B2-t04.wav": {
+      "duration": 19.6905625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "37ff21d8-1fcd-49df-b209-148a24d61eab",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Pope"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "Benedict"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "Ninth"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "was"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "11"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "years"
+        },
+        {
+          "end": 2.64,
+          "start": 2.24,
+          "text": "old"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "on"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "his"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "ascension"
+        },
+        {
+          "end": 3.52,
+          "start": 3.44,
+          "text": "to"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "the"
+        },
+        {
+          "end": 4.0,
+          "start": 3.6,
+          "text": "throne"
+        },
+        {
+          "end": 4.08,
+          "start": 4.0,
+          "text": "of"
+        },
+        {
+          "end": 4.4,
+          "start": 4.08,
+          "text": "Saint"
+        },
+        {
+          "end": 4.8,
+          "start": 4.4,
+          "text": "Peter"
+        },
+        {
+          "end": 6.16,
+          "start": 6.0,
+          "text": "At"
+        },
+        {
+          "end": 6.88,
+          "start": 6.16,
+          "text": "Nishapur"
+        },
+        {
+          "end": 7.12,
+          "start": 6.96,
+          "text": "in"
+        },
+        {
+          "end": 8.16,
+          "start": 7.12,
+          "text": "1221"
+        },
+        {
+          "end": 9.2,
+          "start": 8.8,
+          "text": "Genghis"
+        },
+        {
+          "end": 9.6,
+          "start": 9.2,
+          "text": "Khan"
+        },
+        {
+          "end": 10.0,
+          "start": 9.6,
+          "text": "killed"
+        },
+        {
+          "end": 10.32,
+          "start": 10.0,
+          "text": "one"
+        },
+        {
+          "end": 10.88,
+          "start": 10.32,
+          "text": "million"
+        },
+        {
+          "end": 11.28,
+          "start": 10.88,
+          "text": "seven"
+        },
+        {
+          "end": 11.68,
+          "start": 11.28,
+          "text": "hundred"
+        },
+        {
+          "end": 12.08,
+          "start": 11.68,
+          "text": "forty"
+        },
+        {
+          "end": 12.32,
+          "start": 12.08,
+          "text": "eight"
+        },
+        {
+          "end": 12.96,
+          "start": 12.32,
+          "text": "thousand"
+        },
+        {
+          "end": 13.44,
+          "start": 12.96,
+          "text": "people"
+        },
+        {
+          "end": 13.76,
+          "start": 13.68,
+          "text": "in"
+        },
+        {
+          "end": 13.84,
+          "start": 13.76,
+          "text": "a"
+        },
+        {
+          "end": 14.4,
+          "start": 13.84,
+          "text": "single"
+        },
+        {
+          "end": 14.88,
+          "start": 14.4,
+          "text": "hour"
+        },
+        {
+          "end": 16.08,
+          "start": 16.0,
+          "text": "The"
+        },
+        {
+          "end": 16.64,
+          "start": 16.08,
+          "text": "orgasm"
+        },
+        {
+          "end": 16.8,
+          "start": 16.64,
+          "text": "of"
+        },
+        {
+          "end": 16.8,
+          "start": 16.8,
+          "text": "a"
+        },
+        {
+          "end": 17.36,
+          "start": 16.8,
+          "text": "pig"
+        },
+        {
+          "end": 18.24,
+          "start": 17.68,
+          "text": "lasts"
+        },
+        {
+          "end": 18.64,
+          "start": 18.24,
+          "text": "30"
+        },
+        {
+          "end": 19.28,
+          "start": 18.64,
+          "text": "minutes"
+        }
+      ],
+      "text": "Pope Benedict the Ninth was 11 years old on his ascension to the throne of Saint Peter. At Nishapur in 1221, Genghis Khan killed one million seven hundred forty-eight thousand people in a single hour. The orgasm of a pig lasts 30 minutes."
+    }
+  }
+}

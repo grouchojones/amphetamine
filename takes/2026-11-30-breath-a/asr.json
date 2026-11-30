@@ -1,0 +1,63 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B5breath-t01.wav": {
+      "duration": 2.229125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "562de122-e8b1-4139-9a84-ec24338a8a99",
+      "segments": [
+        {
+          "end": 2.0,
+          "start": 0.08,
+          "text": "はぁはぁ"
+        },
+        {
+          "end": 2.0,
+          "start": 2.0,
+          "text": "はぁ"
+        },
+        {
+          "end": 2.0,
+          "start": 2.0,
+          "text": "はぁ"
+        }
+      ],
+      "text": "[慌てて]はぁはぁはぁはぁ…"
+    },
+    "B5breath-t02.wav": {
+      "duration": 2.8793125,
+      "language_code": "en",
+      "request_id": "0d6f7491-b87a-401b-a0fe-35ab4803658c",
+      "segments": [],
+      "text": "[吸気音][2秒続く：荒い呼吸]"
+    },
+    "B5breath-t03.wav": {
+      "duration": 2.6006875,
+      "language_code": "en",
+      "request_id": "50288fcd-c6b6-4bf1-b882-11af1e233f28",
+      "segments": [],
+      "text": "[激しく息を吸う音]"
+    },
+    "B5breath-t04.wav": {
+      "duration": 1.2539375,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "8a9c2405-0730-4358-92c7-3fb96bc8acce",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "はぁ"
+        }
+      ],
+      "text": "[ため息]はぁ…[吸気音]"
+    }
+  }
+}

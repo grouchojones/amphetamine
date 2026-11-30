@@ -1,0 +1,83 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B5breath-t01.wav": {
+      "duration": 4.8298125,
+      "language_code": "en",
+      "request_id": "276140b4-6e45-4e13-9eaa-dbb999f3183f",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Yes"
+        },
+        {
+          "end": 4.0,
+          "start": 3.36,
+          "text": "Yes"
+        }
+      ],
+      "text": "Yes. [inhale] Yes."
+    },
+    "B5breath-t02.wav": {
+      "duration": 3.622375,
+      "language_code": "en",
+      "request_id": "9dd20fa0-359c-4fe0-b73c-50ee6694ce2d",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "Yes"
+        },
+        {
+          "end": 2.88,
+          "start": 2.32,
+          "text": "Yes"
+        }
+      ],
+      "text": "Yes. Yes."
+    },
+    "B5breath-t03.wav": {
+      "duration": 4.644,
+      "language_code": "en",
+      "request_id": "e53b3be5-ace0-4b28-97b8-e6c6d9fc201b",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.08,
+          "text": "Yes"
+        },
+        {
+          "end": 3.76,
+          "start": 3.12,
+          "text": "Yes"
+        }
+      ],
+      "text": "Yes. Yes."
+    },
+    "B5breath-t04.wav": {
+      "duration": 3.622375,
+      "language_code": "en",
+      "request_id": "acf7892a-523c-4411-97f7-38fd20e49407",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "Yes"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "Yes"
+        }
+      ],
+      "text": "Yes. Yes."
+    }
+  }
+}
