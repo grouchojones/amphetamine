@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1o-05",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.12079",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>The world is everything that is the case.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:11:57.554975+00:00",
+      "file": "S1-05-t01.wav",
+      "sha256": "54dfe14f7dd1a54856d389f955b12969c221644c515c84f791f577564cdfca1b",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>The world is everything that is the case.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:11:58.278842+00:00",
+      "file": "S1-05-t02.wav",
+      "sha256": "8ac95d55f94c10c223eef65b80e638061bafdc8a06fac73b8f4a6a26b77fbf48",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>The world is everything that is the case.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:11:58.953485+00:00",
+      "file": "S1-05-t03.wav",
+      "sha256": "44c54957bf4abb310e8eca9446e63880723df5bab1c7e63aa03a62a6e92759d2",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>The world is everything that is the case.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:11:59.638098+00:00",
+      "file": "S1-05-t04.wav",
+      "sha256": "89d63b4efc2a7919acf42cdd47581730610f16caa266547131c258ceb2a7c223",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.12079",
+    "package_balance": 250000
+  }
+}

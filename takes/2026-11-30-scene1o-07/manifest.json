@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1o-07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.12079",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Thanks.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:12:02.958514+00:00",
+      "file": "S1-07-t01.wav",
+      "sha256": "76d1ea577a2e1233fe2eb46812d34d1952a779f6f9fe7cb15a7f1adf1018d652",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Thanks.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:12:03.348779+00:00",
+      "file": "S1-07-t02.wav",
+      "sha256": "93bfa48765bb0983d720ae1fc2596b0f2e5e8c82a8242a21eaf20c60beb35381",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Thanks.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:12:03.772852+00:00",
+      "file": "S1-07-t03.wav",
+      "sha256": "031501abea39809ab38dc095499a776150a65db62feca035c3bed94a9c54ee45",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Thanks.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:12:04.146382+00:00",
+      "file": "S1-07-t04.wav",
+      "sha256": "4afacd9aaf5d6e5e2e0816c230794ab05a4b7cdf1a6a4cc87f2b158762fd962c",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.12079",
+    "package_balance": 250000
+  }
+}

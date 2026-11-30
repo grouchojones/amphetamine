@@ -54,3 +54,8 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 |---|---|---|
 | intimate close whisper, not loud close | `<whisper>...</whisper>` plus "an intimate whisper, mouth to the ear..." | Works. Frames voiced: mostly 0 to 20 percent ("world is" 15 to 43), was about 50 to 75 percent. Takes come back quiet (p95 -19 to -33 dB), not peak-normalised; level them in assembly (`--ghost-level`). Lines run about 20 to 40 percent longer. |
 | almost a whisper | direction words only | Barely moves voicing on the long lines (50 to 75 percent). |
+
+| Want | Sent as | Result (measured) |
+|---|---|---|
+| halfway between half-voiced and whisper | `<soft>` + "low breathy murmur, half voice and half breath" | Partial: voicing 40 to 60 percent, a little under direction alone; short lines go further. |
+| same | `<whisper>` + "voiced murmur, not a full whisper" | Mostly a full whisper (0 to 20 percent). "World is" (22 to 50) and one take of "It seemed" (47) landed between. The middle is picked take by take. |

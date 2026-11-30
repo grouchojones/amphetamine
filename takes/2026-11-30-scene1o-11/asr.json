@@ -1,0 +1,107 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-11-t01.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9abf8c11-dc5f-4ac8-b09d-924b3d6534a6",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.4,
+          "text": "begins"
+        }
+      ],
+      "text": "So it begins."
+    },
+    "S1-11-t02.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5134e744-d5e7-4b8a-957c-cf0aef065696",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.4,
+          "text": "begins"
+        }
+      ],
+      "text": "So it begins. [rustling noise]"
+    },
+    "S1-11-t03.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "47c25328-4fba-4506-aec8-397e8d3c27ce",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "begins"
+        }
+      ],
+      "text": "So it begins."
+    },
+    "S1-11-t04.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "eec5aed6-2168-4448-94e6-dd978144406b",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.2,
+          "start": 0.4,
+          "text": "begins"
+        }
+      ],
+      "text": "So it begins."
+    }
+  }
+}

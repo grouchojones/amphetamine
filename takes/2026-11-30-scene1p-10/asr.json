@@ -1,0 +1,227 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-10-t01.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "afbf9bc0-fe34-4dba-9a24-1e86cc9bf25e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "It"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "seemed"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "like"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "a"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "good"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "enough"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "place"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "to"
+        },
+        {
+          "end": 2.4,
+          "start": 1.84,
+          "text": "start"
+        }
+      ],
+      "text": "It seemed like a good enough place to start."
+    },
+    "S1-10-t02.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cbee0a71-2d7d-4de8-b458-6008d988187f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "It"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "seemed"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "like"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "good"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "enough"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "place"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "to"
+        },
+        {
+          "end": 2.56,
+          "start": 1.84,
+          "text": "start"
+        }
+      ],
+      "text": "It seemed like a good enough place to start."
+    },
+    "S1-10-t03.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7fb08ea5-ce5e-42ac-a052-b43f39c0148f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "It"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "seemed"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "like"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "good"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "enough"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "place"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "to"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "start"
+        }
+      ],
+      "text": "It seemed like a good enough place to start."
+    },
+    "S1-10-t04.wav": {
+      "duration": 3.4365625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "94ed71bc-5484-4e2a-a371-9d463b9e0bcd",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "It"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "seemed"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "like"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "good"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "enough"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "place"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "to"
+        },
+        {
+          "end": 2.64,
+          "start": 1.92,
+          "text": "start"
+        }
+      ],
+      "text": "It seemed like a good enough place to start."
+    }
+  }
+}
