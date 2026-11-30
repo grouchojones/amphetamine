@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1b-04",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.73419",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:37:21.880404+00:00",
+      "file": "S1-04-t01.wav",
+      "sha256": "4790b820182cea03a31eb035631297315cd908140d435d5c44f92571f08721c1",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.00254,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:37:22.800263+00:00",
+      "file": "S1-04-t02.wav",
+      "sha256": "507c5ce4b051ddb240ffeab52636269b193f43f5aa4bd24b300a72a2fbc1bad8",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.00254,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:37:24.970964+00:00",
+      "file": "S1-04-t03.wav",
+      "sha256": "02fdb23c03f10c2ee03153d917245e996e8058586aa175c1687f091174b86a82",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.00254,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, injured and spent, short of breath, downbeat, courteous out of habit, every word still perfectly formed, quoting because it is all he has to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:37:26.085097+00:00",
+      "file": "S1-04-t04.wav",
+      "sha256": "0aa6538fdd4c648d888dc2aca121e8973c69fcd9adad8b1cb88b22f995de3ca7",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.00254,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.73419",
+    "package_balance": 250000
+  }
+}

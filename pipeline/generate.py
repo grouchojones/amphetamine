@@ -71,6 +71,9 @@ def main():
     if a.units:
         u = json.loads((ROOT / a.units).read_text(encoding="utf-8"))[a.unit]
         text, direction = u["text"], u["direction"]
+        if "tagged" in u:
+            if re.sub(r"\[[^\]]*\]|</?[a-z]+>", "", u["tagged"]).strip() != text:
+                sys.exit(f"tagged {a.unit} changes the text")
     elif a.intro:
         text, direction = json.loads((ROOT / "direction" / "intro.json").read_text(encoding="utf-8"))[a.unit], a.note or ""
     else:
@@ -81,7 +84,7 @@ def main():
         bare = re.sub(r"\[[^\]]*\]|</?[a-z]+>", "", tagged).strip()
         if bare != text:
             sys.exit(f"tagged {a.unit} changes the script text: {bare!r}")
-    sent = a.cue or (intro_text(text, a) if a.intro else f"[{direction}] {tagged}")
+    sent = a.cue or (f"[{direction}] {u.get('tagged', text)}" if a.units else None) or (intro_text(text, a) if a.intro else f"[{direction}] {tagged}")
     now = datetime.datetime.now(datetime.timezone.utc)
     rate = PROMO_USD_PER_MB if now < PROMO_ENDS else USD_PER_MB
     body = {
