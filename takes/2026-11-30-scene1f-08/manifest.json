@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1f-08",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.57495",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-08",
+      "text": "A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it] A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:17:33.107503+00:00",
+      "file": "S1-08-t01.wav",
+      "sha256": "2df3be4798cacbc15e20cfde707106230e074b0881c17d8157bed6a566d220c8",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-08",
+      "text": "A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it] A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:17:34.148792+00:00",
+      "file": "S1-08-t02.wav",
+      "sha256": "c8a433554ff2b49ba39a61a799bffb99742300f224e59dd3e6ab10ae2318868f",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-08",
+      "text": "A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it] A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:17:35.075785+00:00",
+      "file": "S1-08-t03.wav",
+      "sha256": "7a827af787788eaa346826e64a4269adfe759e1f203b253830fab371f4b8863f",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-08",
+      "text": "A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, wry, fond, worn out by it] A philosopher, eh? My man’s a philosopher. He spouts reams of that shit every day.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:17:36.049527+00:00",
+      "file": "S1-08-t04.wav",
+      "sha256": "e33a4b1d39e8240228f2f0175f475f7e455b992262dea63bcde358b9393ed2bb",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.57495",
+    "package_balance": 250000
+  }
+}
