@@ -1,14 +1,14 @@
 """Assemble a two-voice scene over the steady bed. Ghost: dry, centred, unprocessed. Woman: in the room (pan, level, distance, short room tail).
     python pipeline/scene.py direction/scene1.json casting/scene1-takes.json --ambience takes/<ambience> --label scene1-a
 """
-import argparse, datetime, hashlib, json
+import argparse, datetime, hashlib, json, subprocess
 from pathlib import Path
 import numpy as np
 import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("units"); ap.add_argument("takes"); ap.add_argument("--ambience", required=True); ap.add_argument("--label", required=True)
-ap.add_argument("--lead", type=float, default=7.0); ap.add_argument("--room-db", type=float, default=-4.0, help="Woman, relative to full"); ap.add_argument("--ghost-db", type=float, default=0.0, help="Ghost, relative to full; gain only, no processing"); ap.add_argument("--gain", type=float, default=.79)
+ap.add_argument("--lead", type=float, default=7.0); ap.add_argument("--room-db", type=float, default=-4.0, help="Woman, relative to full"); ap.add_argument("--woman-tempo", type=float, default=1.0, help="Woman only, pitch kept (ffmpeg atempo); 10 percent at most"); ap.add_argument("--ghost-db", type=float, default=0.0, help="Ghost, relative to full; gain only, no processing"); ap.add_argument("--gain", type=float, default=.79)
 ap.add_argument("--bed-offset", type=float, default=60.0); ap.add_argument("--tail", type=float, default=6.0)
 a = ap.parse_args(); sr = 44100
 U = json.loads((ROOT / a.units).read_text(encoding="utf-8")); T = json.loads((ROOT / a.takes).read_text(encoding="utf-8"))
@@ -18,6 +18,11 @@ def trim(p):
     n = sr // 100; db = 20 * np.log10(np.sqrt((x[:len(x)//n*n].reshape(-1, n)**2).mean(1)) + 1e-9)
     k = np.where(db > np.percentile(db, 95) - 45)[0]; y = x[max(0, k[0] - 2) * n:min(len(x), (k[-1] + 6) * n)].copy()
     r = np.linspace(0, 1, sr // 200); y[:len(r)] *= r; y[-len(r):] *= r[::-1]; return y
+assert .9 <= a.woman_tempo <= 1.1
+def tempo(y):
+    if a.woman_tempo == 1: return y
+    q = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"atempo={a.woman_tempo}", "-f", "f32le", "-"], input=y.astype("<f4").tobytes(), capture_output=True, check=True)
+    return np.frombuffer(q.stdout, "<f4").astype(float)
 rng = np.random.default_rng(1998); L = int(.55 * sr); ir = rng.standard_normal((L, 2)) * np.exp(-np.arange(L) / sr * 9)[:, None]
 for d, g in ((.011, .5), (.019, .4), (.031, .3), (.047, .2)): ir[int(d * sr), 0] += g * 8; ir[int((d + .004) * sr), 1] += g * 8
 ir = sosfilt(butter(2, 5200, fs=sr, output="sos"), ir, axis=0); ir *= .16 / np.sqrt((ir ** 2).sum(0))
@@ -27,7 +32,7 @@ def room(y):  # a step back: less top, less close bass, left of centre, a short 
     z = np.zeros((len(y) + L, 2)); z[:len(y)] += d; z[:len(w)] += w * 1.6; return z * 10 ** (a.room_db / 20)
 parts, t, rows = [], a.lead, []
 for i, (u, v) in enumerate((k, v) for k, v in U.items() if k[0] != "_"):
-    y = trim(T["takes"][u]); z = room(y) if v["voice"] == "W" else np.stack([y, y], 1) * 10 ** (a.ghost_db / 20)
+    y = trim(T["takes"][u]); y = tempo(y) if v["voice"] == "W" and "cue" not in v else y; z = room(y) if v["voice"] == "W" else np.stack([y, y], 1) * 10 ** (a.ghost_db / 20)
     parts.append((t, z)); rows.append({"unit": u, "voice": v["voice"], "file": T["takes"][u], "sha256": hashlib.sha256((ROOT / T["takes"][u]).read_bytes()).hexdigest(), "starts_at_s": round(t, 2)})
     t += len(y) / sr + T["silence_after_s"].get(u, .7)
 n = int((t + a.tail) * sr); mix = np.zeros((n, 2))
