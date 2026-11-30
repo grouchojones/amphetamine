@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1e-10",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.66115",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting] <slow>It seemed like [short pause] a good enough place to start.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:53.271396+00:00",
+      "file": "S1-10-t01.wav",
+      "sha256": "b5ccd0824fcbb00fcd590eff79cfc8943714c7d79de3ac1bdedf501b3574b3e3",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting] <slow>It seemed like [short pause] a good enough place to start.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:54.247089+00:00",
+      "file": "S1-10-t02.wav",
+      "sha256": "7cabfce222c30893ea20d0e2565d795689f3734829c9d69befddc267e9021e06",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting] <slow>It seemed like [short pause] a good enough place to start.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:55.512229+00:00",
+      "file": "S1-10-t03.wav",
+      "sha256": "85869e7b466818d3c3bce56704a2f26da15624b25cc2e8478709dc593fe54ccd",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, drifting] <slow>It seemed like [short pause] a good enough place to start.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:56.396838+00:00",
+      "file": "S1-10-t04.wav",
+      "sha256": "24eca6548632e8a62d69a478b35f2db46f10e7b5a661ebd819d02b30646e8e12",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.66115",
+    "package_balance": 250000
+  }
+}

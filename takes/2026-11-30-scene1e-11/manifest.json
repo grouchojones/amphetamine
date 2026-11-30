@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1e-11",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.66115",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him] <slow>So it begins.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:08:01.425515+00:00",
+      "file": "S1-11-t01.wav",
+      "sha256": "d70ab6b55fcabdb337390a7b9507080e76d20be1a85a61bb971da51c3cfd391e",
+      "input_bytes": 204,
+      "cost_usd_estimated": 0.00204,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him] <slow>So it begins.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:08:02.018616+00:00",
+      "file": "S1-11-t02.wav",
+      "sha256": "535d994fa0cb2dc4b1a81d45b559ac0149e41ea3869f2b9f58df0de126779ff1",
+      "input_bytes": 204,
+      "cost_usd_estimated": 0.00204,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him] <slow>So it begins.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:08:02.530108+00:00",
+      "file": "S1-11-t03.wav",
+      "sha256": "83ebe68273198c7e0271ae3e4a979512a1a337afcb1fca998a27decbab75c4fe",
+      "input_bytes": 204,
+      "cost_usd_estimated": 0.00204,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, a thought that has only just reached him] <slow>So it begins.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:08:03.081817+00:00",
+      "file": "S1-11-t04.wav",
+      "sha256": "4f94b7ee265fb9fa5cb56d68f9c064da458e6f51ae19edbc4c969a0d802e9a75",
+      "input_bytes": 204,
+      "cost_usd_estimated": 0.00204,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.66115",
+    "package_balance": 250000
+  }
+}

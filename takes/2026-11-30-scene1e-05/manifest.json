@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1e-05",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.66115",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself] <slow>The world [pause] is everything [short pause] that is the case.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:37.898736+00:00",
+      "file": "S1-05-t01.wav",
+      "sha256": "bd0b6f4e47227cb8e5a5a209b3e27237e7471f3f9a7d18ec8870ee7879c043d1",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.0024,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself] <slow>The world [pause] is everything [short pause] that is the case.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:40.284881+00:00",
+      "file": "S1-05-t02.wav",
+      "sha256": "dc37324b324b98b11acfc7df1750a67fdb36df3ee8ca11dca0938db3c29f4b79",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.0024,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself] <slow>The world [pause] is everything [short pause] that is the case.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:41.226200+00:00",
+      "file": "S1-05-t03.wav",
+      "sha256": "13244e02375a2092054216a6eb919192bc0381bf336a15fe775f55b7f6ae1880",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.0024,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[thinking aloud, exhausted and hurt, barely above a murmur, slow, finding each word as he goes, not performing, every word still clear, arriving at it, to himself] <slow>The world [pause] is everything [short pause] that is the case.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:07:42.084444+00:00",
+      "file": "S1-05-t04.wav",
+      "sha256": "9d6ba8e4142e1f0421a182a655798fe844e7bf809f8aa914315715a954952e74",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.0024,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.66115",
+    "package_balance": 250000
+  }
+}

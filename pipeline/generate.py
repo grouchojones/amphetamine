@@ -72,7 +72,7 @@ def main():
         u = json.loads((ROOT / a.units).read_text(encoding="utf-8"))[a.unit]
         text, direction = u["text"], u["direction"]
         if "tagged" in u:
-            if re.sub(r"\[[^\]]*\]|</?[a-z]+>", "", u["tagged"]).strip() != text:
+            if re.sub(r"\[[^\]]*\]|</?[a-z]+>", "", u["tagged"]).split() != text.split():
                 sys.exit(f"tagged {a.unit} changes the text")
     elif a.intro:
         text, direction = json.loads((ROOT / "direction" / "intro.json").read_text(encoding="utf-8"))[a.unit], a.note or ""

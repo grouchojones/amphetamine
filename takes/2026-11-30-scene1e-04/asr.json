@@ -1,0 +1,367 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-04-t01.wav": {
+      "duration": 7.848375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bc6c36db-00b4-431a-8b80-46885824eb58",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "All"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "is"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "the"
+        },
+        {
+          "end": 2.32,
+          "start": 1.68,
+          "text": "result"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "of"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "what"
+        },
+        {
+          "end": 2.8,
+          "start": 2.64,
+          "text": "we've"
+        },
+        {
+          "end": 3.36,
+          "start": 2.8,
+          "text": "thought"
+        },
+        {
+          "end": 5.2,
+          "start": 5.04,
+          "text": "What"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "we"
+        },
+        {
+          "end": 5.92,
+          "start": 5.28,
+          "text": "think"
+        },
+        {
+          "end": 6.32,
+          "start": 6.16,
+          "text": "we"
+        },
+        {
+          "end": 6.88,
+          "start": 6.32,
+          "text": "become"
+        }
+      ],
+      "text": "All that we are is the result of what we've thought. What we think, we become."
+    },
+    "S1-04-t02.wav": {
+      "duration": 7.7090625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "467a8e26-218e-43da-ad68-06370f676978",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "All"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "that"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "is"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 1.92,
+          "text": "result"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "of"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "what"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "we've"
+        },
+        {
+          "end": 3.84,
+          "start": 3.2,
+          "text": "thought"
+        },
+        {
+          "end": 5.44,
+          "start": 5.28,
+          "text": "What"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "we"
+        },
+        {
+          "end": 6.32,
+          "start": 5.6,
+          "text": "think"
+        },
+        {
+          "end": 6.64,
+          "start": 6.48,
+          "text": "we"
+        },
+        {
+          "end": 7.28,
+          "start": 6.64,
+          "text": "become"
+        }
+      ],
+      "text": "All that we are [pause] is the result of what we've thought. What we think, we become."
+    },
+    "S1-04-t03.wav": {
+      "duration": 8.3591875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7d69e046-9dd7-4770-b638-9dddfc9591f8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "All"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "that"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "is"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "the"
+        },
+        {
+          "end": 2.48,
+          "start": 1.76,
+          "text": "result"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "of"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "what"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "we've"
+        },
+        {
+          "end": 3.68,
+          "start": 3.04,
+          "text": "thought"
+        },
+        {
+          "end": 5.44,
+          "start": 5.2,
+          "text": "What"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "we"
+        },
+        {
+          "end": 6.24,
+          "start": 5.6,
+          "text": "think"
+        },
+        {
+          "end": 6.72,
+          "start": 6.56,
+          "text": "we"
+        },
+        {
+          "end": 7.28,
+          "start": 6.72,
+          "text": "become"
+        }
+      ],
+      "text": "All that we are is the result of what we've thought. What we think, we become."
+    },
+    "S1-04-t04.wav": {
+      "duration": 8.1734375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "18b8a351-56bd-492c-ba9a-ea830e020e67",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "All"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "is"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.56,
+          "start": 1.92,
+          "text": "result"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "of"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "what"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "we've"
+        },
+        {
+          "end": 3.76,
+          "start": 3.2,
+          "text": "thought"
+        },
+        {
+          "end": 5.44,
+          "start": 5.28,
+          "text": "What"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "we"
+        },
+        {
+          "end": 6.24,
+          "start": 5.6,
+          "text": "think"
+        },
+        {
+          "end": 6.8,
+          "start": 6.64,
+          "text": "we"
+        },
+        {
+          "end": 7.44,
+          "start": 6.8,
+          "text": "become"
+        }
+      ],
+      "text": "All that we are [pause] is the result of what we've thought. What we think, we become."
+    }
+  }
+}
