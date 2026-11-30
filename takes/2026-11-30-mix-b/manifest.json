@@ -1,0 +1,35 @@
+{
+  "run": "2026-11-30-mix-b",
+  "tool": "pipeline/bed.py",
+  "assembly": "2026-11-30-rough-b",
+  "assembly_sha256": "eb0c231029dfd6ff1e01bdf60a5cef138a529f40549cbaa1e5722c3c9d690c6d",
+  "seed": 1998,
+  "wind_db": -35,
+  "music_db": -18,
+  "tail_s": 12.0,
+  "pre_s": 5.0,
+  "traffic_db": -27,
+  "traffic_at_s": [
+    2.6,
+    8.4,
+    31.9,
+    36.7,
+    50.9,
+    72.9
+  ],
+  "gust_peaks_at_s": [
+    1.2,
+    8.8,
+    15.8,
+    25.0,
+    32.6,
+    42.7,
+    50.3,
+    60.1,
+    68.1,
+    73.1
+  ],
+  "tool_sha256": "0b25c45c363b8a7bc066d136fde8713ad3bb5318b283ca6d1da6870777004237",
+  "overall_gain_applied": 0.7755,
+  "voice_processing": "none"
+}
