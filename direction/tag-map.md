@@ -1,0 +1,18 @@
+# Drama 3 tag map
+
+Syntax per Fish docs, fetched 2026-11-30: free-form `[...]` at the head of the text; inline cues such as `[shaky breath]`; paired tags `<whisper> <emphasis> <soft> <fast> <slow> <stress> <forceful>`. No seed. Observed below = heard only as numbers (timing, level, pitch, ASR), not by ear.
+
+| Direction | Sent as | Voice | Observed (4 takes each) |
+|---|---|---|---|
+| B1 whole line | verbatim in one leading `[...]` | ghost-ref-a | Text exact. One pause at the comma, about 0.42 to 0.46 s. |
+| B4 whole line | verbatim in one leading `[...]` | ghost-ref-a | Text exact. Spoken in 2.9 to 3.2 s. Pause before the second clause, 0.44 to 0.52 s. |
+| B5 "Audible breath before 'They say'" | verbatim in one leading `[...]` | ghost-ref-a | **Not produced.** Speech starts within 0.08 s in 4/4 takes. |
+| B5 "Gaps a fraction too long" | verbatim in one leading `[...]` | ghost-ref-a | Sentence gaps 0.52 to 1.04 s. Within-sentence gaps at most 0.24 s. |
+| B5 "low, quiet floor" of the arc | verbatim in one leading `[...]` | ghost-ref-a | Not shown by level: takes come out peak-normalised near -0.4 dBFS in all beats. |
+| B5 audible breath | `[shaky breath]` after the direction, before "They say" | ghost-ref-a | **Not produced.** Speech still starts by 0.08 s in 4/4 (baseline the same). |
+| B5 halting | `<slow>` round the whole text | ghost-ref-a | Speech span 10.1 to 11.6 s (baseline 10.1 to 10.4). Pause before "and you can be trapped" 0.38 to 0.54 s in 3/4 (baseline at most 0.24 s). |
+| B4 weight on "smart" | `<emphasis>smart</emphasis>` | ghost-ref-a | "Dead" still louder in 4/4, by 3.4 to 7.5 dB (baseline 4.4 to 7.2). Two takes land below the baseline range; weak evidence. |
+
+Breath and slow were sent together, so their effects on B5 are not separable.
+Not yet tried: breath placed mid-line, `<soft>`, `<stress>`, splitting B5 into sentences.
+Tagged text lives in `tagged-units.json`; `generate.py --tags` refuses any tagging that changes the script's words.

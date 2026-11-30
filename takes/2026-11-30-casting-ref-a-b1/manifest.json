@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-casting-ref-a-b1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "0.99731",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "B1",
+      "text": "There's safety in numbers, so let's have some numbers.",
+      "direction": "soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"] There's safety in numbers, so let's have some numbers.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:13:50.352890+00:00",
+      "file": "B1-t01.wav",
+      "sha256": "a359957698e95d1db2dbd2889cc26b608aa6159f5658941a310c351e08c23a9d",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "B1",
+      "text": "There's safety in numbers, so let's have some numbers.",
+      "direction": "soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"] There's safety in numbers, so let's have some numbers.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:13:53.400536+00:00",
+      "file": "B1-t02.wav",
+      "sha256": "e769a55a2977d2134503cc0c83dc84ec455c790185d48e26a2e1c980b0f7b49c",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "B1",
+      "text": "There's safety in numbers, so let's have some numbers.",
+      "direction": "soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"] There's safety in numbers, so let's have some numbers.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:13:54.619271+00:00",
+      "file": "B1-t03.wav",
+      "sha256": "761ca03a8d49fb0ab8c29aedd030b94f622889d9f02619ff3f0bd0cb10fd30a8",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "B1",
+      "text": "There's safety in numbers, so let's have some numbers.",
+      "direction": "soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"] There's safety in numbers, so let's have some numbers.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:13:55.528515+00:00",
+      "file": "B1-t04.wav",
+      "sha256": "945d4342072869ea1c898b5492347b66167c7e8b087b2ba527f0ab2a9d0e88dc",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "0.99731",
+    "package_balance": 250000
+  }
+}

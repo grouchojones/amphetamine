@@ -1,10 +1,11 @@
 .env
-takes/*
-!takes/.gitkeep
 mixes/*
 !mixes/.gitkeep
 *.wav
 *.mp3
 *.flac
+*.opus
+*.pcm
 __pycache__/
 *.pyc
+*.m4a

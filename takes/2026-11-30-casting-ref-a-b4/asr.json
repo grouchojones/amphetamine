@@ -1,0 +1,227 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B4-t01.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cb433965-aa0c-4416-afaf-70cd52b85de8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "yes"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "I"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "may"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "be"
+        },
+        {
+          "end": 1.84,
+          "start": 1.36,
+          "text": "dead"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "but"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "I'm"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "smart"
+        }
+      ],
+      "text": "Oh, yes, I may be dead, but I'm smart."
+    },
+    "B4-t02.wav": {
+      "duration": 3.7616875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "26483e42-426b-40e0-94dc-d67c339002e4",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "yes"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "I"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "may"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "be"
+        },
+        {
+          "end": 1.84,
+          "start": 1.36,
+          "text": "dead"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "but"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "I'm"
+        },
+        {
+          "end": 3.12,
+          "start": 2.4,
+          "text": "smart"
+        }
+      ],
+      "text": "Oh, yes, I may be dead, but I'm smart."
+    },
+    "B4-t03.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ca8adaaf-e16f-41a8-9963-52cb5881b366",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Oh"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "yes"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "I"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "may"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "be"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "dead"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "but"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "I'm"
+        },
+        {
+          "end": 3.36,
+          "start": 2.64,
+          "text": "smart"
+        }
+      ],
+      "text": "Oh, yes. I may be dead, but I'm smart."
+    },
+    "B4-t04.wav": {
+      "duration": 4.179625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3559358a-2553-4076-a9ed-d75e9c124a00",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Oh"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "yes"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "I"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "may"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "be"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "dead"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "but"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "I'm"
+        },
+        {
+          "end": 3.28,
+          "start": 2.64,
+          "text": "smart"
+        }
+      ],
+      "text": "Oh, yes, I may be dead, but I'm smart."
+    }
+  }
+}

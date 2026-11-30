@@ -1,0 +1,227 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B1-t01.wav": {
+      "duration": 3.4365625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b9ee254c-8d55-4d0d-8cbf-984c7eae5455",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "There's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "safety"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "numbers"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "so"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "let's"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "have"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "some"
+        },
+        {
+          "end": 2.88,
+          "start": 2.32,
+          "text": "numbers"
+        }
+      ],
+      "text": "There's safety in numbers, so let's have some numbers."
+    },
+    "B1-t02.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8537a272-9060-4a0e-974a-b4d6091dee33",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "There's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "safety"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.36,
+          "start": 0.72,
+          "text": "numbers"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "so"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "let's"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "have"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "some"
+        },
+        {
+          "end": 3.04,
+          "start": 2.4,
+          "text": "numbers"
+        }
+      ],
+      "text": "There's safety in numbers, so let's have some numbers."
+    },
+    "B1-t03.wav": {
+      "duration": 3.390125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "61ffe942-6b79-4346-be30-32b8fbda3d2a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "There's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "safety"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "numbers"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "so"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "let's"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "have"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "some"
+        },
+        {
+          "end": 3.04,
+          "start": 2.4,
+          "text": "numbers"
+        }
+      ],
+      "text": "There's safety in numbers, so let's have some numbers."
+    },
+    "B1-t04.wav": {
+      "duration": 3.901,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "88fcb8ee-1864-4397-a7df-aa4e1126f751",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "There's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "safety"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "numbers"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "so"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "let's"
+        },
+        {
+          "end": 2.32,
+          "start": 2.16,
+          "text": "have"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "some"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "numbers"
+        }
+      ],
+      "text": "There's safety in numbers, so let's have some numbers."
+    }
+  }
+}

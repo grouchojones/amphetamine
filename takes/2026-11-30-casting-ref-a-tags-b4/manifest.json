@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-casting-ref-a-tags-b4",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "0.96073",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "B4",
+      "text": "Oh yes, I may be dead, but I'm smart.",
+      "direction": "slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.] Oh yes, I may be dead, but I'm <emphasis>smart</emphasis>.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:20:18.503073+00:00",
+      "file": "B4-t01.wav",
+      "sha256": "b4697a9751d9ea92302579733b51663a701aa5eb18a2e6b37014a1fb987df652",
+      "input_bytes": 248,
+      "cost_usd_estimated": 0.00248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "B4",
+      "text": "Oh yes, I may be dead, but I'm smart.",
+      "direction": "slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.] Oh yes, I may be dead, but I'm <emphasis>smart</emphasis>.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:20:19.406061+00:00",
+      "file": "B4-t02.wav",
+      "sha256": "4383ad3d13e2ffd129cd728c957966360f00fa4f6b2edc6994b1ad6f787cf682",
+      "input_bytes": 248,
+      "cost_usd_estimated": 0.00248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "B4",
+      "text": "Oh yes, I may be dead, but I'm smart.",
+      "direction": "slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.] Oh yes, I may be dead, but I'm <emphasis>smart</emphasis>.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:20:20.302941+00:00",
+      "file": "B4-t03.wav",
+      "sha256": "00b75d04aa8440a2d0440d9893724e5dca34f35842b4299afac3f97436d8b0c0",
+      "input_bytes": 248,
+      "cost_usd_estimated": 0.00248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "B4",
+      "text": "Oh yes, I may be dead, but I'm smart.",
+      "direction": "slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Complete, sincere, enjoyed conviction. \"Dead\" thrown away; \"smart\" carries the weight and is believed. Proud, one degree above the material. He does not know it's funny.] Oh yes, I may be dead, but I'm <emphasis>smart</emphasis>.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:20:21.085429+00:00",
+      "file": "B4-t04.wav",
+      "sha256": "4df85e4ec32744fef3f8d4ee85247bfad261f048c8a9dc36d857b9e8ba193c69",
+      "input_bytes": 248,
+      "cost_usd_estimated": 0.00248,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "0.96073",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-casting-ref-a-b5",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "0.99731",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "B5",
+      "text": "They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+      "direction": "halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.] They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:14:04.954697+00:00",
+      "file": "B5-t01.wav",
+      "sha256": "c4ca82f9b72edcfeb15ba23069529fd3fd30ce20f4e90b5fcda9d36ac4c2b9a6",
+      "input_bytes": 321,
+      "cost_usd_estimated": 0.00321,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "B5",
+      "text": "They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+      "direction": "halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.] They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:14:06.933574+00:00",
+      "file": "B5-t02.wav",
+      "sha256": "8785fff112574fb86e7771151183080a347dabdee42d8ea162077776a6a24f35",
+      "input_bytes": 321,
+      "cost_usd_estimated": 0.00321,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "B5",
+      "text": "They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+      "direction": "halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.] They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:14:08.550025+00:00",
+      "file": "B5-t03.wav",
+      "sha256": "4a340281c06ee4cd521c18cdd6d675ccce76f8344eb644e5715bd9ce5b598638",
+      "input_bytes": 321,
+      "cost_usd_estimated": 0.00321,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "B5",
+      "text": "They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+      "direction": "halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[halting, low, narrow. Audible breath before \"They say.\" Gaps a fraction too long. Every word perfectly formed — the effort lives in breath and timing only. No self-pity.] They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long and you can be trapped.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T02:14:10.473815+00:00",
+      "file": "B5-t04.wav",
+      "sha256": "20d0762dadc382ee8bb9884068d0423f627ff1eff0b75aa4ba119aa225141ffa",
+      "input_bytes": 321,
+      "cost_usd_estimated": 0.00321,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "0.99731",
+    "package_balance": 250000
+  }
+}

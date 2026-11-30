@@ -1,0 +1,607 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B5-t01.wav": {
+      "duration": 11.61,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b5884337-9485-4c55-8eaa-3956c66997d4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "They"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "say"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "at"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "dawn"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "can"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "move"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "between"
+        },
+        {
+          "end": 1.92,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.72,
+          "start": 1.92,
+          "text": "worlds"
+        },
+        {
+          "end": 3.68,
+          "start": 3.6,
+          "text": "The"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "clubs"
+        },
+        {
+          "end": 4.64,
+          "start": 4.0,
+          "text": "close"
+        },
+        {
+          "end": 5.6,
+          "start": 5.2,
+          "text": "Morning"
+        },
+        {
+          "end": 6.0,
+          "start": 5.6,
+          "text": "rides"
+        },
+        {
+          "end": 6.32,
+          "start": 6.0,
+          "text": "through"
+        },
+        {
+          "end": 6.4,
+          "start": 6.32,
+          "text": "on"
+        },
+        {
+          "end": 6.56,
+          "start": 6.4,
+          "text": "his"
+        },
+        {
+          "end": 7.04,
+          "start": 6.56,
+          "text": "pale"
+        },
+        {
+          "end": 7.6,
+          "start": 7.04,
+          "text": "horse"
+        },
+        {
+          "end": 8.64,
+          "start": 8.32,
+          "text": "Linger"
+        },
+        {
+          "end": 8.88,
+          "start": 8.72,
+          "text": "too"
+        },
+        {
+          "end": 9.36,
+          "start": 8.88,
+          "text": "long"
+        },
+        {
+          "end": 9.68,
+          "start": 9.52,
+          "text": "and"
+        },
+        {
+          "end": 9.76,
+          "start": 9.68,
+          "text": "you"
+        },
+        {
+          "end": 9.92,
+          "start": 9.76,
+          "text": "can"
+        },
+        {
+          "end": 10.0,
+          "start": 9.92,
+          "text": "be"
+        },
+        {
+          "end": 10.64,
+          "start": 10.0,
+          "text": "trapped"
+        }
+      ],
+      "text": "[echo] They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long, and you can be trapped."
+    },
+    "B5-t02.wav": {
+      "duration": 11.0063125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a59d89bb-5f7a-429f-95b7-234346055cc8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "They"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "say"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "at"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "dawn"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "you"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "can"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "move"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "between"
+        },
+        {
+          "end": 2.24,
+          "start": 2.24,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "worlds"
+        },
+        {
+          "end": 3.68,
+          "start": 3.68,
+          "text": "The"
+        },
+        {
+          "end": 4.08,
+          "start": 3.68,
+          "text": "clubs"
+        },
+        {
+          "end": 4.72,
+          "start": 4.08,
+          "text": "close"
+        },
+        {
+          "end": 5.6,
+          "start": 5.2,
+          "text": "Morning"
+        },
+        {
+          "end": 5.92,
+          "start": 5.6,
+          "text": "rides"
+        },
+        {
+          "end": 6.24,
+          "start": 5.92,
+          "text": "through"
+        },
+        {
+          "end": 6.32,
+          "start": 6.24,
+          "text": "on"
+        },
+        {
+          "end": 6.48,
+          "start": 6.32,
+          "text": "his"
+        },
+        {
+          "end": 6.88,
+          "start": 6.48,
+          "text": "pale"
+        },
+        {
+          "end": 7.36,
+          "start": 6.88,
+          "text": "horse"
+        },
+        {
+          "end": 8.32,
+          "start": 8.0,
+          "text": "Linger"
+        },
+        {
+          "end": 8.48,
+          "start": 8.32,
+          "text": "too"
+        },
+        {
+          "end": 9.04,
+          "start": 8.48,
+          "text": "long"
+        },
+        {
+          "end": 9.36,
+          "start": 9.2,
+          "text": "and"
+        },
+        {
+          "end": 9.44,
+          "start": 9.36,
+          "text": "you"
+        },
+        {
+          "end": 9.6,
+          "start": 9.44,
+          "text": "can"
+        },
+        {
+          "end": 9.68,
+          "start": 9.6,
+          "text": "be"
+        },
+        {
+          "end": 10.24,
+          "start": 9.68,
+          "text": "trapped"
+        }
+      ],
+      "text": "They say at dawn, you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long, and you can be trapped."
+    },
+    "B5-t03.wav": {
+      "duration": 10.8205,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4dc7ca53-1741-4fe9-847b-b8f3f8bc4870",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "They"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "say"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "at"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "dawn"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "you"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "can"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "move"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "between"
+        },
+        {
+          "end": 1.92,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 1.92,
+          "text": "worlds"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "The"
+        },
+        {
+          "end": 3.92,
+          "start": 3.6,
+          "text": "clubs"
+        },
+        {
+          "end": 4.64,
+          "start": 3.92,
+          "text": "close"
+        },
+        {
+          "end": 5.52,
+          "start": 5.12,
+          "text": "Morning"
+        },
+        {
+          "end": 5.92,
+          "start": 5.52,
+          "text": "rides"
+        },
+        {
+          "end": 6.16,
+          "start": 5.92,
+          "text": "through"
+        },
+        {
+          "end": 6.32,
+          "start": 6.16,
+          "text": "on"
+        },
+        {
+          "end": 6.4,
+          "start": 6.32,
+          "text": "his"
+        },
+        {
+          "end": 6.88,
+          "start": 6.4,
+          "text": "pale"
+        },
+        {
+          "end": 7.36,
+          "start": 6.88,
+          "text": "horse"
+        },
+        {
+          "end": 8.48,
+          "start": 8.16,
+          "text": "Linger"
+        },
+        {
+          "end": 8.72,
+          "start": 8.48,
+          "text": "too"
+        },
+        {
+          "end": 9.2,
+          "start": 8.72,
+          "text": "long"
+        },
+        {
+          "end": 9.44,
+          "start": 9.28,
+          "text": "and"
+        },
+        {
+          "end": 9.52,
+          "start": 9.44,
+          "text": "you"
+        },
+        {
+          "end": 9.68,
+          "start": 9.52,
+          "text": "can"
+        },
+        {
+          "end": 9.76,
+          "start": 9.68,
+          "text": "be"
+        },
+        {
+          "end": 10.4,
+          "start": 9.76,
+          "text": "trapped"
+        }
+      ],
+      "text": "They say at dawn you can move between the worlds. The clubs close. Morning rides through on his pale horse. Linger too long, and you can be trapped."
+    },
+    "B5-t04.wav": {
+      "duration": 10.959875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "80ba5017-882b-4c8c-a7bb-c25ef9070e1d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "They"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "say"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "at"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "dawn"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "can"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "move"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "between"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.72,
+          "start": 1.92,
+          "text": "worlds"
+        },
+        {
+          "end": 3.68,
+          "start": 3.6,
+          "text": "The"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "clubs"
+        },
+        {
+          "end": 4.64,
+          "start": 4.0,
+          "text": "close"
+        },
+        {
+          "end": 5.52,
+          "start": 5.12,
+          "text": "morning"
+        },
+        {
+          "end": 5.92,
+          "start": 5.52,
+          "text": "rides"
+        },
+        {
+          "end": 6.24,
+          "start": 5.92,
+          "text": "through"
+        },
+        {
+          "end": 6.32,
+          "start": 6.24,
+          "text": "on"
+        },
+        {
+          "end": 6.48,
+          "start": 6.32,
+          "text": "his"
+        },
+        {
+          "end": 6.88,
+          "start": 6.48,
+          "text": "pale"
+        },
+        {
+          "end": 7.44,
+          "start": 6.88,
+          "text": "horse"
+        },
+        {
+          "end": 8.64,
+          "start": 8.32,
+          "text": "Linger"
+        },
+        {
+          "end": 8.88,
+          "start": 8.64,
+          "text": "too"
+        },
+        {
+          "end": 9.44,
+          "start": 8.88,
+          "text": "long"
+        },
+        {
+          "end": 9.6,
+          "start": 9.52,
+          "text": "and"
+        },
+        {
+          "end": 9.68,
+          "start": 9.6,
+          "text": "you"
+        },
+        {
+          "end": 9.84,
+          "start": 9.68,
+          "text": "can"
+        },
+        {
+          "end": 10.0,
+          "start": 9.84,
+          "text": "be"
+        },
+        {
+          "end": 10.56,
+          "start": 10.0,
+          "text": "trapped"
+        }
+      ],
+      "text": "They say at dawn you can move between the worlds. The clubs close, morning rides through on his pale horse. Linger too long, and you can be trapped."
+    }
+  }
+}

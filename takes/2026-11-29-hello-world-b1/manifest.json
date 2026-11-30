@@ -1,0 +1,51 @@
+{
+  "run": "2026-11-29-hello-world-b1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "1",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "B1",
+      "text": "There's safety in numbers, so let's have some numbers.",
+      "direction": "soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"",
+      "model": "drama-3",
+      "voice_id": "bf322df2096a46f18c579d0baa36f41d",
+      "voice_name": "Adrian",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible. Brisk but measured. Light downward landing on the second \"numbers.\"] There's safety in numbers, so let's have some numbers.",
+        "reference_id": "bf322df2096a46f18c579d0baa36f41d",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-29T15:47:08.181407+00:00",
+      "file": "B1-t01.wav",
+      "sha256": "7069200c294c5f3dfaf1e08a7814cd2557e87221d80ffe287b2a365130f1d0cd",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "1",
+    "package_balance": 250000
+  }
+}
