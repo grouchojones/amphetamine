@@ -1,0 +1,159 @@
+{
+  "run": "2026-11-30-woman-design-a",
+  "endpoint": "POST https://api.fish.audio/v1/voice-design",
+  "line": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+  "candidates": [
+    {
+      "name": "W1-even-dial",
+      "file": "W1-even-dial.wav",
+      "sha256": "6fda2dc691de4b0481fa136a7f164bc0ab4a146224ae59aad55aa4c1c83d1cd4",
+      "request": {
+        "instruction": "A woman of about thirty from London. Modern educated English accent worn casually, with Estuary and South London street inflections she borrows on purpose and drops at will. Quick, wry, forceful, a laugh close to the surface, warmth under the sharpness. Natural, close, conversational. Not plummy, not posh announcer, not caricature cockney.",
+        "reference_text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "n": 1,
+        "seed": 101
+      },
+      "response_fields": {
+        "id": "ed692164c3d66f378d515ff0a7d514308d592c952b760940f7c51f938420eb6b",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 3297,
+        "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "instruct": "Gender: female\nLanguage: English\nAccent: casual London English with Estuary and South London inflections\nAge: adult (30s)\nTone: sharp, wry, warm, clear\nEmotion: confident, playful, assertive\nPacing: fast-paced\nLoudness: medium\nReverb: low\nDescription: A confident, quick-witted adult female voice from London, with a natural, conversational tone and a wry humor. Her accent is educated but casually inflected with South London street influences, indicating a strong sense of place and personality.",
+        "features": {
+          "gender": "female",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "casual London English with Estuary and South London inflections",
+          "age": "adult (30s)",
+          "tone": "sharp, wry, warm, clear",
+          "emotion": "confident, playful, assertive",
+          "pacing": "fast-paced",
+          "speed_factor": "1.2",
+          "description": "A confident, quick-witted adult female voice from London, with a natural, conversational tone and a wry humor. Her accent is educated but casually inflected with South London street influences, indicating a strong sense of place and personality.",
+          "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn."
+        },
+        "audio_token_sha256": "ed692164c3d66f378d515ff0a7d514308d592c952b760940f7c51f938420eb6b",
+        "signature": "v1:8fcb342c6606b40807bb12286edb887c776e2e7ad0d6bac32f1992615715ca26"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "W2-street-leaning",
+      "file": "W2-street-leaning.wav",
+      "sha256": "0deb7a5423379c21254deb3b0dc24a83ce202d9b5869a8a8224279c282e19813",
+      "request": {
+        "instruction": "A woman of about thirty from South London, street-smart and quick. Estuary and Brixton street rhythm on top, with an educated, privately schooled voice audible underneath that snaps into cut-glass precision when she corrects someone. Wry, bold, flirtatious, forceful, warm. Real and unforced, never caricature.",
+        "reference_text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "n": 1,
+        "seed": 202
+      },
+      "response_fields": {
+        "id": "c611113584e74e8a9d2f9b0511ba9612413689173bbb5162233f1077ea94465d",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 3994,
+        "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "instruct": "Gender: female\nLanguage: English\nAccent: South London (Estuary/Brixton street rhythm) with underlying RP\nAge: adult (30s)\nTone: warm, bold, confident, clear\nEmotion: wry, flirtatious, assertive\nPacing: normal pace\nLoudness: medium\nReverb: low\nDescription: A street-smart, confident female voice from South London with a warm, bold tone, capable of shifting to precise, educated speech when correcting someone.",
+        "features": {
+          "gender": "female",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "South London (Estuary/Brixton street rhythm) with underlying RP",
+          "age": "adult (30s)",
+          "tone": "warm, bold, confident, clear",
+          "emotion": "wry, flirtatious, assertive",
+          "pacing": "normal pace",
+          "speed_factor": "1.0",
+          "description": "A street-smart, confident female voice from South London with a warm, bold tone, capable of shifting to precise, educated speech when correcting someone.",
+          "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn."
+        },
+        "audio_token_sha256": "c611113584e74e8a9d2f9b0511ba9612413689173bbb5162233f1077ea94465d",
+        "signature": "v1:51a4a6d59f80aa67c7f317453540396bcdc2e5dddd39a7c7931ff5a80f797cef"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "W3-husky",
+      "file": "W3-husky.wav",
+      "sha256": "d6e6fe3e54d282b4419e6f5c0993955e8c5d685fc41864b6d64c7eb1c49062a2",
+      "request": {
+        "instruction": "A woman in her early thirties, London. A low, slightly husky, smoky voice that has been up all night. Cultured London accent loosened by the street. Dry, amused, quick, in charge of the room, capable of sudden sharpness and sudden tenderness. Close and natural. Not breathy, not plummy.",
+        "reference_text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "n": 1,
+        "seed": 303
+      },
+      "response_fields": {
+        "id": "afbb498659b4b3aeef3894d4bf00b4e48ee75324a651bca2e730309c17a09016",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 3994,
+        "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "instruct": "Gender: female\nLanguage: English\nAccent: London English\nAge: adult (30s)\nTone: low-pitched, husky, smoky, resonant\nEmotion: amused, confident, slightly tired\nPacing: normal pace\nLoudness: medium\nReverb: low\nDescription: A sophisticated adult female voice with a low, slightly husky timbre, exuding a dry wit and subtle authority, typical of a woman in her early thirties from London.",
+        "features": {
+          "gender": "female",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "London English",
+          "age": "adult (30s)",
+          "tone": "low-pitched, husky, smoky, resonant",
+          "emotion": "amused, confident, slightly tired",
+          "pacing": "normal pace",
+          "speed_factor": "1.0",
+          "description": "A sophisticated adult female voice with a low, slightly husky timbre, exuding a dry wit and subtle authority, typical of a woman in her early thirties from London.",
+          "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn."
+        },
+        "audio_token_sha256": "afbb498659b4b3aeef3894d4bf00b4e48ee75324a651bca2e730309c17a09016",
+        "signature": "v1:f42d91aa2b3a31f636c98c5309c95b7985b4451659e14536cef4f0508176c33c"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "W4-bright-sharp",
+      "file": "W4-bright-sharp.wav",
+      "sha256": "b59a755ddc5d4a62f6eb3f308b47f2a4f50dcb4ec05b22c80e083b1871469914",
+      "request": {
+        "instruction": "A woman in her late twenties, London. Bright, fast, clear, sharp-tongued voice with a grin in it. Modern educated London accent flickering into street inflection mid-sentence, with crisp consonants when she is being prim. Playful, forceful, warm underneath. Natural speech, not a performance voice, not cockney, not plummy.",
+        "reference_text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "n": 1,
+        "seed": 404
+      },
+      "response_fields": {
+        "id": "6c080dd92f770f04ce6231f714845d142d5b81d6c27ae1d86a2b6e36af3d407c",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 3158,
+        "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "language": "en",
+        "instruct": "Gender: female\nLanguage: English\nAccent: modern educated London, slight street inflection\nAge: young adult (20s)\nTone: bright, clear, sharp, warm\nEmotion: playful, confident, forceful\nPacing: fast-paced\nLoudness: medium\nReverb: low\nDescription: A bright, fast-paced young adult female voice with a modern educated London accent, showing a playful and confident tone that can be sharp-tongued yet warm underneath.",
+        "features": {
+          "gender": "female",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "modern educated London, slight street inflection",
+          "age": "young adult (20s)",
+          "tone": "bright, clear, sharp, warm",
+          "emotion": "playful, confident, forceful",
+          "pacing": "fast-paced",
+          "speed_factor": "1.25",
+          "description": "A bright, fast-paced young adult female voice with a modern educated London accent, showing a playful and confident tone that can be sharp-tongued yet warm underneath.",
+          "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn."
+        },
+        "audio_token_sha256": "6c080dd92f770f04ce6231f714845d142d5b81d6c27ae1d86a2b6e36af3d407c",
+        "signature": "v1:de94b201175e714cd57e9cc7d6c1cbf0cb1fa5d98d75f104eefd6591da00225f"
+      },
+      "cost_usd": 0.01
+    }
+  ]
+}
