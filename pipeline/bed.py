@@ -12,6 +12,7 @@ from traffic import cars as car_passes
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True)
 ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-31); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=None, help="time of the word house, s; default 4.18 s into B6"); ap.add_argument("--traffic-db", type=float, default=-27)
+ap.add_argument("--clean", action="store_true", help="band-limited stabs, full drum decays, no hats, steeper filters, dithered output")
 a = ap.parse_args(); SEED, PRE, TAIL = 1998, 5.0, 12.0
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 man = json.loads((a.run / "manifest.json").read_text()); src = a.run / "soliloquy-dry.wav"
@@ -57,18 +58,24 @@ T *= np.clip(t / 2, 0, 1)[:, None] * np.clip((n / sr - t) / 4, 0, 1)[:, None]
 # music: 124 bpm kick, off-beat hat, two-chord minor stabs; then low-passed and reverberated (next room)
 beat = 60 / 124; dry = np.zeros(n); kl = np.arange(int(.35 * sr)) / sr
 kick = np.sin(2 * np.pi * (48 * kl + 9 * (1 - np.exp(-kl * 28)))) * np.exp(-kl * 9)
+if a.clean:
+    kl = np.arange(int(.7 * sr)) / sr; kick = np.sin(2 * np.pi * (48 * kl + 9 * (1 - np.exp(-kl * 28)))) * np.exp(-kl * 9) * np.minimum(1, kl / .004) * np.clip((.7 - kl) / .1, 0, 1)
 hat = hp(rng.standard_normal(int(.06 * sr)), 6000) * np.exp(-np.arange(int(.06 * sr)) / sr * 60) * .25
 def add(x, at):
     i = int(at * sr)
     if 0 <= i < n: dry[i:i + len(x)] += x[:n - i]
 def stab(fs, d=.3):
     s = np.arange(int(d * sr)) / sr
+    if a.clean:  # additive, band-limited: no aliasing and no hard edges
+        y = sum(np.sin(2 * np.pi * f * h * s) / h * (4 / np.pi) for f in fs for h in (1, 3, 5, 7) if f * h < 1200)
+        return y * np.exp(-s * 9) * .10 * np.minimum(1, s / .006) * np.clip((d - s) / .06, 0, 1)
     return sum(np.sign(np.sin(2 * np.pi * f * s)) for f in fs) * np.exp(-s * 9) * .10
 A, F = [110, 164.8, 220, 261.6], [87.3, 130.8, 174.6, 220]
 # the beat grid starts on the end of B5's breath: 0.54 s of breath cut in, less the assembly's 0.02 s trim
 m0 = at["B5"] + .52; a.melody_at = a.melody_at if a.melody_at is not None else b6 + 4.18
 for k in range(int((n / sr - m0) / beat)):
-    add(kick, m0 + k * beat); add(hat, m0 + (k + .5) * beat)
+    add(kick, m0 + k * beat)
+    if not a.clean: add(hat, m0 + (k + .5) * beat)
     if k % 2: add(stab(A if (k // 8) % 2 == 0 else F), m0 + (k + .5) * beat)
 ir = rng.standard_normal((int(1.8 * sr), 2)) * np.exp(-np.arange(int(1.8 * sr)) / sr * 3.2)[:, None]
 wet = np.stack([fftconvolve(dry, ir[:, c])[:n] for c in (0, 1)], 1)
@@ -78,6 +85,7 @@ M = rms(body, a.music_db)
 b5e = b6 - gap["B5"]
 env = np.interp(t, [m0, m0 + .6, b5e, b6 - .6, b6 + 1, b7 - .5, len(v) / sr, len(v) / sr + 3, len(v) / sr + 9, n / sr],
                 [0, .22, .35, 1, .6, .55, .7, 1.5, 1.2, 0])
+if a.clean: M = sosfilt(butter(4, 900, fs=sr, output="sos"), M, axis=0); M = rms(M, a.music_db)
 M *= env[:, None]
 # top line: somber melodic-trance swell. A detuned pad on the backing's two chords, no attacks, opening slowly
 # and closing again, with an original long-note line of soft sines inside it. Enters around "house".
@@ -116,6 +124,7 @@ opening = np.interp(t, [a.melody_at - 2, b7 + 2, len(v) / sr + 2, n / sr], [0, .
 pad = dark * (1 - opening) + bright * opening
 lead = np.stack([lp(lead, 1600)] * 2, 1)
 wash = np.stack([fftconvolve(pad[:, c] / pad.std() + .35 * lead[:, c] / lead.std(), ir[:, c])[:n] for c in (0, 1)], 1)
+if a.clean: wash, pad, lead = [sosfilt(butter(4, 1500, fs=sr, output="sos"), q_, axis=0) for q_ in (wash, pad, lead)]
 L = wash / wash.std() * .75 + .4 * pad / pad.std() + .1 * lead / lead.std()
 on = (t > a.melody_at + 2) & (t < len(v) / sr + 4)
 L = L / np.sqrt((L[on] ** 2).mean()) * 10 ** (a.melody_db / 20)
@@ -149,14 +158,15 @@ for c, w, f0 in [(2.2, 1.6, 52), (6.2, 2.2, 44)]:
     E += np.stack([y * np.sqrt(1 - pan), y * np.sqrt(pan)], 1)
 E = E / np.sqrt((E[np.abs(E).sum(1) > .3 * np.abs(E).sum(1).max()] ** 2).mean()) * 10 ** (a.engine_db / 20)
 mix = W + T + M + L + B + H + E; mix[:len(v)] += v[:, None]; g = 0.97 / max(.97, np.abs(mix).max()); mix *= g
-sf.write(out / "soliloquy-bed.wav", mix, sr, subtype="PCM_16")
+dith = lambda x: x if not a.clean else x + (np.random.default_rng(7).random(x.shape) - np.random.default_rng(8).random(x.shape)) / 32768
+sf.write(out / "soliloquy-bed.wav", dith(mix), sr, subtype="PCM_16")
 # stems at the mix's own gain, so they sum to it; "ambience" is everything but voice and melody
 stems = {"wind": W, "traffic": T, "music": M, "bass": B, "horns": H, "engines": E, "melody": L}
 stems["ambience"] = W + T + M + B + H + E
-for name, x in stems.items(): sf.write(out / f"stem-{name}.wav", x * g, sr, subtype="PCM_16")
+for name, x in stems.items(): sf.write(out / f"stem-{name}.wav", dith(x * g), sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/bed.py", "assembly": man["run"],
     "assembly_sha256": hashlib.sha256(src.read_bytes()).hexdigest(), "seed": SEED, "wind_db": a.wind_db, "music_db": a.music_db,
-    "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(first, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
+    "clean": a.clean, "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(first, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
 r = lambda x: round(float(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)), 1)
 s = lambda a_, b_: slice(int(a_ * sr), int(b_ * sr))
 print("gain", round(g, 3), "dur", round(n / sr, 1), "b6", b6, "b7", b7, "gusts", gusts, "traffic", [round(float(c), 1) for c in centres])
