@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-woman-weary-wa1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.94819",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:25.264785+00:00",
+      "file": "WA1-t01.wav",
+      "sha256": "ce5c4843d26953f835f18ed563a6258423a2af92a9b96529b1246e0f92f0b0f9",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:26.174619+00:00",
+      "file": "WA1-t02.wav",
+      "sha256": "49b8e1b9838c3ddb829916d1f6521dbd56acac38a57f6b9485901cd482d7a190",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:26.775128+00:00",
+      "file": "WA1-t03.wav",
+      "sha256": "12c390d151cca1a29d003f0f9621a1f4319c9a53f4d6596452e400bd940a9f66",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:27.528697+00:00",
+      "file": "WA1-t04.wav",
+      "sha256": "7c75291441fa8e54cc6f8fe159e801a5d7c8c7aed3d84fac8ecb87b4526b3b01",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.94819",
+    "package_balance": 250000
+  }
+}

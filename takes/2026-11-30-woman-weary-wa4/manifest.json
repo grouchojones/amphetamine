@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-woman-weary-wa4",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.94819",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WA4",
+      "text": "Maybe there is nothing?",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] Maybe there is nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:53.702809+00:00",
+      "file": "WA4-t01.wav",
+      "sha256": "1b10eb750fd1bc2c5aec12b18eabbfb5afa1afee263b762473f01ebf0a006836",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WA4",
+      "text": "Maybe there is nothing?",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] Maybe there is nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:54.156289+00:00",
+      "file": "WA4-t02.wav",
+      "sha256": "bb2b88772c4c8cbe9c3988fb6ee794194d557f7331dc1b54baea0b2e8198d724",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WA4",
+      "text": "Maybe there is nothing?",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] Maybe there is nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:54.563699+00:00",
+      "file": "WA4-t03.wav",
+      "sha256": "b8586a1b643e58bc0ecc0d2489d64f709d8e2ab559f9a7b9d57e7303695c811c",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WA4",
+      "text": "Maybe there is nothing?",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] Maybe there is nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:55.076610+00:00",
+      "file": "WA4-t04.wav",
+      "sha256": "8577be32906274edf85b167578ca3dd50b077c3dd4633067063f9cb7994e8f20",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.94819",
+    "package_balance": 250000
+  }
+}

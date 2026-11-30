@@ -1,0 +1,187 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WA5-t01.wav": {
+      "duration": 3.575875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a9b518da-5c29-4132-9df7-a48425a0dce6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "How"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "can"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "have"
+        },
+        {
+          "end": 1.6,
+          "start": 0.72,
+          "text": "enlightenment"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "without"
+        },
+        {
+          "end": 2.64,
+          "start": 1.92,
+          "text": "suffering"
+        }
+      ],
+      "text": "How can we have enlightenment without suffering?"
+    },
+    "WA5-t02.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a3d98918-2ba1-42eb-9177-ca0f80f1fcaf",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "How"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "can"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "we"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "have"
+        },
+        {
+          "end": 1.36,
+          "start": 0.64,
+          "text": "enlightenment"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "without"
+        },
+        {
+          "end": 2.32,
+          "start": 1.68,
+          "text": "suffering"
+        }
+      ],
+      "text": "How can we have enlightenment without suffering?"
+    },
+    "WA5-t03.wav": {
+      "duration": 3.3436875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a0be3b87-f064-4b55-bedf-1db89275c79a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "How"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "can"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "have"
+        },
+        {
+          "end": 1.76,
+          "start": 0.8,
+          "text": "enlightenment"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "without"
+        },
+        {
+          "end": 2.88,
+          "start": 2.08,
+          "text": "suffering"
+        }
+      ],
+      "text": "How can we have enlightenment without suffering?"
+    },
+    "WA5-t04.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9baa59cf-f941-4418-8328-f158acecef52",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "How"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "can"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "have"
+        },
+        {
+          "end": 1.6,
+          "start": 0.72,
+          "text": "enlightenment"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "without"
+        },
+        {
+          "end": 2.56,
+          "start": 1.92,
+          "text": "suffering"
+        }
+      ],
+      "text": "How can we have enlightenment without suffering?"
+    }
+  }
+}

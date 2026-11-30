@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-woman-weary-wa2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.94819",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:33.334377+00:00",
+      "file": "WA2-t01.wav",
+      "sha256": "f95513f78be97d801cd510cfcdfcc9994073c24b522e6335a17244741fdf4f75",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00145,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:34.814557+00:00",
+      "file": "WA2-t02.wav",
+      "sha256": "e7ec5c6f03b995b14c42da3eb9c15143b4fed91147829a9492637ca706ad1826",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00145,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:37.264040+00:00",
+      "file": "WA2-t03.wav",
+      "sha256": "aaab789564f5cf08c6dcbbef1811aa368a9a548f606521b9f5e5f3a01fc77a65",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00145,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WA2",
+      "text": "It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+      "direction": "not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[not emphatic. she's not cruel, she's weary. she's been awake for 48 hours.] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:57:38.269428+00:00",
+      "file": "WA2-t04.wav",
+      "sha256": "cd36620a0bbc9dcebe135a60947e9295846cd22300b9880e30d2aa00c9782c82",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00145,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.94819",
+    "package_balance": 250000
+  }
+}

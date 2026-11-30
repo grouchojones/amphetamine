@@ -1,0 +1,127 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WA4-t01.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e20483b0-59ad-4f75-9a27-27ff999e89f3",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Maybe"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "there"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "is"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "nothing"
+        }
+      ],
+      "text": "Maybe there is nothing."
+    },
+    "WA4-t02.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aacecc80-1020-4c92-b8e2-0dc5b254068f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Maybe"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "there"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "is"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "nothing"
+        }
+      ],
+      "text": "Maybe there is nothing."
+    },
+    "WA4-t03.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d60bcd49-fa31-49ad-b876-83fc18fbf1eb",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Maybe"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "there"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "is"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "nothing"
+        }
+      ],
+      "text": "Maybe there is nothing."
+    },
+    "WA4-t04.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8cb8bbfa-3970-433e-8074-463b45303167",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Maybe"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "there"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "is"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "nothing"
+        }
+      ],
+      "text": "Maybe there is nothing."
+    }
+  }
+}

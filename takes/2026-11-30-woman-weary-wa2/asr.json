@@ -1,0 +1,307 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WA2-t01.wav": {
+      "duration": 5.5728125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "afc207d9-71de-47a5-8b67-aaa63a1d86cd",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "not"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "hood"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "dear"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "It's"
+        },
+        {
+          "end": 1.92,
+          "start": 1.92,
+          "text": "a"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "manor"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "We're"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "in"
+        },
+        {
+          "end": 4.16,
+          "start": 3.52,
+          "text": "Brixton"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "not"
+        },
+        {
+          "end": 5.12,
+          "start": 4.56,
+          "text": "Brooklyn"
+        }
+      ],
+      "text": "It's not a hood, dear. It's a manor. We're in Brixton, not Brooklyn."
+    },
+    "WA2-t02.wav": {
+      "duration": 6.501625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "411155bd-0db3-415f-b5e4-1bc6bbe146b3",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "not"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "a"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "hood"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "dear"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "It's"
+        },
+        {
+          "end": 2.24,
+          "start": 2.24,
+          "text": "a"
+        },
+        {
+          "end": 2.8,
+          "start": 2.24,
+          "text": "manor"
+        },
+        {
+          "end": 4.0,
+          "start": 3.84,
+          "text": "We're"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "in"
+        },
+        {
+          "end": 4.88,
+          "start": 4.16,
+          "text": "Brixton"
+        },
+        {
+          "end": 5.28,
+          "start": 4.96,
+          "text": "not"
+        },
+        {
+          "end": 5.84,
+          "start": 5.28,
+          "text": "Brooklyn"
+        }
+      ],
+      "text": "It's not a hood, dear. It's a manor. We're in Brixton, not Brooklyn."
+    },
+    "WA2-t03.wav": {
+      "duration": 5.340625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "56722e48-c67d-4bed-a63d-058610fcc9e8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "not"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "a"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "hood"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "dear"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "It's"
+        },
+        {
+          "end": 1.84,
+          "start": 1.84,
+          "text": "a"
+        },
+        {
+          "end": 2.4,
+          "start": 1.84,
+          "text": "manner"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "We're"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "in"
+        },
+        {
+          "end": 3.92,
+          "start": 3.2,
+          "text": "Brixton"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "not"
+        },
+        {
+          "end": 4.8,
+          "start": 4.32,
+          "text": "Brooklyn"
+        }
+      ],
+      "text": "It's not a hood, dear. It's a manner. We're in Brixton, not Brooklyn."
+    },
+    "WA2-t04.wav": {
+      "duration": 5.897875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e1717fde-6375-440f-b4cc-7b1cbc1f6104",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "not"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "a"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "hood"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "dear"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "It's"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "a"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "manner"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "We're"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "in"
+        },
+        {
+          "end": 4.32,
+          "start": 3.6,
+          "text": "Brixton"
+        },
+        {
+          "end": 4.72,
+          "start": 4.4,
+          "text": "not"
+        },
+        {
+          "end": 5.36,
+          "start": 4.72,
+          "text": "Brooklyn"
+        }
+      ],
+      "text": "It's not a hood, dear. It's a manner. We're in Brixton, not Brooklyn."
+    }
+  }
+}
