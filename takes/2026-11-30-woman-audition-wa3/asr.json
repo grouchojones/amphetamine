@@ -1,0 +1,507 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WA3-t01.wav": {
+      "duration": 10.0310625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1c09dfd9-5fcf-4162-b360-437889956655",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "He"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "blasts"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "his"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "way"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "into"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "the"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "spiritual"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "world"
+        },
+        {
+          "end": 3.2,
+          "start": 2.8,
+          "text": "armed"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "with"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "some"
+        },
+        {
+          "end": 3.92,
+          "start": 3.52,
+          "text": "half"
+        },
+        {
+          "end": 4.24,
+          "start": 3.92,
+          "text": "baked"
+        },
+        {
+          "end": 4.88,
+          "start": 4.24,
+          "text": "ideas"
+        },
+        {
+          "end": 5.76,
+          "start": 5.2,
+          "text": "expecting"
+        },
+        {
+          "end": 5.92,
+          "start": 5.76,
+          "text": "to"
+        },
+        {
+          "end": 6.24,
+          "start": 5.92,
+          "text": "find"
+        },
+        {
+          "end": 6.8,
+          "start": 6.24,
+          "text": "bliss"
+        },
+        {
+          "end": 7.36,
+          "start": 7.28,
+          "text": "but"
+        },
+        {
+          "end": 8.08,
+          "start": 7.36,
+          "text": "instead"
+        },
+        {
+          "end": 8.4,
+          "start": 8.32,
+          "text": "he"
+        },
+        {
+          "end": 8.88,
+          "start": 8.4,
+          "text": "finds"
+        },
+        {
+          "end": 9.52,
+          "start": 8.88,
+          "text": "nothing"
+        }
+      ],
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead, he finds nothing."
+    },
+    "WA3-t02.wav": {
+      "duration": 10.356125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "35633406-0d97-424f-8d87-17de09b1e29e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "He"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "blasts"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "his"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "way"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "into"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "the"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "spiritual"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "world"
+        },
+        {
+          "end": 3.28,
+          "start": 2.96,
+          "text": "armed"
+        },
+        {
+          "end": 3.44,
+          "start": 3.28,
+          "text": "with"
+        },
+        {
+          "end": 3.6,
+          "start": 3.44,
+          "text": "some"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "half"
+        },
+        {
+          "end": 4.4,
+          "start": 4.16,
+          "text": "baked"
+        },
+        {
+          "end": 5.04,
+          "start": 4.4,
+          "text": "ideas"
+        },
+        {
+          "end": 6.08,
+          "start": 5.44,
+          "text": "expecting"
+        },
+        {
+          "end": 6.16,
+          "start": 6.08,
+          "text": "to"
+        },
+        {
+          "end": 6.56,
+          "start": 6.16,
+          "text": "find"
+        },
+        {
+          "end": 7.12,
+          "start": 6.56,
+          "text": "bliss"
+        },
+        {
+          "end": 7.68,
+          "start": 7.6,
+          "text": "but"
+        },
+        {
+          "end": 8.4,
+          "start": 7.68,
+          "text": "instead"
+        },
+        {
+          "end": 8.8,
+          "start": 8.64,
+          "text": "he"
+        },
+        {
+          "end": 9.28,
+          "start": 8.8,
+          "text": "finds"
+        },
+        {
+          "end": 9.92,
+          "start": 9.28,
+          "text": "nothing"
+        }
+      ],
+      "text": "He [emphasis] blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead, he finds nothing."
+    },
+    "WA3-t03.wav": {
+      "duration": 9.7524375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8f7836e2-1944-4255-b93c-1de96b5df7f9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "He"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "blasts"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "his"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "way"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "into"
+        },
+        {
+          "end": 1.28,
+          "start": 1.28,
+          "text": "the"
+        },
+        {
+          "end": 1.92,
+          "start": 1.28,
+          "text": "spiritual"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "world"
+        },
+        {
+          "end": 3.04,
+          "start": 2.72,
+          "text": "armed"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "with"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "some"
+        },
+        {
+          "end": 3.76,
+          "start": 3.36,
+          "text": "half"
+        },
+        {
+          "end": 4.08,
+          "start": 3.84,
+          "text": "baked"
+        },
+        {
+          "end": 4.72,
+          "start": 4.08,
+          "text": "ideas"
+        },
+        {
+          "end": 5.68,
+          "start": 5.04,
+          "text": "expecting"
+        },
+        {
+          "end": 5.76,
+          "start": 5.68,
+          "text": "to"
+        },
+        {
+          "end": 6.16,
+          "start": 5.76,
+          "text": "find"
+        },
+        {
+          "end": 6.72,
+          "start": 6.16,
+          "text": "bliss"
+        },
+        {
+          "end": 7.2,
+          "start": 7.04,
+          "text": "but"
+        },
+        {
+          "end": 7.84,
+          "start": 7.2,
+          "text": "instead"
+        },
+        {
+          "end": 8.16,
+          "start": 8.0,
+          "text": "he"
+        },
+        {
+          "end": 8.56,
+          "start": 8.16,
+          "text": "finds"
+        },
+        {
+          "end": 9.12,
+          "start": 8.56,
+          "text": "nothing"
+        }
+      ],
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead, he finds nothing."
+    },
+    "WA3-t04.wav": {
+      "duration": 10.26325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "15fb4d43-da98-4243-ab43-3341c9156124",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "He"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "blasts"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "his"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "way"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "into"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "the"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "spiritual"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "world"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "armed"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "with"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "some"
+        },
+        {
+          "end": 4.16,
+          "start": 3.68,
+          "text": "half"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "baked"
+        },
+        {
+          "end": 5.12,
+          "start": 4.48,
+          "text": "ideas"
+        },
+        {
+          "end": 6.08,
+          "start": 5.44,
+          "text": "expecting"
+        },
+        {
+          "end": 6.16,
+          "start": 6.08,
+          "text": "to"
+        },
+        {
+          "end": 6.56,
+          "start": 6.16,
+          "text": "find"
+        },
+        {
+          "end": 7.2,
+          "start": 6.64,
+          "text": "bliss"
+        },
+        {
+          "end": 7.68,
+          "start": 7.52,
+          "text": "but"
+        },
+        {
+          "end": 8.32,
+          "start": 7.68,
+          "text": "instead"
+        },
+        {
+          "end": 8.72,
+          "start": 8.56,
+          "text": "he"
+        },
+        {
+          "end": 9.2,
+          "start": 8.72,
+          "text": "finds"
+        },
+        {
+          "end": 9.92,
+          "start": 9.2,
+          "text": "nothing"
+        }
+      ],
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead, he finds nothing."
+    }
+  }
+}

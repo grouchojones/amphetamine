@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-woman-audition-wa1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.98269",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "a cultured English voice, mixed with the inflections of the street",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a cultured English voice, mixed with the inflections of the street] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:51:26.993863+00:00",
+      "file": "WA1-t01.wav",
+      "sha256": "8d03201f3cf0958046b3df3f9ebf36c28f4eadb81570e2cfe186f9ceaeb73862",
+      "input_bytes": 104,
+      "cost_usd_estimated": 0.00104,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "a cultured English voice, mixed with the inflections of the street",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a cultured English voice, mixed with the inflections of the street] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:51:31.115573+00:00",
+      "file": "WA1-t02.wav",
+      "sha256": "23873516ecdd5cbcdc347700fe6454053e8de61c96c1d675c9c4946415686f1c",
+      "input_bytes": 104,
+      "cost_usd_estimated": 0.00104,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "a cultured English voice, mixed with the inflections of the street",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a cultured English voice, mixed with the inflections of the street] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:51:31.762856+00:00",
+      "file": "WA1-t03.wav",
+      "sha256": "63c27b8d2f4c643c58300ecc5819ee27cf217b004c9f4ec8ee0d74d75491f997",
+      "input_bytes": 104,
+      "cost_usd_estimated": 0.00104,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WA1",
+      "text": "You know, it’s not like it seems.",
+      "direction": "a cultured English voice, mixed with the inflections of the street",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a cultured English voice, mixed with the inflections of the street] You know, it’s not like it seems.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T04:51:32.304387+00:00",
+      "file": "WA1-t04.wav",
+      "sha256": "bc7f288c9d82e9aba89e6cbbccb5c60bb0dbc64ec3fa3d49c5c51eb8016fe010",
+      "input_bytes": 104,
+      "cost_usd_estimated": 0.00104,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.98269",
+    "package_balance": 250000
+  }
+}

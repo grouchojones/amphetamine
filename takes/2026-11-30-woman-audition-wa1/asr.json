@@ -1,0 +1,187 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WA1-t01.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1180f52c-ea3e-46b8-b1a4-5a43e7f3d187",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "know"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "it's"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "not"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "like"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "it"
+        },
+        {
+          "end": 2.32,
+          "start": 1.68,
+          "text": "seems"
+        }
+      ],
+      "text": "You know, it's not like it seems."
+    },
+    "WA1-t02.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cd597cf3-febd-48f1-9d5c-f12e5b89b00c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "know"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "it's"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "not"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "like"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "it"
+        },
+        {
+          "end": 2.32,
+          "start": 1.68,
+          "text": "seems"
+        }
+      ],
+      "text": "You know, it's not like it seems."
+    },
+    "WA1-t03.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ad21e596-740b-48d4-95b7-5fb215b861ab",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "know"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "it's"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "not"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "like"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "it"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "seems"
+        }
+      ],
+      "text": "You know, it's not like it seems."
+    },
+    "WA1-t04.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "559a27b9-c490-4860-a424-32a918f9c6e8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "know"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "it's"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "not"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "like"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "it"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "seems"
+        }
+      ],
+      "text": "You know, it's not like it seems."
+    }
+  }
+}

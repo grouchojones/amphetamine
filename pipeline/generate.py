@@ -62,12 +62,16 @@ def main():
     ap.add_argument("--intro", action="store_true", help="undirected text from direction/intro.json")
     ap.add_argument("--note", help="with --intro: the director's words, sent as the leading [direction]")
     ap.add_argument("--slow", action="store_true", help="with --intro: wrap the text in <slow>")
+    ap.add_argument("--units", help="JSON file of {id: {text, direction}} in place of the direction script")
     ap.add_argument("--cue", help="send this text verbatim: a sound cue, not script text")
     ap.add_argument("--takes", type=int, default=1)
     a = ap.parse_args()
 
     key = api_key()
-    if a.intro:
+    if a.units:
+        u = json.loads((ROOT / a.units).read_text(encoding="utf-8"))[a.unit]
+        text, direction = u["text"], u["direction"]
+    elif a.intro:
         text, direction = json.loads((ROOT / "direction" / "intro.json").read_text(encoding="utf-8"))[a.unit], a.note or ""
     else:
         text, direction = ("", "") if a.cue else unit(a.unit)
