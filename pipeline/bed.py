@@ -9,7 +9,7 @@ import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True)
-ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-27); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=57.92, help="time of the word house, s"); ap.add_argument("--traffic-db", type=float, default=-27)
+ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-27); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=None, help="time of the word house, s; default 4.18 s into B6"); ap.add_argument("--traffic-db", type=float, default=-27)
 a = ap.parse_args(); SEED, PRE, TAIL = 1998, 5.0, 12.0
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 man = json.loads((a.run / "manifest.json").read_text()); src = a.run / "soliloquy-dry.wav"
@@ -57,7 +57,7 @@ def stab(fs, d=.3):
     return sum(np.sign(np.sin(2 * np.pi * f * s)) for f in fs) * np.exp(-s * 9) * .10
 A, F = [110, 164.8, 220, 261.6], [87.3, 130.8, 174.6, 220]
 # the beat grid starts on the end of B5's breath: 0.54 s of breath cut in, less the assembly's 0.02 s trim
-m0 = at["B5"] + .52
+m0 = at["B5"] + .52; a.melody_at = a.melody_at if a.melody_at is not None else b6 + 4.18
 for k in range(int((n / sr - m0) / beat)):
     add(kick, m0 + k * beat); add(hat, m0 + (k + .5) * beat)
     if k % 2: add(stab(A if (k // 8) % 2 == 0 else F), m0 + (k + .5) * beat)
@@ -70,19 +70,28 @@ b5e = b6 - gap["B5"]
 env = np.interp(t, [m0, m0 + .6, b5e, b6 - .6, b6 + 1, b7 - .5, len(v) / sr, len(v) / sr + 3, len(v) / sr + 9, n / sr],
                 [0, .22, .35, 1, .6, .55, .7, 1.5, 1.2, 0])
 M *= env[:, None]
-# melodic top line: an original A-minor phrase, two bars over each chord, entering on the beat nearest "house"
-PHRASE = [(.5, 72, 1), (1.5, 69, 1), (2.5, 72, .5), (3, 76, 1.5), (4.5, 74, 1), (5.5, 72, 1), (6.5, 69, 1.5),
-          (8, 76, 1.5), (9.5, 74, 1), (10.5, 72, .5), (11, 69, 1.5), (12.5, 67, 1), (13.5, 69, 1), (14.5, 72, 1.5)]
-k0 = round((a.melody_at - m0) / beat / 8) * 8; mel = np.zeros(n)
+# top line: uplifting piano house. Major triads in 3-3-2 stabs, F to G then Am7 to C, over the unchanged backing.
+# The grid is shared with the kick; the first stab is the one nearest the word "house".
+def st(b0, chords): return [(b0 + x, c, .4) for x, c in zip((0, .75, 1.5, 2.5, 3.25), chords)]
+PHRASE = (st(0, [(65, 69, 72)] * 3 + [(65, 69, 74), (69, 72, 77)]) + st(4, [(67, 71, 74)] * 3 + [(67, 71, 76), (71, 74, 79)])
+          + st(8, [(69, 72, 76)] * 3 + [(69, 72, 79), (72, 76, 79)]) + st(12, [(67, 72, 76)] * 3 + [(67, 74, 79), (72, 76, 79)]))
+grid = lambda rep, b: m0 + (k0 + rep * 16 + b) * beat
+k0 = round((a.melody_at - m0) / beat / 8) * 8; mel = np.zeros(n); first = None
 for rep in range(8):
-    for b, note, d in PHRASE:
-        when_ = m0 + (k0 + rep * 16 + b) * beat; i = int(when_ * sr); m = int((d * beat + .5) * sr)
+    for b, notes, d in PHRASE:
+        when_ = grid(rep, b)
+        if when_ < a.melody_at - .2: continue
+        first = first or when_
+        i = int(when_ * sr); m = int((d * beat + .5) * sr)
         if i + m > n: continue
-        s_ = np.arange(m) / sr; f = 440 * 2 ** ((note - 69) / 12)
-        y = np.sin(2 * np.pi * f * s_) + .45 * np.sin(4 * np.pi * f * s_) + .15 * np.sin(6 * np.pi * f * s_)
-        mel[i:i + m] += y * np.exp(-s_ * 3.2) * np.minimum(1, s_ / .012)
+        s_ = np.arange(m) / sr; y = np.zeros(m)
+        for note in notes:  # piano-like: partials that decay at their own rate, two detuned strings
+            for det in (1, 1.003):
+                f = 440 * 2 ** ((note - 69) / 12) * det
+                for h in (1, 2, 3, 4, 5): y += .8 ** h * np.sin(2 * np.pi * f * h * s_) * np.exp(-s_ * (2.2 + .9 * h))
+        mel[i:i + m] += y * np.minimum(1, s_ / .004)
 mw = np.stack([fftconvolve(mel, ir[:, c])[:n] for c in (0, 1)], 1)
-L = lp(mw, 1800) / np.sqrt((mw ** 2).mean()) * .5 + lp(np.stack([mel] * 2, 1), 1500) / np.sqrt((mel ** 2).mean()) * .5
+L = lp(mw, 2400) / np.sqrt((mw ** 2).mean()) * .5 + lp(np.stack([mel] * 2, 1), 2400) / np.sqrt((mel ** 2).mean()) * .5
 L = rms(L, a.melody_db) * np.interp(t, [a.melody_at - .3, a.melody_at + .8, b7 + 3, len(v) / sr, n / sr], [0, .45, .5, .5, 0])[:, None]
 # bass: off-beat root notes following the stabs, entering with the swell so B5's gaps keep their air
 bs = np.zeros(n)
@@ -120,10 +129,10 @@ stems["ambience"] = W + T + M + B + H + E
 for name, x in stems.items(): sf.write(out / f"stem-{name}.wav", x * g, sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/bed.py", "assembly": man["run"],
     "assembly_sha256": hashlib.sha256(src.read_bytes()).hexdigest(), "seed": SEED, "wind_db": a.wind_db, "music_db": a.music_db,
-    "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(m0 + (k0 + .5) * beat, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
+    "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(first, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
 r = lambda x: round(float(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)), 1)
 s = lambda a_, b_: slice(int(a_ * sr), int(b_ * sr))
 print("gain", round(g, 3), "dur", round(n / sr, 1), "b6", b6, "b7", b7, "gusts", gusts, "traffic", [round(float(c), 1) for c in centres])
 print("wind lulls/gusts p10,p90 1s", np.percentile([r(W[s(i, i + 1)]) for i in range(int(n / sr) - 4)], [10, 90]), "traffic open", r(T[s(1, 4)]), "music swell", r(M[s(b6 - 1.5, b6)]), "under B6", r(M[s(b6 + 1, b7 - 1)]), "tail", r(M[s(len(v) / sr + 1, len(v) / sr + 6)]), "voice B6", r(v[s(b6, b6 + 4.5)]))
-print("music in", round(m0, 2), "melody first note", round(m0 + (k0 + .5) * beat, 2), "melody under B6 end", r(L[s(b6 + 4, b7)]), "music under B5", r(M[s(m0 + 1, b5e)]), "tail", r(L[s(len(v) / sr + 1, len(v) / sr + 6)]))
+print("music in", round(m0, 2), "melody first note", round(first, 2), "melody under B6 end", r(L[s(b6 + 4, b7)]), "music under B5", r(M[s(m0 + 1, b5e)]), "tail", r(L[s(len(v) / sr + 1, len(v) / sr + 6)]))
 print("melody end B6", r(L[s(b6 + 4, b7)]), "bass B6", r(B[s(b6 + 1, b7)]), "bass tail", r(B[s(len(v) / sr + 1, len(v) / sr + 6)]), "horn", horn_at, r(H[s(3, 4)]), "engine", r(E[s(1, 4)]), "B1 voice", r(v[s(at["B1"], at["B1"] + 2.9)]))
