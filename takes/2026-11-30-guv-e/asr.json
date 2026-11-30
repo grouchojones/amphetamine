@@ -1,0 +1,127 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "M-guv-t01.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ddd56f04-3fe8-4b4b-add5-508368d4d442",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "love"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "Sorry"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, love. Sorry, Gov."
+    },
+    "M-guv-t02.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e24bbc5a-db7a-4cee-9012-860e20a4896f",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "love"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "Sorry"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, love. Sorry, Gov."
+    },
+    "M-guv-t03.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d57e2bb8-5fb0-4f9c-a395-0f48f99e3958",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "love"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "Sorry"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, love. Sorry, Gov."
+    },
+    "M-guv-t04.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "719d66b6-681b-4a74-9bd1-8c50ac1b4907",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "love"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "Sorry"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, love. Sorry, Gov."
+    }
+  }
+}

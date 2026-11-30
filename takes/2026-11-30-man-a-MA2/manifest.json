@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-man-a-MA2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.81255",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MA2",
+      "text": "Mate, how must that feel?",
+      "direction": "shouting hoarsely over a party, South London, grinning, peering at a hurt man",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[shouting hoarsely over a party, South London, grinning, peering at a hurt man] Mate, how must that feel?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:25.537691+00:00",
+      "file": "MA2-t01.wav",
+      "sha256": "46c66432f9cd9f98289a8aa7bd326f1a145af67200a07af2b47d59df764c647c",
+      "input_bytes": 105,
+      "cost_usd_estimated": 0.00105,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MA2",
+      "text": "Mate, how must that feel?",
+      "direction": "shouting hoarsely over a party, South London, grinning, peering at a hurt man",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[shouting hoarsely over a party, South London, grinning, peering at a hurt man] Mate, how must that feel?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:27.121671+00:00",
+      "file": "MA2-t02.wav",
+      "sha256": "87a490e5442adedaf6c1e90c9618eaa7ec141f1f0b9f9a99d617e12443552bf3",
+      "input_bytes": 105,
+      "cost_usd_estimated": 0.00105,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MA2",
+      "text": "Mate, how must that feel?",
+      "direction": "shouting hoarsely over a party, South London, grinning, peering at a hurt man",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[shouting hoarsely over a party, South London, grinning, peering at a hurt man] Mate, how must that feel?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:27.811968+00:00",
+      "file": "MA2-t03.wav",
+      "sha256": "18284342fd8ebea5eeb73f1706c8ac9c2d90d85f83b0d64150b24fec9387350d",
+      "input_bytes": 105,
+      "cost_usd_estimated": 0.00105,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MA2",
+      "text": "Mate, how must that feel?",
+      "direction": "shouting hoarsely over a party, South London, grinning, peering at a hurt man",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[shouting hoarsely over a party, South London, grinning, peering at a hurt man] Mate, how must that feel?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:28.417847+00:00",
+      "file": "MA2-t04.wav",
+      "sha256": "b8722fc94ac8ea3a9c83a5c1861f11762d54ae431662fe9428f4fd426d52b49c",
+      "input_bytes": 105,
+      "cost_usd_estimated": 0.00105,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.81255",
+    "package_balance": 250000
+  }
+}

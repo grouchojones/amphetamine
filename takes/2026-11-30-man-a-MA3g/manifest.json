@@ -1,0 +1,296 @@
+{
+  "run": "2026-11-30-man-a-MA3g",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:07.116838+00:00",
+      "file": "MA3g-t01.wav",
+      "sha256": "0b956f574b372cff4f238eb765d6acf120755a27c304676208b7b1568b3b8f3f",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:07.700448+00:00",
+      "file": "MA3g-t02.wav",
+      "sha256": "7c381706833d3ed6c5f369bdf2be3b40b7703425a8048cb51f7c4c9fc9d48c38",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:08.140950+00:00",
+      "file": "MA3g-t03.wav",
+      "sha256": "074d5bad02befb87d77340b5f59cdd728bbe80372a21719cfd6828515fea84b3",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:08.801375+00:00",
+      "file": "MA3g-t04.wav",
+      "sha256": "77a7af268e0981932c059dcf4339a8e416075d891a642c9de0db9a2f90a3d357",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:09.250189+00:00",
+      "file": "MA3g-t05.wav",
+      "sha256": "10828548ef5700b24d89ce18ee6d2f028f10bafb55f29914bf27c83d33a7188e",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:09.616547+00:00",
+      "file": "MA3g-t06.wav",
+      "sha256": "c885dd4f4d3cba27fbeaeba3cc4bba4799271a16c880439a9c94487e3cafc578",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:09.984957+00:00",
+      "file": "MA3g-t07.wav",
+      "sha256": "8ceb073bfc48aa95168e847535bec733f0e091b20307bfd5a3e3f82ea64245d1",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MA3g",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, hoarse, South London, gentler, to a hurt man, natural, quick] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:10.328531+00:00",
+      "file": "MA3g-t08.wav",
+      "sha256": "5dc82bd75df76f0a06f70297f2cdb9b7ca8c89b97e17a04fcf4c53d906a77046",
+      "input_bytes": 82,
+      "cost_usd_estimated": 0.00082,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  }
+}

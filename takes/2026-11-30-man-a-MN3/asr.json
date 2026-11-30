@@ -1,0 +1,467 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MN3-t01.wav": {
+      "duration": 10.8205,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c85a4b1b-0f31-4b5b-a10d-bc10a3fa67e3",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Restlessly"
+        },
+        {
+          "end": 1.84,
+          "start": 1.04,
+          "text": "violently"
+        },
+        {
+          "end": 3.04,
+          "start": 1.92,
+          "text": "tempestuously"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "like"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "a"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "mighty"
+        },
+        {
+          "end": 4.4,
+          "start": 4.08,
+          "text": "river"
+        },
+        {
+          "end": 5.12,
+          "start": 4.4,
+          "text": "desiring"
+        },
+        {
+          "end": 5.2,
+          "start": 5.12,
+          "text": "the"
+        },
+        {
+          "end": 5.52,
+          "start": 5.28,
+          "text": "end"
+        },
+        {
+          "end": 5.6,
+          "start": 5.52,
+          "text": "of"
+        },
+        {
+          "end": 5.84,
+          "start": 5.6,
+          "text": "its"
+        },
+        {
+          "end": 6.4,
+          "start": 5.84,
+          "text": "journey"
+        },
+        {
+          "end": 7.04,
+          "start": 6.64,
+          "text": "without"
+        },
+        {
+          "end": 7.52,
+          "start": 7.04,
+          "text": "pausing"
+        },
+        {
+          "end": 7.6,
+          "start": 7.52,
+          "text": "to"
+        },
+        {
+          "end": 8.24,
+          "start": 7.6,
+          "text": "reflect"
+        },
+        {
+          "end": 8.96,
+          "start": 8.48,
+          "text": "indeed"
+        },
+        {
+          "end": 9.52,
+          "start": 8.96,
+          "text": "fearful"
+        },
+        {
+          "end": 9.68,
+          "start": 9.52,
+          "text": "of"
+        },
+        {
+          "end": 10.4,
+          "start": 9.68,
+          "text": "reflection"
+        }
+      ],
+      "text": "Restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection."
+    },
+    "MN3-t02.wav": {
+      "duration": 10.63475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fa4ed456-6c3a-4037-9b92-b3db1678c1d7",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.0,
+          "text": "Restlessly"
+        },
+        {
+          "end": 1.84,
+          "start": 1.04,
+          "text": "violently"
+        },
+        {
+          "end": 3.04,
+          "start": 1.92,
+          "text": "tempestuously"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "like"
+        },
+        {
+          "end": 3.52,
+          "start": 3.52,
+          "text": "a"
+        },
+        {
+          "end": 4.08,
+          "start": 3.52,
+          "text": "mighty"
+        },
+        {
+          "end": 4.48,
+          "start": 4.08,
+          "text": "river"
+        },
+        {
+          "end": 5.2,
+          "start": 4.48,
+          "text": "desiring"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "the"
+        },
+        {
+          "end": 5.6,
+          "start": 5.36,
+          "text": "end"
+        },
+        {
+          "end": 5.68,
+          "start": 5.6,
+          "text": "of"
+        },
+        {
+          "end": 5.84,
+          "start": 5.68,
+          "text": "its"
+        },
+        {
+          "end": 6.4,
+          "start": 5.84,
+          "text": "journey"
+        },
+        {
+          "end": 7.04,
+          "start": 6.64,
+          "text": "without"
+        },
+        {
+          "end": 7.44,
+          "start": 7.04,
+          "text": "pausing"
+        },
+        {
+          "end": 7.6,
+          "start": 7.52,
+          "text": "to"
+        },
+        {
+          "end": 8.16,
+          "start": 7.6,
+          "text": "reflect"
+        },
+        {
+          "end": 8.88,
+          "start": 8.4,
+          "text": "indeed"
+        },
+        {
+          "end": 9.44,
+          "start": 8.88,
+          "text": "fearful"
+        },
+        {
+          "end": 9.6,
+          "start": 9.44,
+          "text": "of"
+        },
+        {
+          "end": 10.24,
+          "start": 9.6,
+          "text": "reflection"
+        }
+      ],
+      "text": "Restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection."
+    },
+    "MN3-t03.wav": {
+      "duration": 13.0031875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3baffcc1-3d5d-4d91-9b01-63b78ae2deec",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.08,
+          "text": "Restlessly"
+        },
+        {
+          "end": 2.24,
+          "start": 1.28,
+          "text": "violently"
+        },
+        {
+          "end": 3.84,
+          "start": 2.48,
+          "text": "tempestuously"
+        },
+        {
+          "end": 4.48,
+          "start": 4.24,
+          "text": "like"
+        },
+        {
+          "end": 4.48,
+          "start": 4.48,
+          "text": "a"
+        },
+        {
+          "end": 5.12,
+          "start": 4.48,
+          "text": "mighty"
+        },
+        {
+          "end": 5.52,
+          "start": 5.12,
+          "text": "river"
+        },
+        {
+          "end": 6.4,
+          "start": 5.52,
+          "text": "desiring"
+        },
+        {
+          "end": 6.56,
+          "start": 6.4,
+          "text": "the"
+        },
+        {
+          "end": 6.88,
+          "start": 6.56,
+          "text": "end"
+        },
+        {
+          "end": 6.96,
+          "start": 6.88,
+          "text": "of"
+        },
+        {
+          "end": 7.2,
+          "start": 6.96,
+          "text": "its"
+        },
+        {
+          "end": 7.84,
+          "start": 7.2,
+          "text": "journey"
+        },
+        {
+          "end": 8.72,
+          "start": 8.16,
+          "text": "without"
+        },
+        {
+          "end": 9.2,
+          "start": 8.72,
+          "text": "pausing"
+        },
+        {
+          "end": 9.36,
+          "start": 9.28,
+          "text": "to"
+        },
+        {
+          "end": 10.08,
+          "start": 9.36,
+          "text": "reflect"
+        },
+        {
+          "end": 11.04,
+          "start": 10.48,
+          "text": "indeed"
+        },
+        {
+          "end": 11.76,
+          "start": 11.04,
+          "text": "fearful"
+        },
+        {
+          "end": 11.84,
+          "start": 11.76,
+          "text": "of"
+        },
+        {
+          "end": 12.64,
+          "start": 11.84,
+          "text": "reflection"
+        }
+      ],
+      "text": "[emphasis] Restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed [emphasis] fearful of reflection."
+    },
+    "MN3-t04.wav": {
+      "duration": 12.0744375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "053c6151-597d-4a72-9858-9963e8df2797",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.08,
+          "text": "Restlessly"
+        },
+        {
+          "end": 2.0,
+          "start": 1.12,
+          "text": "violently"
+        },
+        {
+          "end": 3.52,
+          "start": 2.24,
+          "text": "tempestuously"
+        },
+        {
+          "end": 4.0,
+          "start": 3.76,
+          "text": "like"
+        },
+        {
+          "end": 4.0,
+          "start": 4.0,
+          "text": "a"
+        },
+        {
+          "end": 4.64,
+          "start": 4.0,
+          "text": "mighty"
+        },
+        {
+          "end": 5.04,
+          "start": 4.64,
+          "text": "river"
+        },
+        {
+          "end": 5.84,
+          "start": 5.04,
+          "text": "desiring"
+        },
+        {
+          "end": 5.92,
+          "start": 5.84,
+          "text": "the"
+        },
+        {
+          "end": 6.32,
+          "start": 6.0,
+          "text": "end"
+        },
+        {
+          "end": 6.4,
+          "start": 6.32,
+          "text": "of"
+        },
+        {
+          "end": 6.56,
+          "start": 6.4,
+          "text": "its"
+        },
+        {
+          "end": 7.2,
+          "start": 6.56,
+          "text": "journey"
+        },
+        {
+          "end": 7.92,
+          "start": 7.44,
+          "text": "without"
+        },
+        {
+          "end": 8.4,
+          "start": 7.92,
+          "text": "pausing"
+        },
+        {
+          "end": 8.56,
+          "start": 8.48,
+          "text": "to"
+        },
+        {
+          "end": 9.2,
+          "start": 8.56,
+          "text": "reflect"
+        },
+        {
+          "end": 10.08,
+          "start": 9.52,
+          "text": "indeed"
+        },
+        {
+          "end": 10.8,
+          "start": 10.08,
+          "text": "fearful"
+        },
+        {
+          "end": 10.88,
+          "start": 10.8,
+          "text": "of"
+        },
+        {
+          "end": 11.6,
+          "start": 10.88,
+          "text": "reflection"
+        }
+      ],
+      "text": "Restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection."
+    }
+  }
+}

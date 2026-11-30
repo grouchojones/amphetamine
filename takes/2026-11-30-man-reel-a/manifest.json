@@ -1,0 +1,123 @@
+{
+  "run": "2026-11-30-man-reel-a",
+  "tool": "pipeline/man_reel.py",
+  "tool_sha256": "1142e1d237861191a3038794700c4073ed62dd9c61f1002761988e1077ed517e",
+  "door_sha256": "7e8f6cbec94e99d960d37bc5cf755dba194d5221447464c94f857b69dd0f1441",
+  "args": {
+    "cues": "casting\\man-reel-a.json",
+    "label": "man-reel-a",
+    "bed_offset": 60.0
+  },
+  "ambience": "takes/2026-11-30-ambience-c",
+  "door_s": {
+    "open": 2.5,
+    "slam": 5.11
+  },
+  "crowd_sources": [
+    "takes/2026-11-30-woman-design-a/W1-even-dial.wav",
+    "takes/2026-11-30-woman-design-a/W3-husky.wav",
+    "takes/2026-11-30-woman-design-a/W4-bright-sharp.wav",
+    "takes/2026-11-30-man-design-a/M1-geezer.wav",
+    "takes/2026-11-30-man-design-a/M2-gravel.wav",
+    "takes/2026-11-30-man-design-a/M4-soulful.wav"
+  ],
+  "parts": [
+    {
+      "file": "takes/2026-11-30-man-a-MA0/MA0-t04.wav",
+      "sha256": "258e419fe1476d205a189a0b23a350dc8345e3af9d605d28ed4003ade202fe20",
+      "starts_at_s": 3.6,
+      "rms_db": -13
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA1/MA1-t03.wav",
+      "sha256": "c13c68b6399e4a75702e0d270df4e8ec654dcb0de2706a034aaf20bcf03ac7b6",
+      "starts_at_s": 7.01,
+      "rms_db": -17
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA2/MA2-t03.wav",
+      "sha256": "18284342fd8ebea5eeb73f1706c8ac9c2d90d85f83b0d64150b24fec9387350d",
+      "starts_at_s": 9.52,
+      "rms_db": -14
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA3/MA3-t04.wav",
+      "sha256": "66eb71a95670af6b6d43b51eea48d401507b98386c909f8aeffd1e6fc539453d",
+      "starts_at_s": 13.88,
+      "rms_db": -21
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA3g/MA3g-t03.wav",
+      "sha256": "074d5bad02befb87d77340b5f59cdd728bbe80372a21719cfd6828515fea84b3",
+      "starts_at_s": 15.6,
+      "rms_db": -21
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA4/MA4-t02.wav",
+      "sha256": "0649db6834abd6656f8e019fdbdae862f811a5ca741f118b7067d0127cea0845",
+      "starts_at_s": 17.43,
+      "rms_db": -21
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA5/MA5-t04.wav",
+      "sha256": "18c14d36dbc1da0b32fa5ff168cd8254c44f562b3ae1593287a13a8496c5c4ec",
+      "starts_at_s": 19.83,
+      "rms_db": -21
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA6/MA6-t03.wav",
+      "sha256": "e0e3e03315be9baca82fdc3d4275bf016aeb23d14e62b012191ec6f727885a71",
+      "starts_at_s": 22.65,
+      "rms_db": -19
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA7/MA7-t03.wav",
+      "sha256": "71ae07815080d0ca414ea3ee53850b19a21734f266c390aad0d1b5ce1923e404",
+      "starts_at_s": 24.96,
+      "rms_db": -19
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MA8/MA8-t02.wav",
+      "sha256": "82b07798084e83d42e9482205b55df3c873d3602d1312ac513339bf4057662f7",
+      "starts_at_s": 27.04,
+      "rms_db": -19
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MN1/MN1-t02.wav",
+      "sha256": "12a501c038fbbb11cb725f39c7b7003f5e4876272af83b013977a42cd00cb627",
+      "starts_at_s": 33.02,
+      "rms_db": -21
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MN2/MN2-t03.wav",
+      "sha256": "e76fe40346f078b1a68a44db5a678c243af8c31541b9a30b658f3bd579dc5cd3",
+      "starts_at_s": 39.21,
+      "rms_db": -21
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MN3/MN3-t04.wav",
+      "sha256": "25f31206485aa3b79a2e201bd3c55a67a0d965a371bf67fc0b0e51396fb06fc7",
+      "starts_at_s": 50.9,
+      "rms_db": -21
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MN4/MN4-t02.wav",
+      "sha256": "78de4af85ba4d880e2f61fd19e05e45ae3b5f5ec5958a9b6d01899daad081c2c",
+      "starts_at_s": 64.11,
+      "rms_db": -22
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MN5/MN5-t02.wav",
+      "sha256": "728f525c862e8a4015e66ebff0c10bf2e93584e914c5f3fa331b828a509ad0e0",
+      "starts_at_s": 69.09,
+      "rms_db": -19
+    },
+    {
+      "file": "takes/2026-11-30-man-a-MZ1/MZ1-t02.wav",
+      "sha256": "708995552aec60de77adc66b8d728bb0e5ffab9d1c8f85e38499b6a8df1be510",
+      "starts_at_s": 74.39,
+      "rms_db": -25
+    }
+  ],
+  "final_gain": 0.7264
+}

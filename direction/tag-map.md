@@ -68,3 +68,7 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 |---|---|---|
 | "Who're you?" thrown away | `[low, quiet, flat, tired, casual, mildly curious, quick, level pitch] Who're you?`, no tags | Phrase 0.45 to 0.52 s; pitch falls in 6 of 8 takes (t06, t08 spike at the end). The `<emphasis>` versions above were rejected by the director as far too emphatic. |
 | "Thanks." downbeat (Ghost) | `<soft>Thanks...</soft>` + "beaten, empty, sad, the pitch sinking" | Starts at 76 to 102 Hz in 7 of 8, was 125. |
+
+| Want | Sent as | Result (measured) |
+|---|---|---|
+| "guv", not "goov" (Man) | spelled `guvv` in a directed cue | Vowel F1 611 to 726 Hz in 8 of 8 (preview "goov": 483). Plain `Guv`: 375 to 655 over 4. |

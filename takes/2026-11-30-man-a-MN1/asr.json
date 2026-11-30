@@ -1,0 +1,327 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MN1-t01.wav": {
+      "duration": 5.6656875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "26e4073c-f448-446e-94b0-915211f30a9b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "story"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "I"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "to"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "tell"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "is"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "the"
+        },
+        {
+          "end": 2.8,
+          "start": 2.16,
+          "text": "history"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "of"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.84,
+          "start": 3.28,
+          "text": "next"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "two"
+        },
+        {
+          "end": 5.12,
+          "start": 4.16,
+          "text": "centuries"
+        }
+      ],
+      "text": "The story I have to tell is the history of the next two centuries."
+    },
+    "MN1-t02.wav": {
+      "duration": 5.61925,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "47b048e0-e67b-4e5d-ba90-6542c44a0178",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "The"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "story"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "I"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "to"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "tell"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "is"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "the"
+        },
+        {
+          "end": 2.8,
+          "start": 2.16,
+          "text": "history"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "of"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "the"
+        },
+        {
+          "end": 3.6,
+          "start": 3.04,
+          "text": "next"
+        },
+        {
+          "end": 4.08,
+          "start": 3.68,
+          "text": "two"
+        },
+        {
+          "end": 5.12,
+          "start": 4.08,
+          "text": "centuries"
+        }
+      ],
+      "text": "The story I have to tell is the history of the next two centuries."
+    },
+    "MN1-t03.wav": {
+      "duration": 5.154875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6fa8197c-b292-4885-baf1-6bad0b6d1426",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "story"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "I"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "have"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "to"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "tell"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "is"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 2.0,
+          "text": "history"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "of"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "the"
+        },
+        {
+          "end": 3.6,
+          "start": 3.04,
+          "text": "next"
+        },
+        {
+          "end": 3.92,
+          "start": 3.6,
+          "text": "two"
+        },
+        {
+          "end": 4.8,
+          "start": 3.92,
+          "text": "centuries"
+        }
+      ],
+      "text": "The story I have to tell is the history of the next two centuries."
+    },
+    "MN1-t04.wav": {
+      "duration": 5.0155625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e576374b-ff0c-4d17-a4ed-f88f32b1b95c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "story"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "I"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "to"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "tell"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "is"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 2.0,
+          "text": "history"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "of"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "the"
+        },
+        {
+          "end": 3.44,
+          "start": 2.96,
+          "text": "next"
+        },
+        {
+          "end": 3.68,
+          "start": 3.44,
+          "text": "two"
+        },
+        {
+          "end": 4.64,
+          "start": 3.68,
+          "text": "centuries"
+        }
+      ],
+      "text": "The story I have to tell is the history of the next two centuries."
+    }
+  }
+}

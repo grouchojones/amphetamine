@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA1-t01.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c8ffbac6-f886-407d-a803-6fc1aa0563a9",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "this"
+        }
+      ],
+      "text": "[angry] What's this?"
+    },
+    "MA1-t02.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "41231dba-8c4c-4ff9-aa86-33b7adce0016",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "this"
+        }
+      ],
+      "text": "What's this?"
+    },
+    "MA1-t03.wav": {
+      "duration": 1.0216875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0643921a-6232-4e38-8dfe-0ef6191f6ef9",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "this"
+        }
+      ],
+      "text": "What's this?"
+    },
+    "MA1-t04.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "39dcb3b0-3c51-40dc-b61f-7137caa74d5a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "this"
+        }
+      ],
+      "text": "What's this?"
+    }
+  }
+}

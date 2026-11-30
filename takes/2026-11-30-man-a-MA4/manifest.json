@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-man-a-MA4",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.81255",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MA4",
+      "text": "Did it happen here?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound] Did it happen here?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:36.423336+00:00",
+      "file": "MA4-t01.wav",
+      "sha256": "0a94a1ba95859d6acb3ad5dc63b8d84c6044a7595b453dc418e82f5a111471c8",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MA4",
+      "text": "Did it happen here?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound] Did it happen here?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:36.866754+00:00",
+      "file": "MA4-t02.wav",
+      "sha256": "0649db6834abd6656f8e019fdbdae862f811a5ca741f118b7067d0127cea0845",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MA4",
+      "text": "Did it happen here?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound] Did it happen here?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:37.302447+00:00",
+      "file": "MA4-t03.wav",
+      "sha256": "53581adbce65b25936854f36af0840503efabbc2f69151c86cc9bdc3d60d94ea",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MA4",
+      "text": "Did it happen here?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, gentler, looking at the wound] Did it happen here?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:37.716349+00:00",
+      "file": "MA4-t04.wav",
+      "sha256": "b1bd61f7bbf46019aa69ed4847480d6a4684eee14b4d049fe428068fc6f77bcc",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.81255",
+    "package_balance": 250000
+  }
+}

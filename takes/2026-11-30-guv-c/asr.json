@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "M-guv-t01.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6827af20-3aaf-4834-99fb-77ef53af0fa0",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "Governor"
+        }
+      ],
+      "text": "Sorry, Governor."
+    },
+    "M-guv-t02.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "571723a9-4d41-4d2b-9506-aa7ecb4d948e",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "Governor"
+        }
+      ],
+      "text": "Sorry, Governor."
+    },
+    "M-guv-t03.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5fd46007-60cc-4864-8004-4156c1f47960",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "Governor"
+        }
+      ],
+      "text": "Sorry, Governor."
+    },
+    "M-guv-t04.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a8764f5a-1278-43b9-a333-3a9408dbb56f",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "Governor"
+        }
+      ],
+      "text": "Sorry, Governor."
+    }
+  }
+}

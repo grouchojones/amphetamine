@@ -1,0 +1,167 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA6-t01.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a19c9b8b-2ffd-4822-ba67-8d6c6755d6f6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "fully"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "kicking"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "off"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "down"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "there"
+        }
+      ],
+      "text": "It's fully kicking off down there."
+    },
+    "MA6-t02.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2697baa8-5a90-4b96-be02-a25412949e88",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "fully"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "kicking"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "off"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "down"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "there"
+        }
+      ],
+      "text": "It's fully kicking off down there."
+    },
+    "MA6-t03.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "201ca174-ff86-4547-a930-7d40ec072888",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "fully"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "kicking"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "off"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "down"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "there"
+        }
+      ],
+      "text": "It's fully kicking off down there."
+    },
+    "MA6-t04.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9a4656d1-393f-47d9-b660-2d78df1a096c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "fully"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "kicking"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "off"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "down"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "there"
+        }
+      ],
+      "text": "It's fully kicking off down there."
+    }
+  }
+}

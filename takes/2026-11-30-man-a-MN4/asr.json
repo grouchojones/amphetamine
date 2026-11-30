@@ -1,0 +1,247 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MN4-t01.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ad709a58-02e8-4cde-878f-1380da9af689",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Where"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "live"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "soon"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "nobody"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "will"
+        },
+        {
+          "end": 2.32,
+          "start": 2.16,
+          "text": "be"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "able"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "to"
+        },
+        {
+          "end": 3.36,
+          "start": 2.72,
+          "text": "exist"
+        }
+      ],
+      "text": "Where we live, soon nobody will be able to exist."
+    },
+    "MN4-t02.wav": {
+      "duration": 3.9474375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5bf1aa23-236d-41fe-8a97-d692819bb0ab",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Where"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "we"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "live"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "soon"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "nobody"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "will"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "be"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "able"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "to"
+        },
+        {
+          "end": 3.6,
+          "start": 2.88,
+          "text": "exist"
+        }
+      ],
+      "text": "Where we live, soon nobody will be able to exist."
+    },
+    "MN4-t03.wav": {
+      "duration": 3.808125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "20bb90b0-9294-4d1a-9593-666fd97515a7",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Where"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "live"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "soon"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "nobody"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "will"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "be"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "able"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "to"
+        },
+        {
+          "end": 3.44,
+          "start": 2.72,
+          "text": "exist"
+        }
+      ],
+      "text": "Where we live, soon nobody will be able to exist."
+    },
+    "MN4-t04.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5970100e-d05d-4592-9ed9-edea65f6a030",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Where"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "live"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "soon"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "nobody"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "will"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "be"
+        },
+        {
+          "end": 2.64,
+          "start": 2.4,
+          "text": "able"
+        },
+        {
+          "end": 2.8,
+          "start": 2.72,
+          "text": "to"
+        },
+        {
+          "end": 3.52,
+          "start": 2.8,
+          "text": "exist"
+        }
+      ],
+      "text": "Where we live, soon nobody will be able to exist."
+    }
+  }
+}

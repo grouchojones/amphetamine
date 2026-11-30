@@ -1,0 +1,177 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA8-t01.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c9755424-4cbb-4d70-9e2d-168b0d17b971",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "But"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "nothing"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "can't"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "handle"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "innit"
+        }
+      ],
+      "text": "But nothing I can't handle, innit?"
+    },
+    "MA8-t02.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5d144144-6aab-4caa-b274-f696339b1866",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "But"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "nothing"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "can't"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "handle"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "innit"
+        }
+      ],
+      "text": "But nothing I can't handle, innit?"
+    },
+    "MA8-t03.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9165d9d0-3271-4641-9a64-3fdea6839979",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "But"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "nothing"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "can't"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "handle"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "in"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "it"
+        }
+      ],
+      "text": "But nothing I can't handle in it."
+    },
+    "MA8-t04.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d402f716-7f9a-403a-bf7a-bdfbc2cc3daf",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "But"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "nothing"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "can't"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "handle"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "in"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "it"
+        }
+      ],
+      "text": "But nothing I can't handle in it."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA3-t01.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2e106887-9c34-4f34-9239-d247507f33e7",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "love"
+        }
+      ],
+      "text": "Sorry, love."
+    },
+    "MA3-t02.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "45e25ddc-c77c-4177-9f4f-b09a62d2972d",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "love"
+        }
+      ],
+      "text": "Sorry, love."
+    },
+    "MA3-t03.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "273a985a-6817-4153-83a5-cfc9fdb4264a",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "love"
+        }
+      ],
+      "text": "Sorry, love."
+    },
+    "MA3-t04.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "03400822-414d-4a5d-9503-146097bf1ba7",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "love"
+        }
+      ],
+      "text": "Sorry, love."
+    }
+  }
+}

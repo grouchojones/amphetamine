@@ -1,0 +1,123 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA4-t01.wav": {
+      "duration": 1.39325,
+      "language_code": "en",
+      "request_id": "edf2c09b-aff8-4b9c-a024-9038ed2e192f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Did"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "happen"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "here"
+        }
+      ],
+      "text": "Did it happen here?"
+    },
+    "MA4-t02.wav": {
+      "duration": 1.39325,
+      "language_code": "en",
+      "request_id": "c375c385-6b6e-4407-a725-7551bb7f9291",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Did"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "happen"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "here"
+        }
+      ],
+      "text": "Did it happen here?"
+    },
+    "MA4-t03.wav": {
+      "duration": 1.3468125,
+      "language_code": "en",
+      "request_id": "f114aba2-9ab1-4676-b007-59cfebe045d4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Did"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "happen"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "here"
+        }
+      ],
+      "text": "Did it happen here?"
+    },
+    "MA4-t04.wav": {
+      "duration": 1.486125,
+      "language_code": "en",
+      "request_id": "6e142a23-ff36-4fd6-8735-ae0ed5782c4d",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Did"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "it"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "happen"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "here"
+        }
+      ],
+      "text": "Did it happen here?"
+    }
+  }
+}

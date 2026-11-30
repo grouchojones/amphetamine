@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-guv-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.83395",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "M-guv",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quick, wired, half laughing, hoarse, South London, quietly to a hurt man] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:38:12.499827+00:00",
+      "file": "M-guv-t01.wav",
+      "sha256": "396f04c1da65b4e81ffd2770afddc92aff424e8a7a52e6b620bff04db61d75be",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "M-guv",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quick, wired, half laughing, hoarse, South London, quietly to a hurt man] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:38:12.934502+00:00",
+      "file": "M-guv-t02.wav",
+      "sha256": "5f4214e9f944539c290cddf1f6198babc8e27b5d0c3cf7de062263749aed2e4a",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "M-guv",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quick, wired, half laughing, hoarse, South London, quietly to a hurt man] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:38:13.391004+00:00",
+      "file": "M-guv-t03.wav",
+      "sha256": "f3f8bb37e5bbb2a4fae2cb7781b6d64b1bc54f0f32e7b7d3820a1dee2efafd9d",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "M-guv",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quick, wired, half laughing, hoarse, South London, quietly to a hurt man] Sorry, guvv.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:38:13.783299+00:00",
+      "file": "M-guv-t04.wav",
+      "sha256": "866609f38ff6928b7fd7c355b536047c490add0cb1a0bd029503ae70ef3f6884",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.83395",
+    "package_balance": 250000
+  }
+}

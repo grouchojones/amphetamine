@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-man-a-MN4",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MN4",
+      "text": "Where we live, soon nobody will be able to exist.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low] Where we live, soon nobody will be able to exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:42.895188+00:00",
+      "file": "MN4-t01.wav",
+      "sha256": "2650a6a11625efef33981907a0f33b3d640c251ae5525a116c8dfa6ef8eee700",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MN4",
+      "text": "Where we live, soon nobody will be able to exist.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low] Where we live, soon nobody will be able to exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:43.683082+00:00",
+      "file": "MN4-t02.wav",
+      "sha256": "78de4af85ba4d880e2f61fd19e05e45ae3b5f5ec5958a9b6d01899daad081c2c",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MN4",
+      "text": "Where we live, soon nobody will be able to exist.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low] Where we live, soon nobody will be able to exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:44.525416+00:00",
+      "file": "MN4-t03.wav",
+      "sha256": "e60f8c1325bdbe789194e30573e953d3c7277ced322409390b8d96619b3fd6cf",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MN4",
+      "text": "Where we live, soon nobody will be able to exist.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor, low] Where we live, soon nobody will be able to exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:45.429401+00:00",
+      "file": "MN4-t04.wav",
+      "sha256": "db326f8522f348df0b7d8e2f0c8369a3b31773f4d9207b71a164ccf6968ed370",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA2-t01.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "203765b5-644c-4482-aa81-b4f46e4dea93",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Mate"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "how"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "must"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "that"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "feel"
+        }
+      ],
+      "text": "[excited] Mate, how must that feel?"
+    },
+    "MA2-t02.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9c579f14-a7e8-45fa-95b8-b799f58c07c8",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Mate"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "how"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "must"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "that"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "feel"
+        }
+      ],
+      "text": "Mate, how must that feel?"
+    },
+    "MA2-t03.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c282b771-0010-4173-8ccc-1d72d6ac612f",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Mate"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "how"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "must"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "that"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "feel"
+        }
+      ],
+      "text": "[shouting] Mate, how must that feel?"
+    },
+    "MA2-t04.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "37ea115f-ee79-47f8-bc8b-ef580dcb854f",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Mate"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "how"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "must"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "that"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "feel"
+        }
+      ],
+      "text": "[loud] Mate, how must that feel?"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA5-t01.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7a073dd4-7843-4667-88d8-cf4b36973d89",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.08,
+          "text": "Downstairs"
+        }
+      ],
+      "text": "[loud] Downstairs!"
+    },
+    "MA5-t02.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "66677a34-6122-440a-b8e7-c41e2a019232",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Downstairs"
+        }
+      ],
+      "text": "Downstairs."
+    },
+    "MA5-t03.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dbda9a5b-5bc4-40f2-9d95-df7194d76957",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Downstairs"
+        }
+      ],
+      "text": "[loud] Downstairs!"
+    },
+    "MA5-t04.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8ffd8788-cf90-4475-a73d-987b8bda6ae1",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 0.0,
+          "text": "Downstairs"
+        }
+      ],
+      "text": "Downstairs?"
+    }
+  }
+}

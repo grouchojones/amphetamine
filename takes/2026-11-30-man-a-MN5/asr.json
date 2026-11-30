@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MN5-t01.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e753ddc1-9968-4fd5-9ff4-6a971b2cd942",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Any"
+        },
+        {
+          "end": 0.88,
+          "start": 0.24,
+          "text": "clues"
+        }
+      ],
+      "text": "Any clues?"
+    },
+    "MN5-t02.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bd533ef5-13d0-4624-aee6-f105f0c79166",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Any"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "clues"
+        }
+      ],
+      "text": "Any clues?"
+    },
+    "MN5-t03.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ec92c95e-bd44-418c-973d-8cced5687c21",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Any"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "clues"
+        }
+      ],
+      "text": "Any clues?"
+    },
+    "MN5-t04.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "396df25d-8df8-4edd-9b27-a0a8ce50e11f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Any"
+        },
+        {
+          "end": 0.88,
+          "start": 0.24,
+          "text": "clues"
+        }
+      ],
+      "text": "Any clues?"
+    }
+  }
+}

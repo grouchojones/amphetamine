@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-man-a-MN3",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MN3",
+      "text": "restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor] restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:29.339644+00:00",
+      "file": "MN3-t01.wav",
+      "sha256": "17e51dfc86b3ed5bc1a169e07b6a44acfac3bcf1411b629717e7f4fc9554bc49",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0027,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MN3",
+      "text": "restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor] restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:31.568860+00:00",
+      "file": "MN3-t02.wav",
+      "sha256": "c5079b29bb2dd3fc35e76fbc92ca95fdbb2f21b3d2102da6c6863fff655e601f",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0027,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MN3",
+      "text": "restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor] restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:33.441384+00:00",
+      "file": "MN3-t03.wav",
+      "sha256": "3ae36b0395b9cf911020dfc236ecf51e1aa46e8deb687b89b8dc6f3c4fa25c74",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0027,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MN3",
+      "text": "restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+      "direction": "the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the same hoarse South London geezer, moved by the words, quieter, sincere, beautiful, unhurried, not posh, not an actor] restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:35.584492+00:00",
+      "file": "MN3-t04.wav",
+      "sha256": "25f31206485aa3b79a2e201bd3c55a67a0d965a371bf67fc0b0e51396fb06fc7",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0027,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  }
+}

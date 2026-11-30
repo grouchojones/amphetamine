@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "M-guv-t01.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "14501d2a-4818-4e64-bbeb-34bc37e9ce21",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, Gov."
+    },
+    "M-guv-t02.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1ebb137e-a60f-409f-b870-a8996e382a1f",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, Gov."
+    },
+    "M-guv-t03.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c52ad409-8f52-47ce-bce2-21efae867113",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, Gov."
+    },
+    "M-guv-t04.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "265a9c28-62c4-400d-bb44-24ac40e8e60a",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, Gov."
+    }
+  }
+}

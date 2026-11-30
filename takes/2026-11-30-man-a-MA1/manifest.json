@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-man-a-MA1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.81255",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MA1",
+      "text": "What's this?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room] What's this?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:20.598723+00:00",
+      "file": "MA1-t01.wav",
+      "sha256": "88d12a29d320216e66587b0af21a828d1c1d6c923a0a48a2727fd362a6671e32",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MA1",
+      "text": "What's this?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room] What's this?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:21.011984+00:00",
+      "file": "MA1-t02.wav",
+      "sha256": "2abb1474e477d6f2fd7bb984e2fda749c0e634bed5dc409faa79d3a426ce30ba",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MA1",
+      "text": "What's this?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room] What's this?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:21.489556+00:00",
+      "file": "MA1-t03.wav",
+      "sha256": "c13c68b6399e4a75702e0d270df4e8ec654dcb0de2706a034aaf20bcf03ac7b6",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MA1",
+      "text": "What's this?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, taking in the room] What's this?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:21.872305+00:00",
+      "file": "MA1-t04.wav",
+      "sha256": "88ed39acbda329f9936ac78035e718d5224ef76331811849a005c8b7c096564c",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.81255",
+    "package_balance": 250000
+  }
+}

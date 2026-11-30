@@ -1,0 +1,86 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "M-guv-t01.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "96dec706-cbf9-451d-8167-dad5487fa1af",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "Gov"
+        }
+      ],
+      "text": "Sorry, Gov."
+    },
+    "M-guv-t02.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7f6bc06a-de3b-47ee-b1b1-2963a1c26ced",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "Gav"
+        }
+      ],
+      "text": "Sorry, Gav."
+    },
+    "M-guv-t03.wav": {
+      "duration": 1.76475,
+      "language_code": "en",
+      "request_id": "94f6d825-49f0-4945-b9df-230b638a34ee",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "guv"
+        }
+      ],
+      "text": "Sorry, guv."
+    },
+    "M-guv-t04.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "07315392-fe7c-40f2-b653-82e8ad82c65f",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "Gav"
+        }
+      ],
+      "text": "Sorry, Gav."
+    }
+  }
+}

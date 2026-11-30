@@ -1,0 +1,547 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MN2-t01.wav": {
+      "duration": 10.8205,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "852c4da4-6530-4cf8-b2cc-52952485ac12",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "For"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "a"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "long"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "time"
+        },
+        {
+          "end": 1.2,
+          "start": 0.88,
+          "text": "now"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "our"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "whole"
+        },
+        {
+          "end": 2.72,
+          "start": 1.76,
+          "text": "civilization"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "has"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "been"
+        },
+        {
+          "end": 3.76,
+          "start": 3.04,
+          "text": "driving"
+        },
+        {
+          "end": 4.24,
+          "start": 4.08,
+          "text": "with"
+        },
+        {
+          "end": 4.32,
+          "start": 4.24,
+          "text": "a"
+        },
+        {
+          "end": 4.96,
+          "start": 4.32,
+          "text": "tortured"
+        },
+        {
+          "end": 5.76,
+          "start": 4.96,
+          "text": "intensity"
+        },
+        {
+          "end": 6.32,
+          "start": 5.76,
+          "text": "growing"
+        },
+        {
+          "end": 6.56,
+          "start": 6.32,
+          "text": "from"
+        },
+        {
+          "end": 7.12,
+          "start": 6.64,
+          "text": "decade"
+        },
+        {
+          "end": 7.28,
+          "start": 7.2,
+          "text": "to"
+        },
+        {
+          "end": 7.92,
+          "start": 7.28,
+          "text": "decade"
+        },
+        {
+          "end": 8.48,
+          "start": 8.24,
+          "text": "as"
+        },
+        {
+          "end": 8.64,
+          "start": 8.48,
+          "text": "if"
+        },
+        {
+          "end": 9.2,
+          "start": 8.64,
+          "text": "towards"
+        },
+        {
+          "end": 9.28,
+          "start": 9.2,
+          "text": "a"
+        },
+        {
+          "end": 10.32,
+          "start": 9.28,
+          "text": "catastrophe"
+        }
+      ],
+      "text": "For a long time now, our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe."
+    },
+    "MN2-t02.wav": {
+      "duration": 10.867,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a8e9ad82-7639-46dd-861b-35ecccd70395",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "For"
+        },
+        {
+          "end": 0.24,
+          "start": 0.24,
+          "text": "a"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "long"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "time"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "now"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "our"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "whole"
+        },
+        {
+          "end": 2.8,
+          "start": 1.84,
+          "text": "civilization"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "has"
+        },
+        {
+          "end": 3.2,
+          "start": 2.96,
+          "text": "been"
+        },
+        {
+          "end": 3.92,
+          "start": 3.2,
+          "text": "driving"
+        },
+        {
+          "end": 4.32,
+          "start": 4.24,
+          "text": "with"
+        },
+        {
+          "end": 4.4,
+          "start": 4.32,
+          "text": "a"
+        },
+        {
+          "end": 5.12,
+          "start": 4.4,
+          "text": "tortured"
+        },
+        {
+          "end": 5.92,
+          "start": 5.12,
+          "text": "intensity"
+        },
+        {
+          "end": 6.48,
+          "start": 5.92,
+          "text": "growing"
+        },
+        {
+          "end": 6.8,
+          "start": 6.48,
+          "text": "from"
+        },
+        {
+          "end": 7.36,
+          "start": 6.8,
+          "text": "decade"
+        },
+        {
+          "end": 7.44,
+          "start": 7.44,
+          "text": "to"
+        },
+        {
+          "end": 8.08,
+          "start": 7.44,
+          "text": "decade"
+        },
+        {
+          "end": 8.64,
+          "start": 8.4,
+          "text": "as"
+        },
+        {
+          "end": 8.8,
+          "start": 8.64,
+          "text": "if"
+        },
+        {
+          "end": 9.28,
+          "start": 8.8,
+          "text": "towards"
+        },
+        {
+          "end": 9.36,
+          "start": 9.28,
+          "text": "a"
+        },
+        {
+          "end": 10.4,
+          "start": 9.36,
+          "text": "catastrophe"
+        }
+      ],
+      "text": "For a long time now, our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe."
+    },
+    "MN2-t03.wav": {
+      "duration": 11.42425,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "657a4b12-6f7c-4a34-9bb5-632ab72dfb6f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "For"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "a"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "long"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "time"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "now"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "our"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "whole"
+        },
+        {
+          "end": 2.96,
+          "start": 1.92,
+          "text": "civilization"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "has"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "been"
+        },
+        {
+          "end": 4.08,
+          "start": 3.36,
+          "text": "driving"
+        },
+        {
+          "end": 4.56,
+          "start": 4.4,
+          "text": "with"
+        },
+        {
+          "end": 4.64,
+          "start": 4.56,
+          "text": "a"
+        },
+        {
+          "end": 5.28,
+          "start": 4.64,
+          "text": "tortured"
+        },
+        {
+          "end": 6.16,
+          "start": 5.28,
+          "text": "intensity"
+        },
+        {
+          "end": 6.72,
+          "start": 6.16,
+          "text": "growing"
+        },
+        {
+          "end": 6.96,
+          "start": 6.72,
+          "text": "from"
+        },
+        {
+          "end": 7.52,
+          "start": 7.04,
+          "text": "decade"
+        },
+        {
+          "end": 7.68,
+          "start": 7.6,
+          "text": "to"
+        },
+        {
+          "end": 8.32,
+          "start": 7.68,
+          "text": "decade"
+        },
+        {
+          "end": 8.88,
+          "start": 8.64,
+          "text": "as"
+        },
+        {
+          "end": 9.04,
+          "start": 8.88,
+          "text": "if"
+        },
+        {
+          "end": 9.68,
+          "start": 9.04,
+          "text": "towards"
+        },
+        {
+          "end": 9.84,
+          "start": 9.76,
+          "text": "a"
+        },
+        {
+          "end": 10.96,
+          "start": 9.84,
+          "text": "catastrophe"
+        }
+      ],
+      "text": "For a long time now, our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe."
+    },
+    "MN2-t04.wav": {
+      "duration": 11.0063125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "347797ec-58ec-4ae1-b4c4-5779ecccd642",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "For"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "a"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "long"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "time"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "now"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "our"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "whole"
+        },
+        {
+          "end": 2.96,
+          "start": 1.92,
+          "text": "civilization"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "has"
+        },
+        {
+          "end": 3.36,
+          "start": 3.04,
+          "text": "been"
+        },
+        {
+          "end": 4.0,
+          "start": 3.36,
+          "text": "driving"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "with"
+        },
+        {
+          "end": 4.56,
+          "start": 4.48,
+          "text": "a"
+        },
+        {
+          "end": 5.28,
+          "start": 4.56,
+          "text": "tortured"
+        },
+        {
+          "end": 6.08,
+          "start": 5.28,
+          "text": "intensity"
+        },
+        {
+          "end": 6.64,
+          "start": 6.08,
+          "text": "growing"
+        },
+        {
+          "end": 6.88,
+          "start": 6.64,
+          "text": "from"
+        },
+        {
+          "end": 7.44,
+          "start": 6.96,
+          "text": "decade"
+        },
+        {
+          "end": 7.6,
+          "start": 7.52,
+          "text": "to"
+        },
+        {
+          "end": 8.24,
+          "start": 7.6,
+          "text": "decade"
+        },
+        {
+          "end": 8.72,
+          "start": 8.56,
+          "text": "as"
+        },
+        {
+          "end": 8.96,
+          "start": 8.72,
+          "text": "if"
+        },
+        {
+          "end": 9.52,
+          "start": 8.96,
+          "text": "towards"
+        },
+        {
+          "end": 9.6,
+          "start": 9.52,
+          "text": "a"
+        },
+        {
+          "end": 10.72,
+          "start": 9.6,
+          "text": "catastrophe"
+        }
+      ],
+      "text": "For a long time now, our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe."
+    }
+  }
+}

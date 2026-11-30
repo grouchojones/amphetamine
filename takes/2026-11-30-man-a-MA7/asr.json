@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA7-t01.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3aac1ca4-d267-4731-911c-4ab7e20abe2f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.88,
+          "start": 0.24,
+          "text": "fights"
+        }
+      ],
+      "text": "Some fights."
+    },
+    "MA7-t02.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "92336b44-b9bf-4a4d-bc4d-90208a0b00f6",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "fights"
+        }
+      ],
+      "text": "Some fights."
+    },
+    "MA7-t03.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d629c233-baeb-4998-8f34-c4338e62f022",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "fights"
+        }
+      ],
+      "text": "Some fights."
+    },
+    "MA7-t04.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3bd96df6-c5f3-49a9-b304-c7ab850c7e21",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "fights"
+        }
+      ],
+      "text": "Some fights."
+    }
+  }
+}

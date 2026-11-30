@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-man-a-MZ1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MZ1",
+      "text": "We don't exist.",
+      "direction": "hoarse, South London, flat, quiet, final, no drama, almost to himself",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[hoarse, South London, flat, quiet, final, no drama, almost to himself] We don't exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:02.041668+00:00",
+      "file": "MZ1-t01.wav",
+      "sha256": "21824cfeba3b2400c58f0da2f94881db5e11a21fe7fcdbb9460c4aae82d5e0c7",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MZ1",
+      "text": "We don't exist.",
+      "direction": "hoarse, South London, flat, quiet, final, no drama, almost to himself",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[hoarse, South London, flat, quiet, final, no drama, almost to himself] We don't exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:02.463681+00:00",
+      "file": "MZ1-t02.wav",
+      "sha256": "708995552aec60de77adc66b8d728bb0e5ffab9d1c8f85e38499b6a8df1be510",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MZ1",
+      "text": "We don't exist.",
+      "direction": "hoarse, South London, flat, quiet, final, no drama, almost to himself",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[hoarse, South London, flat, quiet, final, no drama, almost to himself] We don't exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:02.889793+00:00",
+      "file": "MZ1-t03.wav",
+      "sha256": "4f928d99549018d6136940872e7593cdf367e02b9503218057e8ccaa5594ea00",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MZ1",
+      "text": "We don't exist.",
+      "direction": "hoarse, South London, flat, quiet, final, no drama, almost to himself",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[hoarse, South London, flat, quiet, final, no drama, almost to himself] We don't exist.",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:41:03.324922+00:00",
+      "file": "MZ1-t04.wav",
+      "sha256": "1c5fb005aba3255f67c492c46350a7af31471cc28653a7c3089b0fdafc9281c9",
+      "input_bytes": 87,
+      "cost_usd_estimated": 0.00087,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.75957",
+    "package_balance": 250000
+  }
+}

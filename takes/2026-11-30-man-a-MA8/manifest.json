@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-man-a-MA8",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.80745",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MA8",
+      "text": "But nothing I can't handle, innit?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing] But nothing I can't handle, innit?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:58.438213+00:00",
+      "file": "MA8-t01.wav",
+      "sha256": "c0f21d029df082582335f71bfc7964eee984e81db90130584773651e4de30432",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MA8",
+      "text": "But nothing I can't handle, innit?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing] But nothing I can't handle, innit?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:59.040032+00:00",
+      "file": "MA8-t02.wav",
+      "sha256": "82b07798084e83d42e9482205b55df3c873d3602d1312ac513339bf4057662f7",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MA8",
+      "text": "But nothing I can't handle, innit?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing] But nothing I can't handle, innit?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:39:59.557246+00:00",
+      "file": "MA8-t03.wav",
+      "sha256": "7f09194a890f75229cbf5ba0375bc63e3f63cfe08652c7781bcb4a9ffcd25592",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MA8",
+      "text": "But nothing I can't handle, innit?",
+      "direction": "wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing",
+      "model": "drama-3",
+      "voice_id": "e3e9e5adf0904396a19d7116fcbf8913",
+      "voice_name": "man-m3",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, a quick burst of thought, hoarse, South London, half laughing, natural, cocky, dancing] But nothing I can't handle, innit?",
+        "reference_id": "e3e9e5adf0904396a19d7116fcbf8913",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:40:00.111243+00:00",
+      "file": "MA8-t04.wav",
+      "sha256": "1b281b3dbe1ad4bf47598d0227a6db6d636d71b805707d410dfcd0a4c847bcc2",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.80745",
+    "package_balance": 250000
+  }
+}

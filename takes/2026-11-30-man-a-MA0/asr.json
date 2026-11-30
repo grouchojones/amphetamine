@@ -1,0 +1,67 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MA0-t01.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4b553630-d13e-44ef-898d-068ede066678",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sorted"
+        }
+      ],
+      "text": "[shouting] Sorted!"
+    },
+    "MA0-t02.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cdeb87f2-1ea2-4c7d-ada6-99b417df5abb",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sorted"
+        }
+      ],
+      "text": "[shouting] Sorted!"
+    },
+    "MA0-t03.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "094566b6-9cca-47d4-9e1c-239113671662",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 0.0,
+          "text": "Sorted"
+        }
+      ],
+      "text": "[shouting] Sorted!"
+    },
+    "MA0-t04.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4b2c1781-bc2a-4b80-8886-150a6d422994",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sorted"
+        }
+      ],
+      "text": "[excited] Sorted!"
+    }
+  }
+}

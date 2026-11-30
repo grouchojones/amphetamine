@@ -1,0 +1,103 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MZ1-t01.wav": {
+      "duration": 1.486125,
+      "language_code": "en",
+      "request_id": "c0135b9c-3ffd-4dda-b33c-b52c44427df9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MZ1-t02.wav": {
+      "duration": 1.579,
+      "language_code": "en",
+      "request_id": "63ffc9cb-4ed0-4dda-94e7-dac7801ba832",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 1.28,
+          "start": 0.48,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MZ1-t03.wav": {
+      "duration": 1.5325625,
+      "language_code": "en",
+      "request_id": "3e27ac15-a30b-4455-a172-b991c32472af",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MZ1-t04.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "4cc40075-7a57-4014-818d-098ba185b2d6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "don't"
+        },
+        {
+          "end": 1.28,
+          "start": 0.48,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    }
+  }
+}
