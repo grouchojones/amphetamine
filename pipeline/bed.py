@@ -83,7 +83,7 @@ for rep in range(8):
         mel[i:i + m] += y * np.exp(-s_ * 3.2) * np.minimum(1, s_ / .012)
 mw = np.stack([fftconvolve(mel, ir[:, c])[:n] for c in (0, 1)], 1)
 L = lp(mw, 1800) / np.sqrt((mw ** 2).mean()) * .5 + lp(np.stack([mel] * 2, 1), 1500) / np.sqrt((mel ** 2).mean()) * .5
-L = rms(L, a.melody_db) * np.interp(t, [a.melody_at - .3, a.melody_at + .8, b7 + 3, len(v) / sr, len(v) / sr + 3, n / sr - 2, n / sr], [0, .45, .5, .5, .9, .8, 0])[:, None]
+L = rms(L, a.melody_db) * np.interp(t, [a.melody_at - .3, a.melody_at + .8, b7 + 3, len(v) / sr, n / sr], [0, .45, .5, .5, 0])[:, None]
 # bass: off-beat root notes following the stabs, entering with the swell so B5's gaps keep their air
 bs = np.zeros(n)
 for k in range(int((n / sr - m0) / beat)):
@@ -114,6 +114,10 @@ for c, w, f0 in [(2.2, 1.6, 52), (6.2, 2.2, 44)]:
 E = E / np.sqrt((E[np.abs(E).sum(1) > .3 * np.abs(E).sum(1).max()] ** 2).mean()) * 10 ** (a.engine_db / 20)
 mix = W + T + M + L + B + H + E; mix[:len(v)] += v[:, None]; g = 0.97 / max(.97, np.abs(mix).max()); mix *= g
 sf.write(out / "soliloquy-bed.wav", mix, sr, subtype="PCM_16")
+# stems at the mix's own gain, so they sum to it; "ambience" is everything but voice and melody
+stems = {"wind": W, "traffic": T, "music": M, "bass": B, "horns": H, "engines": E, "melody": L}
+stems["ambience"] = W + T + M + B + H + E
+for name, x in stems.items(): sf.write(out / f"stem-{name}.wav", x * g, sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/bed.py", "assembly": man["run"],
     "assembly_sha256": hashlib.sha256(src.read_bytes()).hexdigest(), "seed": SEED, "wind_db": a.wind_db, "music_db": a.music_db,
     "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(m0 + (k0 + .5) * beat, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
