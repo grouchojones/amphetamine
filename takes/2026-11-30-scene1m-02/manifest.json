@@ -1,0 +1,296 @@
+{
+  "run": "2026-11-30-scene1m-02",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:51.970204+00:00",
+      "file": "S1-02cue-t01.wav",
+      "sha256": "a2bd0f67ced80b72f8c4fdb9d6b5ef876de2600ac87f89bcf82c3b7090a189e4",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:52.391647+00:00",
+      "file": "S1-02cue-t02.wav",
+      "sha256": "20e94449d98b3becacb193bb571efd9e3b4ac4afa44ce851ab7d849ac54943dd",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:52.768249+00:00",
+      "file": "S1-02cue-t03.wav",
+      "sha256": "b3155c22ada0217e25d9aad18494a8d179041402a7d9b4b61a5872e0c9a95a3a",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:53.142044+00:00",
+      "file": "S1-02cue-t04.wav",
+      "sha256": "4b1e76784eb88da8e1726f781ae754bb1f9f700c9bced6d57224e1f1e917b392",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:53.526408+00:00",
+      "file": "S1-02cue-t05.wav",
+      "sha256": "eaf979710f009075799ced2fec65ffab29d307756e30d7b029be85568942bc6b",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:54.012054+00:00",
+      "file": "S1-02cue-t06.wav",
+      "sha256": "836e685cf8ff120f7637f368df3c65a6758e3593e0c1ea16443142d07833b0d2",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:54.450330+00:00",
+      "file": "S1-02cue-t07.wav",
+      "sha256": "fb77f7237543953373e2e48038d9ab24255260bb09043326c511ea28e12f5220",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace, one word, stress on the first syllable] Whatsnot?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:54.842314+00:00",
+      "file": "S1-02cue-t08.wav",
+      "sha256": "3ebac06a9066d5062dbe20a9907afb462febd70c295fc3ca5e6c1c3d270f5497",
+      "input_bytes": 171,
+      "cost_usd_estimated": 0.00171,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.21213",
+    "package_balance": 250000
+  }
+}

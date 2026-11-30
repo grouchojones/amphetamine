@@ -1,0 +1,67 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-07-t01.wav": {
+      "duration": 0.9288125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "df506c32-51a4-45ac-a352-069461a654e0",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "Thanks."
+    },
+    "S1-07-t02.wav": {
+      "duration": 1.0216875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a36c5dbc-a0eb-492e-8fb7-110df11b532e",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "[low voice] Thanks."
+    },
+    "S1-07-t03.wav": {
+      "duration": 0.9288125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c814f814-17ce-4828-8f4e-fbd5e49dd9b8",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "[low voice] Thanks."
+    },
+    "S1-07-t04.wav": {
+      "duration": 0.97525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d1e523a5-c1a2-4e10-94b5-8d4e09b13be1",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Thanks"
+        }
+      ],
+      "text": "[low voice] Thanks."
+    }
+  }
+}

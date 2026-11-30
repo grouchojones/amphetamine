@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1m-04",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:24.556719+00:00",
+      "file": "S1-04-t01.wav",
+      "sha256": "a6735ac4b93818a57756f179acbc606967ace729eb37b0a178192d016f751222",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:25.068580+00:00",
+      "file": "S1-04-t02.wav",
+      "sha256": "8af784b1cf3686224afa2967cf7022b3cd1d77cb081ce27c55da1e9f02f7b385",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:25.582682+00:00",
+      "file": "S1-04-t03.wav",
+      "sha256": "fe58dcc4a846dfc7d2bbfce5b14e5b32fcd6f77672786766940c922322fbede1",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:26.072716+00:00",
+      "file": "S1-04-t04.wav",
+      "sha256": "5553e6c59412f54a4998c07bf90b5c8282a3354bc7c71d64b37ea91c492de600",
+      "input_bytes": 146,
+      "cost_usd_estimated": 0.00146,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1l-10",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:07.260656+00:00",
+      "file": "S1-10-t01.wav",
+      "sha256": "64a9ec32dd4d08e33a35c454b000c4f9202846324473fd5c2482b685f5aea3b3",
+      "input_bytes": 179,
+      "cost_usd_estimated": 0.00179,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:07.878669+00:00",
+      "file": "S1-10-t02.wav",
+      "sha256": "becc38c6a228d165dd518452ece2ba04e7239cf7ea85f8416478f49be34d511a",
+      "input_bytes": 179,
+      "cost_usd_estimated": 0.00179,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:08.434902+00:00",
+      "file": "S1-10-t03.wav",
+      "sha256": "37445a39b6057d8d9e6fc504bb8040695db43345ae4671276a5a682d8a225332",
+      "input_bytes": 179,
+      "cost_usd_estimated": 0.00179,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, downbeat, beaten down, half-voiced and breathy, plain unpolished everyday speech, no projection, normal pace, trailing off] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:09.117906+00:00",
+      "file": "S1-10-t04.wav",
+      "sha256": "7ef6bc11ac2b37eab81cedf9213dd899ca630e608579403d3605b989db9f7ca7",
+      "input_bytes": 179,
+      "cost_usd_estimated": 0.00179,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  }
+}

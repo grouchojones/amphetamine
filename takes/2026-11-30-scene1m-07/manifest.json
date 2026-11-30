@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1m-07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] Thanks.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:34.411607+00:00",
+      "file": "S1-07-t01.wav",
+      "sha256": "ff25eba630c108569cabeaf51e5613020d5871388970851bf43605c099a87383",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] Thanks.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:34.859404+00:00",
+      "file": "S1-07-t02.wav",
+      "sha256": "d792c9131054bf288cd4c5f331e14fb1b3f5da25bfc979c521497641b2cb02ed",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] Thanks.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:35.292075+00:00",
+      "file": "S1-07-t03.wav",
+      "sha256": "37cf248c9a6f4877672b4048bc69ea816bf8440da0a4950e3282e6435ca1864f",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-07",
+      "text": "Thanks.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] Thanks.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:36.097514+00:00",
+      "file": "S1-07-t04.wav",
+      "sha256": "bd10b52c5ce0a0c62f0b9d3b49242799389bb06c06764c9919fdc9102acef4bd",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  }
+}

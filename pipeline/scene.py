@@ -8,7 +8,7 @@ import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("units"); ap.add_argument("takes"); ap.add_argument("--ambience", required=True); ap.add_argument("--label", required=True)
-ap.add_argument("--lead", type=float, default=7.0); ap.add_argument("--room-db", type=float, default=-4.0, help="Woman, relative to full"); ap.add_argument("--woman-tempo", type=float, default=1.0, help="Woman only, pitch kept (ffmpeg atempo); 10 percent at most"); ap.add_argument("--ghost-tempo", type=float, default=1.0, help="Ghost, pitch kept; at most 10 percent"); ap.add_argument("--tempo-unit", action="append", default=[], help="UNIT=FACTOR overrides the voice tempo"); ap.add_argument("--ghost-db", type=float, default=0.0, help="Ghost, relative to full; gain only, no processing"); ap.add_argument("--gain", type=float, default=.79)
+ap.add_argument("--lead", type=float, default=7.0); ap.add_argument("--room-db", type=float, default=-4.0, help="Woman, relative to full"); ap.add_argument("--woman-tempo", type=float, default=1.0, help="Woman only, pitch kept (ffmpeg atempo); 10 percent at most"); ap.add_argument("--ghost-tempo", type=float, default=1.0, help="Ghost, pitch kept; at most 10 percent"); ap.add_argument("--tempo-unit", action="append", default=[], help="UNIT=FACTOR overrides the voice tempo"); ap.add_argument("--ghost-db", type=float, default=0.0, help="Ghost, relative to full; gain only, no processing"); ap.add_argument("--ghost-level", type=float, help="set every Ghost line to this active RMS (dBFS, before --gain); gain only; replaces --ghost-db"); ap.add_argument("--gain", type=float, default=.79)
 ap.add_argument("--bed-offset", type=float, default=60.0); ap.add_argument("--tail", type=float, default=6.0)
 a = ap.parse_args(); sr = 44100
 U = json.loads((ROOT / a.units).read_text(encoding="utf-8")); T = json.loads((ROOT / a.takes).read_text(encoding="utf-8"))
@@ -31,9 +31,13 @@ def room(y):  # a step back: less top, less close bass, left of centre, a short 
     y = sosfilt(butter(1, 7500, fs=sr, output="sos"), sosfilt(butter(1, 110, "high", fs=sr, output="sos"), y))
     d = np.stack([y * .92, y * .62], 1); w = np.stack([fftconvolve(y, ir[:, c])[:len(y) + L] for c in (0, 1)], 1)
     z = np.zeros((len(y) + L, 2)); z[:len(y)] += d; z[:len(w)] += w * 1.6; return z * 10 ** (a.room_db / 20)
+def ghost_gain(y):
+    if a.ghost_level is None: return 10 ** (a.ghost_db / 20)
+    e = np.sqrt((y[:len(y) // 441 * 441].reshape(-1, 441) ** 2).mean(1)); e = e[e > .2 * np.percentile(e, 95)]
+    return 10 ** (a.ghost_level / 20) / np.sqrt((e ** 2).mean())
 parts, t, rows = [], a.lead, []
 for i, (u, v) in enumerate((k, v) for k, v in U.items() if k[0] != "_"):
-    y = trim(T["takes"][u]); y = y if "cue" in v else tempo(y, OVER.get(u, a.woman_tempo if v["voice"] == "W" else a.ghost_tempo)); z = room(y) if v["voice"] == "W" else np.stack([y, y], 1) * 10 ** (a.ghost_db / 20)
+    y = trim(T["takes"][u]); y = y if "cue" in v else tempo(y, OVER.get(u, a.woman_tempo if v["voice"] == "W" else a.ghost_tempo)); z = room(y) if v["voice"] == "W" else np.stack([y, y], 1) * ghost_gain(y)
     parts.append((t, z)); rows.append({"unit": u, "voice": v["voice"], "file": T["takes"][u], "sha256": hashlib.sha256((ROOT / T["takes"][u]).read_bytes()).hexdigest(), "starts_at_s": round(t, 2)})
     t += len(y) / sr + T["silence_after_s"].get(u, .7)
 n = int((t + a.tail) * sr); mix = np.zeros((n, 2))

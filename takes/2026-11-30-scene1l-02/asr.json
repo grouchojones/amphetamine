@@ -1,0 +1,163 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-02cue-t01.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d40f44d5-94e5-4015-9c80-830b4ec9d63d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02cue-t02.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "02cd1f15-2b7d-4920-9c20-c656653ca18f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02cue-t03.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cb1b9be9-1a2f-4f40-8c02-2a4217bde17e",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02cue-t04.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8f54364d-2510-48e6-bf74-90b600c0a3a1",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02cue-t05.wav": {
+      "duration": 1.068125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a12645de-51c5-46f0-bf80-60ac0df05eb1",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02cue-t06.wav": {
+      "duration": 1.0216875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ad811378-af40-49d0-b58c-e47481ed5c38",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02cue-t07.wav": {
+      "duration": 1.0216875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "752f10b2-56a2-4e97-a814-8a54a97b2d63",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02cue-t08.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "42605b12-1c0a-4fb8-bcc5-caaa627163f0",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    }
+  }
+}

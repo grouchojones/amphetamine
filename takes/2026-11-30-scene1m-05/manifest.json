@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1m-05",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:29.275831+00:00",
+      "file": "S1-05-t01.wav",
+      "sha256": "11ea2f31732ebca1558ac1e4281dc2be3a145d20104cc5b8d6f90cc165d09b40",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:29.935605+00:00",
+      "file": "S1-05-t02.wav",
+      "sha256": "e19dce7e5a21acbac3150a24427a8af34bece83e0202fbef3ae3d6fa5856256f",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:30.726866+00:00",
+      "file": "S1-05-t03.wav",
+      "sha256": "82e5cf5d7241ef3261969ea10f7b497c32cfa7c7e824936f3eb497539cfcf5f3",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, defeated, very close to the microphone, breathy, plain and ordinary, all the polish gone, normal pace] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:05:31.366465+00:00",
+      "file": "S1-05-t04.wav",
+      "sha256": "9fb44d385ada70e8ae8e2721cfd74e515a7f221db449eb5154ef70105958aaeb",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.29541",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-11-t01.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0e0b312b-661a-4e1e-a3be-7155201eb81a",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.28,
+          "start": 0.48,
+          "text": "begins"
+        }
+      ],
+      "text": "[low voice] So it begins."
+    },
+    "S1-11-t02.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b95e481a-2e92-49e1-ae4e-d1123c956abf",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.28,
+          "start": 0.48,
+          "text": "begins"
+        }
+      ],
+      "text": "So it begins."
+    },
+    "S1-11-t03.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "85cf9541-8a56-4c29-a0fd-5a01f2ed76db",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.36,
+          "start": 0.48,
+          "text": "begins"
+        }
+      ],
+      "text": "[whisper] So it begins."
+    },
+    "S1-11-t04.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "35624bc8-5b95-409c-ad4b-2561994ac534",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.36,
+          "start": 0.48,
+          "text": "begins"
+        }
+      ],
+      "text": "[low voice] So it begins."
+    }
+  }
+}

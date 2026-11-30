@@ -1,0 +1,296 @@
+{
+  "run": "2026-11-30-scene1w-02",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.16434",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:02.210466+00:00",
+      "file": "S1-02cue-t01.wav",
+      "sha256": "47e615708b41bcc0ee0796aa5d2d449759e7be40b1587cf7f2b68915d37e81e0",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:02.628171+00:00",
+      "file": "S1-02cue-t02.wav",
+      "sha256": "1677aa8ab682318024d760fef00220cdf8671aabb8ffebf38b25771fac885edb",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:03.045694+00:00",
+      "file": "S1-02cue-t03.wav",
+      "sha256": "cecfa32a873fa6a269cab30e021a43fb33fdc00e5f055bd7078e829272d1879a",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:03.439935+00:00",
+      "file": "S1-02cue-t04.wav",
+      "sha256": "1ebe9ab45ee43edb87a5e14fe5384264e030ab9041ccfd1db9dd31c51c3d058a",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:03.855074+00:00",
+      "file": "S1-02cue-t05.wav",
+      "sha256": "98171422c8a6820e32ec8074d096ed0e14f63aafc043083efdeffd7342d4f19c",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:04.238235+00:00",
+      "file": "S1-02cue-t06.wav",
+      "sha256": "cc734c8ad7b049f62e97d0302c26e2d480b76cb821ce4abc6c835326ce153ca8",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:04.618779+00:00",
+      "file": "S1-02cue-t07.wav",
+      "sha256": "41068904e4a8eee7501756643ff479d17506bd3899481e8d3163c3e1b8ba47f2",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S1-02cue",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace, one word, stress on the first syllable] <whisper>Whatsnot?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:07:04.998306+00:00",
+      "file": "S1-02cue-t08.wav",
+      "sha256": "692aa6867b83c66ae90231efbf0797878b6a199f8f5f80099badb61203850cd5",
+      "input_bytes": 208,
+      "cost_usd_estimated": 0.00208,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.16434",
+    "package_balance": 250000
+  }
+}

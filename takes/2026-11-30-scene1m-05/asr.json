@@ -1,0 +1,207 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-05-t01.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6dec0c84-17a8-461f-8285-7171fcc0d6ec",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "world"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "is"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "everything"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "that"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "is"
+        },
+        {
+          "end": 1.76,
+          "start": 1.76,
+          "text": "the"
+        },
+        {
+          "end": 2.4,
+          "start": 1.76,
+          "text": "case"
+        }
+      ],
+      "text": "The world is everything that is the case."
+    },
+    "S1-05-t02.wav": {
+      "duration": 3.4365625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "81f46fe9-67bd-4e70-8225-51b39e3cb403",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "world"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "is"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "everything"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "that"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "is"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.56,
+          "start": 1.92,
+          "text": "case"
+        }
+      ],
+      "text": "The world is everything that is the case."
+    },
+    "S1-05-t03.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "77466e34-4b0b-4139-af7c-029bdb0dd106",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "The"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "world"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "is"
+        },
+        {
+          "end": 1.36,
+          "start": 0.72,
+          "text": "everything"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "that"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "is"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "the"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "case"
+        }
+      ],
+      "text": "The world is everything that is the case."
+    },
+    "S1-05-t04.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6c8d65c4-9b15-436f-b069-2702937daffe",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "world"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "is"
+        },
+        {
+          "end": 1.44,
+          "start": 0.64,
+          "text": "everything"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "that"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "is"
+        },
+        {
+          "end": 1.84,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.56,
+          "start": 1.84,
+          "text": "case"
+        }
+      ],
+      "text": "The world is everything that is the case."
+    }
+  }
+}

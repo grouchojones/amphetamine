@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1w-04",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.21213",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace] <whisper>What we think we become.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:06:37.286820+00:00",
+      "file": "S1-04-t01.wav",
+      "sha256": "793d059f569b9b1e2fb1bb8a0f23800645907e8828f0aeb7647074f820a599f4",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace] <whisper>What we think we become.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:06:38.544213+00:00",
+      "file": "S1-04-t02.wav",
+      "sha256": "1ad8d42ecf120a64f52fbebd955b6e5bc8f69db6b9f9211527ad30f6e0f9f394",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace] <whisper>What we think we become.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:06:39.105550+00:00",
+      "file": "S1-04-t03.wav",
+      "sha256": "8b5f89b131289368a716f26ade2d9a89ab6213ef336fd53a5052152e9032ba7e",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-04",
+      "text": "What we think we become.",
+      "direction": "an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[an intimate whisper, mouth to the ear, whispered to one person in the dark, mostly breath, hardly any voice, defeated, plain, normal pace] <whisper>What we think we become.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:06:39.524288+00:00",
+      "file": "S1-04-t04.wav",
+      "sha256": "5a65f748bf577ee1acdff1ab8d4d4feca05ddb17e8b7fb70ee64cbb70b4dd3bf",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.21213",
+    "package_balance": 250000
+  }
+}

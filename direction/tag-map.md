@@ -49,3 +49,8 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 | Want | Sent as | Result |
 |---|---|---|
 | "What's not?" as one word, weight on "What's" | `--cue` with the spelling `Whatsnot?` after a low/flat/one-word direction | Works. ASR hears "What's not?" in 6 of 6. First vowel leads by 2.7 to 10.7 dB (tags and direction: -1.1 to 7.2). `Whatsnut`, `WHATSnit`, `Whatsn't` change the word. This replaces the earlier dB figures above, which came from coarse ASR timestamps. |
+
+| Want | Sent as | Result (measured) |
+|---|---|---|
+| intimate close whisper, not loud close | `<whisper>...</whisper>` plus "an intimate whisper, mouth to the ear..." | Works. Frames voiced: mostly 0 to 20 percent ("world is" 15 to 43), was about 50 to 75 percent. Takes come back quiet (p95 -19 to -33 dB), not peak-normalised; level them in assembly (`--ghost-level`). Lines run about 20 to 40 percent longer. |
+| almost a whisper | direction words only | Barely moves voicing on the long lines (50 to 75 percent). |
