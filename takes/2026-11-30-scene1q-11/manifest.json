@@ -1,0 +1,226 @@
+{
+  "run": "2026-11-30-scene1q-11",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.01023",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:16:42.042560+00:00",
+      "file": "S1-11-t01.wav",
+      "sha256": "c35db5d9ec9a5258c07254a40f003c53c571f777c1ff86e001b1fb4814e12e1b",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00159,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:16:42.510269+00:00",
+      "file": "S1-11-t02.wav",
+      "sha256": "77d81d73bbad6e79561a10f8bd4417fd47fad5b42f112ac7d150fb917ec85af2",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00159,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:16:42.949671+00:00",
+      "file": "S1-11-t03.wav",
+      "sha256": "64906f882ed1445f8c2736d4e98369cac193d7ec65013f71a1ffae8226ef7afc",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00159,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:16:43.304771+00:00",
+      "file": "S1-11-t04.wav",
+      "sha256": "b15b63888adb4a0ca6a93404ad5472171e7184fe3684099257c7ef7bfec63392",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00159,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:16:43.699119+00:00",
+      "file": "S1-11-t05.wav",
+      "sha256": "f276060ea5e554809a17a94b86d7b0d8183f679bc0db9615ab2f64aaf52c0c8b",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00159,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft baritone, dry, a private smile audible, measured, close, the narrator speaking to the listener alone, landing gently down on the last word] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T07:16:44.058561+00:00",
+      "file": "S1-11-t06.wav",
+      "sha256": "7334c8a6ed6e61fdb720fd03fa146461d96f07893ffb2d96773e4ecf741f5254",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00159,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.01023",
+    "package_balance": 250000
+  }
+}

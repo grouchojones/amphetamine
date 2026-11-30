@@ -1,0 +1,159 @@
+{
+  "run": "2026-11-30-man-design-a",
+  "endpoint": "POST https://api.fish.audio/v1/voice-design",
+  "line": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+  "candidates": [
+    {
+      "name": "M1-geezer",
+      "file": "M1-geezer.wav",
+      "sha256": "ed57f2e1a654a9ca84d0ceac3ed73dfc528e465e61c6403b54b73b7cb113962c",
+      "request": {
+        "instruction": "A man in his mid thirties. Pure South London street, a geezer, working class, Brixton and Peckham, glottal stops, dropped aitches. Hoarse from shouting over music all night, a voice made of vodka and cigarettes. Fast, grinning, cheeky, physical, full of energy. Real, natural speech. Never caricature cockney, never a stage villain, never posh.",
+        "reference_text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "n": 1,
+        "seed": 111
+      },
+      "response_fields": {
+        "id": "8014fb414aa7124d9f0e2254877f93550dea0d335c12b125e417894de99fa8e3",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 6130,
+        "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: thick South London (Brixton/Peckham)\nAge: adult (30s)\nTone: hoarse, gravelly, energetic, low-pitched\nEmotion: cheeky, confident, slightly mischievous\nPacing: fast-paced\nLoudness: high\nReverb: low\nDescription: A raw, energetic adult male voice, hoarse from a long night, with a thick South London accent, full of cheeky confidence and working-class charm.",
+        "features": {
+          "gender": "male",
+          "loudness": "high",
+          "reverb": "low",
+          "language": "English",
+          "accent": "thick South London (Brixton/Peckham)",
+          "age": "adult (30s)",
+          "tone": "hoarse, gravelly, energetic, low-pitched",
+          "emotion": "cheeky, confident, slightly mischievous",
+          "pacing": "fast-paced",
+          "speed_factor": "1.25",
+          "description": "A raw, energetic adult male voice, hoarse from a long night, with a thick South London accent, full of cheeky confidence and working-class charm.",
+          "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?"
+        },
+        "audio_token_sha256": "8014fb414aa7124d9f0e2254877f93550dea0d335c12b125e417894de99fa8e3",
+        "signature": "v1:83a4a3ae97e2155fb3f479cd6c764d1bf19e3cf2b4e97f372debfe3bf80be5b0"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "M2-gravel",
+      "file": "M2-gravel.wav",
+      "sha256": "9d4d2762285c690cf03abedc6c6a0b63489f4b74fdb36164dab9efe2655e9f2a",
+      "request": {
+        "instruction": "A man of about forty. Pure South London street, a geezer, working class, Brixton and Peckham, glottal stops, dropped aitches. Deep, rough, gravelly and worn, cigarettes and late nights. Dangerous and clever, with warmth and humour underneath. Real, natural speech. Never caricature cockney, never a stage villain, never posh.",
+        "reference_text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "n": 1,
+        "seed": 222
+      },
+      "response_fields": {
+        "id": "782335316922b9fbcf686c8d83e5310af50b9d965309ab133c8efc3bf964adc9",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 7709,
+        "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: thick South London (urban working-class)\nAge: adult (30s)\nTone: deep, rough, gravelly, worn\nEmotion: tough, clever, underlying warmth\nPacing: normal pace\nLoudness: medium\nReverb: low\nDescription: A deep, rough, and gravelly adult male voice with a thick South London working-class accent, conveying a sense of street-smart danger with underlying warmth and humour.",
+        "features": {
+          "gender": "male",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "thick South London (urban working-class)",
+          "age": "adult (30s)",
+          "tone": "deep, rough, gravelly, worn",
+          "emotion": "tough, clever, underlying warmth",
+          "pacing": "normal pace",
+          "speed_factor": "1.0",
+          "description": "A deep, rough, and gravelly adult male voice with a thick South London working-class accent, conveying a sense of street-smart danger with underlying warmth and humour.",
+          "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?"
+        },
+        "audio_token_sha256": "782335316922b9fbcf686c8d83e5310af50b9d965309ab133c8efc3bf964adc9",
+        "signature": "v1:fa1a2dd2b946caf004572fbba65e0536bf2cfd07f92cbe755f2062b18d063f11"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "M3-wired",
+      "file": "M3-wired.wav",
+      "sha256": "f05feab6929cd4aa777174ff60cedf8de0db3ba197494d2c5bce099a0cd0cab7",
+      "request": {
+        "instruction": "A man of about thirty. Pure South London street, a geezer, working class, Brixton and Peckham, glottal stops, dropped aitches. A higher, rasping, quick voice, wired and charming, talks fast, always half laughing, sharp as a razor. Real, natural speech. Never caricature cockney, never a stage villain, never posh.",
+        "reference_text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "n": 1,
+        "seed": 333
+      },
+      "response_fields": {
+        "id": "157e34d2648a61dcde03a10cfed1207a6d20acb818fd23b5a4e4a3f4ffd37994",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 6130,
+        "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: thick South London\nAge: adult (30s)\nTone: high-pitched, rasping, quick, sharp\nEmotion: wired, charming, half-laughing\nPacing: fast-paced\nLoudness: high\nReverb: low\nDescription: A sharp, quick, and charming adult male voice with a thick South London accent, always half-laughing and full of streetwise energy.",
+        "features": {
+          "gender": "male",
+          "loudness": "high",
+          "reverb": "low",
+          "language": "English",
+          "accent": "thick South London",
+          "age": "adult (30s)",
+          "tone": "high-pitched, rasping, quick, sharp",
+          "emotion": "wired, charming, half-laughing",
+          "pacing": "fast-paced",
+          "speed_factor": "1.25",
+          "description": "A sharp, quick, and charming adult male voice with a thick South London accent, always half-laughing and full of streetwise energy.",
+          "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?"
+        },
+        "audio_token_sha256": "157e34d2648a61dcde03a10cfed1207a6d20acb818fd23b5a4e4a3f4ffd37994",
+        "signature": "v1:04d4aed19d05ddf36b22e69136ba67c9ba73a73cf3a98b234825ca1354027d1f"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "M4-soulful",
+      "file": "M4-soulful.wav",
+      "sha256": "c27a6385a25993cbcbf506f47c4c564ad4e703ee7ab23f91f8ec99c9b88fa97d",
+      "request": {
+        "instruction": "A man in his mid thirties. Pure South London street, a geezer, working class, Brixton and Peckham, glottal stops, dropped aitches. A hoarse, husky voice with a surprisingly musical, resonant core, a natural storyteller who loves words. Streetwise, quick, affectionate, a bit dangerous. Real, natural speech. Never caricature cockney, never a stage villain, never posh.",
+        "reference_text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "n": 1,
+        "seed": 444
+      },
+      "response_fields": {
+        "id": "2187358506defe7c531d0696f8b54f9a5ef52b3ec0af2951a1fd0a9c9126a3d4",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 7709,
+        "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: strong South London (Brixton/Peckham)\nAge: adult (30s)\nTone: hoarse, husky, resonant, rough\nEmotion: streetwise, confident, affectionate\nPacing: normal pace\nLoudness: medium\nReverb: low\nDescription: A man in his mid-thirties with a strong South London accent, displaying a husky, resonant tone that is both streetwise and subtly engaging. He sounds like a natural storyteller, confident and quick-witted, with a hint of danger.",
+        "features": {
+          "gender": "male",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "strong South London (Brixton/Peckham)",
+          "age": "adult (30s)",
+          "tone": "hoarse, husky, resonant, rough",
+          "emotion": "streetwise, confident, affectionate",
+          "pacing": "normal pace",
+          "speed_factor": "1.0",
+          "description": "A man in his mid-thirties with a strong South London accent, displaying a husky, resonant tone that is both streetwise and subtly engaging. He sounds like a natural storyteller, confident and quick-witted, with a hint of danger.",
+          "text": "Sorry Guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle, innit?"
+        },
+        "audio_token_sha256": "2187358506defe7c531d0696f8b54f9a5ef52b3ec0af2951a1fd0a9c9126a3d4",
+        "signature": "v1:b09dd3f85f2876cde3ab02eec89cc2abb3339b9698403768a12a8b4833991601"
+      },
+      "cost_usd": 0.01
+    }
+  ]
+}

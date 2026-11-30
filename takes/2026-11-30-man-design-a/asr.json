@@ -1,0 +1,482 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "M1-geezer.wav": {
+      "duration": 6.130125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f9ddeee2-ce76-4173-ad22-ba469d748727",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "Gov"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "Did"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "it"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "happen"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "here"
+        },
+        {
+          "end": 2.4,
+          "start": 1.76,
+          "text": "Downstairs"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "It's"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "fully"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "kicking"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "off"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "down"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "there"
+        },
+        {
+          "end": 4.08,
+          "start": 3.84,
+          "text": "Some"
+        },
+        {
+          "end": 4.56,
+          "start": 4.08,
+          "text": "fights"
+        },
+        {
+          "end": 4.88,
+          "start": 4.8,
+          "text": "but"
+        },
+        {
+          "end": 5.12,
+          "start": 4.88,
+          "text": "nothing"
+        },
+        {
+          "end": 5.2,
+          "start": 5.12,
+          "text": "I"
+        },
+        {
+          "end": 5.44,
+          "start": 5.2,
+          "text": "can't"
+        },
+        {
+          "end": 5.76,
+          "start": 5.44,
+          "text": "handle"
+        },
+        {
+          "end": 5.84,
+          "start": 5.76,
+          "text": "in"
+        },
+        {
+          "end": 5.92,
+          "start": 5.84,
+          "text": "it"
+        }
+      ],
+      "text": "Sorry, Gov. Did it happen here? Downstairs? It's fully kicking off down there. Some fights, but nothing I can't handle in it."
+    },
+    "M2-gravel.wav": {
+      "duration": 7.7090625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "87218b23-023c-4fe1-a6d5-3980e786534d",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "goof"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "Did"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "it"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "happen"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "here"
+        },
+        {
+          "end": 2.8,
+          "start": 2.08,
+          "text": "Downstairs"
+        },
+        {
+          "end": 3.12,
+          "start": 2.88,
+          "text": "It's"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "fully"
+        },
+        {
+          "end": 3.68,
+          "start": 3.36,
+          "text": "kicking"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "off"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "down"
+        },
+        {
+          "end": 4.4,
+          "start": 4.16,
+          "text": "there"
+        },
+        {
+          "end": 4.8,
+          "start": 4.56,
+          "text": "Some"
+        },
+        {
+          "end": 5.36,
+          "start": 4.8,
+          "text": "fights"
+        },
+        {
+          "end": 6.16,
+          "start": 6.0,
+          "text": "But"
+        },
+        {
+          "end": 6.48,
+          "start": 6.16,
+          "text": "nothing"
+        },
+        {
+          "end": 6.64,
+          "start": 6.48,
+          "text": "I"
+        },
+        {
+          "end": 6.96,
+          "start": 6.64,
+          "text": "can't"
+        },
+        {
+          "end": 7.28,
+          "start": 6.96,
+          "text": "handle"
+        },
+        {
+          "end": 7.36,
+          "start": 7.28,
+          "text": "in"
+        },
+        {
+          "end": 7.6,
+          "start": 7.36,
+          "text": "it"
+        }
+      ],
+      "text": "Sorry, goof. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle in it."
+    },
+    "M3-wired.wav": {
+      "duration": 6.130125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "38437d44-1cad-4aa8-9aa8-24f96e851ab7",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "Giv"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "Did"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "it"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "happen"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "here"
+        },
+        {
+          "end": 2.16,
+          "start": 1.44,
+          "text": "Downstairs"
+        },
+        {
+          "end": 2.32,
+          "start": 2.16,
+          "text": "It's"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "fully"
+        },
+        {
+          "end": 2.96,
+          "start": 2.64,
+          "text": "kicking"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "off"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "down"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "there"
+        },
+        {
+          "end": 3.84,
+          "start": 3.6,
+          "text": "Some"
+        },
+        {
+          "end": 4.32,
+          "start": 3.84,
+          "text": "fights"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "but"
+        },
+        {
+          "end": 5.04,
+          "start": 4.72,
+          "text": "nothing"
+        },
+        {
+          "end": 5.12,
+          "start": 5.04,
+          "text": "I"
+        },
+        {
+          "end": 5.44,
+          "start": 5.12,
+          "text": "can't"
+        },
+        {
+          "end": 5.68,
+          "start": 5.44,
+          "text": "handle"
+        },
+        {
+          "end": 6.0,
+          "start": 5.68,
+          "text": "innit"
+        }
+      ],
+      "text": "Sorry, Giv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights, but nothing I can't handle, innit?"
+    },
+    "M4-soulful.wav": {
+      "duration": 7.7090625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "535d02f9-0986-437d-ad75-a900ca1a7772",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Sorry"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "Gov"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "Did"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "happen"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "here"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "Downstairs"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "It's"
+        },
+        {
+          "end": 3.68,
+          "start": 3.36,
+          "text": "fully"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "kicking"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "off"
+        },
+        {
+          "end": 4.4,
+          "start": 4.16,
+          "text": "down"
+        },
+        {
+          "end": 4.64,
+          "start": 4.4,
+          "text": "there"
+        },
+        {
+          "end": 5.12,
+          "start": 4.88,
+          "text": "Some"
+        },
+        {
+          "end": 5.68,
+          "start": 5.12,
+          "text": "fights"
+        },
+        {
+          "end": 6.4,
+          "start": 6.24,
+          "text": "But"
+        },
+        {
+          "end": 6.64,
+          "start": 6.4,
+          "text": "nothing"
+        },
+        {
+          "end": 6.8,
+          "start": 6.64,
+          "text": "I"
+        },
+        {
+          "end": 7.04,
+          "start": 6.8,
+          "text": "can't"
+        },
+        {
+          "end": 7.36,
+          "start": 7.04,
+          "text": "handle"
+        },
+        {
+          "end": 7.44,
+          "start": 7.36,
+          "text": "in"
+        },
+        {
+          "end": 7.52,
+          "start": 7.44,
+          "text": "it"
+        }
+      ],
+      "text": "Sorry, Gov. Did it happen here? Downstairs? It's fully kicking off down there. Some fights. But nothing I can't handle in it."
+    }
+  }
+}
