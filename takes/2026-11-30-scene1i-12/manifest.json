@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1i-12",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.41091",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-12",
+      "text": "Why are you here in my room? What has happened to your face?",
+      "direction": "exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt] Why are you here in my room? What has happened to your face?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:58:16.684349+00:00",
+      "file": "S1-12-t01.wav",
+      "sha256": "f3aea571f64a5078fe268d2a883a990976f30b7a9d5a5a604ab58a24015ef313",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00195,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-12",
+      "text": "Why are you here in my room? What has happened to your face?",
+      "direction": "exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt] Why are you here in my room? What has happened to your face?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:58:17.419813+00:00",
+      "file": "S1-12-t02.wav",
+      "sha256": "2998b2242d1a5262fcc0f7d2c6dac739a3f800abcf7507eb4aa05e545f25dcca",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00195,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-12",
+      "text": "Why are you here in my room? What has happened to your face?",
+      "direction": "exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt] Why are you here in my room? What has happened to your face?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:58:18.062672+00:00",
+      "file": "S1-12-t03.wav",
+      "sha256": "90e44fafad16585bbb2c7bfb0ee4179ec267a5ce9c50e8eafbdd42c5401bae0c",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00195,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-12",
+      "text": "Why are you here in my room? What has happened to your face?",
+      "direction": "exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[exhausted and wired, two days awake, talking quickly and low, quiet, not emphatic, weary rather than cruel, she sees that he is hurt] Why are you here in my room? What has happened to your face?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:58:19.038888+00:00",
+      "file": "S1-12-t04.wav",
+      "sha256": "49e83d4b93b8c0aa848316089a005c7d957a0bda5d5fd19ac4ed5d659f08731a",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00195,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.41091",
+    "package_balance": 250000
+  }
+}

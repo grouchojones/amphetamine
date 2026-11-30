@@ -1,0 +1,227 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-03-t01.wav": {
+      "duration": 3.3436875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f9fc7e8e-a0fd-4e24-b633-6bbe26147950",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I'm"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "not"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "really"
+        },
+        {
+          "end": 0.8,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 1.52,
+          "start": 0.8,
+          "text": "tart"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "just"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "dressed"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "as"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "one"
+        }
+      ],
+      "text": "I'm not really a tart, just dressed as one."
+    },
+    "S1-03-t02.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cde8116c-8265-4f03-b94b-a0c70bacaec9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I'm"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "not"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "really"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 1.52,
+          "start": 0.88,
+          "text": "tart"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "just"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "dressed"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "as"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "one"
+        }
+      ],
+      "text": "I'm not really a tart, just dressed as one."
+    },
+    "S1-03-t03.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c6db9f83-c062-412b-9286-f357d18dae9c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "I'm"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "not"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "really"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "a"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "tart"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "just"
+        },
+        {
+          "end": 2.32,
+          "start": 2.0,
+          "text": "dressed"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "as"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "one"
+        }
+      ],
+      "text": "I'm not really a tart, just dressed as one."
+    },
+    "S1-03-t04.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bb78e3fb-5ff3-4f5f-a8cc-a9e2bb2e6142",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I'm"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "not"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "really"
+        },
+        {
+          "end": 0.72,
+          "start": 0.72,
+          "text": "a"
+        },
+        {
+          "end": 1.36,
+          "start": 0.72,
+          "text": "tart"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "just"
+        },
+        {
+          "end": 2.4,
+          "start": 2.0,
+          "text": "dressed"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "as"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "one"
+        }
+      ],
+      "text": "I'm not really a tart, just dressed as one."
+    }
+  }
+}

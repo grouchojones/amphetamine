@@ -1,0 +1,327 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-06-t01.wav": {
+      "duration": 4.644,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f0b11ac9-9e2d-4d31-9592-608b6091e875",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "In"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "case"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "let's"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "have"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "a"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "drink"
+        },
+        {
+          "end": 2.32,
+          "start": 2.32,
+          "text": "The"
+        },
+        {
+          "end": 2.8,
+          "start": 2.32,
+          "text": "bourbon's"
+        },
+        {
+          "end": 3.2,
+          "start": 2.8,
+          "text": "real"
+        },
+        {
+          "end": 3.52,
+          "start": 3.44,
+          "text": "Would"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "you"
+        },
+        {
+          "end": 3.84,
+          "start": 3.6,
+          "text": "like"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "some"
+        }
+      ],
+      "text": "In that case, let's have a drink. The bourbon's real. Would you like some?"
+    },
+    "S1-06-t02.wav": {
+      "duration": 4.551125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "886aac17-171c-40b2-9793-12be634bfcad",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "In"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "case"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "let's"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "have"
+        },
+        {
+          "end": 1.28,
+          "start": 1.28,
+          "text": "a"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "drink"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "The"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "bourbon's"
+        },
+        {
+          "end": 3.2,
+          "start": 2.72,
+          "text": "real"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "Would"
+        },
+        {
+          "end": 3.52,
+          "start": 3.44,
+          "text": "you"
+        },
+        {
+          "end": 3.76,
+          "start": 3.52,
+          "text": "like"
+        },
+        {
+          "end": 4.08,
+          "start": 3.76,
+          "text": "some"
+        }
+      ],
+      "text": "In that case, let's have a drink. The bourbon's real. Would you like some?"
+    },
+    "S1-06-t03.wav": {
+      "duration": 4.2260625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f28e2684-2444-4c9f-b537-2db541703011",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "In"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "case"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "let's"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "have"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "a"
+        },
+        {
+          "end": 1.68,
+          "start": 1.2,
+          "text": "drink"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "The"
+        },
+        {
+          "end": 2.4,
+          "start": 2.0,
+          "text": "bourbon's"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "real"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "Would"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "you"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "like"
+        },
+        {
+          "end": 3.84,
+          "start": 3.52,
+          "text": "some"
+        }
+      ],
+      "text": "In that case, let's have a drink. The bourbon's real. Would you like some?"
+    },
+    "S1-06-t04.wav": {
+      "duration": 4.5975625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "172677ac-3ec2-4a90-aa8b-73a9cc3474bf",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "In"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "case"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "let's"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "have"
+        },
+        {
+          "end": 1.28,
+          "start": 1.28,
+          "text": "a"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "drink"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "The"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "bourbon's"
+        },
+        {
+          "end": 2.96,
+          "start": 2.56,
+          "text": "real"
+        },
+        {
+          "end": 3.52,
+          "start": 3.44,
+          "text": "Would"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "you"
+        },
+        {
+          "end": 3.84,
+          "start": 3.6,
+          "text": "like"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "some"
+        }
+      ],
+      "text": "In that case, let's have a drink. The bourbon's real. Would you like some?"
+    }
+  }
+}
