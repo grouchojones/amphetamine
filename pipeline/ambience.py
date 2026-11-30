@@ -8,6 +8,7 @@ import numpy as np
 import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 from wind import moan
+from traffic import cars as car_passes
 
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser()
@@ -72,6 +73,8 @@ while c < a.seconds - 4:
         T += np.stack([x * np.sqrt(1 - pan), x * np.sqrt(pan)], 1)
     c += rng.uniform(12, 26)
 T = loud(T, a.traffic_db)
+# noise swells superseded (they read as surf); draws kept so later layers do not change
+T = car_passes(n, sr, cars, a.traffic_db, SEED + 21)
 
 # horns: irregular, roughly one in 40 s, far and reverberant
 ir2 = rng.standard_normal((int(2.2 * sr), 2)) * np.exp(-np.arange(int(2.2 * sr)) / sr * 2.6)[:, None]

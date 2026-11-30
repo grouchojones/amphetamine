@@ -8,6 +8,7 @@ import numpy as np
 import soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 from wind import moan
+from traffic import cars as car_passes
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True)
 ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-31); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=None, help="time of the word house, s; default 4.18 s into B6"); ap.add_argument("--traffic-db", type=float, default=-27)
@@ -49,6 +50,9 @@ for c in centres:
         pan = np.clip(.5 + .4 * d * rng.choice([-1, 1]), .1, .9); T += np.stack([x * np.sqrt(1 - pan), x * np.sqrt(pan)], 1)
 ks = np.abs(T).sum(1); T = T / np.sqrt((T[ks > .3 * ks.max()] ** 2).mean()) * 10 ** (a.traffic_db / 20)
 T *= np.clip((n / sr - t) / 4, 0, 1)[:, None]
+# the noise swells above read as surf and are superseded; their draws are kept so later layers do not change
+T = car_passes(n, sr, centres, a.traffic_db, SEED + 20)
+T *= np.clip(t / 2, 0, 1)[:, None] * np.clip((n / sr - t) / 4, 0, 1)[:, None]
 
 # music: 124 bpm kick, off-beat hat, two-chord minor stabs; then low-passed and reverberated (next room)
 beat = 60 / 124; dry = np.zeros(n); kl = np.arange(int(.35 * sr)) / sr
