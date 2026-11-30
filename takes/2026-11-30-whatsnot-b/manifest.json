@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-whatsnot-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.54905",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing] <emphasis>What’s</emphasis> <soft>not?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:22:42.468004+00:00",
+      "file": "S1-02-t01.wav",
+      "sha256": "eacc5eb2f60fe28712c94db51384a0f5f41afd1f829d804a471d520e3764337e",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00167,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing] <emphasis>What’s</emphasis> <soft>not?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:22:43.068577+00:00",
+      "file": "S1-02-t02.wav",
+      "sha256": "807280cbb0012729be959cf596fde63f580bbe0884013d1f5b16a154f7840615",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00167,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing] <emphasis>What’s</emphasis> <soft>not?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:22:43.558097+00:00",
+      "file": "S1-02-t03.wav",
+      "sha256": "613a55674d18084b9e871064625f15bbde53df7dca2fc1b3c56f6ae7cae1b69d",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00167,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[barely above a murmur, hurt and tired, puzzled, the weight on the first word, the second word falling away to nothing] <emphasis>What’s</emphasis> <soft>not?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T06:22:43.970217+00:00",
+      "file": "S1-02-t04.wav",
+      "sha256": "af063520e19290c1e5464747faae4e73a73b8dfc9fc0f33ca4698c341460ff43",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00167,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.54905",
+    "package_balance": 250000
+  }
+}
