@@ -6,8 +6,9 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 ROOT = Path(__file__).resolve().parent.parent
-ap = argparse.ArgumentParser(); ap.add_argument("--label", required=True); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--label", required=True); ap.add_argument("--b5", help="override the B5 take"); a = ap.parse_args()
 raw = (ROOT / "casting" / "selections.json").read_bytes(); S = json.loads(raw)
+if a.b5: S["B5"] = {"file": a.b5, "status": "override"}
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 sr, parts, rows, t = 44100, [], [], 0.0
 for u in [f"B{i}" for i in range(1, 8)]:

@@ -12,7 +12,7 @@ from traffic import cars as car_passes
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True)
 ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-31); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=None, help="time of the word house, s; default 4.18 s into B6"); ap.add_argument("--traffic-db", type=float, default=-27)
-ap.add_argument("--clean", action="store_true", help="band-limited stabs, full drum decays, no hats, steeper filters, dithered output")
+ap.add_argument("--breath-len", type=float, default=.52, help="where B5's breath ends, s into B5; the music enters there"); ap.add_argument("--clean", action="store_true", help="band-limited stabs, full drum decays, no hats, steeper filters, dithered output")
 a = ap.parse_args(); SEED, PRE, TAIL = 1998, 5.0, 12.0
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 man = json.loads((a.run / "manifest.json").read_text()); src = a.run / "soliloquy-dry.wav"
@@ -72,7 +72,7 @@ def stab(fs, d=.3):
     return sum(np.sign(np.sin(2 * np.pi * f * s)) for f in fs) * np.exp(-s * 9) * .10
 A, F = [110, 164.8, 220, 261.6], [87.3, 130.8, 174.6, 220]
 # the beat grid starts on the end of B5's breath: 0.54 s of breath cut in, less the assembly's 0.02 s trim
-m0 = at["B5"] + .52; a.melody_at = a.melody_at if a.melody_at is not None else b6 + 4.18
+m0 = at["B5"] + a.breath_len; a.melody_at = a.melody_at if a.melody_at is not None else b6 + 4.18
 for k in range(int((n / sr - m0) / beat)):
     add(kick, m0 + k * beat)
     if not a.clean: add(hat, m0 + (k + .5) * beat)
