@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-02-t01.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "67c8659e-e9bf-4ff3-9f6e-416acbf74d02",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02-t02.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "408f695e-cf9d-424b-a768-2953070912f8",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02-t03.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "451f0ef3-d71e-42f6-9b8f-7dfaee71e1c4",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    },
+    "S1-02-t04.wav": {
+      "duration": 1.161,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6d90a6e7-9b2d-445f-b4d4-8aa2eda6e7e9",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "not"
+        }
+      ],
+      "text": "What's not?"
+    }
+  }
+}

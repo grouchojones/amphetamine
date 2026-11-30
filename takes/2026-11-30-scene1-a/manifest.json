@@ -1,0 +1,117 @@
+{
+  "run": "2026-11-30-scene1-a",
+  "tool": "pipeline/scene.py",
+  "tool_sha256": "742b4c3f3a0f375b530ed8b6d7c58cc23db8551b2a7d558bfb3b922775072432",
+  "args": {
+    "units": "direction/scene1.json",
+    "takes": "casting/scene1-takes.json",
+    "ambience": "takes/2026-11-30-ambience-c",
+    "label": "scene1-a",
+    "lead": 7.0,
+    "room_db": -4.0,
+    "gain": 0.79,
+    "bed_offset": 60.0,
+    "tail": 6.0
+  },
+  "silence_after_s": {
+    "S1-01": 0.9,
+    "S1-02": 1.0,
+    "S1-03": 1.0,
+    "S1-04": 0.6,
+    "S1-05": 1.4,
+    "S1-06": 0.9,
+    "S1-07": 5.5,
+    "S1-08": 0.9,
+    "S1-09": 1.2,
+    "S1-10": 0.9,
+    "S1-11": 1.6,
+    "S1-12": 0
+  },
+  "parts": [
+    {
+      "unit": "S1-01",
+      "voice": "W",
+      "file": "takes/2026-11-30-scene1-01/S1-01-t04.wav",
+      "sha256": "65083429d15af4a3076af68361bfa6aaaf3247538ba75940f1bc6f88a2763bb3",
+      "starts_at_s": 7.0
+    },
+    {
+      "unit": "S1-02",
+      "voice": "G",
+      "file": "takes/2026-11-30-scene1-02/S1-02-t01.wav",
+      "sha256": "a19606607b1c3b8491efb823000ec9c1f48eb05d6bd69ca920c77f6c17802d69",
+      "starts_at_s": 10.58
+    },
+    {
+      "unit": "S1-03",
+      "voice": "W",
+      "file": "takes/2026-11-30-scene1-03/S1-03-t01.wav",
+      "sha256": "f8a9279ff62f5264b3ac1f8c62ec78a550cbcce19be731058e53deec1b40adf2",
+      "starts_at_s": 12.41
+    },
+    {
+      "unit": "S1-04",
+      "voice": "G",
+      "file": "takes/2026-11-30-scene1-04/S1-04-t01.wav",
+      "sha256": "14977f7e3204cf25d634c2aa900897e524f89d9ddbfd32ce6e2a50fc74008e64",
+      "starts_at_s": 15.82
+    },
+    {
+      "unit": "S1-05",
+      "voice": "G",
+      "file": "takes/2026-11-30-scene1-05/S1-05-t01.wav",
+      "sha256": "f98c18509705cdd8c854f2d94f5be3b83f4e880d23500d8ffab6606b61a3a9ab",
+      "starts_at_s": 22.15
+    },
+    {
+      "unit": "S1-06",
+      "voice": "W",
+      "file": "takes/2026-11-30-scene1-06/S1-06-t01.wav",
+      "sha256": "97ab71bdf0b1640e5e12bd73373215ccb2328bb08470e7ece7823804d93414e3",
+      "starts_at_s": 25.93
+    },
+    {
+      "unit": "S1-07",
+      "voice": "G",
+      "file": "takes/2026-11-30-scene1-07/S1-07-t01.wav",
+      "sha256": "45363ee5a0f2ddce19d53d409db732ca22244c004f00280cdbd2a6340b289298",
+      "starts_at_s": 31.12
+    },
+    {
+      "unit": "S1-08",
+      "voice": "W",
+      "file": "takes/2026-11-30-scene1-08/S1-08-t01.wav",
+      "sha256": "974c38530d6cadb71ae7f58807842d69faaecbecfb82d0de703e91e4401a9969",
+      "starts_at_s": 38.35
+    },
+    {
+      "unit": "S1-09",
+      "voice": "W",
+      "file": "takes/2026-11-30-scene1-09/S1-09-t01.wav",
+      "sha256": "9da37524b98f7a58ae8a82e79504f5031ae033ec6c37cc1ba9bb7a351c41da9e",
+      "starts_at_s": 45.2
+    },
+    {
+      "unit": "S1-10",
+      "voice": "G",
+      "file": "takes/2026-11-30-scene1-10/S1-10-t01.wav",
+      "sha256": "be48fc41fdb8b50e60515acf90601ad2f9a5dc5cc38eb4fdd365aa105184a03b",
+      "starts_at_s": 49.57
+    },
+    {
+      "unit": "S1-11",
+      "voice": "G",
+      "file": "takes/2026-11-30-scene1-11/S1-11-t01.wav",
+      "sha256": "14e62013236538a8cf22311a481b3e5cd8914173bb2e2e34a67c6997ce090140",
+      "starts_at_s": 52.58
+    },
+    {
+      "unit": "S1-12",
+      "voice": "W",
+      "file": "takes/2026-11-30-scene1-12/S1-12-t01.wav",
+      "sha256": "0575a7ec115550aa0bdf1d62c99b8663a764e8f17d15d8d6913ee13530ca1f23",
+      "starts_at_s": 55.25
+    }
+  ],
+  "final_gain": 0.79
+}

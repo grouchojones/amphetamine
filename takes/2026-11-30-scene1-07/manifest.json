@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1-07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:17.343833+00:00",
+      "file": "S1-07-t01.wav",
+      "sha256": "45363ee5a0f2ddce19d53d409db732ca22244c004f00280cdbd2a6340b289298",
+      "input_bytes": 127,
+      "cost_usd_estimated": 0.00127,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:17.871823+00:00",
+      "file": "S1-07-t02.wav",
+      "sha256": "cfff42e285d7fc091efbc93bd9599ccd92c92565dd590246d481b2c2529b2a8d",
+      "input_bytes": 127,
+      "cost_usd_estimated": 0.00127,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:18.344326+00:00",
+      "file": "S1-07-t03.wav",
+      "sha256": "ea560c337c7a50263b39ce8bccde865957d6aa71bbf0076225dcc74aecdeed65",
+      "input_bytes": 127,
+      "cost_usd_estimated": 0.00127,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-07",
+      "text": "Thanks, yes I would.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, formal politeness, quietly grateful] Thanks, yes I would.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:18.877960+00:00",
+      "file": "S1-07-t04.wav",
+      "sha256": "7658d8e68b734cf4e8b38ad9b164f2ff89a7bd8ae475a5e1bba4bb4ead730ae7",
+      "input_bytes": 127,
+      "cost_usd_estimated": 0.00127,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1-09",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-09",
+      "text": "Who are you? Why are you spouting it too?",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little] Who are you? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:31.280593+00:00",
+      "file": "S1-09-t01.wav",
+      "sha256": "9da37524b98f7a58ae8a82e79504f5031ae033ec6c37cc1ba9bb7a351c41da9e",
+      "input_bytes": 201,
+      "cost_usd_estimated": 0.00201,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-09",
+      "text": "Who are you? Why are you spouting it too?",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little] Who are you? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:32.084264+00:00",
+      "file": "S1-09-t02.wav",
+      "sha256": "ef41b1fbf746c765d76e0d17cb048704fa558930294231386d1e15cb863da976",
+      "input_bytes": 201,
+      "cost_usd_estimated": 0.00201,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-09",
+      "text": "Who are you? Why are you spouting it too?",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little] Who are you? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:32.804966+00:00",
+      "file": "S1-09-t03.wav",
+      "sha256": "16a0b46d61a56d1199f9932bd9da2c3222f2dd535c23443fbb97d4e784eba334",
+      "input_bytes": 201,
+      "cost_usd_estimated": 0.00201,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-09",
+      "text": "Who are you? Why are you spouting it too?",
+      "direction": "low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low in the chest, barely lifting her voice, two days without sleep, unhurried, letting the end of the line fall, curious now, the tiredness thinning a little] Who are you? Why are you spouting it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:33.602518+00:00",
+      "file": "S1-09-t04.wav",
+      "sha256": "f949ff88b890b0449020cfc4c3168282169d6738d2166c827c9d8221079b80b9",
+      "input_bytes": 201,
+      "cost_usd_estimated": 0.00201,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.81334",
+    "package_balance": 250000
+  }
+}

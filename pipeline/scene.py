@@ -1,0 +1,46 @@
+"""Assemble a two-voice scene over the steady bed. Ghost: dry, centred, unprocessed. Woman: in the room (pan, level, distance, short room tail).
+    python pipeline/scene.py direction/scene1.json casting/scene1-takes.json --ambience takes/<ambience> --label scene1-a
+"""
+import argparse, datetime, hashlib, json
+from pathlib import Path
+import numpy as np
+import soundfile as sf
+from scipy.signal import butter, sosfilt, fftconvolve
+ROOT = Path(__file__).resolve().parent.parent
+ap = argparse.ArgumentParser(); ap.add_argument("units"); ap.add_argument("takes"); ap.add_argument("--ambience", required=True); ap.add_argument("--label", required=True)
+ap.add_argument("--lead", type=float, default=7.0); ap.add_argument("--room-db", type=float, default=-4.0, help="Woman, relative to the Ghost"); ap.add_argument("--gain", type=float, default=.79)
+ap.add_argument("--bed-offset", type=float, default=60.0); ap.add_argument("--tail", type=float, default=6.0)
+a = ap.parse_args(); sr = 44100
+U = json.loads((ROOT / a.units).read_text(encoding="utf-8")); T = json.loads((ROOT / a.takes).read_text(encoding="utf-8"))
+out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
+def trim(p):
+    x, s = sf.read(ROOT / p); assert s == sr and x.ndim == 1
+    n = sr // 100; db = 20 * np.log10(np.sqrt((x[:len(x)//n*n].reshape(-1, n)**2).mean(1)) + 1e-9)
+    k = np.where(db > np.percentile(db, 95) - 45)[0]; y = x[max(0, k[0] - 2) * n:min(len(x), (k[-1] + 6) * n)].copy()
+    r = np.linspace(0, 1, sr // 200); y[:len(r)] *= r; y[-len(r):] *= r[::-1]; return y
+rng = np.random.default_rng(1998); L = int(.55 * sr); ir = rng.standard_normal((L, 2)) * np.exp(-np.arange(L) / sr * 9)[:, None]
+for d, g in ((.011, .5), (.019, .4), (.031, .3), (.047, .2)): ir[int(d * sr), 0] += g * 8; ir[int((d + .004) * sr), 1] += g * 8
+ir = sosfilt(butter(2, 5200, fs=sr, output="sos"), ir, axis=0); ir *= .16 / np.sqrt((ir ** 2).sum(0))
+def room(y):  # a step back: less top, less close bass, left of centre, a short room around it
+    y = sosfilt(butter(1, 7500, fs=sr, output="sos"), sosfilt(butter(1, 110, "high", fs=sr, output="sos"), y))
+    d = np.stack([y * .92, y * .62], 1); w = np.stack([fftconvolve(y, ir[:, c])[:len(y) + L] for c in (0, 1)], 1)
+    z = np.zeros((len(y) + L, 2)); z[:len(y)] += d; z[:len(w)] += w * 1.6; return z * 10 ** (a.room_db / 20)
+parts, t, rows = [], a.lead, []
+for i, (u, v) in enumerate((k, v) for k, v in U.items() if k[0] != "_"):
+    y = trim(T["takes"][u]); z = room(y) if v["voice"] == "W" else np.stack([y, y], 1)
+    parts.append((t, z)); rows.append({"unit": u, "voice": v["voice"], "file": T["takes"][u], "sha256": hashlib.sha256((ROOT / T["takes"][u]).read_bytes()).hexdigest(), "starts_at_s": round(t, 2)})
+    t += len(y) / sr + T["silence_after_s"].get(u, .7)
+n = int((t + a.tail) * sr); mix = np.zeros((n, 2))
+for s, z in parts: i = int(s * sr); m = min(len(z), n - i); mix[i:i + m] += z[:m]
+o = int(a.bed_offset * sr); st = {k: sf.read(ROOT / a.ambience / f"stem-{k}.wav")[0][o:o + n] for k in ("wind", "traffic", "horns", "music", "bass")}
+assert all(len(x) == n for x in st.values()), "ambience too short"
+tt = np.arange(n) / sr
+# the unseen door: music swells as she comes in, cuts with the door, then the low pulse below
+door = np.interp(tt, [0, 2.2, 4.6, 5.2, 5.6, a.lead], [1, 1, 5.5, 5.5, 1, 1])
+hp = sosfilt(butter(1, 60, "high", fs=sr, output="sos"), st["music"], axis=0)
+st["music"] = hp * door[:, None]; st["bass"] = st["bass"] * np.minimum(door, 2.0)[:, None]
+bed = sum(st.values()) * np.clip((n / sr - tt) / 3, 0, 1)[:, None]
+mix = (mix + bed) * a.gain; pk = np.abs(mix).max(); g = min(1, .97 / pk); mix *= g
+sf.write(out / "scene.wav", mix, sr, subtype="PCM_16"); sf.write(out / "stem-bed.wav", bed * a.gain * g, sr, subtype="PCM_16")
+(out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/scene.py", "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "args": vars(a), "silence_after_s": T["silence_after_s"], "parts": rows, "final_gain": round(float(a.gain * g), 4)}, indent=2) + "\n")
+print("length", round(n / sr, 1), "gain", round(g, 3), [(r["unit"], r["starts_at_s"]) for r in rows])

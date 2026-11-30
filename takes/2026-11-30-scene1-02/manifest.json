@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1-02",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled] What’s not?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:30:39.597615+00:00",
+      "file": "S1-02-t01.wav",
+      "sha256": "a19606607b1c3b8491efb823000ec9c1f48eb05d6bd69ca920c77f6c17802d69",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled] What’s not?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:30:40.047440+00:00",
+      "file": "S1-02-t02.wav",
+      "sha256": "e5852425275d62a865d86b71217d2eda5551237e951ea569b647b66fdf9e9933",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled] What’s not?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:30:40.418630+00:00",
+      "file": "S1-02-t03.wav",
+      "sha256": "65993ca820affa99b17327a9b704c3a964aeae8a7c82858db5e4e0aba81dda0d",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-02",
+      "text": "What’s not?",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a real question, gently puzzled] What’s not?",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:30:41.352342+00:00",
+      "file": "S1-02-t04.wav",
+      "sha256": "39080fcb2373711779c7a85bea6adf8be81ae6195f37b0b2f5f92dbc7667f8f4",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  }
+}

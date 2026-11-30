@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1-05",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:04.741801+00:00",
+      "file": "S1-05-t01.wav",
+      "sha256": "f98c18509705cdd8c854f2d94f5be3b83f4e880d23500d8ffab6606b61a3a9ab",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:05.387345+00:00",
+      "file": "S1-05-t02.wav",
+      "sha256": "2b9f35cf1b105726c6ce44dc1426a442a41978c5385ee9c1531b74688053b0e6",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:07.008811+00:00",
+      "file": "S1-05-t03.wav",
+      "sha256": "2fe70ca27ce5f3b128e17f98c43ea1136b84e0efb557e07099bd28fb9827f2e8",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-05",
+      "text": "The world is everything that is the case.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a second quotation laid down beside the first, mild and certain] The world is everything that is the case.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:07.764184+00:00",
+      "file": "S1-05-t04.wav",
+      "sha256": "7c89cc6b627fb527b93db9941dedcdf44ced6aa0f8fdcda2c7b5d2df5bdc5526",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  }
+}

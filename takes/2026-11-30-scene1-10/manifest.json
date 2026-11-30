@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1-10",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.81334",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:37.118610+00:00",
+      "file": "S1-10-t01.wav",
+      "sha256": "be48fc41fdb8b50e60515acf90601ad2f9a5dc5cc38eb4fdd365aa105184a03b",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:38.114035+00:00",
+      "file": "S1-10-t02.wav",
+      "sha256": "73cc027f3380a957e1ba60bc1ecb62e4420434e481d8816b67ed6b1fad5e4752",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:38.920844+00:00",
+      "file": "S1-10-t03.wav",
+      "sha256": "f850c98f44774accae9e71b013e8c2f1c2e0daac3f8087c44e77d059763c31a3",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-10",
+      "text": "It seemed like a good enough place to start.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, a small private smile] It seemed like a good enough place to start.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:39.462858+00:00",
+      "file": "S1-10-t04.wav",
+      "sha256": "33420372c1349d301ad99535b0c558905a71cbe46d2b04e6c6b4bc6f69002b77",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.78419",
+    "package_balance": 250000
+  }
+}

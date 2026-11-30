@@ -1,0 +1,367 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-08-t01.wav": {
+      "duration": 6.5945,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "71056711-813c-49c3-8a6d-a4500987697d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "An"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "armchair"
+        },
+        {
+          "end": 1.52,
+          "start": 0.56,
+          "text": "philosopher"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "eh"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "My"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "man's"
+        },
+        {
+          "end": 2.72,
+          "start": 2.72,
+          "text": "a"
+        },
+        {
+          "end": 3.44,
+          "start": 2.72,
+          "text": "philosopher"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "He"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "spouts"
+        },
+        {
+          "end": 4.64,
+          "start": 4.16,
+          "text": "reams"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "of"
+        },
+        {
+          "end": 4.88,
+          "start": 4.72,
+          "text": "that"
+        },
+        {
+          "end": 5.2,
+          "start": 4.88,
+          "text": "shit"
+        },
+        {
+          "end": 5.6,
+          "start": 5.28,
+          "text": "every"
+        },
+        {
+          "end": 6.0,
+          "start": 5.6,
+          "text": "day"
+        }
+      ],
+      "text": "An armchair philosopher, eh? My man's a philosopher. He spouts reams of that shit every day."
+    },
+    "S1-08-t02.wav": {
+      "duration": 6.9195625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "12629d45-7ba1-4853-8a74-0cfaf40d77b8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "An"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "armchair"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "philosopher"
+        },
+        {
+          "end": 1.52,
+          "start": 1.12,
+          "text": "eh"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "My"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "man's"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "a"
+        },
+        {
+          "end": 3.36,
+          "start": 2.72,
+          "text": "philosopher"
+        },
+        {
+          "end": 3.92,
+          "start": 3.76,
+          "text": "He"
+        },
+        {
+          "end": 4.32,
+          "start": 3.92,
+          "text": "spouts"
+        },
+        {
+          "end": 4.8,
+          "start": 4.32,
+          "text": "reams"
+        },
+        {
+          "end": 4.88,
+          "start": 4.8,
+          "text": "of"
+        },
+        {
+          "end": 5.12,
+          "start": 4.88,
+          "text": "that"
+        },
+        {
+          "end": 5.52,
+          "start": 5.12,
+          "text": "shit"
+        },
+        {
+          "end": 6.0,
+          "start": 5.6,
+          "text": "every"
+        },
+        {
+          "end": 6.4,
+          "start": 6.0,
+          "text": "day"
+        }
+      ],
+      "text": "An armchair philosopher, eh? My man's a philosopher. He spouts reams of that shit every day."
+    },
+    "S1-08-t03.wav": {
+      "duration": 6.78025,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6aadca29-4d11-4f0f-b916-8727ec7f40e1",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "An"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "armchair"
+        },
+        {
+          "end": 1.52,
+          "start": 0.64,
+          "text": "philosopher"
+        },
+        {
+          "end": 1.52,
+          "start": 1.52,
+          "text": "eh"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "My"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "man's"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "a"
+        },
+        {
+          "end": 3.6,
+          "start": 2.88,
+          "text": "philosopher"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "He"
+        },
+        {
+          "end": 4.56,
+          "start": 4.16,
+          "text": "spouts"
+        },
+        {
+          "end": 5.04,
+          "start": 4.56,
+          "text": "reams"
+        },
+        {
+          "end": 5.2,
+          "start": 5.04,
+          "text": "of"
+        },
+        {
+          "end": 5.36,
+          "start": 5.2,
+          "text": "that"
+        },
+        {
+          "end": 5.76,
+          "start": 5.36,
+          "text": "shit"
+        },
+        {
+          "end": 6.0,
+          "start": 5.76,
+          "text": "every"
+        },
+        {
+          "end": 6.4,
+          "start": 6.0,
+          "text": "day"
+        }
+      ],
+      "text": "An armchair philosopher, eh? My man's a philosopher. He spouts reams of that shit every day."
+    },
+    "S1-08-t04.wav": {
+      "duration": 7.1981875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4fbc3559-d605-4f18-999d-e166aafa5a3e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "An"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "armchair"
+        },
+        {
+          "end": 1.52,
+          "start": 0.64,
+          "text": "philosopher"
+        },
+        {
+          "end": 1.52,
+          "start": 1.52,
+          "text": "eh"
+        },
+        {
+          "end": 2.64,
+          "start": 2.4,
+          "text": "My"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "man's"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "a"
+        },
+        {
+          "end": 3.68,
+          "start": 2.96,
+          "text": "philosopher"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "He"
+        },
+        {
+          "end": 4.56,
+          "start": 4.16,
+          "text": "spouts"
+        },
+        {
+          "end": 5.12,
+          "start": 4.56,
+          "text": "reams"
+        },
+        {
+          "end": 5.2,
+          "start": 5.12,
+          "text": "of"
+        },
+        {
+          "end": 5.44,
+          "start": 5.2,
+          "text": "that"
+        },
+        {
+          "end": 5.92,
+          "start": 5.44,
+          "text": "shit"
+        },
+        {
+          "end": 6.32,
+          "start": 5.92,
+          "text": "every"
+        },
+        {
+          "end": 6.72,
+          "start": 6.32,
+          "text": "day"
+        }
+      ],
+      "text": "An armchair philosopher, eh? My man's a philosopher. He spouts reams of that shit every day."
+    }
+  }
+}

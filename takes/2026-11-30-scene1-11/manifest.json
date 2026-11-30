@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1-11",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.78419",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:44.442869+00:00",
+      "file": "S1-11-t01.wav",
+      "sha256": "14e62013236538a8cf22311a481b3e5cd8914173bb2e2e34a67c6997ce090140",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:44.872542+00:00",
+      "file": "S1-11-t02.wav",
+      "sha256": "6cde190a49bdad7a19732615e605130d24bdd71a98ae0145b0a2150fa15ea5ce",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:46.029882+00:00",
+      "file": "S1-11-t03.wav",
+      "sha256": "756f039e54d3ae0de40a261ec4e8cd37391ce6f7b68024558377b527686d143d",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-11",
+      "text": "So it begins.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, quiet, settled, almost to himself] So it begins.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:46.527543+00:00",
+      "file": "S1-11-t04.wav",
+      "sha256": "067dfda77eb6f99fafe345151d7306c40b8eddd7ce826248382169bfaac7f7f7",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.78419",
+    "package_balance": 250000
+  }
+}

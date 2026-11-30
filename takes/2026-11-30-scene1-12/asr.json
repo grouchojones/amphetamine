@@ -1,0 +1,307 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-12-t01.wav": {
+      "duration": 4.365375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "05416585-fdda-4cc4-8f18-17b418df5ba9",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Why"
+        },
+        {
+          "end": 0.32,
+          "start": 0.32,
+          "text": "are"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "you"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "here"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "in"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "my"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "room"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "What"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "has"
+        },
+        {
+          "end": 3.04,
+          "start": 2.72,
+          "text": "happened"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "to"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "your"
+        },
+        {
+          "end": 4.0,
+          "start": 3.28,
+          "text": "face"
+        }
+      ],
+      "text": "Why are you here in my room? What has happened to your face?"
+    },
+    "S1-12-t02.wav": {
+      "duration": 4.969125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "54611094-09e0-4bfb-a4ea-e7a5df383c13",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "are"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "you"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "here"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "in"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "my"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "room"
+        },
+        {
+          "end": 2.8,
+          "start": 2.56,
+          "text": "What"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "has"
+        },
+        {
+          "end": 3.28,
+          "start": 2.96,
+          "text": "happened"
+        },
+        {
+          "end": 3.36,
+          "start": 3.36,
+          "text": "to"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "your"
+        },
+        {
+          "end": 4.32,
+          "start": 3.52,
+          "text": "face"
+        }
+      ],
+      "text": "Why are you here in my room? What has happened to your face?"
+    },
+    "S1-12-t03.wav": {
+      "duration": 3.808125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5b409c82-c7be-4549-a64c-7040a265ffb6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "are"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "here"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "in"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "my"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "room"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "What"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "has"
+        },
+        {
+          "end": 2.8,
+          "start": 2.56,
+          "text": "happened"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "to"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "your"
+        },
+        {
+          "end": 3.68,
+          "start": 3.04,
+          "text": "face"
+        }
+      ],
+      "text": "Why are you here in my room? What has happened to your face?"
+    },
+    "S1-12-t04.wav": {
+      "duration": 4.551125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ea6b93e8-3d62-4473-af55-a2122aa75cb7",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "are"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "you"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "here"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "in"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "my"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "room"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "What"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "has"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "happened"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "to"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "your"
+        },
+        {
+          "end": 4.08,
+          "start": 3.2,
+          "text": "face"
+        }
+      ],
+      "text": "Why are you here in my room? What has happened to your [emphasis] face?"
+    }
+  }
+}

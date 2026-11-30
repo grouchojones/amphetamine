@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-scene1-04",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:30:57.302450+00:00",
+      "file": "S1-04-t01.wav",
+      "sha256": "14977f7e3204cf25d634c2aa900897e524f89d9ddbfd32ce6e2a50fc74008e64",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:30:58.624713+00:00",
+      "file": "S1-04-t02.wav",
+      "sha256": "ab551aa8646ee2b4624f6552c8be60cfca28ebbf164e35153f64e5c55db1fae8",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:00.208837+00:00",
+      "file": "S1-04-t03.wav",
+      "sha256": "3d6a9555bbbd972118b042985bad21dbab26a608c681e0b886e1db72dbff97af",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S1-04",
+      "text": "All that we are is the result of what we've thought. What we think we become.",
+      "direction": "close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[close, soft, dry, courteous, unhurried, every word perfectly formed, reciting from memory, reaching for something to hold on to] All that we are is the result of what we've thought. What we think we become.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T05:31:01.374597+00:00",
+      "file": "S1-04-t04.wav",
+      "sha256": "607043e3d123c43ac17543140641b837304f9d3dafe85dd9937cc5b72d40ec83",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "49.85441",
+    "package_balance": 250000
+  }
+}
