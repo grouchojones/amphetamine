@@ -1,0 +1,156 @@
+{
+  "run": "2026-11-30-intro-i1-slow",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "0.40337",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "I1",
+      "text": "C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.",
+      "direction": "slower, more measured",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slower, more measured] <slow>C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T03:34:32.834447+00:00",
+      "file": "I1-t01.wav",
+      "sha256": "731ae21397814d2f46c74c29821b78f400d56a8b1392f53216111ef95401b020",
+      "input_bytes": 282,
+      "cost_usd_estimated": 0.00282,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "I1",
+      "text": "C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.",
+      "direction": "slower, more measured",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slower, more measured] <slow>C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T03:34:36.329198+00:00",
+      "file": "I1-t02.wav",
+      "sha256": "96f53d7ac9fd1ca4982838577e0f163553ed9a0e915f5902942c4bcada46ec43",
+      "input_bytes": 282,
+      "cost_usd_estimated": 0.00282,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "I1",
+      "text": "C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.",
+      "direction": "slower, more measured",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slower, more measured] <slow>C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T03:34:39.529377+00:00",
+      "file": "I1-t03.wav",
+      "sha256": "d0a38652e55e2dd3475622d43e95a0b2bdef9fe0f31f123e34c1200d4d3c3df8",
+      "input_bytes": 282,
+      "cost_usd_estimated": 0.00282,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "I1",
+      "text": "C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.",
+      "direction": "slower, more measured",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slower, more measured] <slow>C is for charlie, the consummate conman.\nA is for acid, all addled and bright.\nK is for ketamine, horse tranquiliser,\nE is for ecstasy, dancing all night,\nand S is for speed, our old Billy the whizz,\nIt just takes a dab to make everything right.</slow>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-11-30T03:34:43.532359+00:00",
+      "file": "I1-t04.wav",
+      "sha256": "15ee75125b4f4b72be13efb5e69f64410c0219203101c018c545c537ff784998",
+      "input_bytes": 282,
+      "cost_usd_estimated": 0.00282,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "0.40337",
+    "package_balance": 250000
+  }
+}

@@ -47,6 +47,11 @@ def wallet(key):
     return {"api_credit": credit, "package_balance": package}
 
 
+def intro_text(text, a):
+    body = f"<slow>{text}</slow>" if a.slow else text
+    return f"[{a.note}] {body}" if a.note else body
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("unit")
@@ -55,13 +60,15 @@ def main():
     ap.add_argument("--label", required=True)
     ap.add_argument("--tags", action="store_true", help="use direction/tagged-units.json")
     ap.add_argument("--intro", action="store_true", help="undirected text from direction/intro.json")
+    ap.add_argument("--note", help="with --intro: the director's words, sent as the leading [direction]")
+    ap.add_argument("--slow", action="store_true", help="with --intro: wrap the text in <slow>")
     ap.add_argument("--cue", help="send this text verbatim: a sound cue, not script text")
     ap.add_argument("--takes", type=int, default=1)
     a = ap.parse_args()
 
     key = api_key()
     if a.intro:
-        text, direction = json.loads((ROOT / "direction" / "intro.json").read_text(encoding="utf-8"))[a.unit], ""
+        text, direction = json.loads((ROOT / "direction" / "intro.json").read_text(encoding="utf-8"))[a.unit], a.note or ""
     else:
         text, direction = ("", "") if a.cue else unit(a.unit)
     tagged = text
@@ -70,7 +77,7 @@ def main():
         bare = re.sub(r"\[[^\]]*\]|</?[a-z]+>", "", tagged).strip()
         if bare != text:
             sys.exit(f"tagged {a.unit} changes the script text: {bare!r}")
-    sent = a.cue or (text if a.intro else f"[{direction}] {tagged}")
+    sent = a.cue or (intro_text(text, a) if a.intro else f"[{direction}] {tagged}")
     now = datetime.datetime.now(datetime.timezone.utc)
     rate = PROMO_USD_PER_MB if now < PROMO_ENDS else USD_PER_MB
     body = {
