@@ -1,0 +1,70 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-chuckle-t01.wav": {
+      "duration": 1.1145625,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "d5bb5913-2dc1-4aaf-a462-74c757f485a6",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.56,
+          "text": "ははは"
+        }
+      ],
+      "text": "[軽く笑う]ははは。"
+    },
+    "S1-chuckle-t02.wav": {
+      "duration": 3.204375,
+      "language_code": "en",
+      "request_id": "c89e1a2e-ff59-4930-b663-2442ee1fe3b9",
+      "segments": [],
+      "text": "[2秒続く：軽く笑う]"
+    },
+    "S1-chuckle-t03.wav": {
+      "duration": 1.6254375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "bb943848-d15c-4ce2-9cdb-ff79e76a7ce7",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "呵"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "呵"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "呵"
+        }
+      ],
+      "text": "[愉快地笑]呵呵呵~[吸气声]"
+    },
+    "S1-chuckle-t04.wav": {
+      "duration": 2.5078125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "7d3e0107-d096-40d3-a143-119a133f8102",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "ははは"
+        }
+      ],
+      "text": "[軽く笑う]ははは…[吸気音]"
+    }
+  }
+}

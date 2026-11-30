@@ -1,0 +1,58 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-chuckle-t01.wav": {
+      "duration": 2.13625,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "b5430de1-721f-4ca4-bf43-cafb2e1bcb3a",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 0.0,
+          "text": "ふふん"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "ふん"
+        }
+      ],
+      "text": "[軽く笑う]ふふん…[吸気音]ふん…"
+    },
+    "S1-chuckle-t02.wav": {
+      "duration": 1.2075,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "629bfa94-b7ad-4db6-a26f-6402759149f9",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "ハハ"
+        }
+      ],
+      "text": "[軽く笑う]ハハ。"
+    },
+    "S1-chuckle-t03.wav": {
+      "duration": 1.9040625,
+      "language_code": "en",
+      "request_id": "8f5610dd-ba37-4732-9c7e-e69b5ff66554",
+      "segments": [],
+      "text": "[2秒続く：ため息]"
+    },
+    "S1-chuckle-t04.wav": {
+      "duration": 4.4118125,
+      "language_code": "en",
+      "request_id": "9a402235-05e8-40a9-a600-a7956b201ad8",
+      "segments": [],
+      "text": "[3秒続く：軽く笑う]"
+    }
+  }
+}
