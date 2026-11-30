@@ -15,7 +15,7 @@ ap.add_argument("--lead", type=float, default=5.0)
 ap.add_argument("--pause", type=float, default=2.5)
 ap.add_argument("--breathe", type=float, default=0.5, help="extra seconds in pauses of 0.45 s or longer")
 ap.add_argument("--tail", type=float, default=4.0)
-ap.add_argument("--overlap", type=float, default=3.0)
+ap.add_argument("--overlap", type=float, default=4.5, help="must stay under the soliloquy lead-in, so its voice is never faded")
 a = ap.parse_args()
 sr = 44100
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"
@@ -59,11 +59,13 @@ n = len(sp)
 amb = sum(sf.read(ROOT / a.ambience / f"stem-{k}.wav")[0] for k in ("wind", "traffic", "horns"))
 assert len(amb) >= n, "ambience shorter than intro"
 t = np.arange(n) / sr
-fade = np.minimum(1, t / 2) * np.clip((n / sr - t) / a.overlap, 0, 1)
+fade = np.minimum(1, t / 2) * np.sin(np.pi / 2 * np.clip((n / sr - t) / a.overlap, 0, 1))  # equal-power out
 x = (amb[:n] * fade[:, None] + sp[:, None]) * g
 sf.write(out / "intro-bed.wav", x, sr, subtype="PCM_16")
 s = sf.read(ROOT / a.soliloquy / "soliloquy-bed.wav")[0]
 k = round(a.overlap * sr)
+assert a.overlap < json.loads((ROOT / a.soliloquy / "manifest.json").read_text())["pre_s"]
+s[:k] *= np.sin(np.pi / 2 * np.arange(k) / k)[:, None]  # equal-power in: nothing starts at full level
 j = np.zeros((n - k + len(s), 2))
 j[:n] += x; j[n - k:] += s
 peak = float(np.abs(j).max())
