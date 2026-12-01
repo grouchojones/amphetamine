@@ -80,3 +80,5 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 | spoken dialogue, not narration | a whole exchange in one request, `reference_id` array and `<|speaker:n|>` turns, a short direction per turn (`pipeline/dialogue.py`, `direction/man-dialogue-a.json`) | Words correct in 20 of 20 takes, bar ASR variants "gov" and "in it" (both T3). Director on T4's entrance: "just how i imagine him". Voice and directions changed along with the method, so the gain is not attributed to one of them. |
 
 Voice design: the API rejects `reference_text` over 150 characters, though the docs say 300 (2026-12-01).
+
+**Multi-speaker swaps speakers (2026-12-01).** After a shouted turn by the Man, the next Woman line came out in the Man's voice. "Look, he's hurt": 6 of 6 T4 takes. "There's no need to shout. We're just here": 4 of 4 of the eased takes, 0 of 2 of the originals. "So why are you here": 0 of 6. Words were right every time, so ASR does not catch it. Check every exchange take with `who.py` then `who_voice.py` (measured by voice model, heard by the director). Repair: `splice_exchange.py`, her lines generated single-voice, his kept sample for sample.

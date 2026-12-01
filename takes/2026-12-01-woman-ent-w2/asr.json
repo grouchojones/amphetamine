@@ -1,0 +1,207 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "W2-t01.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "619a6a10-f992-449e-8600-1c2f915b2730",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "There's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "no"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "need"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "to"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "shout"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "We're"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "just"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "here"
+        }
+      ],
+      "text": "There's no need to shout. We're just here."
+    },
+    "W2-t02.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f4f365b0-cfb7-4cdc-8a71-a295f4351f04",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "There's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "no"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "need"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "to"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "shout"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "We're"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "just"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "here"
+        }
+      ],
+      "text": "There's no need to shout. We're just here."
+    },
+    "W2-t03.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9a8072a4-ed48-4f59-ae73-7bf654ddf038",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "There's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "no"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "need"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "to"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "shout"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "We're"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "just"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "here"
+        }
+      ],
+      "text": "There's no need to shout. We're just here."
+    },
+    "W2-t04.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9ea3ca51-f145-4a89-aee4-05833f831c63",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "There's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "no"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "need"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "to"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "shout"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "We're"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "just"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "here"
+        }
+      ],
+      "text": "There's no need to shout. We're just here."
+    }
+  }
+}

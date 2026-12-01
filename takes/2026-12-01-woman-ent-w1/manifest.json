@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-01-woman-ent-w1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.30511",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W1",
+      "text": "Look, he's hurt.",
+      "direction": "low, quiet, weary, quick, concerned, level pitch, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, concerned, level pitch, never emphatic] Look, he's hurt.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:18.257751+00:00",
+      "file": "W1-t01.wav",
+      "sha256": "ac4774e9ce1fe63a0cb4a8ba6340ce79779f85ffc0120203934ecee0a9560434",
+      "input_bytes": 83,
+      "cost_usd_estimated": 0.00083,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "W1",
+      "text": "Look, he's hurt.",
+      "direction": "low, quiet, weary, quick, concerned, level pitch, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, concerned, level pitch, never emphatic] Look, he's hurt.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:18.784047+00:00",
+      "file": "W1-t02.wav",
+      "sha256": "2d7aedeea6400831724a506d70928af4badb0bae342c0f9f47d2cc252797164d",
+      "input_bytes": 83,
+      "cost_usd_estimated": 0.00083,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "W1",
+      "text": "Look, he's hurt.",
+      "direction": "low, quiet, weary, quick, concerned, level pitch, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, concerned, level pitch, never emphatic] Look, he's hurt.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:19.370698+00:00",
+      "file": "W1-t03.wav",
+      "sha256": "af05fa55aa14a3341c3696f19c7dd58a52f7a52202f26a77a4307fa6304b72ac",
+      "input_bytes": 83,
+      "cost_usd_estimated": 0.00083,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "W1",
+      "text": "Look, he's hurt.",
+      "direction": "low, quiet, weary, quick, concerned, level pitch, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, concerned, level pitch, never emphatic] Look, he's hurt.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:19.850394+00:00",
+      "file": "W1-t04.wav",
+      "sha256": "165fb91f9ddaa9a4e7b370e6f93723ddaa97284172ea71e214fdaf64e700f25e",
+      "input_bytes": 83,
+      "cost_usd_estimated": 0.00083,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.30511",
+    "package_balance": 250000
+  }
+}

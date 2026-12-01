@@ -53,8 +53,13 @@
     }
   },
   "director_note": "2026-12-01, on the entrance take: 'very good. we can use that. it's just how i imagine him.'",
-  "entrance_liked": "takes/2026-12-01-man-dlg-t4-e/E-t01.wav",
-  "generation": "multi-speaker exchanges via pipeline/dialogue.py, never isolated fragments",
+  "entrance_liked": "takes/2026-12-01-man-dlg-t4-e-easier/E-t03.wav",
+  "generation": "his lines from multi-speaker exchanges, speaker-checked with who_voice.py; the Woman's lines recorded separately, single-voice",
   "guv": "send as 'guvv'",
-  "defining_test": "Nietzsche in the same voice: takes exist, not yet heard by the director"
+  "defining_test": "Nietzsche: director, 2026-12-01, 'yes, the same man'; script there being edited by the director",
+  "entrance": {
+    "mix": "takes/2026-12-01-entrance-b",
+    "exchange": "takes/2026-12-01-exchange-b",
+    "status": "director, 2026-12-01: 'that's perfect'"
+  }
 }

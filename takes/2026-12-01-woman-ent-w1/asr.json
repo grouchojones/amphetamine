@@ -1,0 +1,103 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "W1-t01.wav": {
+      "duration": 1.6254375,
+      "language_code": "en",
+      "request_id": "9bf5e878-30d2-427d-afad-fcefa818fa04",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Look"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "he's"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "hurt"
+        }
+      ],
+      "text": "Look, he's hurt."
+    },
+    "W1-t02.wav": {
+      "duration": 2.043375,
+      "language_code": "en",
+      "request_id": "d3f41a2c-3a61-49a5-ab41-a389b69a6629",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Look"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "he's"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "hurt"
+        }
+      ],
+      "text": "Look, he's hurt."
+    },
+    "W1-t03.wav": {
+      "duration": 1.8111875,
+      "language_code": "en",
+      "request_id": "0524c8bf-d4da-4712-8bbd-eaa3622bd1fa",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Look"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "he's"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "hurt"
+        }
+      ],
+      "text": "Look, he's hurt."
+    },
+    "W1-t04.wav": {
+      "duration": 2.043375,
+      "language_code": "en",
+      "request_id": "a4d75f34-4376-4950-97a1-2d2ce7699ef3",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Look"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "he's"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "hurt"
+        }
+      ],
+      "text": "Look, he's hurt."
+    }
+  }
+}

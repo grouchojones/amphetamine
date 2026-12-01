@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-01-woman-ent-w3",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.30511",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W3",
+      "text": "So why are you here, when it's happening there?",
+      "direction": "low, quiet, weary, quick, dry, wry, level, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, dry, wry, level, never emphatic] So why are you here, when it's happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:49.522920+00:00",
+      "file": "W3-t01.wav",
+      "sha256": "11a9540da93ca7d2d4d624972d52cd134c7745dd453eb687b9a5616555a56341",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "W3",
+      "text": "So why are you here, when it's happening there?",
+      "direction": "low, quiet, weary, quick, dry, wry, level, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, dry, wry, level, never emphatic] So why are you here, when it's happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:50.190453+00:00",
+      "file": "W3-t02.wav",
+      "sha256": "c32960fd71ccc1bb734da8dde9b77cdaa36f7fbf731eff40bf8f7b71282286d2",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "W3",
+      "text": "So why are you here, when it's happening there?",
+      "direction": "low, quiet, weary, quick, dry, wry, level, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, dry, wry, level, never emphatic] So why are you here, when it's happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:50.853579+00:00",
+      "file": "W3-t03.wav",
+      "sha256": "73acd72af44b1fa8458616fafda9cb275ed6c20627f4dd2b200cc01ad1e0fa67",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "W3",
+      "text": "So why are you here, when it's happening there?",
+      "direction": "low, quiet, weary, quick, dry, wry, level, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, dry, wry, level, never emphatic] So why are you here, when it's happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:51.539041+00:00",
+      "file": "W3-t04.wav",
+      "sha256": "06232bbda78c41a037ecce11183709c7b5c91ae0ca348780deff385e6b75bf95",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.30511",
+    "package_balance": 250000
+  }
+}

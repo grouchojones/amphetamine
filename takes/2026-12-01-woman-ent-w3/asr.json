@@ -1,0 +1,227 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "W3-t01.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8fa1ca1b-b23e-45b7-ad33-2f9d448af636",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "are"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "here"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "when"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "it's"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "happening"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "there"
+        }
+      ],
+      "text": "So why are you here when it's happening there?"
+    },
+    "W3-t02.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "141aee33-60d2-4044-b071-b86c09e6968b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "why"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "are"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "here"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "when"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "it's"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "happening"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "there"
+        }
+      ],
+      "text": "So why are you here when it's happening there?"
+    },
+    "W3-t03.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "47ed7e9a-378b-47aa-bbed-bc9724a875e8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "are"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "here"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "when"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "it's"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "happening"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "there"
+        }
+      ],
+      "text": "So why are you here when it's happening there?"
+    },
+    "W3-t04.wav": {
+      "duration": 3.204375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "19be1890-2f8f-412f-91d2-6831b314f8dd",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "why"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "you"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "here"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "when"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "it's"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "happening"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "there"
+        }
+      ],
+      "text": "So why are you here when it's happening there?"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-01-woman-ent-w2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.30511",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W2",
+      "text": "There's no need to shout. We're just here.",
+      "direction": "low, quiet, weary, quick, flat, dry, downbeat, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, flat, dry, downbeat, never emphatic] There's no need to shout. We're just here.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:25.261247+00:00",
+      "file": "W2-t01.wav",
+      "sha256": "b90fbf94b3395283f6375426badd5440cfa47efa99cc672803c99c5404d50747",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "W2",
+      "text": "There's no need to shout. We're just here.",
+      "direction": "low, quiet, weary, quick, flat, dry, downbeat, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, flat, dry, downbeat, never emphatic] There's no need to shout. We're just here.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:25.881081+00:00",
+      "file": "W2-t02.wav",
+      "sha256": "cd0f5d5937cabb59081a79b39c9d7de3536762992536cfe7280c4e6ed0deec7a",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "W2",
+      "text": "There's no need to shout. We're just here.",
+      "direction": "low, quiet, weary, quick, flat, dry, downbeat, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, flat, dry, downbeat, never emphatic] There's no need to shout. We're just here.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:26.558842+00:00",
+      "file": "W2-t03.wav",
+      "sha256": "f9a169cc423c98b7459c7e2ebc60730d0aece4efab5828e977f9c060a449507e",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "W2",
+      "text": "There's no need to shout. We're just here.",
+      "direction": "low, quiet, weary, quick, flat, dry, downbeat, never emphatic",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[low, quiet, weary, quick, flat, dry, downbeat, never emphatic] There's no need to shout. We're just here.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-01T15:40:27.217769+00:00",
+      "file": "W2-t04.wav",
+      "sha256": "461906f4e4d6f28a48d0cec37d618c34f96f2da93c79ca615df0e88a960a33a7",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.30511",
+    "package_balance": 250000
+  }
+}

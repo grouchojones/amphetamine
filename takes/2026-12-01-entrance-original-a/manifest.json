@@ -1,0 +1,28 @@
+{
+  "run": "2026-12-01-entrance-original-a",
+  "tool": "pipeline/entrance_mix.py",
+  "tool_sha256": "df517c1bc344165fdce8082dc6861b4e4a41b58737f4d21602e91b62c8c9f7d3",
+  "door_sha256": "7e8f6cbec94e99d960d37bc5cf755dba194d5221447464c94f857b69dd0f1441",
+  "args": {
+    "take": "takes/2026-12-01-man-dlg-t4-e/E-t01.wav",
+    "hold": 2.4,
+    "line": 2.96,
+    "label": "entrance-original-a",
+    "lead": 5.0,
+    "fade": 1.6,
+    "voice_db": -17.0,
+    "music_db": -18.0,
+    "crowd_db": -28.0,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 60.0
+  },
+  "take_sha256": "5038150d9847246df3d344df70af0fe29ee28048bf7a6648ade9253f00fc3197",
+  "voice_gain": 0.492,
+  "final_gain": 1.0,
+  "swell_s": {
+    "full_from": 5.0,
+    "hold_to": 7.4,
+    "gone": 9.0,
+    "her_first_word": 7.96
+  }
+}
