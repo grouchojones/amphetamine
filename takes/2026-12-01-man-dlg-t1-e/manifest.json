@@ -1,0 +1,106 @@
+{
+  "run": "2026-12-01-man-dlg-t1-e",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/man-dialogue-a.json",
+  "passages_sha256": "2381672bf092394f8801b8e1e6a44f0518f47f21152c486e3586621ea5dc555a",
+  "unit": "E",
+  "turns": [
+    [
+      "M",
+      "[shouting back over his shoulder at a crowd, hoarse, grinning, buzzing] Sorted!"
+    ],
+    [
+      "M",
+      "[spinning round, surprised, laughing] What's this?"
+    ],
+    [
+      "W",
+      "[low, weary, quick] Look, he's hurt."
+    ],
+    [
+      "M",
+      "[still shouting as if the music were on, wincing for him] Mate, how must that feel?"
+    ],
+    [
+      "W",
+      "[flat, tired, quick] There's no need to shout. We're just here."
+    ],
+    [
+      "M",
+      "[sheepish, dropping his voice] Sorry, luv. [gently, crouching to him] Sorry guvv. Did it happen here? Downstairs? [buzzing again, to her] It's fully kicking off down there. Some fights. [cocky, dancing] But nothing I can't handle, innit?"
+    ],
+    [
+      "W",
+      "[dry, quick] So why are you here, when it's happening there?"
+    ],
+    [
+      "M",
+      "[charming, teasing her] I'm a lover, not a fighter, don't you know? [grinning] Make love, not war."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "91bd245d257c4149ac52424e06ef3f81",
+      "title": "man-t1"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[shouting back over his shoulder at a crowd, hoarse, grinning, buzzing] Sorted!<|speaker:0|>[spinning round, surprised, laughing] What's this?<|speaker:1|>[low, weary, quick] Look, he's hurt.<|speaker:0|>[still shouting as if the music were on, wincing for him] Mate, how must that feel?<|speaker:1|>[flat, tired, quick] There's no need to shout. We're just here.<|speaker:0|>[sheepish, dropping his voice] Sorry, luv. [gently, crouching to him] Sorry guvv. Did it happen here? Downstairs? [buzzing again, to her] It's fully kicking off down there. Some fights. [cocky, dancing] But nothing I can't handle, innit?<|speaker:1|>[dry, quick] So why are you here, when it's happening there?<|speaker:0|>[charming, teasing her] I'm a lover, not a fighter, don't you know? [grinning] Make love, not war.",
+    "reference_id": [
+      "91bd245d257c4149ac52424e06ef3f81",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.62261",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-01T12:33:58.792837+00:00",
+      "file": "E-t01.wav",
+      "sha256": "2fb755e4f6d31adb50ba84ead1bb69221d2eb256492ba46500dd21c744286bf9",
+      "input_bytes": 810,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-01T12:34:04.666192+00:00",
+      "file": "E-t02.wav",
+      "sha256": "669773bddd0bbfdc5278189644b7c51aa3edec0d88558c61a061b69cd3621c21",
+      "input_bytes": 810,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.62261",
+    "package_balance": 250000
+  }
+}

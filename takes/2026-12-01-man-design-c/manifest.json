@@ -1,0 +1,159 @@
+{
+  "run": "2026-12-01-man-design-c",
+  "endpoint": "POST https://api.fish.audio/v1/voice-design",
+  "line": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+  "candidates": [
+    {
+      "name": "T1-gravel-warm",
+      "file": "T1-gravel-warm.wav",
+      "sha256": "b87a0eb2d5fb6249cecca8e5f3810f726499fcbe889d66f2c7bc852071b88dad",
+      "request": {
+        "instruction": "A man of about thirty-five, South London working class. Deep chesty gravel with real warmth in it, hoarse from a night of shouting over music, vodka and cigarettes. Big-hearted and grinning, menace held in reserve and never used. He is talking to people he likes in a room, off the cuff, words tumbling and bumping into each other. Spontaneous conversation, not reading, not narrating. Not a stage cockney.",
+        "reference_text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "n": 1,
+        "seed": 511
+      },
+      "response_fields": {
+        "id": "330a3375b455d81129ad96b908771372060dba1e000d12091a1965b5f179c1db",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 6177,
+        "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: strong South London\nAge: adult (30s)\nTone: deep, gravelly, warm, slightly hoarse\nEmotion: boisterous, friendly, authentic\nPacing: fast-paced\nLoudness: high\nReverb: low\nDescription: A boisterous adult male voice with a deep, gravelly tone, a strong South London accent, and a touch of hoarseness, conveying genuine warmth and enthusiasm.",
+        "features": {
+          "gender": "male",
+          "loudness": "high",
+          "reverb": "low",
+          "language": "English",
+          "accent": "strong South London",
+          "age": "adult (30s)",
+          "tone": "deep, gravelly, warm, slightly hoarse",
+          "emotion": "boisterous, friendly, authentic",
+          "pacing": "fast-paced",
+          "speed_factor": "1.25",
+          "description": "A boisterous adult male voice with a deep, gravelly tone, a strong South London accent, and a touch of hoarseness, conveying genuine warmth and enthusiasm.",
+          "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me."
+        },
+        "audio_token_sha256": "330a3375b455d81129ad96b908771372060dba1e000d12091a1965b5f179c1db",
+        "signature": "v1:654bf28a2be7245e1e66be9f588bfc983c86d8a6eb76491d8f67756ff279c355"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "T2-soft-menace",
+      "file": "T2-soft-menace.wav",
+      "sha256": "4761e7841abe4d184533212758a3bc0b3eaddac11244ef42af7d4e022c6a9ece",
+      "request": {
+        "instruction": "A heavy-voiced South London man in his thirties, husky and intimate, a lover not a fighter. Gravelly, amused, affectionate; you sense he could be dangerous and chooses not to be. Drops aitches, glottal stops. High on ecstasy, open-hearted, loose and alive, pitch swinging up and down as he gets carried away. Real overheard talk between friends, laughing breath in it. Not reading, not an announcer.",
+        "reference_text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "n": 1,
+        "seed": 522
+      },
+      "response_fields": {
+        "id": "c0a62737fbe4200fad2307ea5b79ac2a6c82eb065a16e9f739a2bc93abe9a2b7",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 6177,
+        "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: thick South London\nAge: adult (30s)\nTone: husky, gravelly, deep, resonant\nEmotion: amused, affectionate, ecstatic\nPacing: fast-paced\nLoudness: medium\nReverb: low\nDescription: A husky, gravelly, deep South London adult male voice, high on ecstasy, with an intimate, amused, and affectionate tone, reflecting a 'lover not a fighter' persona. His speech includes glottal stops and dropped 'h's, with an energetic, loose delivery and pitch swings as he gets carried away.",
+        "features": {
+          "gender": "male",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "thick South London",
+          "age": "adult (30s)",
+          "tone": "husky, gravelly, deep, resonant",
+          "emotion": "amused, affectionate, ecstatic",
+          "pacing": "fast-paced",
+          "speed_factor": "1.25",
+          "description": "A husky, gravelly, deep South London adult male voice, high on ecstasy, with an intimate, amused, and affectionate tone, reflecting a 'lover not a fighter' persona. His speech includes glottal stops and dropped 'h's, with an energetic, loose delivery and pitch swings as he gets carried away.",
+          "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me."
+        },
+        "audio_token_sha256": "c0a62737fbe4200fad2307ea5b79ac2a6c82eb065a16e9f739a2bc93abe9a2b7",
+        "signature": "v1:81ba774189ed7e5c165edf7c134629096674553cc606f47934ba8765eb4935a7"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "T3-hoarse-young",
+      "file": "T3-hoarse-young.wav",
+      "sha256": "625c873f37f5e3d80456e1211853acff81880b84fc8fc855d66d7c6fe745826e",
+      "request": {
+        "instruction": "A young South London geezer, about thirty, voice wrecked and cracking from shouting all night in a club, rough and smoky, quick, cheeky, physical, dancing as he talks and slightly out of breath. Generous and charming. Sudden tenderness when something moves him, in exactly the same voice. Unrehearsed, conversational, interrupted by his own thoughts. Never narration, never caricature.",
+        "reference_text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "n": 1,
+        "seed": 533
+      },
+      "response_fields": {
+        "id": "ec94d263653d1b7adf756a95ca662ad7300c20fc0876903065a674f8df11e55d",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 6177,
+        "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: thick South London\nAge: adult (30s)\nTone: rough, husky, energetic, low-pitched\nEmotion: cheeky, breathless, charming\nPacing: fast-paced, conversational\nLoudness: high\nReverb: low\nDescription: A young, energetic adult male voice with a thick South London accent, sounding slightly hoarse and breathless from a night out, but still charming and enthusiastic.",
+        "features": {
+          "gender": "male",
+          "loudness": "high",
+          "reverb": "low",
+          "language": "English",
+          "accent": "thick South London",
+          "age": "adult (30s)",
+          "tone": "rough, husky, energetic, low-pitched",
+          "emotion": "cheeky, breathless, charming",
+          "pacing": "fast-paced, conversational",
+          "speed_factor": "1.25",
+          "description": "A young, energetic adult male voice with a thick South London accent, sounding slightly hoarse and breathless from a night out, but still charming and enthusiastic.",
+          "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me."
+        },
+        "audio_token_sha256": "ec94d263653d1b7adf756a95ca662ad7300c20fc0876903065a674f8df11e55d",
+        "signature": "v1:33ef3060a8c82f923579801ea2b0035ea13e8b016d9c87327f1df73a7f51857a"
+      },
+      "cost_usd": 0.01
+    },
+    {
+      "name": "T4-poet",
+      "file": "T4-poet.wav",
+      "sha256": "620deae9dad41e80a6dc546a347dd5bc4895d38134a29d424d7ee01dea3955af",
+      "request": {
+        "instruction": "A South London wide boy in his mid thirties, warm low rasp with a musical lilt, vodka and cigarettes. A born talker, self-taught, in love with words, speaking fast and close to a mate at four in the morning on pills. Excited, sincere, unguarded, funny. Strong glottal working-class accent. Candid documentary recording of someone really talking, not a performance, not a voiceover.",
+        "reference_text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "n": 1,
+        "seed": 544
+      },
+      "response_fields": {
+        "id": "f1ca386e4283daf5978a45830947d8e3f6a1442120aedb01c0b332d5c3519014",
+        "index": 0,
+        "sample_rate": 44100,
+        "duration_ms": 6177,
+        "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+        "language": "en",
+        "instruct": "Gender: male\nLanguage: English\nAccent: thick South London (working-class)\nAge: adult (30s)\nTone: warm, low, raspy, resonant\nEmotion: excited, sincere, unguarded, candid\nPacing: fast-paced\nLoudness: medium\nReverb: low\nDescription: A self-taught, articulate adult male from South London with a warm, low, raspy voice, speaking fast and candidly with strong emotion and a working-class glottal accent.",
+        "features": {
+          "gender": "male",
+          "loudness": "medium",
+          "reverb": "low",
+          "language": "English",
+          "accent": "thick South London (working-class)",
+          "age": "adult (30s)",
+          "tone": "warm, low, raspy, resonant",
+          "emotion": "excited, sincere, unguarded, candid",
+          "pacing": "fast-paced",
+          "speed_factor": "1.25",
+          "description": "A self-taught, articulate adult male from South London with a warm, low, raspy voice, speaking fast and candidly with strong emotion and a working-class glottal accent.",
+          "text": "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me."
+        },
+        "audio_token_sha256": "f1ca386e4283daf5978a45830947d8e3f6a1442120aedb01c0b332d5c3519014",
+        "signature": "v1:a4679785fcf110294476aa1808a9b9f71fb9e8e4bd77a21a114c8fc2fa17899c"
+      },
+      "cost_usd": 0.01
+    }
+  ]
+}

@@ -12,7 +12,7 @@ API = "https://api.fish.audio"
 MODEL = "drama-3"  # a misspelled model header silently falls back to s2.1-pro
 USD_PER_MB = 50.0  # list price, docs 2026-11-29
 PROMO_USD_PER_MB = 10.0
-PROMO_ENDS = datetime.datetime(2026, 12, 1, 8, tzinfo=datetime.timezone.utc)
+PROMO_ENDS = datetime.datetime(2026, 12, 15, 8, tzinfo=datetime.timezone.utc)
 
 
 def api_key():

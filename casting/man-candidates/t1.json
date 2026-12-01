@@ -1,0 +1,55 @@
+{
+  "role": "The Man",
+  "status": "candidate",
+  "design": {
+    "run": "2026-12-01-man-design-c",
+    "candidate": "T1-gravel-warm",
+    "seed": 511,
+    "audio_sha256": "b87a0eb2d5fb6249cecca8e5f3810f726499fcbe889d66f2c7bc852071b88dad"
+  },
+  "voice": {
+    "id": "91bd245d257c4149ac52424e06ef3f81",
+    "title": "man-t1",
+    "state": "trained",
+    "visibility": "private",
+    "request": [
+      [
+        "type",
+        "tts"
+      ],
+      [
+        "title",
+        "man-t1"
+      ],
+      [
+        "train_mode",
+        "fast"
+      ],
+      [
+        "visibility",
+        "private"
+      ],
+      [
+        "enhance_audio_quality",
+        "false"
+      ],
+      [
+        "texts",
+        "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me."
+      ],
+      [
+        "voice_design_signatures",
+        "see design manifest"
+      ]
+    ],
+    "created_at": "2026-12-01T12:33:56.287809+00:00",
+    "wallet_before": {
+      "api_credit": "48.63891",
+      "package_balance": 250000
+    },
+    "wallet_after": {
+      "api_credit": "48.62261",
+      "package_balance": 250000
+    }
+  }
+}

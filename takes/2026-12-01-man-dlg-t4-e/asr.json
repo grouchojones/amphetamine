@@ -1,0 +1,669 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "E-t01.wav": {
+      "duration": 28.699875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1545121f-fff8-4fc9-8084-2551d2f4b34e",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sorted"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "What's"
+        },
+        {
+          "end": 2.4,
+          "start": 1.76,
+          "text": "this"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "Look"
+        },
+        {
+          "end": 3.68,
+          "start": 3.44,
+          "text": "he's"
+        },
+        {
+          "end": 4.24,
+          "start": 3.68,
+          "text": "hurt"
+        },
+        {
+          "end": 5.36,
+          "start": 4.88,
+          "text": "Mate"
+        },
+        {
+          "end": 5.76,
+          "start": 5.6,
+          "text": "how"
+        },
+        {
+          "end": 6.0,
+          "start": 5.76,
+          "text": "must"
+        },
+        {
+          "end": 6.16,
+          "start": 6.0,
+          "text": "that"
+        },
+        {
+          "end": 6.8,
+          "start": 6.16,
+          "text": "feel"
+        },
+        {
+          "end": 7.44,
+          "start": 7.28,
+          "text": "There's"
+        },
+        {
+          "end": 7.6,
+          "start": 7.44,
+          "text": "no"
+        },
+        {
+          "end": 7.84,
+          "start": 7.6,
+          "text": "need"
+        },
+        {
+          "end": 7.84,
+          "start": 7.84,
+          "text": "to"
+        },
+        {
+          "end": 8.4,
+          "start": 7.84,
+          "text": "shout"
+        },
+        {
+          "end": 8.88,
+          "start": 8.8,
+          "text": "We're"
+        },
+        {
+          "end": 9.28,
+          "start": 8.88,
+          "text": "just"
+        },
+        {
+          "end": 9.68,
+          "start": 9.28,
+          "text": "here"
+        },
+        {
+          "end": 10.48,
+          "start": 10.08,
+          "text": "Sorry"
+        },
+        {
+          "end": 10.88,
+          "start": 10.48,
+          "text": "love"
+        },
+        {
+          "end": 12.0,
+          "start": 11.6,
+          "text": "Sorry"
+        },
+        {
+          "end": 12.48,
+          "start": 12.0,
+          "text": "guv"
+        },
+        {
+          "end": 13.2,
+          "start": 13.04,
+          "text": "Did"
+        },
+        {
+          "end": 13.28,
+          "start": 13.2,
+          "text": "it"
+        },
+        {
+          "end": 13.6,
+          "start": 13.28,
+          "text": "happen"
+        },
+        {
+          "end": 14.0,
+          "start": 13.6,
+          "text": "here"
+        },
+        {
+          "end": 15.2,
+          "start": 14.24,
+          "text": "Downstairs"
+        },
+        {
+          "end": 15.84,
+          "start": 15.68,
+          "text": "It's"
+        },
+        {
+          "end": 16.32,
+          "start": 15.84,
+          "text": "fully"
+        },
+        {
+          "end": 16.72,
+          "start": 16.32,
+          "text": "kicking"
+        },
+        {
+          "end": 16.88,
+          "start": 16.72,
+          "text": "off"
+        },
+        {
+          "end": 17.2,
+          "start": 16.88,
+          "text": "down"
+        },
+        {
+          "end": 17.44,
+          "start": 17.2,
+          "text": "there"
+        },
+        {
+          "end": 17.84,
+          "start": 17.6,
+          "text": "Some"
+        },
+        {
+          "end": 18.56,
+          "start": 17.84,
+          "text": "fights"
+        },
+        {
+          "end": 18.96,
+          "start": 18.88,
+          "text": "but"
+        },
+        {
+          "end": 19.36,
+          "start": 18.96,
+          "text": "nothing"
+        },
+        {
+          "end": 19.52,
+          "start": 19.36,
+          "text": "I"
+        },
+        {
+          "end": 19.92,
+          "start": 19.52,
+          "text": "can't"
+        },
+        {
+          "end": 20.32,
+          "start": 19.92,
+          "text": "handle"
+        },
+        {
+          "end": 20.64,
+          "start": 20.32,
+          "text": "innit"
+        },
+        {
+          "end": 21.28,
+          "start": 21.12,
+          "text": "So"
+        },
+        {
+          "end": 21.52,
+          "start": 21.28,
+          "text": "why"
+        },
+        {
+          "end": 21.52,
+          "start": 21.52,
+          "text": "are"
+        },
+        {
+          "end": 21.68,
+          "start": 21.52,
+          "text": "you"
+        },
+        {
+          "end": 22.16,
+          "start": 21.68,
+          "text": "here"
+        },
+        {
+          "end": 22.32,
+          "start": 22.16,
+          "text": "when"
+        },
+        {
+          "end": 22.48,
+          "start": 22.32,
+          "text": "it's"
+        },
+        {
+          "end": 22.88,
+          "start": 22.48,
+          "text": "happening"
+        },
+        {
+          "end": 23.28,
+          "start": 22.88,
+          "text": "there"
+        },
+        {
+          "end": 24.0,
+          "start": 23.76,
+          "text": "I'm"
+        },
+        {
+          "end": 24.0,
+          "start": 24.0,
+          "text": "a"
+        },
+        {
+          "end": 24.4,
+          "start": 24.0,
+          "text": "lover"
+        },
+        {
+          "end": 24.56,
+          "start": 24.4,
+          "text": "not"
+        },
+        {
+          "end": 24.64,
+          "start": 24.56,
+          "text": "a"
+        },
+        {
+          "end": 25.12,
+          "start": 24.64,
+          "text": "fighter"
+        },
+        {
+          "end": 25.28,
+          "start": 25.12,
+          "text": "don't"
+        },
+        {
+          "end": 25.36,
+          "start": 25.28,
+          "text": "you"
+        },
+        {
+          "end": 25.68,
+          "start": 25.36,
+          "text": "know"
+        },
+        {
+          "end": 27.04,
+          "start": 26.72,
+          "text": "Make"
+        },
+        {
+          "end": 27.44,
+          "start": 27.04,
+          "text": "love"
+        },
+        {
+          "end": 27.76,
+          "start": 27.44,
+          "text": "not"
+        },
+        {
+          "end": 28.32,
+          "start": 27.76,
+          "text": "war"
+        }
+      ],
+      "text": "[shouting] Sorted! What's this? Look, he's hurt! Mate, how must that feel? There's no need to shout. We're just here. Sorry, love. Sorry, guv. Did it happen here? Downstairs? It's fully kicking off down there. Some fights, but nothing I can't handle, innit? So why are you here when it's happening there? I'm a lover, not a fighter, don't you know? [laughing] Make love, not war."
+    },
+    "E-t02.wav": {
+      "duration": 28.8391875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f8e4d57d-97e9-42c0-b224-e6b77e71ab69",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.0,
+          "text": "Sorted"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "What's"
+        },
+        {
+          "end": 2.64,
+          "start": 2.0,
+          "text": "this"
+        },
+        {
+          "end": 3.52,
+          "start": 3.12,
+          "text": "Look"
+        },
+        {
+          "end": 3.92,
+          "start": 3.68,
+          "text": "he's"
+        },
+        {
+          "end": 4.4,
+          "start": 3.92,
+          "text": "hurt"
+        },
+        {
+          "end": 5.44,
+          "start": 4.96,
+          "text": "Mate"
+        },
+        {
+          "end": 6.0,
+          "start": 5.76,
+          "text": "how"
+        },
+        {
+          "end": 6.24,
+          "start": 6.0,
+          "text": "must"
+        },
+        {
+          "end": 6.4,
+          "start": 6.24,
+          "text": "that"
+        },
+        {
+          "end": 7.04,
+          "start": 6.4,
+          "text": "feel"
+        },
+        {
+          "end": 7.68,
+          "start": 7.52,
+          "text": "There's"
+        },
+        {
+          "end": 7.84,
+          "start": 7.68,
+          "text": "no"
+        },
+        {
+          "end": 8.08,
+          "start": 7.84,
+          "text": "need"
+        },
+        {
+          "end": 8.16,
+          "start": 8.08,
+          "text": "to"
+        },
+        {
+          "end": 8.64,
+          "start": 8.16,
+          "text": "shout"
+        },
+        {
+          "end": 9.04,
+          "start": 8.96,
+          "text": "We're"
+        },
+        {
+          "end": 9.36,
+          "start": 9.04,
+          "text": "just"
+        },
+        {
+          "end": 9.76,
+          "start": 9.36,
+          "text": "here"
+        },
+        {
+          "end": 10.64,
+          "start": 10.16,
+          "text": "Sorry"
+        },
+        {
+          "end": 11.04,
+          "start": 10.64,
+          "text": "love"
+        },
+        {
+          "end": 12.0,
+          "start": 11.6,
+          "text": "Sorry"
+        },
+        {
+          "end": 12.4,
+          "start": 12.0,
+          "text": "guv"
+        },
+        {
+          "end": 12.96,
+          "start": 12.8,
+          "text": "Did"
+        },
+        {
+          "end": 13.04,
+          "start": 12.96,
+          "text": "it"
+        },
+        {
+          "end": 13.36,
+          "start": 13.04,
+          "text": "happen"
+        },
+        {
+          "end": 13.76,
+          "start": 13.36,
+          "text": "here"
+        },
+        {
+          "end": 14.88,
+          "start": 14.0,
+          "text": "downstairs"
+        },
+        {
+          "end": 15.6,
+          "start": 15.36,
+          "text": "It's"
+        },
+        {
+          "end": 16.08,
+          "start": 15.6,
+          "text": "fully"
+        },
+        {
+          "end": 16.48,
+          "start": 16.08,
+          "text": "kicking"
+        },
+        {
+          "end": 16.64,
+          "start": 16.48,
+          "text": "off"
+        },
+        {
+          "end": 16.96,
+          "start": 16.64,
+          "text": "down"
+        },
+        {
+          "end": 17.2,
+          "start": 16.96,
+          "text": "there"
+        },
+        {
+          "end": 17.6,
+          "start": 17.36,
+          "text": "Some"
+        },
+        {
+          "end": 18.24,
+          "start": 17.6,
+          "text": "fights"
+        },
+        {
+          "end": 18.72,
+          "start": 18.56,
+          "text": "but"
+        },
+        {
+          "end": 19.2,
+          "start": 18.72,
+          "text": "nothing"
+        },
+        {
+          "end": 19.36,
+          "start": 19.2,
+          "text": "I"
+        },
+        {
+          "end": 19.68,
+          "start": 19.36,
+          "text": "can't"
+        },
+        {
+          "end": 20.16,
+          "start": 19.68,
+          "text": "handle"
+        },
+        {
+          "end": 20.48,
+          "start": 20.16,
+          "text": "innit"
+        },
+        {
+          "end": 21.12,
+          "start": 20.96,
+          "text": "So"
+        },
+        {
+          "end": 21.36,
+          "start": 21.12,
+          "text": "why"
+        },
+        {
+          "end": 21.36,
+          "start": 21.36,
+          "text": "are"
+        },
+        {
+          "end": 21.6,
+          "start": 21.36,
+          "text": "you"
+        },
+        {
+          "end": 22.08,
+          "start": 21.6,
+          "text": "here"
+        },
+        {
+          "end": 22.32,
+          "start": 22.16,
+          "text": "when"
+        },
+        {
+          "end": 22.48,
+          "start": 22.32,
+          "text": "it's"
+        },
+        {
+          "end": 22.88,
+          "start": 22.48,
+          "text": "happening"
+        },
+        {
+          "end": 23.36,
+          "start": 22.88,
+          "text": "there"
+        },
+        {
+          "end": 24.0,
+          "start": 23.84,
+          "text": "I'm"
+        },
+        {
+          "end": 24.0,
+          "start": 24.0,
+          "text": "a"
+        },
+        {
+          "end": 24.4,
+          "start": 24.0,
+          "text": "lover"
+        },
+        {
+          "end": 24.64,
+          "start": 24.4,
+          "text": "not"
+        },
+        {
+          "end": 24.64,
+          "start": 24.64,
+          "text": "a"
+        },
+        {
+          "end": 25.12,
+          "start": 24.64,
+          "text": "fighter"
+        },
+        {
+          "end": 25.36,
+          "start": 25.12,
+          "text": "don't"
+        },
+        {
+          "end": 25.84,
+          "start": 25.36,
+          "text": "you"
+        },
+        {
+          "end": 25.84,
+          "start": 25.84,
+          "text": "know"
+        },
+        {
+          "end": 27.12,
+          "start": 26.88,
+          "text": "Make"
+        },
+        {
+          "end": 27.6,
+          "start": 27.12,
+          "text": "love"
+        },
+        {
+          "end": 27.92,
+          "start": 27.6,
+          "text": "not"
+        },
+        {
+          "end": 28.4,
+          "start": 27.92,
+          "text": "war"
+        }
+      ],
+      "text": "[excited] Sorted! What's this? Look, he's hurt. Mate, how must that feel? There's no need to shout. We're just here. Sorry, love. Sorry, guv. Did it happen here, downstairs? It's fully kicking off down there. Some fights, but [emphasis] nothing I can't handle, innit? So why are you here when it's happening there? I'm a lover, not a fighter, don't you know? [laughing] Make love, not war."
+    }
+  }
+}

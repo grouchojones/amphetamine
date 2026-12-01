@@ -1,0 +1,35 @@
+{
+  "run": "2026-12-01-man-design-b",
+  "endpoint": "POST https://api.fish.audio/v1/voice-design",
+  "line": "In the meantime we party. Can't have no entropy without no ecstasy! Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.",
+  "candidates": [
+    {
+      "name": "T1-gravel-warm",
+      "error": [
+        422,
+        "{\"detail\":[{\"type\":\"string_too_long\",\"loc\":[\"body\",\"reference_text\"],\"msg\":\"String should have at most 150 characters\",\"input\":\"In the meantime we party. Can't have no entropy without no ecstasy! Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.\",\"ctx\":{\"max_length\":150}}]}"
+      ]
+    },
+    {
+      "name": "T2-soft-menace",
+      "error": [
+        422,
+        "{\"detail\":[{\"type\":\"string_too_long\",\"loc\":[\"body\",\"reference_text\"],\"msg\":\"String should have at most 150 characters\",\"input\":\"In the meantime we party. Can't have no entropy without no ecstasy! Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.\",\"ctx\":{\"max_length\":150}}]}"
+      ]
+    },
+    {
+      "name": "T3-hoarse-young",
+      "error": [
+        422,
+        "{\"detail\":[{\"type\":\"string_too_long\",\"loc\":[\"body\",\"reference_text\"],\"msg\":\"String should have at most 150 characters\",\"input\":\"In the meantime we party. Can't have no entropy without no ecstasy! Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.\",\"ctx\":{\"max_length\":150}}]}"
+      ]
+    },
+    {
+      "name": "T4-poet",
+      "error": [
+        422,
+        "{\"detail\":[{\"type\":\"string_too_long\",\"loc\":[\"body\",\"reference_text\"],\"msg\":\"String should have at most 150 characters\",\"input\":\"In the meantime we party. Can't have no entropy without no ecstasy! Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me.\",\"ctx\":{\"max_length\":150}}]}"
+      ]
+    }
+  ]
+}

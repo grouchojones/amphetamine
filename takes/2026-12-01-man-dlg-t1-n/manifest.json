@@ -1,0 +1,94 @@
+{
+  "run": "2026-12-01-man-dlg-t1-n",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/man-dialogue-a.json",
+  "passages_sha256": "2381672bf092394f8801b8e1e6a44f0518f47f21152c486e3586621ea5dc555a",
+  "unit": "N",
+  "turns": [
+    [
+      "W",
+      "[dry, tired] So what, we shouldn't try?"
+    ],
+    [
+      "M",
+      "[thinking aloud, tumbling] I don't see the point. We're all gonna die. The only question's when. [brightening] In the meantime we party. Can't have no entropy without no ecstasy! [turning to him, eager] Banquo, you obviously like your philosophy straight. How's this?"
+    ],
+    [
+      "M",
+      "[same rough voice, quieter, moved, telling it to a friend] The story I have to tell is the history of the next two centuries. For a long time now our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe: restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection."
+    ],
+    [
+      "M",
+      "[softly] Where we live, soon nobody will be able to exist. [snapping back, grinning] Any clues?"
+    ],
+    [
+      "M",
+      "[chatty] A sadly underrated race, the Krauts. More than just Hitler and beer."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "91bd245d257c4149ac52424e06ef3f81",
+      "title": "man-t1"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:1|>[dry, tired] So what, we shouldn't try?<|speaker:0|>[thinking aloud, tumbling] I don't see the point. We're all gonna die. The only question's when. [brightening] In the meantime we party. Can't have no entropy without no ecstasy! [turning to him, eager] Banquo, you obviously like your philosophy straight. How's this?<|speaker:0|>[same rough voice, quieter, moved, telling it to a friend] The story I have to tell is the history of the next two centuries. For a long time now our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe: restlessly, violently, tempestuously, like a mighty river desiring the end of its journey, without pausing to reflect, indeed fearful of reflection.<|speaker:0|>[softly] Where we live, soon nobody will be able to exist. [snapping back, grinning] Any clues?<|speaker:0|>[chatty] A sadly underrated race, the Krauts. More than just Hitler and beer.",
+    "reference_id": [
+      "91bd245d257c4149ac52424e06ef3f81",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.62261",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-01T12:34:18.407773+00:00",
+      "file": "N-t01.wav",
+      "sha256": "f2a6eab70fb4bff2d2a1a9f5a1152311952cdcf8296ca05c0a393b1eb4451fb3",
+      "input_bytes": 964,
+      "cost_usd_estimated": 0.00964,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-01T12:34:28.202355+00:00",
+      "file": "N-t02.wav",
+      "sha256": "e3b422348aa85dfae3ee4f521f535c4befb1e98308c44332649573876866e506",
+      "input_bytes": 964,
+      "cost_usd_estimated": 0.00964,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.62261",
+    "package_balance": 250000
+  }
+}

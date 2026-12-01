@@ -1,0 +1,55 @@
+{
+  "role": "The Man",
+  "status": "candidate",
+  "design": {
+    "run": "2026-12-01-man-design-c",
+    "candidate": "T3-hoarse-young",
+    "seed": 533,
+    "audio_sha256": "625c873f37f5e3d80456e1211853acff81880b84fc8fc855d66d7c6fe745826e"
+  },
+  "voice": {
+    "id": "021b7dcab69d489e9dd727e92b296b6f",
+    "title": "man-t3",
+    "state": "trained",
+    "visibility": "private",
+    "request": [
+      [
+        "type",
+        "tts"
+      ],
+      [
+        "title",
+        "man-t3"
+      ],
+      [
+        "train_mode",
+        "fast"
+      ],
+      [
+        "visibility",
+        "private"
+      ],
+      [
+        "enhance_audio_quality",
+        "false"
+      ],
+      [
+        "texts",
+        "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me."
+      ],
+      [
+        "voice_design_signatures",
+        "see design manifest"
+      ]
+    ],
+    "created_at": "2026-12-01T12:35:42.354727+00:00",
+    "wallet_before": {
+      "api_credit": "48.52155",
+      "package_balance": 250000
+    },
+    "wallet_after": {
+      "api_credit": "48.52155",
+      "package_balance": 250000
+    }
+  }
+}

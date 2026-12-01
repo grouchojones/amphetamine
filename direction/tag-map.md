@@ -72,3 +72,11 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 | Want | Sent as | Result (measured) |
 |---|---|---|
 | "guv", not "goov" (Man) | spelled `guvv` in a directed cue | Vowel F1 611 to 726 Hz in 8 of 8 (preview "goov": 483). Plain `Guv`: 375 to 655 over 4. |
+
+## The Man: multi-speaker exchanges, 2026-12-01
+
+| Want | Sent as | Result |
+|---|---|---|
+| spoken dialogue, not narration | a whole exchange in one request, `reference_id` array and `<|speaker:n|>` turns, a short direction per turn (`pipeline/dialogue.py`, `direction/man-dialogue-a.json`) | Words correct in 20 of 20 takes, bar ASR variants "gov" and "in it" (both T3). Director on T4's entrance: "just how i imagine him". Voice and directions changed along with the method, so the gain is not attributed to one of them. |
+
+Voice design: the API rejects `reference_text` over 150 characters, though the docs say 300 (2026-12-01).

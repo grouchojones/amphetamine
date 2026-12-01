@@ -1,0 +1,55 @@
+{
+  "role": "The Man",
+  "status": "candidate",
+  "design": {
+    "run": "2026-12-01-man-design-c",
+    "candidate": "T2-soft-menace",
+    "seed": 522,
+    "audio_sha256": "4761e7841abe4d184533212758a3bc0b3eaddac11244ef42af7d4e022c6a9ece"
+  },
+  "voice": {
+    "id": "5516c2a071884bfb827839dcaba2e362",
+    "title": "man-t2",
+    "state": "trained",
+    "visibility": "private",
+    "request": [
+      [
+        "type",
+        "tts"
+      ],
+      [
+        "title",
+        "man-t2"
+      ],
+      [
+        "train_mode",
+        "fast"
+      ],
+      [
+        "visibility",
+        "private"
+      ],
+      [
+        "enhance_audio_quality",
+        "false"
+      ],
+      [
+        "texts",
+        "Man, that stuff is like fucking electricity! I fucking do. I know I come across as a right geezer, but this shit matters to me."
+      ],
+      [
+        "voice_design_signatures",
+        "see design manifest"
+      ]
+    ],
+    "created_at": "2026-12-01T12:34:50.718808+00:00",
+    "wallet_before": {
+      "api_credit": "48.58261",
+      "package_balance": 250000
+    },
+    "wallet_after": {
+      "api_credit": "48.58261",
+      "package_balance": 250000
+    }
+  }
+}
