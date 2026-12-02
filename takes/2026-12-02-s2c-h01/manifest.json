@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-02-s2c-h01",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.47365",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:01.039624+00:00",
+      "file": "S2C-01-t01.wav",
+      "sha256": "09246b67cc04bdef3db52a111b31ff3bb69a9b47b4791c8b6dc2cb4de363eaa1",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:01.694193+00:00",
+      "file": "S2C-01-t02.wav",
+      "sha256": "741a8f5f7617dd53b8c63311f1910787140af5e5fbee03ec67577d7fa7058bfa",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:02.229694+00:00",
+      "file": "S2C-01-t03.wav",
+      "sha256": "6b42f236e683604aa6d75c72bcb944e0516b20d767881704dab638d3bd4ca916",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:02.807493+00:00",
+      "file": "S2C-01-t04.wav",
+      "sha256": "1d3a536a8d7462fae89614f9130db520a1131423daf6d54487cd439df194c544",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:03.365958+00:00",
+      "file": "S2C-01-t05.wav",
+      "sha256": "426c768a8a0084ccb8ce2c7d882c0d7f172705a5783be22ea975e7efa889f9c2",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:03.940583+00:00",
+      "file": "S2C-01-t06.wav",
+      "sha256": "fac23e5c41c31370630d1b280bd855b6c2f278454f0cc9c66138fea242b0e327",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:04.492205+00:00",
+      "file": "S2C-01-t07.wav",
+      "sha256": "b1bed31cb5cbeff002d3374dca44fa9c0ef0c4b2d2bf36bbb0c0f53ba52e16ff",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2C-01",
+      "text": "Have you taken drugs?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question, curious and innocent, rising at the end] <soft>Have you taken drugs?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:55:05.213611+00:00",
+      "file": "S2C-01-t08.wav",
+      "sha256": "4d359d783feb8d87b4c2c97b697e955338a942bb4be2ec83b06dc13f7bdab4fd",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.47365",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "run": "2026-12-02-s2c-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2c-exchange.json",
+  "passages_sha256": "8018e22fc716c92a5103762fd0628703d25ef327f859700eefa455e079e63896",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "7cc175ccde387e4e0e81368a4d0ec43a44b502bf6ec762bbdb1ce70598ee28f9",
+  "unit": "X",
+  "turns": [
+    [
+      "G",
+      "[soft voiced murmur, at the window, over his shoulder, a genuine naive question] Have you taken drugs?"
+    ],
+    [
+      "W",
+      "[amused, teasing, mock innocent, a little tipsy] Me? No, I'm on a natural high. Me and captain Jack here."
+    ],
+    [
+      "M",
+      "[wired, coy, a little sheepish, grinning] I might've taken a pill."
+    ],
+    [
+      "W",
+      "[teasing him, amused, fond] A pill? And the rest. Don't look so coy. My boy here's quite the psychonaut."
+    ],
+    [
+      "G",
+      "[soft voiced murmur, at the window, over his shoulder, a genuine naive question] You live above your own party?"
+    ],
+    [
+      "M",
+      "[laughing, wired, delighted] Man, this place is like the fucking anteroom to heaven."
+    ],
+    [
+      "W",
+      "[sharing a joke, sly, knowing] We have an arrangement."
+    ],
+    [
+      "M",
+      "[sly, knowing, a conspiratorial grin] With the polis."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    },
+    "G": {
+      "id": "<fish-voice:ghost-ref-a>",
+      "title": "ghost-ref-a"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:2|>[soft voiced murmur, at the window, over his shoulder, a genuine naive question] Have you taken drugs?<|speaker:1|>[amused, teasing, mock innocent, a little tipsy] Me? No, I'm on a natural high. Me and captain Jack here.<|speaker:0|>[wired, coy, a little sheepish, grinning] I might've taken a pill.<|speaker:1|>[teasing him, amused, fond] A pill? And the rest. Don't look so coy. My boy here's quite the psychonaut.<|speaker:2|>[soft voiced murmur, at the window, over his shoulder, a genuine naive question] You live above your own party?<|speaker:0|>[laughing, wired, delighted] Man, this place is like the fucking anteroom to heaven.<|speaker:1|>[sharing a joke, sly, knowing] We have an arrangement.<|speaker:0|>[sly, knowing, a conspiratorial grin] With the polis.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>",
+      "<fish-voice:ghost-ref-a>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.47365",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-02T08:54:51.318427+00:00",
+      "file": "X-t01.wav",
+      "sha256": "60d1f5702230a892db166ef78bd650550fe5f9990e7243ec75a72c2624838340",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-02T08:54:55.219345+00:00",
+      "file": "X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-02T08:54:59.678366+00:00",
+      "file": "X-t03.wav",
+      "sha256": "912895576a736ec48b884903b2c29e9efcc17ee0fcf2d306b9eb24ff21e0f2c2",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-02T08:55:04.937653+00:00",
+      "file": "X-t04.wav",
+      "sha256": "ab87ba6a7da0d599492e8302d2c23cf9334ce928ba060df10746d675a4874d01",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-02T08:55:09.033083+00:00",
+      "file": "X-t05.wav",
+      "sha256": "b07c1bcf9b0643c1a7669152a6069030d1381b92ba4ff1b093ead0e2e29fa79a",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-02T08:55:13.549399+00:00",
+      "file": "X-t06.wav",
+      "sha256": "dbc83041e7a76131c9d5f48899c4987bb6ed44e4f3a315c4bd400899fe8ef288",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-02T08:55:18.380009+00:00",
+      "file": "X-t07.wav",
+      "sha256": "98732455b9dc953c68c3030ed8e3b7ac0403b333b3a18a8540b41dd0285f188b",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-02T08:55:23.249375+00:00",
+      "file": "X-t08.wav",
+      "sha256": "8a4a6801154441683e6bb32c9e5393a964d4ae9abd6d43c4bee655f3b1ffe6ff",
+      "input_bytes": 783,
+      "cost_usd_estimated": 0.00783,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.47365",
+    "package_balance": 250000
+  }
+}

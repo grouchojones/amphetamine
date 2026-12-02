@@ -1,0 +1,235 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2C-01-t01.wav": {
+      "duration": 1.8111875,
+      "language_code": "en",
+      "request_id": "77686fc8-ebca-462f-ad42-ee7a642c2db0",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "taken"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "drugs"
+        }
+      ],
+      "text": "[whisper] Have you taken drugs?"
+    },
+    "S2C-01-t02.wav": {
+      "duration": 1.9969375,
+      "language_code": "en",
+      "request_id": "efe153d4-0ded-405d-9aa1-a4b280b68d38",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "taken"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "drugs"
+        }
+      ],
+      "text": "[whisper] Have you taken drugs?"
+    },
+    "S2C-01-t03.wav": {
+      "duration": 1.8111875,
+      "language_code": "en",
+      "request_id": "9c0bce39-8f9a-45a9-b16f-9132fc5b9436",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "taken"
+        },
+        {
+          "end": 1.44,
+          "start": 0.72,
+          "text": "drugs"
+        }
+      ],
+      "text": "[whisper] Have you taken drugs?"
+    },
+    "S2C-01-t04.wav": {
+      "duration": 1.9040625,
+      "language_code": "en",
+      "request_id": "5cf0c44a-0049-49bd-a7b9-9f6eb20c9f77",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "taken"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "drugs"
+        }
+      ],
+      "text": "[low voice] Have you taken drugs?"
+    },
+    "S2C-01-t05.wav": {
+      "duration": 2.461375,
+      "language_code": "en",
+      "request_id": "d64b2b4d-4a54-4896-859a-bce428f256da",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "taken"
+        },
+        {
+          "end": 1.68,
+          "start": 0.88,
+          "text": "drugs"
+        }
+      ],
+      "text": "[low voice] Have you taken drugs?"
+    },
+    "S2C-01-t06.wav": {
+      "duration": 2.229125,
+      "language_code": "en",
+      "request_id": "0c5fa4c8-615f-47fe-8400-b8ccf7f337c1",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "taken"
+        },
+        {
+          "end": 1.52,
+          "start": 0.8,
+          "text": "drugs"
+        }
+      ],
+      "text": "[whisper] Have you taken drugs?"
+    },
+    "S2C-01-t07.wav": {
+      "duration": 1.857625,
+      "language_code": "en",
+      "request_id": "d8cadd7d-c727-4bef-8fcc-d381be7d114f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "taken"
+        },
+        {
+          "end": 1.44,
+          "start": 0.72,
+          "text": "drugs"
+        }
+      ],
+      "text": "Have you taken drugs?"
+    },
+    "S2C-01-t08.wav": {
+      "duration": 2.3684375,
+      "language_code": "en",
+      "request_id": "f4c9c5f9-175f-434d-b89b-f9e3e3e8d614",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "taken"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "drugs"
+        }
+      ],
+      "text": "[whisper] Have you taken drugs?"
+    }
+  }
+}

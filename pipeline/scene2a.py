@@ -24,6 +24,7 @@ def trim(x, db=45):
     y = x[max(0, k[0] - 2) * n:min(len(x), (k[-1] + 6) * n)].copy(); r = np.linspace(0, 1, sr // 200); y[:len(r)] *= r; y[-len(r):] *= r[::-1]; return y
 def place(y, v, level=None, gain=None):
     l, r, wet, filt = PLACE[v]; y = y * gain if gain is not None else y * 10 ** ((LEVEL[v] if level is None else level) / 20) / act(y)
+    if v == "G" and C.get("ghost_away"): y = sosfilt(butter(2, 3200, fs=sr, output="sos"), y); wet *= 1.4   # over his shoulder: duller direct sound, more room
     if filt: y = sosfilt(butter(1, 7500, fs=sr, output="sos"), sosfilt(butter(1, 110, "high", fs=sr, output="sos"), y))
     z = np.zeros((len(y) + L, 2)); z[:len(y)] += np.stack([y * l, y * r], 1); w = np.stack([fftconvolve(y, ir[:, c])[:len(y) + L] for c in (0, 1)], 1); z[:len(w)] += w * wet; return z
 def rd(p):
@@ -61,8 +62,8 @@ for at, p in fx:
     if p[0] == "wind_drop":
         g = np.interp(tt, [at - 1.5, at], [1, 10 ** (p[2] / 20)]); st["wind"] = st["wind"] * g[:, None]; placed.append({"cue": "wind_drop", "at_s": round(at, 2), "db": p[2]}); continue
     name, db = p[1], p[3]
-    x = {"siren": lambda: sfx.siren(sr, db), "bark": lambda: sfx.bark(sr, db), "flicker": lambda: sfx.flicker(sr, db), "thunder": lambda: thunder.peal(sr, db, 1852),
-         "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at)}.get(name)
+    x = {"siren": lambda: sfx.siren(sr, db), "bark": lambda: sfx.bark(sr, db), "flicker": lambda: sfx.flicker(sr, db), "buzz": lambda: sfx.buzz(sr, db), "thunder": lambda: thunder.peal(sr, db, 1852),
+         "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at), "doof_under": lambda: sfx.doof(sr, db, seconds=n / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0))}.get(name)
     if x is None:   # a file: far-off voices
         y = rd(name); y = sosfilt(butter(2, (180, 1700), "band", fs=sr, output="sos"), y); y = y * 10 ** (db / 20) / act(y)
         Lr = int(1.6 * sr); irr = np.random.default_rng(7005).standard_normal((Lr, 2)) * np.exp(-np.arange(Lr) / sr * 2.6)[:, None]; irr /= np.sqrt((irr ** 2).sum(0))
@@ -72,7 +73,7 @@ for at, p in fx:
         x = x(); placed.append({"cue": name, "at_s": round(at, 2), "db": db})
     put(x, at)
 for k_ in C.get("mute_bed", []): st[k_] = st[k_] * 0   # e.g. the doof-doof stands in for the distant music
-bed = sum(st.values()) * np.clip(np.minimum(tt / C.get("bed_fade_in", .5), (n / sr - tt) / 2), 0, 1)[:, None]   # linear: the same bed under the last piece sums to one
+bed = sum(st.values()) * np.clip(np.minimum((tt - C.get("bed_delay", 0.0)) / C.get("bed_fade_in", .5), (n / sr - tt) / 2), 0, 1)[:, None]   # bed_delay: silent until the previous piece's bed starts fading out   # linear: the same bed under the last piece sums to one
 mix = (mix + S + bed) * C["gain"]; pk = float(np.abs(mix).max()); g = min(1, .97 / pk); mix *= g
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 sf.write(out / "scene.wav", mix, sr, subtype="PCM_16"); sf.write(out / "stem-sfx.wav", S * C["gain"] * g, sr, subtype="PCM_16")

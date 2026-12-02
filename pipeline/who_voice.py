@@ -1,7 +1,7 @@
 """Score each turn of exchange takes: does it sound like the Man or the Woman? MFCC Gaussian mixtures trained on known solo audio.
     python pipeline/who_voice.py takes/<run> [...]   (needs who.json's ASR; score > 0 = Man, < 0 = Woman; with a Ghost in the cast, the best of three models)
 """
-import json, re, sys
+import difflib, json, re, sys
 from pathlib import Path
 import librosa, numpy as np, soundfile as sf
 from sklearn.mixture import GaussianMixture
@@ -32,10 +32,15 @@ for d in map(Path, sys.argv[1:]):
     for k in man["takes"]:
         x, sr = rd(d / k["file"]); w = [(q, s) for s in who[k["file"]]["asr"]["segments"] for q in W(s["text"])]; c = 0; res[k["file"]] = []
         print(d.name, k["file"])
-        for n, t in man["turns"]:
-            m = len(W(t)); S = [s for _, s in w[c:c+m]]; c += m
+        # align script words to ASR words by matching, not counting: the ASR may split or join words ('anteroom' -> 'anti room')
+        sw = [(i, q) for i, (n, t) in enumerate(man["turns"]) for q in W(t)]; owner = [None] * len(w)
+        sm = difflib.SequenceMatcher(None, [q for _, q in sw], [q for q, _ in w], autojunk=False)
+        for tag, i1, i2, j1, j2 in sm.get_opcodes():
+            for j in range(j1, j2): owner[j] = sw[min(i1 + (j - j1) * max(i2 - i1, 1) // max(j2 - j1, 1), len(sw) - 1)][0] if i2 > i1 else None
+        for ti, (n, t) in enumerate(man["turns"]):
+            S = [s for (_, s), o in zip(w, owner) if o == ti]
             if not S: continue
             f = feat(x[int(S[0]["start"] * sr):int(S[-1]["end"] * sr)], sr); v = round(float(gm.score(f) - gw.score(f)), 2)
-            heard = WHO(f) if n == "G" or "G" in {q[0] for q in man["turns"]} else ("M" if v > 0 else "W")
+            heard = WHO(f) if n == "G" else ("M" if v > 0 else "W")   # Man/Woman lines: the two-voice check; the Ghost model only for Ghost lines
             res[k["file"]].append({"want": n, "t": [S[0]["start"], S[-1]["end"]], "score": v, "heard": heard}); print("  ", n, "%6.2f" % v, heard, "OK " if heard == n else "SWAP?", t.split("] ", 1)[-1][:32], S[0]["start"], S[-1]["end"])
     (d / "who-voice.json").write_text(json.dumps(res, indent=2) + "\n", encoding="utf-8")

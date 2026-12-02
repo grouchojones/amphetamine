@@ -1,10 +1,10 @@
 {
-  "_source": "Scene 2a cue list, engineer's picks: Ghost takes nearest scene 1's voicing (0.3-0.55), words checked; exchange take t01 is the only one with every turn in the right voice (who_voice.py). Sound cue offsets are seconds relative to the next line. Ghost revised 2026-12-02 to the director's note: 'Can you hear it' too loud, the voice wobbles line to line; 'The sound of no rain falling' is the right tone and volume. All lines on its recipe, takes nearest it in voicing, pitch and brightness, each line set to its loudness (LUFS). 2026-12-02, director on mix-c: beat before the Hopkins and before 'Can you feel it?'; his lines a question and more relaxed (his contemplation register), from s2a-xb t03; her turns and the Ghost unchanged. 2026-12-02, director on mix-d: a longer beat before the Hopkins; a beat before 'Do you feel it too?', seductive timing. 2026-12-02, director on mix-e: longer beats before the last two lines; those lines more seductive ('it's foreplay'); a man's chuckle before the Hopkins. Question from s2a-xc t06, her answer from s2a-xc t01, chuckle single-voice (exchange mode drops a sound-only turn). 2026-12-02, director on mix-f: a longer beat before the chuckle (flash to chuckle 1.3 -> 2.3 s; silence before the flash unchanged).",
-  "lead": 5.0,
+  "_source": "Scene 2a cue list, engineer's picks: Ghost takes nearest scene 1's voicing (0.3-0.55), words checked; exchange take t01 is the only one with every turn in the right voice (who_voice.py). Sound cue offsets are seconds relative to the next line. Ghost revised 2026-12-02 to the director's note: 'Can you hear it' too loud, the voice wobbles line to line; 'The sound of no rain falling' is the right tone and volume. All lines on its recipe, takes nearest it in voicing, pitch and brightness, each line set to its loudness (LUFS). 2026-12-02, director on mix-c: beat before the Hopkins and before 'Can you feel it?'; his lines a question and more relaxed (his contemplation register), from s2a-xb t03; her turns and the Ghost unchanged. 2026-12-02, director on mix-d: a longer beat before the Hopkins; a beat before 'Do you feel it too?', seductive timing. 2026-12-02, director on mix-e: longer beats before the last two lines; those lines more seductive ('it's foreplay'); a man's chuckle before the Hopkins. Question from s2a-xc t06, her answer from s2a-xc t01, chuckle single-voice (exchange mode drops a sound-only turn). 2026-12-02, director on mix-f: a longer beat before the chuckle (flash to chuckle 1.3 -> 2.3 s; silence before the flash unchanged). 2026-12-02, director on the continuous: 'Can you hear it?' almost but not quite in cadence (1.3 s after 'war': lead 1.5, appended with overlap 3.673; bed silent 1.673 s then a 2 s linear fade-in under the entrance's 2 s fade-out, offset re-aligned to entrance-d's bed, which had drifted 0.75 s); flicker -> buzz, no clicks ('a distant typewriter'); shorter gap before the chuckle (4.6 -> 3.8); chuckle amused, self-satisfied (MCA-t02, not the sinister MCH-t02); 'Do you feel it too?' distracted, tired (W2T-t06), gap 1.6 -> 1.3.",
+  "lead": 1.5,
   "tail": 2.5,
   "gain": 0.79,
   "ambience": "takes/2026-11-30-ambience-c",
-  "bed_offset": 94.94,
+  "bed_offset": 92.52,
   "ghost_room": 1.0,
   "levels": {
     "G": -23.0,
@@ -15,14 +15,14 @@
   "cues": [
     [
       "sfx",
-      "flicker",
-      -4.6,
+      "buzz",
+      -1.2,
       -31
     ],
     [
       "sfx",
       "thunder",
-      -3.2,
+      -1.0,
       -33
     ],
     [
@@ -99,13 +99,13 @@
     [
       "G",
       "takes/2026-12-02-s2a-b07/S2-07-t01.wav",
-      4.6,
+      3.8,
       -21.1
     ],
     [
       "sfx",
-      "flicker",
-      -2.3,
+      "buzz",
+      -1.8,
       -33
     ],
     [
@@ -115,9 +115,9 @@
         [
           "M",
           0.0,
-          0.93,
+          1.49,
           {
-            "file": "takes/2026-12-02-s2a-man-chuckle/MCH-t02.wav",
+            "file": "takes/2026-12-02-s2a-man-chuckle-amused/MCA-t02.wav",
             "match": [
               0.0,
               7.8
@@ -160,23 +160,23 @@
         ],
         [
           "W",
-          11.95,
-          13.45,
+          0.0,
+          1.21,
           {
-            "file": "takes/2026-12-02-s2a-xc/X-t01.wav",
+            "file": "takes/2026-12-02-s2a-woman-tired/W2T-t06.wav",
             "match": [
               13.16,
               15.04
             ],
             "offset_db": -1.5,
-            "gap_before": 1.6
+            "gap_before": 1.3
           }
         ]
       ],
       0
     ]
   ],
-  "bed_fade_in": 0.5,
+  "bed_fade_in": 2.0,
   "ghost_picks": {
     "ref": "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
     "ref_features": {
@@ -296,5 +296,7 @@
         "level": -21.1
       }
     }
-  }
+  },
+  "bed_delay": 1.673,
+  "stitch_overlap": 3.673
 }

@@ -1,0 +1,102 @@
+{
+  "status": "locked by the director, 2026-12-02: one beat less before 'Have you taken drugs?' and 'I might've taken a pill'; 'good. finished'",
+  "run": "takes/2026-12-02-s2c-mix-d",
+  "audio_sha256": "fdaff09ca70ac49a247bc88d272c76e6490d94f71f1466615acfc643cce7ee57",
+  "cues": "direction/scene2c-cues.json",
+  "cues_sha256": "1c853f3a60add5edfe84dfbcf4b4fe2ecc96d39ff4afba69410288cbdb0f9840",
+  "built_by": "pipeline/build_s2b.py (see its docstring for the 2c command), then the director's beats and chuckle by hand (see the cue file's _source)",
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2c-h01/S2C-01-t07.wav",
+      "sha256": "b1bed31cb5cbeff002d3374dca44fa9c0ef0c4b2d2bf36bbb0c0f53ba52e16ff",
+      "at_s": 2.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        1.96,
+        6.74
+      ],
+      "at_s": 3.72
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        7.08,
+        8.82
+      ],
+      "at_s": 9.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        9.56,
+        15.7
+      ],
+      "at_s": 11.19
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2c-h03/S2C-03-t03.wav",
+      "sha256": "33e77c7c098c1e20eef3e4b9588e52a0e0edee138048bcd7552fe033fdce9b94",
+      "at_s": 17.83
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-man-chuckle/MCH-t01.wav",
+      "sha256": "af5b5fe2ac8b3c7cf8e79a3805c74367e4bf524ed9df4d4414e02342d039d6c8",
+      "at_s": 20.59
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        18.44,
+        22.18
+      ],
+      "at_s": 21.82
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        22.84,
+        24.5
+      ],
+      "at_s": 26.01
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        24.68,
+        26.1
+      ],
+      "at_s": 28.12
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.5,
+      "db": -32
+    }
+  ],
+  "script": "script/Amphetamine v4.txt, [TAKE] 'The GHOST stares out the window' through 'With the polis.' and the Pause",
+  "superseded": [
+    {
+      "run": "takes/2026-12-02-s2c-mix-c",
+      "audio_sha256": "085f38bf60fab8fbff2a897b5f1b76259b3e9d692adfaba8c21bde72c77c757b"
+    }
+  ]
+}

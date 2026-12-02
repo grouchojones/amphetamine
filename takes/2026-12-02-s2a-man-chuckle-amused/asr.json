@@ -1,0 +1,209 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MCA-t01.wav": {
+      "duration": 1.486125,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "96b33053-a152-4bfa-b3c5-07f6aa2c1578",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "哈"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "哈"
+        },
+        {
+          "end": 0.88,
+          "start": 0.88,
+          "text": "哈"
+        }
+      ],
+      "text": "[愉快地笑]哈哈哈哈。"
+    },
+    "MCA-t02.wav": {
+      "duration": 1.486125,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "bee8596f-fb7f-475c-9ae2-ce27e7b86a60",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "哈"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "哈"
+        },
+        {
+          "end": 0.96,
+          "start": 0.96,
+          "text": "哈"
+        }
+      ],
+      "text": "[愉快地笑]哈哈哈哈。"
+    },
+    "MCA-t03.wav": {
+      "duration": 1.9040625,
+      "language_code": "en",
+      "request_id": "6bc54112-44eb-4f11-9ba3-d914d82ba687",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "MCA-t04.wav": {
+      "duration": 1.6254375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "bd80e7ca-8469-44de-9c6a-ca98f017c768",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "哈"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "哈"
+        },
+        {
+          "end": 1.04,
+          "start": 1.04,
+          "text": "哈"
+        }
+      ],
+      "text": "[愉快地笑]哈哈哈哈~"
+    },
+    "MCA-t05.wav": {
+      "duration": 2.13625,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "7a464d66-383b-4324-824f-bf88c2ff2a6e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.56,
+          "start": 0.56,
+          "text": "哈"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "哈"
+        },
+        {
+          "end": 0.96,
+          "start": 0.96,
+          "text": "哈"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "哈"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "哈"
+        }
+      ],
+      "text": "[大笑]哈哈哈哈哈哈……"
+    },
+    "MCA-t06.wav": {
+      "duration": 2.229125,
+      "language_code": "en",
+      "request_id": "978bed23-ea95-4685-b77e-3537efcb15eb",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "MCA-t07.wav": {
+      "duration": 1.579,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "ed0d5236-86aa-49d6-84eb-8c6b3431ff5d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "哈"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "哈"
+        },
+        {
+          "end": 1.52,
+          "start": 1.12,
+          "text": "哈"
+        }
+      ],
+      "text": "[大笑]哈哈哈哈。"
+    },
+    "MCA-t08.wav": {
+      "duration": 1.671875,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "21270733-36d6-4075-9e95-064899d93179",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "哈"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "哈"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "哈"
+        }
+      ],
+      "text": "[愉快地笑]哈哈哈哈。"
+    }
+  }
+}

@@ -68,3 +68,15 @@ def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.
     x = np.stack([y, y * .97], 1) * env[:, None]
     full = x[int(hold[0] * sr):int(hold[1] * sr)]
     return x * 10 ** (db / 20) / np.sqrt((full ** 2).mean())
+
+
+def buzz(sr, db, seed=7007, seconds=1.4):
+    """The room light faltering, without clicks: a mains hum that stutters, every edge a 15 ms ramp, nothing above 2.5 kHz.
+    (flicker's crack transients read as a distant typewriter; director 2026-12-02.)"""
+    rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr
+    on = np.ones(n)
+    for a_, b_ in ((.08, .16), (.27, .33), (.45, .6), (.74, .8)): on[(t > a_) & (t < b_)] = .15
+    k = int(.015 * sr); on = np.convolve(on, np.ones(k) / k, "same") * np.clip((seconds - t) / .4, 0, 1) * np.clip(t / .03, 0, 1)
+    hum = sum(np.sin(2 * np.pi * 100 * h * t + rng.uniform(0, 6)) / h for h in (1, 2, 3, 4, 5, 7))
+    x = sosfilt(butter(4, 2500, fs=sr, output="sos"), sosfilt(butter(2, 70, "high", fs=sr, output="sos"), hum * on))
+    return _lvl(np.stack([x * .9, x], 1), db)

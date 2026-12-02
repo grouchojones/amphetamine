@@ -1,0 +1,17 @@
+{
+  "status": "keeper, director 2026-12-02: 'good. finished' (after two beats removed in 2c)",
+  "run": "takes/2026-12-02-stitch-i",
+  "audio_sha256": "a3a35dba1413d4d1a777d9abf8e09300d6a03d41e6ee33387b28223cfe586886",
+  "chain": [
+    "takes/2026-12-02-stitch-d (pipeline/stitch.py: opening, scene 1, entrance-d)",
+    "takes/2026-12-02-stitch-g (pipeline/append.py + s2a-mix-h, overlap 3.673)",
+    "takes/2026-12-02-stitch-i (pipeline/stitch_doof.py + s2b-mix-d + s2c-mix-d, one continuous doof)"
+  ],
+  "ends_at": "'With the polis.' and the Pause; next [TAKE] is 'Why am I here?'",
+  "superseded": [
+    {
+      "run": "takes/2026-12-02-stitch-h",
+      "audio_sha256": "6b4287aba919283209e9722a47d2d7d62bb1f1756c3ae0e2891161ebb60ab44b"
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 {
-  "status": "locked by the director, 2026-12-02: 'perfect'",
-  "run": "takes/2026-12-02-s2b-mix-c",
-  "audio_sha256": "abce212388a628ae78a35f0808cc8477c100313acef531664411cdd02d963a2a",
+  "status": "locked by the director, 2026-12-02, polished in the continuous: 'love it... that's a keeper'",
+  "run": "takes/2026-12-02-s2b-mix-d",
+  "audio_sha256": "dd2eac94852f4ab254d65fb3a2fdef9de83aaf6099a0f21afcba78c095e8b079",
   "cues": "direction/scene2b-cues.json",
-  "cues_sha256": "6cc477cfd6933403e59f3c727d016ca799b70c150a45d4f34c19fae6639a6b79",
+  "cues_sha256": "1bbd934dd0f851193d5ff367bff0682ff33b19ad4771748a099655a7c8cfe253",
   "built_by": "python pipeline/build_s2b.py --x takes/2026-12-02-s2b-x/X-t03.wav --out direction/scene2b-cues.json",
   "lines": [
     {
       "voice": "G",
       "file": "takes/2026-12-02-s2b-h01/S2B-01-t02.wav",
       "sha256": "f7bdcdd57e7b38ab9123c91e27989ba933d438d59042af5b5dda4d48cb7e4ea7",
-      "at_s": 7.0
+      "at_s": 4.0
     },
     {
       "voice": "W",
@@ -20,7 +20,7 @@
         2.2,
         3.3
       ],
-      "at_s": 8.73
+      "at_s": 5.73
     },
     {
       "voice": "M",
@@ -30,13 +30,13 @@
         3.4,
         4.82
       ],
-      "at_s": 10.28
+      "at_s": 7.28
     },
     {
       "voice": "G",
       "file": "takes/2026-12-02-s2b-g03/S2B-03-t01.wav",
       "sha256": "1303a36d627153d8a970995769c9d769b5560ccb69875832f7dca61eb21c0250",
-      "at_s": 12.37
+      "at_s": 9.37
     },
     {
       "voice": "M",
@@ -46,13 +46,13 @@
         7.56,
         9.86
       ],
-      "at_s": 15.96
+      "at_s": 12.96
     },
     {
       "voice": "G",
       "file": "takes/2026-12-02-s2b-h05/S2B-05-t05.wav",
       "sha256": "e26ffbe94d9956af741fc689cc29b82c587b3c08f7b0b291c6649d101b116eed",
-      "at_s": 18.88
+      "at_s": 15.88
     },
     {
       "voice": "M",
@@ -62,13 +62,13 @@
         11.4,
         16.98
       ],
-      "at_s": 20.52
+      "at_s": 17.52
     },
     {
       "voice": "G",
       "file": "takes/2026-12-02-s2b-h07/S2B-07-t01.wav",
       "sha256": "959467e0d1f3136464dfa87d0f979c20fde2c8b16701112fac1716e87a3a3a74",
-      "at_s": 26.68
+      "at_s": 23.68
     },
     {
       "voice": "M",
@@ -78,13 +78,13 @@
         18.92,
         20.42
       ],
-      "at_s": 28.51
+      "at_s": 25.51
     },
     {
       "voice": "G",
       "file": "takes/2026-12-02-s2b-n09/S2B-09-t08.wav",
       "sha256": "cf96d19f0ed7f4ece65f47afc3ef0279331a7396b30c1ff53087ef0fe315e374",
-      "at_s": 30.55
+      "at_s": 27.55
     },
     {
       "voice": "W",
@@ -94,13 +94,13 @@
         23.48,
         27.06
       ],
-      "at_s": 33.41
+      "at_s": 30.41
     },
     {
       "voice": "G",
       "file": "takes/2026-12-02-s2b-h11/S2B-11-t06.wav",
       "sha256": "bc22619d4c16a0b8f0f9ab756c59617cfe6c55b0f6cd41146b0b6174f8175aa7",
-      "at_s": 37.49
+      "at_s": 34.49
     },
     {
       "voice": "M",
@@ -110,7 +110,7 @@
         29.16,
         31.46
       ],
-      "at_s": 38.98
+      "at_s": 35.98
     },
     {
       "voice": "W",
@@ -120,23 +120,28 @@
         31.72,
         40.18
       ],
-      "at_s": 41.73
+      "at_s": 38.73
     },
     {
       "voice": "M",
-      "file": "takes/2026-12-02-s2b-x/X-t03.wav",
-      "sha256": "14bef096b5f34b704fb99f301d9ccaec5422223f2636f8e5ba1b65ade0c68186",
+      "file": "takes/2026-12-02-s2b-man-all/MREL-t01.wav",
+      "sha256": "d32eda918249b9c207ddeb5d407bbe0ef041d20d1cec57a69d379b228d4833ab",
       "span_s": [
+        0.03,
+        1.79
+      ],
+      "at_s": 47.64,
+      "match": [
         40.52,
         42.66
       ],
-      "at_s": 50.64
+      "offset_db": 0
     },
     {
       "voice": "W",
       "file": "takes/2026-12-02-s2b-woman-laugh/WL-t04.wav",
       "sha256": "90eb5308a6c770b5c7352a0b0e49d3343e5b7e8faf95bf81ee5c93e1b44ab47e",
-      "at_s": 53.23
+      "at_s": 49.85
     },
     {
       "voice": "W",
@@ -146,7 +151,7 @@
         42.84,
         44.98
       ],
-      "at_s": 54.55
+      "at_s": 51.17
     },
     {
       "voice": "M",
@@ -156,7 +161,7 @@
         45.32,
         46.74
       ],
-      "at_s": 57.14
+      "at_s": 53.76
     },
     {
       "voice": "W",
@@ -164,15 +169,26 @@
       "sha256": "14bef096b5f34b704fb99f301d9ccaec5422223f2636f8e5ba1b65ade0c68186",
       "span_s": [
         46.92,
+        51.28
+      ],
+      "at_s": 55.63
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2b-x/X-t03.wav",
+      "sha256": "14bef096b5f34b704fb99f301d9ccaec5422223f2636f8e5ba1b65ade0c68186",
+      "span_s": [
+        51.28,
         54.26
       ],
-      "at_s": 59.01
+      "at_s": 60.69,
+      "gap_before": 0.7
     }
   ],
   "sfx": [
     {
       "cue": "doof",
-      "at_s": 0.5,
+      "at_s": 0.0,
       "db": -25
     }
   ],
@@ -181,5 +197,11 @@
     "Doof-doof synthesised (sfx.doof); bed music and bass muted for the section.",
     "Ghost answers taper 0.67 to 0.5 s: his reactions speed up.",
     "'Isn't it rude...' a genuine, naive question (direction/scene2b-c.json)."
+  ],
+  "superseded": [
+    {
+      "run": "takes/2026-12-02-s2b-mix-c",
+      "audio_sha256": "abce212388a628ae78a35f0808cc8477c100313acef531664411cdd02d963a2a"
+    }
   ]
 }

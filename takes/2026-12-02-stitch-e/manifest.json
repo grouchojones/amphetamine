@@ -1,0 +1,17 @@
+{
+  "run": "2026-12-02-stitch-e",
+  "tool": "pipeline/append.py",
+  "tool_sha256": "f9d2198c2a4cd8b37ba8ed1738262aba37a9a8dd3b3db7fdf1ba9242f8670488",
+  "args": {
+    "base": "takes/2026-12-02-stitch-d/continuous.wav",
+    "add": "takes/2026-12-02-s2a-mix-g/scene.wav",
+    "overlap": 2.0,
+    "label": "stitch-e"
+  },
+  "inputs": {
+    "takes/2026-12-02-stitch-d/continuous.wav": "f11699ce706bd17653d59cf4668ae9586f94ffb500ef48032c4b9cc51340985c",
+    "takes/2026-12-02-s2a-mix-g/scene.wav": "2ad414965831be7a234672f895057878c2c38fa21cac468f938058fb22ad0ec0"
+  },
+  "added_at_s": 188.9,
+  "length_s": 242.58
+}

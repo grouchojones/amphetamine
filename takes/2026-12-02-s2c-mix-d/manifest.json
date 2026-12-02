@@ -1,0 +1,229 @@
+{
+  "run": "2026-12-02-s2c-mix-d",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "6ed0dda05eb4dda695bffc4c485a75ff4fa2d646d97f5cc4c91a911d6186e111",
+  "sfx_sha256": "a614153cd52e899595f2e0e50b93b4b73e289d4af7ef67993e5a555771ef6f29",
+  "cues_file": "direction/scene2c-cues.json",
+  "cues": {
+    "_source": "Scene 2c (the drugs), script/Amphetamine v4.txt [TAKE] 333 to the [TAKE] before 'Why am I here?'. Man and Woman from s2c-x t02 (every line in the right voice; the only take with 'My boy here's' as written), each turn cut out and run with even gaps; the Ghost single-voice, at the window, over his shoulder (duller, more room), his questions rising and heard as questions. The doof-doof continues under, already settled. Tail 3.5 s holds the script's Pause. 2026-12-02, director on mix-b: a full beat before 'I might've taken a pill' (1.2 s); a beat and a chuckle before 'Man, this place' (1.0 s, chuckle MCH-t01 single-voice, 0.25 s, then the line). 2026-12-02, director on the keeper: one beat less before 'Have you taken drugs?' (lead 3.0 -> 2.0) and before 'I might've taken a pill' (1.2 -> 0.5).",
+    "lead": 2.0,
+    "tail": 3.5,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": true,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2c-h01/S2C-01-t07.wav",
+        0.45,
+        -20.7
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "W",
+            1.96,
+            6.74
+          ]
+        ],
+        0.5
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "M",
+            7.08,
+            8.82
+          ]
+        ],
+        0.45
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "W",
+            9.56,
+            15.7
+          ]
+        ],
+        0.5
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2c-h03/S2C-03-t03.wav",
+        1.0,
+        -21.6
+      ],
+      [
+        "M",
+        "takes/2026-12-02-s2a-man-chuckle/MCH-t01.wav",
+        0.25,
+        -25.5
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "M",
+            18.44,
+            22.18
+          ]
+        ],
+        0.45
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "W",
+            22.84,
+            24.5
+          ]
+        ],
+        0.45
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "M",
+            24.68,
+            26.1
+          ]
+        ],
+        0.45
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-02-s2c-h01/S2C-01-t07.wav",
+        "distance": 9.96,
+        "end_rise_st": 2.0,
+        "level": -20.7,
+        "candidates": 2
+      },
+      "03": {
+        "file": "takes/2026-12-02-s2c-h03/S2C-03-t03.wav",
+        "distance": 9.17,
+        "end_rise_st": 3.5,
+        "level": -21.6,
+        "candidates": 5
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2c-h01/S2C-01-t07.wav",
+      "sha256": "b1bed31cb5cbeff002d3374dca44fa9c0ef0c4b2d2bf36bbb0c0f53ba52e16ff",
+      "at_s": 2.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        1.96,
+        6.74
+      ],
+      "at_s": 3.72
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        7.08,
+        8.82
+      ],
+      "at_s": 9.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        9.56,
+        15.7
+      ],
+      "at_s": 11.19
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2c-h03/S2C-03-t03.wav",
+      "sha256": "33e77c7c098c1e20eef3e4b9588e52a0e0edee138048bcd7552fe033fdce9b94",
+      "at_s": 17.83
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-man-chuckle/MCH-t01.wav",
+      "sha256": "af5b5fe2ac8b3c7cf8e79a3805c74367e4bf524ed9df4d4414e02342d039d6c8",
+      "at_s": 20.59
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        18.44,
+        22.18
+      ],
+      "at_s": 21.82
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        22.84,
+        24.5
+      ],
+      "at_s": 26.01
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        24.68,
+        26.1
+      ],
+      "at_s": 28.12
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}
