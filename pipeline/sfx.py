@@ -49,3 +49,22 @@ def flicker(sr, db, seed=7003, seconds=1.4):
         i = int(a_ * sr); m = int(.025 * sr); crack[i:i + m] += rng.standard_normal(m) * np.exp(-np.arange(m) / sr * 260) * 2
     x = sosfilt(butter(2, (90, 6000), "band", fs=sr, output="sos"), buzz + sosfilt(butter(2, 1500, "high", fs=sr, output="sos"), crack))
     return _lvl(np.stack([x * .9, x], 1), db)
+
+
+def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.5, 8.0)):
+    """The beat from below: a kick felt through the floor, low and dull, with an industrial hum under it.
+    Rises to full by hold[0], stays to hold[1], settles by settle_db at hold[2] under the talk. db = level at full."""
+    rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr; beat = 60 / bpm
+    k = np.arange(int(.45 * sr)) / sr; kick = np.sin(2 * np.pi * (46 * k + 7 * (1 - np.exp(-k * 22)))) * np.exp(-k * 7)
+    body = np.sin(2 * np.pi * 115 * k) * np.exp(-k * 25) * .35                       # the floor's thud, so small speakers hear it
+    y = np.zeros(n)
+    for b in np.arange(0, seconds, beat):
+        i = int(b * sr); m = min(len(k), n - i); y[i:i + m] += (kick + body)[:m]
+    y = sosfilt(butter(3, 160, fs=sr, output="sos"), y)
+    hum = sum(np.sin(2 * np.pi * f * t + rng.uniform(0, 6)) * a for f, a in ((50, 1), (100, .5), (150, .25), (200, .12)))
+    hum *= 1 + .3 * np.sin(2 * np.pi * .13 * t); rum = sosfilt(butter(2, (28, 90), "band", fs=sr, output="sos"), rng.standard_normal(n))
+    y = y + .22 * hum / np.sqrt((hum ** 2).mean()) * np.sqrt((y ** 2).mean()) + .35 * rum / rum.std() * np.sqrt((y ** 2).mean())
+    env = np.interp(t, [0, hold[0], hold[1], hold[2], seconds - 3, seconds], [0, 1, 1, 10 ** (settle_db / 20), 10 ** (settle_db / 20), 0])
+    x = np.stack([y, y * .97], 1) * env[:, None]
+    full = x[int(hold[0] * sr):int(hold[1] * sr)]
+    return x * 10 ** (db / 20) / np.sqrt((full ** 2).mean())

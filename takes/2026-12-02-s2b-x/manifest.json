@@ -1,0 +1,189 @@
+{
+  "run": "2026-12-02-s2b-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2b-exchange.json",
+  "passages_sha256": "b839a5cd4bde2a9ad53766a85437a9decdb3257fd988530764b3cf32f86a2d3c",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "b4ba4e91cd7d0f8ee4237c966607ac484a268b7f9a7077ce2b6e648d04a1c334",
+  "unit": "X",
+  "turns": [
+    [
+      "G",
+      "[soft voiced murmur, intimate, at the window, curious] What's going on down there?"
+    ],
+    [
+      "W",
+      "[weary, dry, quick] A party."
+    ],
+    [
+      "M",
+      "[wired, proud, grinning] Our party."
+    ],
+    [
+      "G",
+      "[soft voiced murmur, intimate, at the window, curious] A house party? Is this your house?"
+    ],
+    [
+      "M",
+      "[wired conversation, cheerful] A rave, mate. We're promoters."
+    ],
+    [
+      "G",
+      "[soft voiced murmur, intimate, at the window, curious] Club promoters?"
+    ],
+    [
+      "M",
+      "[grinning, pleased with himself, wired] You could say that. I'm the talent. She's the money. The church comes for free."
+    ],
+    [
+      "G",
+      "[soft voiced murmur, intimate, at the window, curious] A rave in a church?"
+    ],
+    [
+      "M",
+      "[grinning, cheeky] Closer to God, innit."
+    ],
+    [
+      "G",
+      "[soft voiced murmur, intimate, at the window, curious] Isn't it rude, to leave your own party?"
+    ],
+    [
+      "W",
+      "[weary, offhand, quick] We always bug out near the end, let the boys take care of things."
+    ],
+    [
+      "G",
+      "[soft voiced murmur, intimate, at the window, curious] You have boys?"
+    ],
+    [
+      "M",
+      "[wired, playing it up, mock tough] Boys, from the hood, ya know what I mean?"
+    ],
+    [
+      "W",
+      "[prim, a cut-glass correction on 'dear', then dry and weary] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn. And our boys are Yardies. Afro-Caribbean gangsters."
+    ],
+    [
+      "M",
+      "[wired, grinning, unbothered] Yeah, well it's relativistic, innit?"
+    ],
+    [
+      "W",
+      "[a short laugh, not kindly, then dry] What, like in the speed of light?"
+    ],
+    [
+      "M",
+      "[amused] You know what I mean?"
+    ],
+    [
+      "W",
+      "[cut-glass, mock patient, weary] Darling, no I don't know what you mean, especially on club nights. Sometimes it's like the tower of Babel in here."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    },
+    "G": {
+      "id": "<fish-voice:ghost-ref-a>",
+      "title": "ghost-ref-a"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:2|>[soft voiced murmur, intimate, at the window, curious] What's going on down there?<|speaker:1|>[weary, dry, quick] A party.<|speaker:0|>[wired, proud, grinning] Our party.<|speaker:2|>[soft voiced murmur, intimate, at the window, curious] A house party? Is this your house?<|speaker:0|>[wired conversation, cheerful] A rave, mate. We're promoters.<|speaker:2|>[soft voiced murmur, intimate, at the window, curious] Club promoters?<|speaker:0|>[grinning, pleased with himself, wired] You could say that. I'm the talent. She's the money. The church comes for free.<|speaker:2|>[soft voiced murmur, intimate, at the window, curious] A rave in a church?<|speaker:0|>[grinning, cheeky] Closer to God, innit.<|speaker:2|>[soft voiced murmur, intimate, at the window, curious] Isn't it rude, to leave your own party?<|speaker:1|>[weary, offhand, quick] We always bug out near the end, let the boys take care of things.<|speaker:2|>[soft voiced murmur, intimate, at the window, curious] You have boys?<|speaker:0|>[wired, playing it up, mock tough] Boys, from the hood, ya know what I mean?<|speaker:1|>[prim, a cut-glass correction on 'dear', then dry and weary] It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn. And our boys are Yardies. Afro-Caribbean gangsters.<|speaker:0|>[wired, grinning, unbothered] Yeah, well it's relativistic, innit?<|speaker:1|>[a short laugh, not kindly, then dry] What, like in the speed of light?<|speaker:0|>[amused] You know what I mean?<|speaker:1|>[cut-glass, mock patient, weary] Darling, no I don't know what you mean, especially on club nights. Sometimes it's like the tower of Babel in here.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>",
+      "<fish-voice:ghost-ref-a>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.83325",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-02T08:39:28.611530+00:00",
+      "file": "X-t01.wav",
+      "sha256": "79b3a422e73e4bf7b18f0bf896e9eaef62216406464cdc604b6efcb77824fc85",
+      "input_bytes": 1655,
+      "cost_usd_estimated": 0.01655,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-02T08:39:40.306088+00:00",
+      "file": "X-t02.wav",
+      "sha256": "78d682c81df2d5d230a3d0d54573f88f5bd96180d90cc2e9978fb7b60fa6d9a9",
+      "input_bytes": 1655,
+      "cost_usd_estimated": 0.01655,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-02T08:39:50.393813+00:00",
+      "file": "X-t03.wav",
+      "sha256": "14bef096b5f34b704fb99f301d9ccaec5422223f2636f8e5ba1b65ade0c68186",
+      "input_bytes": 1655,
+      "cost_usd_estimated": 0.01655,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-02T08:40:00.363305+00:00",
+      "file": "X-t04.wav",
+      "sha256": "23226e05aad7ea9b742a3ac51bba0ef0df5a6dd5bd06b776a5035b33a0f0f268",
+      "input_bytes": 1655,
+      "cost_usd_estimated": 0.01655,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-02T08:40:12.703490+00:00",
+      "file": "X-t05.wav",
+      "sha256": "de112a0b9cfd3dfa80e6dad3c556d29ab527bf7285e8577ede62bcb1f82d813a",
+      "input_bytes": 1655,
+      "cost_usd_estimated": 0.01655,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-02T08:40:24.062320+00:00",
+      "file": "X-t06.wav",
+      "sha256": "d7b0ffc821262b84882d3802d2759ef33e6c9c4b743068de317528c281487272",
+      "input_bytes": 1655,
+      "cost_usd_estimated": 0.01655,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.74401",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-02-s2b-h11",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.59311",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2B-11",
+      "text": "You have boys?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end] <soft>You have boys?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:43:13.446132+00:00",
+      "file": "S2B-11-t01.wav",
+      "sha256": "982cf749c0fd664d79861cd1fcfd61b46594b1f747bf5d8a871606c0aeb8d687",
+      "input_bytes": 164,
+      "cost_usd_estimated": 0.00164,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2B-11",
+      "text": "You have boys?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end] <soft>You have boys?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:43:14.114503+00:00",
+      "file": "S2B-11-t02.wav",
+      "sha256": "249c33f81b0aefb5fad20735a314841a678e8ab02025a440465500aa9e230f54",
+      "input_bytes": 164,
+      "cost_usd_estimated": 0.00164,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2B-11",
+      "text": "You have boys?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end] <soft>You have boys?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:43:14.912105+00:00",
+      "file": "S2B-11-t03.wav",
+      "sha256": "59b7a83216b61af62b53d47c398e6ebf89344970062a4165722042463d795e74",
+      "input_bytes": 164,
+      "cost_usd_estimated": 0.00164,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2B-11",
+      "text": "You have boys?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end] <soft>You have boys?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:43:15.526203+00:00",
+      "file": "S2B-11-t04.wav",
+      "sha256": "855c14fca6dc4075a9d3094ae5bf916326de632a1078d594058152c6d2928f0f",
+      "input_bytes": 164,
+      "cost_usd_estimated": 0.00164,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2B-11",
+      "text": "You have boys?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end] <soft>You have boys?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:43:16.159101+00:00",
+      "file": "S2B-11-t05.wav",
+      "sha256": "dfba5f72bd40f47ca2de903d76419e2ae4bf6c6cf973e3faaa102d3023452051",
+      "input_bytes": 164,
+      "cost_usd_estimated": 0.00164,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2B-11",
+      "text": "You have boys?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a real question, rising at the end] <soft>You have boys?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:43:16.591092+00:00",
+      "file": "S2B-11-t06.wav",
+      "sha256": "bc22619d4c16a0b8f0f9ab756c59617cfe6c55b0f6cd41146b0b6174f8175aa7",
+      "input_bytes": 164,
+      "cost_usd_estimated": 0.00164,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.59311",
+    "package_balance": 250000
+  }
+}

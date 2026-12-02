@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-02-s2b-g05",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.83325",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2B-05",
+      "text": "Club promoters?",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Club promoters?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:39:46.013141+00:00",
+      "file": "S2B-05-t01.wav",
+      "sha256": "86183f1d5ba73ba92e029da92179630b0aa8b0106d8a3119bbea07c50cad0815",
+      "input_bytes": 161,
+      "cost_usd_estimated": 0.00161,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2B-05",
+      "text": "Club promoters?",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Club promoters?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:39:47.168336+00:00",
+      "file": "S2B-05-t02.wav",
+      "sha256": "fbd6a63aadc6350014f104d8bda82fe67036ed6c293c519f90274ac4d9f94609",
+      "input_bytes": 161,
+      "cost_usd_estimated": 0.00161,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2B-05",
+      "text": "Club promoters?",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Club promoters?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:39:47.801539+00:00",
+      "file": "S2B-05-t03.wav",
+      "sha256": "4b9c802efdeb524da23bc3b38739dfec2c4161baafd19ad4c7f7030ba56ff0cc",
+      "input_bytes": 161,
+      "cost_usd_estimated": 0.00161,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2B-05",
+      "text": "Club promoters?",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Club promoters?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:39:48.320266+00:00",
+      "file": "S2B-05-t04.wav",
+      "sha256": "6f031f84a434459ca0ee736661471ab5c7f0033cb0c943bef72f060e41abc011",
+      "input_bytes": 161,
+      "cost_usd_estimated": 0.00161,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2B-05",
+      "text": "Club promoters?",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Club promoters?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:39:48.818892+00:00",
+      "file": "S2B-05-t05.wav",
+      "sha256": "2fd0f70c4bc30d2e786e1cfcf813a17c45290c5554ecdf2e81e01d794f8faa58",
+      "input_bytes": 161,
+      "cost_usd_estimated": 0.00161,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2B-05",
+      "text": "Club promoters?",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Club promoters?</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T08:39:49.257248+00:00",
+      "file": "S2B-05-t06.wav",
+      "sha256": "bbb928a09595316eaebc62fc8324fa2ccbb48c9cb1a1fe08a2561fbaba2440cc",
+      "input_bytes": 161,
+      "cost_usd_estimated": 0.00161,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.83325",
+    "package_balance": 250000
+  }
+}

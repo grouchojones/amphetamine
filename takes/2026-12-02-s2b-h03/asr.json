@@ -1,0 +1,275 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-03-t01.wav": {
+      "duration": 3.622375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a64ee0f8-2786-4921-9909-d60190d173f8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "house"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "party"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "Is"
+        },
+        {
+          "end": 2.48,
+          "start": 2.24,
+          "text": "this"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "your"
+        },
+        {
+          "end": 3.2,
+          "start": 2.72,
+          "text": "house"
+        }
+      ],
+      "text": "A house party. Is this your house?"
+    },
+    "S2B-03-t02.wav": {
+      "duration": 3.4365625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c25a04e3-5eec-4afa-9035-10b443a3b955",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "house"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "party"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "Is"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "this"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "your"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "house"
+        }
+      ],
+      "text": "A house party. Is this your house?"
+    },
+    "S2B-03-t03.wav": {
+      "duration": 3.575875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1f6fddc3-2840-47b7-a192-c0c0dce55d69",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "house"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "party"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "Is"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "this"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "your"
+        },
+        {
+          "end": 2.8,
+          "start": 2.32,
+          "text": "house"
+        }
+      ],
+      "text": "A house party. Is this your house?"
+    },
+    "S2B-03-t04.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "58871cd1-8014-4459-837d-2fa099093481",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "house"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "party"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "Is"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "this"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "your"
+        },
+        {
+          "end": 3.2,
+          "start": 2.72,
+          "text": "house"
+        }
+      ],
+      "text": "A house party. Is this your house?"
+    },
+    "S2B-03-t05.wav": {
+      "duration": 3.575875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "853b013f-4fbb-494f-8bae-1fb863cfb1be",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "house"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "party"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "Is"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "this"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "your"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "house"
+        }
+      ],
+      "text": "A house party. Is this your house?"
+    },
+    "S2B-03-t06.wav": {
+      "duration": 3.483,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "78f8e3a8-a075-4780-8d3f-d24965467dc0",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "house"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "party"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "Is"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "this"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "your"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "house"
+        }
+      ],
+      "text": "A house party? Is this your house?"
+    }
+  }
+}

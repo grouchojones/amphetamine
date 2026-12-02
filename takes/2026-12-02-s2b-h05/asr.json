@@ -1,0 +1,119 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-05-t01.wav": {
+      "duration": 1.9505,
+      "language_code": "en",
+      "request_id": "4df763ac-c7ad-40ff-8ca9-1d066ff1dd95",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.04,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "Club promoters."
+    },
+    "S2B-05-t02.wav": {
+      "duration": 1.7183125,
+      "language_code": "en",
+      "request_id": "d6d33d80-c20f-48ef-af09-e3b00f5e8b03",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "Club promoters."
+    },
+    "S2B-05-t03.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "72273545-a614-466d-9be0-fb4adbeb8711",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.12,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "Club promoters."
+    },
+    "S2B-05-t04.wav": {
+      "duration": 1.4396875,
+      "language_code": "en",
+      "request_id": "ade33e6c-0f44-4eec-a22d-e1854b1c0d8b",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.04,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "Club promoters."
+    },
+    "S2B-05-t05.wav": {
+      "duration": 1.4396875,
+      "language_code": "en",
+      "request_id": "fc95783a-f70e-4c0a-8ff0-c40ba67dbb2a",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.04,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "Club promoters."
+    },
+    "S2B-05-t06.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "85655d90-e6b2-4918-88df-67c89221cf1d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "Club promoters."
+    }
+  }
+}

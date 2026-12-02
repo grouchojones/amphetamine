@@ -1,5 +1,5 @@
 """Score each turn of exchange takes: does it sound like the Man or the Woman? MFCC Gaussian mixtures trained on known solo audio.
-    python pipeline/who_voice.py takes/<run> [...]   (needs who.json's ASR; score > 0 = Man, < 0 = Woman)
+    python pipeline/who_voice.py takes/<run> [...]   (needs who.json's ASR; score > 0 = Man, < 0 = Woman; with a Ghost in the cast, the best of three models)
 """
 import json, re, sys
 from pathlib import Path
@@ -23,6 +23,10 @@ half = [f[:len(f) // 2] for f in Fw], [f[len(f) // 2:] for f in Fw], [f[:len(f) 
 gw, gm = G(half[0]), G(half[2]); P = lambda F: [gm.score(f[i:i+150]) - gw.score(f[i:i+150]) for f in F for i in range(0, len(f) - 100, 150)]
 a, b = P(half[1]), P(half[3]); print("held-out: Woman pieces read as Woman %.2f, Man pieces read as Man %.2f" % (np.mean(np.array(a) < 0), np.mean(np.array(b) > 0)), len(a), len(b))
 gw, gm = G(Fw), G(Fm)
+GL = json.loads(Path("casting/scene2a-locked.json").read_text(encoding="utf-8"))["lines"]
+gf = [l["file"] for l in GL if l["voice"] == "G"] + list(json.loads(Path("casting/ghost-scene-voice.json").read_text(encoding="utf-8"))["reference_takes"].values())
+gg = G([feat(*rd(p)) for p in gf])
+WHO = lambda f: max((("M", gm.score(f)), ("W", gw.score(f)), ("G", gg.score(f))), key=lambda q: q[1])[0]
 for d in map(Path, sys.argv[1:]):
     man = json.loads((d / "manifest.json").read_text(encoding="utf-8")); who = json.loads((d / "who.json").read_text(encoding="utf-8")); res = {}
     for k in man["takes"]:
@@ -32,5 +36,6 @@ for d in map(Path, sys.argv[1:]):
             m = len(W(t)); S = [s for _, s in w[c:c+m]]; c += m
             if not S: continue
             f = feat(x[int(S[0]["start"] * sr):int(S[-1]["end"] * sr)], sr); v = round(float(gm.score(f) - gw.score(f)), 2)
-            res[k["file"]].append({"want": n, "t": [S[0]["start"], S[-1]["end"]], "score": v}); print("  ", n, "%6.2f" % v, "OK " if (v > 0) == (n == "M") else "SWAP?", t.split("] ", 1)[-1][:32], S[0]["start"], S[-1]["end"])
+            heard = WHO(f) if n == "G" or "G" in {q[0] for q in man["turns"]} else ("M" if v > 0 else "W")
+            res[k["file"]].append({"want": n, "t": [S[0]["start"], S[-1]["end"]], "score": v, "heard": heard}); print("  ", n, "%6.2f" % v, heard, "OK " if heard == n else "SWAP?", t.split("] ", 1)[-1][:32], S[0]["start"], S[-1]["end"])
     (d / "who-voice.json").write_text(json.dumps(res, indent=2) + "\n", encoding="utf-8")

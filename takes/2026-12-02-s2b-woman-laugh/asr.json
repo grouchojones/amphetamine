@@ -1,0 +1,97 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WL-t01.wav": {
+      "duration": 2.1826875,
+      "language_code": "en",
+      "request_id": "53ecb8c0-06c1-460a-bd4d-3b17ff82463d",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "WL-t02.wav": {
+      "duration": 1.486125,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "07ddd8d9-f203-4855-a6c4-b25dd566fc50",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "哈"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "哈"
+        },
+        {
+          "end": 0.88,
+          "start": 0.88,
+          "text": "哈"
+        }
+      ],
+      "text": "[愉快地笑]哈哈哈哈~[吸气声]"
+    },
+    "WL-t03.wav": {
+      "duration": 1.486125,
+      "language_code": "en",
+      "request_id": "da236fcf-a8a7-4833-b733-a38f3f56e792",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "WL-t04.wav": {
+      "duration": 1.39325,
+      "language_code": "en",
+      "request_id": "bab8565d-7409-4b35-a0e6-55dc16428e2e",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "WL-t05.wav": {
+      "duration": 1.76475,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "cd7bfc65-3d9d-406d-878f-fbaa8c63bf9a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "呵"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "呵"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "呵"
+        },
+        {
+          "end": 0.8,
+          "start": 0.8,
+          "text": "呵"
+        }
+      ],
+      "text": "[愉快地笑]呵呵呵呵~[吸气声]"
+    },
+    "WL-t06.wav": {
+      "duration": 1.9969375,
+      "language_code": "en",
+      "request_id": "c80fb8c8-bbaa-45ee-b120-86e9665a0f5e",
+      "segments": [],
+      "text": "[laughing]"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-11-t01.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "604360dd-eda8-4c24-b8ce-e8c0bab28f0c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "boys"
+        }
+      ],
+      "text": "[whisper] You have boys."
+    },
+    "S2B-11-t02.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "906d7d2d-767f-403b-a2f0-93548621d074",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "boys"
+        }
+      ],
+      "text": "You have boys."
+    },
+    "S2B-11-t03.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d35358fc-81b9-4c14-ae70-a9ca077fbe55",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "boys"
+        }
+      ],
+      "text": "You have boys?"
+    },
+    "S2B-11-t04.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "756a268c-cb20-4974-9e1a-9d7eb1203d49",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "boys"
+        }
+      ],
+      "text": "[whisper] You have boys."
+    },
+    "S2B-11-t05.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8da9fca4-6beb-499c-81de-1d2388cce2c8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "boys"
+        }
+      ],
+      "text": "You have boys."
+    },
+    "S2B-11-t06.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8b67c938-2e61-4951-a95e-1e853a5576e1",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "boys"
+        }
+      ],
+      "text": "You have boys."
+    }
+  }
+}

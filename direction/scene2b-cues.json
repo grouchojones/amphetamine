@@ -1,0 +1,257 @@
+{
+  "_source": "Scene 2b (doof-doof), script/Amphetamine v4.txt [TAKE] 247 to the [TAKE] before 'The GHOST stares out the window'. Man and Woman from one exchange take, each turn cut out and run with even gaps; the Ghost single-voice (build_s2b.py). The doof-doof stands in for the bed's distant music and bass.",
+  "lead": 7.0,
+  "tail": 3.0,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 30.0,
+  "ghost_room": 1.0,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof",
+      -6.5,
+      -25
+    ],
+    [
+      "G",
+      "takes/2026-12-02-s2b-h01/S2B-01-t02.wav",
+      0.45,
+      -20.8
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "W",
+          2.2,
+          3.3
+        ]
+      ],
+      0.45
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "M",
+          3.4,
+          4.82
+        ]
+      ],
+      0.67
+    ],
+    [
+      "G",
+      "takes/2026-12-02-s2b-g03/S2B-03-t01.wav",
+      0.45,
+      -20.8
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "M",
+          7.56,
+          9.86
+        ]
+      ],
+      0.62
+    ],
+    [
+      "G",
+      "takes/2026-12-02-s2b-h05/S2B-05-t05.wav",
+      0.45,
+      -19.7
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "M",
+          11.4,
+          16.98
+        ]
+      ],
+      0.58
+    ],
+    [
+      "G",
+      "takes/2026-12-02-s2b-h07/S2B-07-t01.wav",
+      0.45,
+      -21.2
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "M",
+          18.92,
+          20.42
+        ]
+      ],
+      0.54
+    ],
+    [
+      "G",
+      "takes/2026-12-02-s2b-n09/S2B-09-t08.wav",
+      0.45,
+      -20.8
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "W",
+          23.48,
+          27.06
+        ]
+      ],
+      0.5
+    ],
+    [
+      "G",
+      "takes/2026-12-02-s2b-h11/S2B-11-t06.wav",
+      0.45,
+      -20.8
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "M",
+          29.16,
+          31.46
+        ]
+      ],
+      0.45
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "W",
+          31.72,
+          40.18
+        ]
+      ],
+      0.45
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "M",
+          40.52,
+          42.66
+        ]
+      ],
+      0.45
+    ],
+    [
+      "W",
+      "takes/2026-12-02-s2b-woman-laugh/WL-t04.wav",
+      0.12,
+      -24.0
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "W",
+          42.84,
+          44.98
+        ]
+      ],
+      0.45
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "M",
+          45.32,
+          46.74
+        ]
+      ],
+      0.45
+    ],
+    [
+      "X",
+      "takes/2026-12-02-s2b-x/X-t03.wav",
+      [
+        [
+          "W",
+          46.92,
+          54.26
+        ]
+      ],
+      0.45
+    ]
+  ],
+  "ghost_picks": {
+    "01": {
+      "file": "takes/2026-12-02-s2b-h01/S2B-01-t02.wav",
+      "distance": 6.64,
+      "end_rise_st": -1.7,
+      "level": -20.8,
+      "candidates": 12
+    },
+    "03": {
+      "file": "takes/2026-12-02-s2b-g03/S2B-03-t01.wav",
+      "distance": 3.6,
+      "end_rise_st": 2.6,
+      "level": -20.8,
+      "candidates": 4
+    },
+    "05": {
+      "file": "takes/2026-12-02-s2b-h05/S2B-05-t05.wav",
+      "distance": 7.0,
+      "end_rise_st": 3.1,
+      "level": -19.7,
+      "candidates": 4
+    },
+    "07": {
+      "file": "takes/2026-12-02-s2b-h07/S2B-07-t01.wav",
+      "distance": 8.02,
+      "end_rise_st": 2.1,
+      "level": -21.2,
+      "candidates": 2
+    },
+    "09": {
+      "file": "takes/2026-12-02-s2b-n09/S2B-09-t08.wav",
+      "distance": 9.62,
+      "end_rise_st": 2.1,
+      "level": -20.8,
+      "candidates": 5
+    },
+    "11": {
+      "file": "takes/2026-12-02-s2b-h11/S2B-11-t06.wav",
+      "distance": 7.37,
+      "end_rise_st": 3.7,
+      "level": -20.8,
+      "candidates": 5
+    }
+  }
+}

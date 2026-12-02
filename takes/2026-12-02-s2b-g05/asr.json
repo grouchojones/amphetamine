@@ -1,0 +1,119 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-05-t01.wav": {
+      "duration": 1.9969375,
+      "language_code": "en",
+      "request_id": "7bd71500-f6c9-44d0-90bb-b198bcbf4daa",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.12,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "[whisper] Club promoters."
+    },
+    "S2B-05-t02.wav": {
+      "duration": 2.043375,
+      "language_code": "en",
+      "request_id": "4d2a4a4b-a422-481f-9338-9d4587156158",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.2,
+          "start": 0.4,
+          "text": "promoters"
+        }
+      ],
+      "text": "[whisper] Club promoters."
+    },
+    "S2B-05-t03.wav": {
+      "duration": 1.8111875,
+      "language_code": "en",
+      "request_id": "a6725bc4-404b-4324-9e44-19f2c87a77ea",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.12,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "[whisper] Club promoters."
+    },
+    "S2B-05-t04.wav": {
+      "duration": 1.9505,
+      "language_code": "en",
+      "request_id": "42f6cce1-4ab9-4215-b8ea-3f52e6412158",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.2,
+          "start": 0.4,
+          "text": "promoters"
+        }
+      ],
+      "text": "[whisper] Club promoters."
+    },
+    "S2B-05-t05.wav": {
+      "duration": 1.5325625,
+      "language_code": "en",
+      "request_id": "e3046570-7c4b-413e-a41b-7b88d9630f7d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.12,
+          "start": 0.32,
+          "text": "promoters"
+        }
+      ],
+      "text": "[whisper] Club promoters."
+    },
+    "S2B-05-t06.wav": {
+      "duration": 2.1826875,
+      "language_code": "en",
+      "request_id": "5b0402cb-dc54-4f61-bf70-8bfaeb0ad57c",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Club"
+        },
+        {
+          "end": 1.36,
+          "start": 0.4,
+          "text": "promoters"
+        }
+      ],
+      "text": "[whisper] Club promoters."
+    }
+  }
+}

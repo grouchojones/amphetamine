@@ -1,0 +1,215 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-01-t01.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "291b1d2a-6e28-41d3-aed4-497ae69230d9",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "going"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "on"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "down"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "there"
+        }
+      ],
+      "text": "What's going on down there?"
+    },
+    "S2B-01-t02.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ae185cf0-839b-4038-a397-b043c13d3b9b",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "going"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "on"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "down"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "there"
+        }
+      ],
+      "text": "What's going on down there?"
+    },
+    "S2B-01-t03.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fcca6062-555a-455d-9dbe-90f6d4a00f7d",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "going"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "on"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "down"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "there"
+        }
+      ],
+      "text": "What's going on down there?"
+    },
+    "S2B-01-t04.wav": {
+      "duration": 2.229125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7c1b0f52-709c-4689-a3f5-9791f2738b28",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "going"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "on"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "down"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "there"
+        }
+      ],
+      "text": "What's going on down there?"
+    },
+    "S2B-01-t05.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ce232eb8-dd76-4f9a-96b5-64a6170b9c50",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "going"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "on"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "down"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "there"
+        }
+      ],
+      "text": "What's going on down there?"
+    },
+    "S2B-01-t06.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "530dbccc-d311-459d-a8ba-322ed0018785",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "going"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "on"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "down"
+        },
+        {
+          "end": 1.2,
+          "start": 0.88,
+          "text": "there"
+        }
+      ],
+      "text": "What's going on down there?"
+    }
+  }
+}

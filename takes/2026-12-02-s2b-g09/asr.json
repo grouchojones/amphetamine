@@ -1,0 +1,305 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-09-t01.wav": {
+      "duration": 3.575875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3d849d32-87a3-42d4-a4dd-714734abab7e",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Isn't"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "rude"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "to"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "leave"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "your"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "own"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "party"
+        }
+      ],
+      "text": "Isn't it rude to leave your own party?"
+    },
+    "S2B-09-t02.wav": {
+      "duration": 3.204375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fc0f3927-77d2-42fb-b28b-47f6f446b216",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Isn't"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "rude"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "to"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "leave"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "your"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "own"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "party"
+        }
+      ],
+      "text": "Isn't it rude to leave your own party?"
+    },
+    "S2B-09-t03.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9f13e6dc-4288-44cb-9dca-323732eabaad",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Isn't"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "rude"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "to"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "leave"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "your"
+        },
+        {
+          "end": 2.32,
+          "start": 2.0,
+          "text": "own"
+        },
+        {
+          "end": 2.96,
+          "start": 2.32,
+          "text": "party"
+        }
+      ],
+      "text": "[low voice] Isn't it rude to leave your own party?"
+    },
+    "S2B-09-t04.wav": {
+      "duration": 3.8545625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b2b587f6-e3a7-44c6-8584-3dca8273125d",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "Isn't"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "rude"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "to"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "leave"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "your"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "own"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "party"
+        }
+      ],
+      "text": "Isn't it rude [pause] to leave your own party?"
+    },
+    "S2B-09-t05.wav": {
+      "duration": 3.3436875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "81433d93-57fc-47ef-a834-82a5ded7d237",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Isn't"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "rude"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "to"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "leave"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "your"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "own"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "party"
+        }
+      ],
+      "text": "Isn't it rude [pause] to leave your own party?"
+    },
+    "S2B-09-t06.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "414243b9-3192-4679-bb5c-9c69e07aa3ab",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Isn't"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 1.2,
+          "start": 0.56,
+          "text": "rude"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "to"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "leave"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "your"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "own"
+        },
+        {
+          "end": 3.2,
+          "start": 2.64,
+          "text": "party"
+        }
+      ],
+      "text": "Isn't it rude [pause] to leave your own party?"
+    }
+  }
+}

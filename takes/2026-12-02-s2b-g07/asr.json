@@ -1,0 +1,215 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-07-t01.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5675efaf-a89d-424c-82eb-d371c1e934c9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "rave"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 1.76,
+          "start": 0.88,
+          "text": "church"
+        }
+      ],
+      "text": "A rave in a church."
+    },
+    "S2B-07-t02.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "59c368dc-0a87-4e7d-bc1a-6d0ea9d78002",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "rave"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "a"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "church"
+        }
+      ],
+      "text": "[low voice] A rave in a church."
+    },
+    "S2B-07-t03.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6c632dae-49be-4083-9b5e-98fbc0bc770a",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "rave"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "a"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "church"
+        }
+      ],
+      "text": "[whisper] A rave in a church."
+    },
+    "S2B-07-t04.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2b6bf5a5-212a-4b80-a050-230b37527904",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "rave"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "a"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "church"
+        }
+      ],
+      "text": "[low voice] A rave in a church."
+    },
+    "S2B-07-t05.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0a10705f-2206-411c-8dd4-b432a8413c7f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "rave"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "church"
+        }
+      ],
+      "text": "[low voice] A rave in a church."
+    },
+    "S2B-07-t06.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f48ced52-4ad5-4522-ac74-01b67433d44f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "rave"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "in"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 1.76,
+          "start": 0.88,
+          "text": "church"
+        }
+      ],
+      "text": "[low voice] A rave in a church."
+    }
+  }
+}
