@@ -1,0 +1,82 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-05L-t01.wav": {
+      "duration": 1.300375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "760866d2-9306-4b13-a45f-ed6b5092014b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "呵"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "呵"
+        }
+      ],
+      "text": "[轻笑]呵呵。"
+    },
+    "S2-05L-t02.wav": {
+      "duration": 1.3468125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "d150b52a-da56-4072-a86f-331f343bdee5",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "ふんふん"
+        }
+      ],
+      "text": "[軽く笑う]ふんふん。[息を吸う音]"
+    },
+    "S2-05L-t03.wav": {
+      "duration": 1.671875,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "7ddf16be-64e8-401d-be54-f140c344a9e9",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "呵"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "呵"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "呵"
+        }
+      ],
+      "text": "[愉快的笑声]呵呵呵。"
+    },
+    "S2-05L-t04.wav": {
+      "duration": 1.5325625,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "acb95564-342f-4671-b62f-7ce79c276b77",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "ふんふん"
+        }
+      ],
+      "text": "[軽く笑う]ふんふん。"
+    }
+  }
+}

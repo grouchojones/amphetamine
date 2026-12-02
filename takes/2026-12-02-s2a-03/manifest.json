@@ -1,0 +1,121 @@
+{
+  "run": "2026-12-02-s2a-03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, naming what he hears",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, naming what he hears] <soft>Distant traffic.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:51:58.969105+00:00",
+      "file": "S2-03-t01.wav",
+      "sha256": "9aa0326498f65eb17daafff8508eeda61cbd08f0781d6dee69cea6e206c22c77",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, naming what he hears",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, naming what he hears] <soft>Distant traffic.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:51:59.453286+00:00",
+      "file": "S2-03-t02.wav",
+      "sha256": "5b37bb52da5303a5ce56ed65a5d67e9843bf6370547859ca454f9b69676194f3",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, naming what he hears",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, naming what he hears] <soft>Distant traffic.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:51:59.949803+00:00",
+      "file": "S2-03-t03.wav",
+      "sha256": "3b9de1c7341635feb36e20c51b783a83f6bbb0df0fee013a603d02cb661d9531",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-02-s2a-d03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.06083",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Distant traffic.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T02:06:36.885110+00:00",
+      "file": "S2-03-t01.wav",
+      "sha256": "d74f8a5ec69c8188bf933d1df2b95214e30c67e300cfa5ca6756564598994280",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.00162,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Distant traffic.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T02:06:37.346991+00:00",
+      "file": "S2-03-t02.wav",
+      "sha256": "665e91d80238767176c95cf063fdf66d0089b08ecd160a359cde5d8be23291f9",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.00162,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Distant traffic.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T02:06:37.863577+00:00",
+      "file": "S2-03-t03.wav",
+      "sha256": "8a530372ead51a42bd3f1420657c7c89c080fdd8bfe622a21e58acb453dd5ea0",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.00162,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Distant traffic.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T02:06:38.399282+00:00",
+      "file": "S2-03-t04.wav",
+      "sha256": "1ea19b6c2cd9a8f86c6ff7b0bf29fda8aafb7007e4253b2107ca663809ca7a1a",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.00162,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Distant traffic.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T02:06:38.867993+00:00",
+      "file": "S2-03-t05.wav",
+      "sha256": "a6d0c2a637e3d13c079282b4b9699cd875886906471b1406424d7b0d5b67e398",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.00162,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2-03",
+      "text": "Distant traffic.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Distant traffic.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T02:06:39.623106+00:00",
+      "file": "S2-03-t06.wav",
+      "sha256": "fc45edad794fe153d7c63db1514d81d19b66a59cd07c69b8f116091e7b0ad92d",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.00162,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.06083",
+    "package_balance": 250000
+  }
+}

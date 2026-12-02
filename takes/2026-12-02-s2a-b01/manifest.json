@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-02-s2a-b01",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.15545",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2-01",
+      "text": "Can you hear it?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Can you hear it?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:53:54.915174+00:00",
+      "file": "S2-01-t01.wav",
+      "sha256": "e7e304853fafd93e07bc67dd37fc7595a983a5afd8eba0061c6b1435f8bcc4a1",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2-01",
+      "text": "Can you hear it?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Can you hear it?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:53:55.479371+00:00",
+      "file": "S2-01-t02.wav",
+      "sha256": "7a0b4cf060ae5105cb0ded9cd9da4c8b8f4a28b7626d800f93fc150664bef424",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2-01",
+      "text": "Can you hear it?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Can you hear it?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:53:55.886813+00:00",
+      "file": "S2-01-t03.wav",
+      "sha256": "4088df45d14750d2eb4e47256ec6b8b13b70b48e4268a46ad1e32c944b0b4617",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2-01",
+      "text": "Can you hear it?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Can you hear it?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:53:56.326564+00:00",
+      "file": "S2-01-t04.wav",
+      "sha256": "a60c4bb3b2c1823fd189ccace10bdc19e2037210215909bed2c000a1c72f0474",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.15545",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-01-t01.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7faab9d4-ff31-4b9a-9ffe-877f7caa7ad6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "it"
+        }
+      ],
+      "text": "Can you hear it?"
+    },
+    "S2-01-t02.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "998519a6-a24b-42f2-97a2-02aaa5f0826e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "it"
+        }
+      ],
+      "text": "Can you hear it?"
+    },
+    "S2-01-t03.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "401c7673-d07e-464a-8f8e-84ca7d42d0fa",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "hear"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "it"
+        }
+      ],
+      "text": "Can you hear it?"
+    }
+  }
+}

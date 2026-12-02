@@ -1,0 +1,110 @@
+{
+  "run": "2026-12-02-s2a-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2a-exchange.json",
+  "passages_sha256": "3fc279a4f2692cd6a034074c7d2c17bfa0621d8506fc924392d7c0c11ace446c",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "71ca4f04791dbe7917ce330ec6c29530b9b9125fe261e567b1d3b7e7f041c7fb",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[quiet, moved, half to himself, the same rough voice, watching the lightning] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory."
+    ],
+    [
+      "W",
+      "[a low laugh, then dry and weary] Don't get me started."
+    ],
+    [
+      "M",
+      "[low, grinning, close to her] Can you feel it? The electricity?"
+    ],
+    [
+      "W",
+      "[seductive, low, slow, close, a smile in it] Do you feel it too?"
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[quiet, moved, half to himself, the same rough voice, watching the lightning] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory.<|speaker:1|>[a low laugh, then dry and weary] Don't get me started.<|speaker:0|>[low, grinning, close to her] Can you feel it? The electricity?<|speaker:1|>[seductive, low, slow, close, a smile in it] Do you feel it too?",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-02T01:52:28.237569+00:00",
+      "file": "X-t01.wav",
+      "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
+      "input_bytes": 404,
+      "cost_usd_estimated": 0.00404,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-02T01:52:30.202463+00:00",
+      "file": "X-t02.wav",
+      "sha256": "4bee6d1d80fda20a6689d9fc23f31a77b74eb66484dbfadf69161eccb5ad7f1f",
+      "input_bytes": 404,
+      "cost_usd_estimated": 0.00404,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-02T01:52:31.992108+00:00",
+      "file": "X-t03.wav",
+      "sha256": "1c758194e7a9ff1c9a55231fbbdf6f6eb7be66ab59e8d2d4e8150055f9e316c7",
+      "input_bytes": 404,
+      "cost_usd_estimated": 0.00404,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-02T01:52:34.162702+00:00",
+      "file": "X-t04.wav",
+      "sha256": "28fb158408519e03ea7c3d16edff8a4f3798abe0e3bd0b2e07d2107fbcb5f710",
+      "input_bytes": 404,
+      "cost_usd_estimated": 0.00404,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  }
+}

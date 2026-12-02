@@ -1,0 +1,51 @@
+"""Synthesised cues for scene 2a, each from its own seed, stereo, levelled to an active RMS in dBFS.
+siren: a 1990s British two-tone, far off, passing with a slight Doppler drop and a city echo.
+bark: a medium dog a street away, a few barks.  flicker: the ceiling light faltering, an electrical crackle and buzz.
+"""
+import numpy as np
+from scipy.signal import butter, sosfilt, fftconvolve
+
+
+def _lvl(x, db):
+    e = np.sqrt((x ** 2).mean(1)); return x * 10 ** (db / 20) / np.sqrt((x[e > .3 * e.max()] ** 2).mean())
+
+
+def _far(x, sr, rng, top, sec=1.8, decay=2.2, wet=.6):
+    L = int(sec * sr); ir = rng.standard_normal((L, 2)) * np.exp(-np.arange(L) / sr * decay)[:, None]
+    ir = sosfilt(butter(2, top, fs=sr, output="sos"), ir, axis=0); ir /= np.sqrt((ir ** 2).sum(0))
+    d = sosfilt(butter(2, top, fs=sr, output="sos"), x)
+    return np.stack([d * .5, d * .5], 1) * (1 - wet) + np.stack([fftconvolve(d, ir[:, c])[:len(d)] for c in (0, 1)], 1) * wet * 3
+
+
+def siren(sr, db, seed=7001, seconds=11.0):
+    rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr
+    hi, lo, half = 940.0, 705.0, .52                           # two notes, alternating
+    f = np.where((t // half) % 2 == 0, hi, lo); k = int(.02 * sr); f = np.convolve(f, np.ones(k) / k, "same")
+    f *= 1 - .035 * np.tanh((t - seconds * .55) / 1.6)          # passes, drops a little
+    ph = 2 * np.pi * np.cumsum(f) / sr; y = sum(np.sin(h * ph) / h ** 1.2 for h in (1, 2, 3, 4, 5))
+    env = np.exp(-((t - seconds * .55) / (seconds * .3)) ** 2) * np.clip(t / 1.5, 0, 1) * np.clip((seconds - t) / 1.5, 0, 1)
+    x = _far(y * env, sr, rng, 1600); pan = np.interp(t, [0, seconds], [.25, .7])
+    x = np.stack([x[:, 0] * np.sqrt(2 * (1 - pan)), x[:, 1] * np.sqrt(2 * pan)], 1); return _lvl(x, db)
+
+
+def bark(sr, db, seed=7002, times=(0, .38, 1.5, 1.85, 2.3)):
+    rng = np.random.default_rng(seed); n = int((times[-1] + 2.5) * sr); y = np.zeros(n)
+    for at in times:
+        m = int(rng.uniform(.13, .2) * sr); s = np.arange(m) / sr; f0 = rng.uniform(380, 470) * (1 + .25 * np.exp(-s * 30)) * (1 - .3 * s / s[-1])
+        ph = 2 * np.pi * np.cumsum(f0) / sr; v = sum(np.sin(h * ph) * np.exp(-h * .35) for h in range(1, 14))
+        v = v * .7 + rng.standard_normal(m) * .9                                      # rough, half noise
+        v = sosfilt(butter(2, (500, 1500), "band", fs=sr, output="sos"), v) + .5 * sosfilt(butter(2, (1800, 3200), "band", fs=sr, output="sos"), v)
+        e = np.minimum(1, s / .008) * np.exp(-s * 12); i = int(at * sr); y[i:i + m] += v * e
+    x = _far(y, sr, rng, 2000, decay=3.0, wet=.55); return _lvl(x * np.array([.75, 1.2]), db)
+
+
+def flicker(sr, db, seed=7003, seconds=1.4):
+    rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr
+    on = np.ones(n)
+    for a_, b_ in ((.05, .09), (.17, .2), (.31, .42), (.55, .58)): on[(t > a_) & (t < b_)] = 0
+    buzz = sum(np.sin(2 * np.pi * 100 * h * t) / h for h in (1, 2, 3, 5, 7)) * .25 * on * np.clip((seconds - t) / .4, 0, 1)
+    crack = np.zeros(n)
+    for a_ in (.05, .09, .17, .2, .31, .42, .55, .58):
+        i = int(a_ * sr); m = int(.025 * sr); crack[i:i + m] += rng.standard_normal(m) * np.exp(-np.arange(m) / sr * 260) * 2
+    x = sosfilt(butter(2, (90, 6000), "band", fs=sr, output="sos"), buzz + sosfilt(butter(2, 1500, "high", fs=sr, output="sos"), crack))
+    return _lvl(np.stack([x * .9, x], 1), db)

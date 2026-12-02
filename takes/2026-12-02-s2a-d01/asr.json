@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-01-t01.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a146aaf3-dc91-4afc-a440-76f5794e2806",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "hear"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "it"
+        }
+      ],
+      "text": "[low voice] Can you hear it?"
+    },
+    "S2-01-t02.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a9f1ee0f-036e-4420-b3be-d0dbcc52c398",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "it"
+        }
+      ],
+      "text": "Can you hear it?"
+    },
+    "S2-01-t03.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e9e249a9-8562-4740-91ed-5afb73ef3c93",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "[whisper] Can you hear it?"
+    },
+    "S2-01-t04.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fab36ab5-56c0-4cbe-b8ad-d839b8b8f6f6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "hear"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "it"
+        }
+      ],
+      "text": "[whisper] Can you hear it?"
+    },
+    "S2-01-t05.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "65cba8c3-042c-4e40-93ff-452acbdd8b8f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "[whisper] Can you hear it?"
+    },
+    "S2-01-t06.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "67c9b8d8-1990-4f54-92d4-5f5a9452fac3",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "[whisper] Can you hear it?"
+    }
+  }
+}

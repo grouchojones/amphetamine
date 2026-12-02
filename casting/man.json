@@ -60,6 +60,24 @@
   "entrance": {
     "mix": "takes/2026-12-01-entrance-b",
     "exchange": "takes/2026-12-01-exchange-b",
-    "status": "director, 2026-12-01: 'that's perfect'"
+    "status": "director, 2026-12-01: 'that's perfect'; superseded as working version by entrance_placed"
+  },
+  "entrance_placed": {
+    "mix": "takes/2026-12-01-entrance-c",
+    "stitch": "takes/2026-12-01-stitch-b/continuous.wav",
+    "status": "accepted by the director, 2026-12-01: 'outstanding. good choices'; superseded by entrance_working",
+    "note": "same performances and timing as entrance-b; Woman left in the room, Man right in the room; her level unchanged"
+  },
+  "entrance_working": {
+    "mix": "takes/2026-12-02-entrance-d",
+    "status": "director, 2026-12-02: 'perfect. this exceeds expectations'",
+    "note": "entrance-c plus the door slam after 'What's this?' (cuts the swell) and a 0.9 s beat before 'So why are you here?'"
+  },
+  "registers": {
+    "_source": "director, 2026-12-02",
+    "note": "the widest range of the three",
+    "shout": "the entrance: takes/2026-12-02-entrance-d",
+    "wired conversation": "the entrance, after the slam",
+    "contemplation": "the Hopkins and 'Can you feel it?' (scene 2a, s2a-xb t03): relaxed, quietly pleased with himself, real questions; the recitations live here"
   }
 }

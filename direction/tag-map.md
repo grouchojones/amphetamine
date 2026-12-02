@@ -82,3 +82,14 @@ B2: all 4 takes read 1,748,000 as "one million seven hundred forty-eight thousan
 Voice design: the API rejects `reference_text` over 150 characters, though the docs say 300 (2026-12-01).
 
 **Multi-speaker swaps speakers (2026-12-01).** After a shouted turn by the Man, the next Woman line came out in the Man's voice. "Look, he's hurt": 6 of 6 T4 takes. "There's no need to shout. We're just here": 4 of 4 of the eased takes, 0 of 2 of the originals. "So why are you here": 0 of 6. Words were right every time, so ASR does not catch it. Check every exchange take with `who.py` then `who_voice.py` (measured by voice model, heard by the director). Repair: `splice_exchange.py`, her lines generated single-voice, his kept sample for sample.
+
+## Ghost, scene 2a (the window), 2026-12-02
+
+| Want | Sent as | Result (voiced fraction, same measure as the approved scene-1 takes: 0.14 to 0.68) |
+|---|---|---|
+| scene-1 breathiness on new lines | soft recipe (`scene1-o`) + mood words | 0.63 to 0.89 on the long lines: too voiced. |
+| same | soft recipe verbatim | 0.51 to 0.88: no better. The mood words were not the cause. |
+| same | voiced-whisper recipe (`scene1-p`) verbatim | 0.05 to 0.65, mostly 0.3 to 0.55. Use this for his longer lines; the soft recipe is fine for "Distant traffic." (0.36 to 0.48). |
+| a short laugh | `--cue "[soft, short, rueful laugh]"` | 0.19 to 0.42 s, a breathy huff; ASR writes it in Chinese or Japanese. |
+
+Exchange X (Hopkins and the flirt): her lines swapped into his voice in 3 of 4 takes; t01 clean.

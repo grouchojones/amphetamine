@@ -1,0 +1,128 @@
+{
+  "run": "2026-12-02-s2a-xb",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2a-exchange-b.json",
+  "passages_sha256": "639c404c10b5a378177400a7ec91bce429edf6e79dd59e1aef57c93be5b8f54f",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "71ca4f04791dbe7917ce330ec6c29530b9b9125fe261e567b1d3b7e7f041c7fb",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[contemplative, relaxed, quietly pleased with himself, half to himself, watching the lightning, the same rough voice] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory."
+    ],
+    [
+      "W",
+      "[a low laugh, then dry and weary] Don't get me started."
+    ],
+    [
+      "M",
+      "[contemplative, relaxed, unhurried, a real question, quietly pleased with himself, not emphatic] Can you feel it? The electricity?"
+    ],
+    [
+      "W",
+      "[seductive, low, slow, close, a smile in it] Do you feel it too?"
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[contemplative, relaxed, quietly pleased with himself, half to himself, watching the lightning, the same rough voice] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory.<|speaker:1|>[a low laugh, then dry and weary] Don't get me started.<|speaker:0|>[contemplative, relaxed, unhurried, a real question, quietly pleased with himself, not emphatic] Can you feel it? The electricity?<|speaker:1|>[seductive, low, slow, close, a smile in it] Do you feel it too?",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.96803",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-02T08:07:00.334933+00:00",
+      "file": "X-t01.wav",
+      "sha256": "265c9095b17fed1267ac54006b74bb632a9e1d5f0efa3d0c6d144c63506521c1",
+      "input_bytes": 511,
+      "cost_usd_estimated": 0.00511,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-02T08:07:03.353767+00:00",
+      "file": "X-t02.wav",
+      "sha256": "93b3b60206110e7a3f8be8a85fafcb73eaf56632bbd29590828790b4604744eb",
+      "input_bytes": 511,
+      "cost_usd_estimated": 0.00511,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-02T08:07:06.132994+00:00",
+      "file": "X-t03.wav",
+      "sha256": "877ec8feab168cabfe4c5a46ba89c2aab911acc68a84338ca48b0cf1168c1dbd",
+      "input_bytes": 511,
+      "cost_usd_estimated": 0.00511,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-02T08:07:08.828234+00:00",
+      "file": "X-t04.wav",
+      "sha256": "17ea143f1bd87318ab34453811a871c3582f58f5fe6a89a3855bb8ef5c53617c",
+      "input_bytes": 511,
+      "cost_usd_estimated": 0.00511,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-02T08:07:11.613808+00:00",
+      "file": "X-t05.wav",
+      "sha256": "72e8875f4f9a7a2f2a37593bd7c52704a01f90a571145cc0f642c773d09576e8",
+      "input_bytes": 511,
+      "cost_usd_estimated": 0.00511,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-02T08:07:14.493029+00:00",
+      "file": "X-t06.wav",
+      "sha256": "33a57ee734cca7a0bff77cdf3b520146283b83ace9ac7e900f47386871347fc4",
+      "input_bytes": 511,
+      "cost_usd_estimated": 0.00511,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.96803",
+    "package_balance": 250000
+  }
+}

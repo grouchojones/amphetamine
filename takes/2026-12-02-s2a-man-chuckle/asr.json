@@ -1,0 +1,155 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MCH-t01.wav": {
+      "duration": 0.97525,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "2fa76588-b96e-4447-b799-c757f1153696",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.16,
+          "text": "呵"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "呵"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "呵"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "呵"
+        }
+      ],
+      "text": "[愉快地笑]呵呵呵呵。"
+    },
+    "MCH-t02.wav": {
+      "duration": 0.9288125,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "048a8e30-1989-47c4-be7e-10f0437afb07",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "呵"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "呵"
+        },
+        {
+          "end": 0.56,
+          "start": 0.56,
+          "text": "呵"
+        }
+      ],
+      "text": "[轻笑]呵呵呵。"
+    },
+    "MCH-t03.wav": {
+      "duration": 1.5325625,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "5b592822-e0c8-4e21-bc5e-fb9a87800fac",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "ふふふ"
+        }
+      ],
+      "text": "[軽く笑う]ふふふ…[吸気音]"
+    },
+    "MCH-t04.wav": {
+      "duration": 1.6254375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "e5f0f567-22ae-42a8-90cb-a6f672fe6929",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "呵"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "呵"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "呵"
+        }
+      ],
+      "text": "[轻笑]呵，呵呵。"
+    },
+    "MCH-t05.wav": {
+      "duration": 1.6254375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "35cda469-a098-425d-a4c6-4a9c6bdb142f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "呵"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "呵"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "呵"
+        },
+        {
+          "end": 0.8,
+          "start": 0.8,
+          "text": "呵"
+        }
+      ],
+      "text": "[愉快地笑]呵呵呵呵~[吸气声]"
+    },
+    "MCH-t06.wav": {
+      "duration": 1.579,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "14770e4b-8ad2-40f2-bac5-d5596a59b1ff",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "呵"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "呵"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "呵"
+        }
+      ],
+      "text": "[愉快地笑]呵呵呵~[吸气声]"
+    }
+  }
+}

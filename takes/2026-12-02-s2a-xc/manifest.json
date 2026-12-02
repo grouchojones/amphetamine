@@ -1,0 +1,150 @@
+{
+  "run": "2026-12-02-s2a-xc",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2a-exchange-c.json",
+  "passages_sha256": "e1aad878f6e8c103c26e839ce22f4004c131c8ecc3c989d8a274f010a2c6af4c",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "71ca4f04791dbe7917ce330ec6c29530b9b9125fe261e567b1d3b7e7f041c7fb",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[a low, quiet, pleased chuckle to himself]"
+    ],
+    [
+      "M",
+      "[contemplative, relaxed, quietly pleased with himself, half to himself, watching the lightning, the same rough voice] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory."
+    ],
+    [
+      "W",
+      "[a low laugh, then dry and weary] Don't get me started."
+    ],
+    [
+      "M",
+      "[intimate, low, slow, close to her, flirting, a real question, the voice dropping, a smile in it] Can you feel it? The electricity?"
+    ],
+    [
+      "W",
+      "[seductive, breathy, low and slow, very close, flirting back, teasing, a smile in her voice] Do you feel it too?"
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[a low, quiet, pleased chuckle to himself]<|speaker:0|>[contemplative, relaxed, quietly pleased with himself, half to himself, watching the lightning, the same rough voice] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory.<|speaker:1|>[a low laugh, then dry and weary] Don't get me started.<|speaker:0|>[intimate, low, slow, close to her, flirting, a real question, the voice dropping, a smile in it] Can you feel it? The electricity?<|speaker:1|>[seductive, breathy, low and slow, very close, flirting back, teasing, a smile in her voice] Do you feel it too?",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.91547",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-02T08:13:43.118275+00:00",
+      "file": "X-t01.wav",
+      "sha256": "0f5ff326622e9eb850e470bdc1936948e7a296613a07bbcd5a90d176ccdf0ecd",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-02T08:13:46.888424+00:00",
+      "file": "X-t02.wav",
+      "sha256": "ea7a2fc5074958a1ba44db5fff78c89db96597df0c988713e93b9c753c0b0951",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-02T08:13:50.437562+00:00",
+      "file": "X-t03.wav",
+      "sha256": "1acd70acfaf9365d999e3423a7d272fee8c6e2e052db4591930e50f512ee1786",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-02T08:13:53.539915+00:00",
+      "file": "X-t04.wav",
+      "sha256": "0bf1337b234050bdde55e92c08b740c6b6144bebf7772b959cd1bf378fb73d69",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-02T08:13:57.600725+00:00",
+      "file": "X-t05.wav",
+      "sha256": "b00a855f2614d97feb38067045d564c0076c66edd811ccc06ccee5b30eec8ed0",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-02T08:14:00.781629+00:00",
+      "file": "X-t06.wav",
+      "sha256": "08520930ec5ed19ec8e8a57e68a089e57a42922fa6a9f505855b978df9f6780d",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-02T08:14:03.911799+00:00",
+      "file": "X-t07.wav",
+      "sha256": "1c424c625afd003a45fa748f8b82bfc8ff9b2291347ccd570b1e1b426dbeb772",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-02T08:14:07.063377+00:00",
+      "file": "X-t08.wav",
+      "sha256": "bd226cc05b5f6ad272235e525d65e892fa483cdb413a18779ed805104bab3a17",
+      "input_bytes": 615,
+      "cost_usd_estimated": 0.00615,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.91547",
+    "package_balance": 250000
+  }
+}

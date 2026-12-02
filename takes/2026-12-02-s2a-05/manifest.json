@@ -1,0 +1,121 @@
+{
+  "run": "2026-12-02-s2a-05",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2-05",
+      "text": "Can you believe it? A dog!",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, amused despite himself, a little lift",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, amused despite himself, a little lift] <soft>Can you believe it? A dog!</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:52:07.898389+00:00",
+      "file": "S2-05-t01.wav",
+      "sha256": "a646f46116a63a80ccbcaea574362c85d8629ccf428575ba8a33721cc5b9d3ad",
+      "input_bytes": 179,
+      "cost_usd_estimated": 0.00179,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2-05",
+      "text": "Can you believe it? A dog!",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, amused despite himself, a little lift",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, amused despite himself, a little lift] <soft>Can you believe it? A dog!</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:52:08.375448+00:00",
+      "file": "S2-05-t02.wav",
+      "sha256": "1a321e690246747c051707a5eaa540e5af310ac1f6e65acb60f6a8090ce07361",
+      "input_bytes": 179,
+      "cost_usd_estimated": 0.00179,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2-05",
+      "text": "Can you believe it? A dog!",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, amused despite himself, a little lift",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, amused despite himself, a little lift] <soft>Can you believe it? A dog!</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:52:08.858300+00:00",
+      "file": "S2-05-t03.wav",
+      "sha256": "95e1165bfb663b9a47e074f3fd39ea75595d3ea32d8e089712f478f27aa3bb4c",
+      "input_bytes": 179,
+      "cost_usd_estimated": 0.00179,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  }
+}

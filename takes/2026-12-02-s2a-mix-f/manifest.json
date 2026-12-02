@@ -1,0 +1,474 @@
+{
+  "run": "2026-12-02-s2a-mix-f",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "805eca4f1697fa4dd1a57aa6ce47036de2883a6cee48e91d3e3b1e2c636c8aa4",
+  "sfx_sha256": "4ea812db6148179d3d40c73cb767cfd2dea08641338a68b914d51baa20b689a2",
+  "cues_file": "direction/scene2a-cues.json",
+  "cues": {
+    "_source": "Scene 2a cue list, engineer's picks: Ghost takes nearest scene 1's voicing (0.3-0.55), words checked; exchange take t01 is the only one with every turn in the right voice (who_voice.py). Sound cue offsets are seconds relative to the next line. Ghost revised 2026-12-02 to the director's note: 'Can you hear it' too loud, the voice wobbles line to line; 'The sound of no rain falling' is the right tone and volume. All lines on its recipe, takes nearest it in voicing, pitch and brightness, each line set to its loudness (LUFS). 2026-12-02, director on mix-c: beat before the Hopkins and before 'Can you feel it?'; his lines a question and more relaxed (his contemplation register), from s2a-xb t03; her turns and the Ghost unchanged. 2026-12-02, director on mix-d: a longer beat before the Hopkins; a beat before 'Do you feel it too?', seductive timing. 2026-12-02, director on mix-e: longer beats before the last two lines; those lines more seductive ('it's foreplay'); a man's chuckle before the Hopkins. Question from s2a-xc t06, her answer from s2a-xc t01, chuckle single-voice (exchange mode drops a sound-only turn).",
+    "lead": 5.0,
+    "tail": 2.5,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 94.94,
+    "ghost_room": 1.0,
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "flicker",
+        -4.6,
+        -31
+      ],
+      [
+        "sfx",
+        "thunder",
+        -3.2,
+        -33
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-d01/S2-01-t02.wav",
+        1.2,
+        -21.3
+      ],
+      [
+        "sfx",
+        "siren",
+        -3.0,
+        -35
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-b02/S2-02-t01.wav",
+        1.1,
+        -21.4
+      ],
+      [
+        "sfx",
+        "car",
+        -3.8,
+        -31
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-b03/S2-03-t01.wav",
+        1.1,
+        -19.8
+      ],
+      [
+        "sfx",
+        "takes/2026-12-02-walla-arg/ARG-t01.wav",
+        -3.2,
+        -33
+      ],
+      [
+        "sfx",
+        "bark",
+        -1.6,
+        -33
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-d04/S2-04-t01.wav",
+        0.45,
+        -21.0
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-laugh/S2-05L-t03.wav",
+        0.3,
+        -27.0
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-b05/S2-05-t01.wav",
+        1.5,
+        -20.9
+      ],
+      [
+        "wind_drop",
+        -1.2,
+        -10
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
+        1.0,
+        -23.0
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-b07/S2-07-t01.wav",
+        3.6,
+        -21.1
+      ],
+      [
+        "sfx",
+        "flicker",
+        -1.3,
+        -33
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2a-x/X-t01.wav",
+        [
+          [
+            "M",
+            0.0,
+            0.93,
+            {
+              "file": "takes/2026-12-02-s2a-man-chuckle/MCH-t02.wav",
+              "match": [
+                0.0,
+                7.8
+              ],
+              "offset_db": -9
+            }
+          ],
+          [
+            "M",
+            0.0,
+            6.9,
+            {
+              "file": "takes/2026-12-02-s2a-xb/X-t03.wav",
+              "match": [
+                0.0,
+                7.8
+              ],
+              "offset_db": -0.5,
+              "gap_before": 0.35
+            }
+          ],
+          [
+            "W",
+            7.8,
+            10.04
+          ],
+          [
+            "M",
+            10.7,
+            13.55,
+            {
+              "file": "takes/2026-12-02-s2a-xc/X-t06.wav",
+              "match": [
+                10.04,
+                13.16
+              ],
+              "offset_db": -2.5,
+              "gap_before": 1.4
+            }
+          ],
+          [
+            "W",
+            11.95,
+            13.45,
+            {
+              "file": "takes/2026-12-02-s2a-xc/X-t01.wav",
+              "match": [
+                13.16,
+                15.04
+              ],
+              "offset_db": -1.5,
+              "gap_before": 1.6
+            }
+          ]
+        ],
+        0
+      ]
+    ],
+    "bed_fade_in": 0.5,
+    "ghost_picks": {
+      "ref": "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
+      "ref_features": {
+        "v": 0.52,
+        "f0": 89.82,
+        "tilt": -7.13,
+        "lufs": -25.58,
+        "act": -25.4
+      },
+      "picks": {
+        "01": {
+          "pick": "takes/2026-12-02-s2a-d01/S2-01-t02.wav",
+          "distance": 3.14,
+          "next": [
+            [
+              5.67,
+              "takes/2026-12-02-s2a-c01/S2-01-t01.wav"
+            ],
+            [
+              5.79,
+              "takes/2026-12-02-s2a-b01/S2-01-t04.wav"
+            ]
+          ],
+          "voicing": 0.48,
+          "f0": 100,
+          "tilt_db": -10.1,
+          "level": -21.3
+        },
+        "02": {
+          "pick": "takes/2026-12-02-s2a-b02/S2-02-t01.wav",
+          "distance": 4.69,
+          "next": [
+            [
+              6.79,
+              "takes/2026-12-02-s2a-02/S2-02-t02.wav"
+            ],
+            [
+              7.97,
+              "takes/2026-12-02-s2a-02/S2-02-t03.wav"
+            ]
+          ],
+          "voicing": 0.71,
+          "f0": 97,
+          "tilt_db": -11.1,
+          "level": -21.4
+        },
+        "03": {
+          "pick": "takes/2026-12-02-s2a-b03/S2-03-t01.wav",
+          "distance": 4.64,
+          "next": [
+            [
+              4.82,
+              "takes/2026-12-02-s2a-b03/S2-03-t03.wav"
+            ],
+            [
+              5.2,
+              "takes/2026-12-02-s2a-b03/S2-03-t02.wav"
+            ]
+          ],
+          "voicing": 0.36,
+          "f0": 97,
+          "tilt_db": -11.4,
+          "level": -19.8
+        },
+        "04": {
+          "pick": "takes/2026-12-02-s2a-d04/S2-04-t01.wav",
+          "distance": 1.73,
+          "next": [
+            [
+              2.27,
+              "takes/2026-12-02-s2a-c04/S2-04-t01.wav"
+            ],
+            [
+              3.45,
+              "takes/2026-12-02-s2a-c04/S2-04-t02.wav"
+            ]
+          ],
+          "voicing": 0.56,
+          "f0": 91,
+          "tilt_db": -9.6,
+          "level": -21.0
+        },
+        "05": {
+          "pick": "takes/2026-12-02-s2a-b05/S2-05-t01.wav",
+          "distance": 5.41,
+          "next": [
+            [
+              8.34,
+              "takes/2026-12-02-s2a-b05/S2-05-t02.wav"
+            ],
+            [
+              9.03,
+              "takes/2026-12-02-s2a-05/S2-05-t02.wav"
+            ]
+          ],
+          "voicing": 0.71,
+          "f0": 94,
+          "tilt_db": -13.2,
+          "level": -20.9
+        },
+        "07": {
+          "pick": "takes/2026-12-02-s2a-b07/S2-07-t01.wav",
+          "distance": 3.37,
+          "next": [
+            [
+              4.28,
+              "takes/2026-12-02-s2a-d07/S2-07-t03.wav"
+            ],
+            [
+              4.48,
+              "takes/2026-12-02-s2a-d07/S2-07-t04.wav"
+            ]
+          ],
+          "voicing": 0.54,
+          "f0": 99,
+          "tilt_db": -11.3,
+          "level": -21.1
+        }
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-d01/S2-01-t02.wav",
+      "sha256": "619c09bad326de083b723c04563fea5f60689c4bb5648ac272af2c9d104b3eab",
+      "at_s": 5.0
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-b02/S2-02-t01.wav",
+      "sha256": "b683622b9a5271de8c07ff89a03f7bc5dba55549cd298b0609758bd3e3fcdf9c",
+      "at_s": 7.32
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-b03/S2-03-t01.wav",
+      "sha256": "7869f5f9101b26395a805a18a60e2a3a36f13d1d45eedcb04aaf2731e46bbe4e",
+      "at_s": 10.92
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-d04/S2-04-t01.wav",
+      "sha256": "b35b426e679885ff99a6d42d7f5ebfe2683378f9776c2bb25ce48632d6105d88",
+      "at_s": 13.17
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-laugh/S2-05L-t03.wav",
+      "sha256": "c23418554cccd03e0d3df78bf92a3558820dde6bdf451160c76f05fb084b8898",
+      "at_s": 16.76
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-b05/S2-05-t01.wav",
+      "sha256": "5cabaa3328555531cc08d785f543fc09f8cd78936a4208f11b45f7cdf57078a1",
+      "at_s": 18.55
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
+      "sha256": "f6d42631cbf5d05c0bf3e3cfd0cdb9d766a7cc10372e83209cd9a531f6f6ea3c",
+      "at_s": 22.52
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-b07/S2-07-t01.wav",
+      "sha256": "bf20a5f7bec6b19a2e3a6295983b361584153c4b941b6377a6f9c676b6b3c837",
+      "at_s": 25.71
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-man-chuckle/MCH-t02.wav",
+      "sha256": "14d10b3386986673431cbc07834d032a0cef71170daa4e203be9700c0f71ff00",
+      "span_s": [
+        0.0,
+        0.93
+      ],
+      "at_s": 32.41,
+      "match": [
+        0.0,
+        7.8
+      ],
+      "offset_db": -9
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-xb/X-t03.wav",
+      "sha256": "877ec8feab168cabfe4c5a46ba89c2aab911acc68a84338ca48b0cf1168c1dbd",
+      "span_s": [
+        0.0,
+        6.9
+      ],
+      "at_s": 33.69,
+      "match": [
+        0.0,
+        7.8
+      ],
+      "offset_db": -0.5,
+      "gap_before": 0.35
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2a-x/X-t01.wav",
+      "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
+      "span_s": [
+        7.8,
+        10.04
+      ],
+      "at_s": 40.59
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-xc/X-t06.wav",
+      "sha256": "08520930ec5ed19ec8e8a57e68a089e57a42922fa6a9f505855b978df9f6780d",
+      "span_s": [
+        10.7,
+        13.55
+      ],
+      "at_s": 44.23,
+      "match": [
+        10.04,
+        13.16
+      ],
+      "offset_db": -2.5,
+      "gap_before": 1.4
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2a-xc/X-t01.wav",
+      "sha256": "0f5ff326622e9eb850e470bdc1936948e7a296613a07bbcd5a90d176ccdf0ecd",
+      "span_s": [
+        11.95,
+        13.45
+      ],
+      "at_s": 48.68,
+      "match": [
+        13.16,
+        15.04
+      ],
+      "offset_db": -1.5,
+      "gap_before": 1.6
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "flicker",
+      "at_s": 0.4,
+      "db": -31
+    },
+    {
+      "cue": "thunder",
+      "at_s": 1.8,
+      "db": -33
+    },
+    {
+      "cue": "siren",
+      "at_s": 4.32,
+      "db": -35
+    },
+    {
+      "cue": "car",
+      "at_s": 7.12,
+      "db": -31
+    },
+    {
+      "cue": "takes/2026-12-02-walla-arg/ARG-t01.wav",
+      "sha256": "8293cd66451535fa43fc7ce432aa7c33c8388499e44487e5a97362a86b66d755",
+      "at_s": 9.97,
+      "db": -33
+    },
+    {
+      "cue": "bark",
+      "at_s": 11.57,
+      "db": -33
+    },
+    {
+      "cue": "wind_drop",
+      "at_s": 21.32,
+      "db": -10
+    },
+    {
+      "cue": "flicker",
+      "at_s": 31.11,
+      "db": -33
+    }
+  ],
+  "final_gain": 0.79
+}

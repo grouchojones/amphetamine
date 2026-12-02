@@ -1,0 +1,121 @@
+{
+  "run": "2026-12-02-s2a-06",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2-06",
+      "text": "The sound of no rain falling.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, wistful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, wistful] <soft>The sound of no rain falling.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:52:13.944373+00:00",
+      "file": "S2-06-t01.wav",
+      "sha256": "b3f24b3a8bb52909515e7695a06701a7e7c64fdccc0593082eb3174c57a6f6d0",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2-06",
+      "text": "The sound of no rain falling.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, wistful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, wistful] <soft>The sound of no rain falling.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:52:14.508818+00:00",
+      "file": "S2-06-t02.wav",
+      "sha256": "af41441d98607d53832ab9f5f215965e3f99a9f0ba99e4c79d08bd63762260f0",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2-06",
+      "text": "The sound of no rain falling.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, wistful",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, listening, wistful] <soft>The sound of no rain falling.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T01:52:15.013703+00:00",
+      "file": "S2-06-t03.wav",
+      "sha256": "cae8702e23933ffd46f3dabf2f2f9efa7409a863c05f8b11be028398791e04ba",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.22798",
+    "package_balance": 250000
+  }
+}

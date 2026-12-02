@@ -1,0 +1,167 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-05-t01.wav": {
+      "duration": 3.204375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b6648a1e-d20a-483a-822e-6797cddf5f6e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "believe"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "it"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "A"
+        },
+        {
+          "end": 2.4,
+          "start": 1.76,
+          "text": "dog"
+        }
+      ],
+      "text": "Can you believe it? A dog."
+    },
+    "S2-05-t02.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8b237862-0bd8-49b8-9d19-3d5ff1e699d5",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "believe"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "it"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "A"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "dog"
+        }
+      ],
+      "text": "Can you believe it? A dog."
+    },
+    "S2-05-t03.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "73611dc8-a529-4d2f-a599-be2e5cbda962",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "believe"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "it"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "A"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "dog"
+        }
+      ],
+      "text": "Can you believe it? A dog."
+    },
+    "S2-05-t04.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "47662688-c9cc-4f69-a6c5-04ddd65d900a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "believe"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "it"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "A"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "dog"
+        }
+      ],
+      "text": "Can you believe it? A [emphasis] dog."
+    }
+  }
+}

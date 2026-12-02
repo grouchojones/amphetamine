@@ -1,0 +1,173 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-07-t01.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5caf1e38-d43b-40de-9eb6-300aca9cb3a9",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "like"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "a"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "beating"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "heart"
+        },
+        {
+          "end": 1.76,
+          "start": 1.76,
+          "text": "the"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "city"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "at"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "night"
+        }
+      ],
+      "text": "It's like a beating heart, the city at night."
+    },
+    "S2-07-t02.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c3050299-2524-4d49-b8e4-cc7d34950670",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "like"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "beating"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "heart"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "city"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "at"
+        },
+        {
+          "end": 2.88,
+          "start": 2.4,
+          "text": "night"
+        }
+      ],
+      "text": "It's like a beating heart, the city at night."
+    },
+    "S2-07-t03.wav": {
+      "duration": 3.483,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3f49cd76-bf9d-47e9-850a-6fee3a80baf4",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "like"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "beating"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "heart"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "the"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "city"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "at"
+        },
+        {
+          "end": 2.8,
+          "start": 2.32,
+          "text": "night"
+        }
+      ],
+      "text": "It's like a beating heart, the city at night."
+    }
+  }
+}

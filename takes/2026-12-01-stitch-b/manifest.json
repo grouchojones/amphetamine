@@ -1,0 +1,29 @@
+{
+  "run": "2026-12-01-stitch-b",
+  "tool": "pipeline/stitch.py",
+  "tool_sha256": "bbfd438760738fd4148c35db0cff1a46c52fed151aadc98de799f81585848a50",
+  "args": {
+    "label": "stitch-b",
+    "gap": 2.0,
+    "entrance": "takes/2026-12-01-entrance-c",
+    "entrance_gain": 1.0
+  },
+  "inputs": {
+    "takes/2026-12-01-opening-no-sigh/opening.wav": "49c55aa60ec7a031de1e1f37d6642ad6253b89f9ce1d46a0a2811ab36aba4290",
+    "takes/2026-11-30-scene1-ab/scene.wav": "5853664264739b558b91a8c646221b43ee4f1a71d2423ea23a0eac06d594fde4",
+    "takes/2026-12-01-entrance-c/entrance.wav": "6c845395800b46e63c5ac3a3254ca5b72c3876173d6c7677c30bb996f497ca07"
+  },
+  "gain": 1,
+  "continuous": {
+    "scene1_at_s": 108.26,
+    "entrance_at_s": 154.71,
+    "ghost_ends_s": 104.91,
+    "her_first_line_s": 115.26,
+    "her_last_word_ends_s": 154.34,
+    "sorted_s": 159.71
+  },
+  "separated": {
+    "scene1_at_s": 118.91,
+    "entrance_at_s": 173.07
+  }
+}

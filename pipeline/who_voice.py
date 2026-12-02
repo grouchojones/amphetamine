@@ -30,6 +30,7 @@ for d in map(Path, sys.argv[1:]):
         print(d.name, k["file"])
         for n, t in man["turns"]:
             m = len(W(t)); S = [s for _, s in w[c:c+m]]; c += m
+            if not S: continue
             f = feat(x[int(S[0]["start"] * sr):int(S[-1]["end"] * sr)], sr); v = round(float(gm.score(f) - gw.score(f)), 2)
             res[k["file"]].append({"want": n, "t": [S[0]["start"], S[-1]["end"]], "score": v}); print("  ", n, "%6.2f" % v, "OK " if (v > 0) == (n == "M") else "SWAP?", t.split("] ", 1)[-1][:32], S[0]["start"], S[-1]["end"])
     (d / "who-voice.json").write_text(json.dumps(res, indent=2) + "\n", encoding="utf-8")

@@ -1,0 +1,127 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-01-t01.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8d155c04-933d-45ab-9c40-abf5662e988a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "Can you hear it?"
+    },
+    "S2-01-t02.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b8f6708c-f73a-4ac6-a954-145ac1bc8cba",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "hear"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "it"
+        }
+      ],
+      "text": "[whisper] Can you hear it?"
+    },
+    "S2-01-t03.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7bb53b68-3484-426c-bb66-f4342ba5e9f8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "hear"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "it"
+        }
+      ],
+      "text": "[whisper] Can you hear it?"
+    },
+    "S2-01-t04.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c98f4461-8c46-4617-9a3e-dd22aa460971",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Can"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "hear"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "[whisper] Can you hear it?"
+    }
+  }
+}

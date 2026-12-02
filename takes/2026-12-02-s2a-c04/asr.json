@@ -1,0 +1,167 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-04-t01.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "048230fd-13bb-4eba-9efb-65ae1ccfbe8e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "An"
+        },
+        {
+          "end": 0.88,
+          "start": 0.16,
+          "text": "argument"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "something"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "about"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "a"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "dog"
+        }
+      ],
+      "text": "An argument, something about a dog."
+    },
+    "S2-04-t02.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a45bdb36-52cf-4d7b-ae20-f93c98ac7be7",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "An"
+        },
+        {
+          "end": 0.96,
+          "start": 0.16,
+          "text": "argument"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "Something"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "about"
+        },
+        {
+          "end": 2.4,
+          "start": 2.4,
+          "text": "a"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "dog"
+        }
+      ],
+      "text": "An argument. Something about a dog."
+    },
+    "S2-04-t03.wav": {
+      "duration": 3.3436875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "11453cc9-46b2-4905-b395-5b66a14e8bf8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "An"
+        },
+        {
+          "end": 0.88,
+          "start": 0.16,
+          "text": "argument"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "Something"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "about"
+        },
+        {
+          "end": 2.08,
+          "start": 2.08,
+          "text": "a"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "dog"
+        }
+      ],
+      "text": "An argument. Something about a dog."
+    },
+    "S2-04-t04.wav": {
+      "duration": 3.622375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d268a28b-994b-48bf-a4b1-1721ccebf0a5",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "An"
+        },
+        {
+          "end": 0.88,
+          "start": 0.16,
+          "text": "argument"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "something"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "about"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "a"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "dog"
+        }
+      ],
+      "text": "An argument, something about a dog."
+    }
+  }
+}

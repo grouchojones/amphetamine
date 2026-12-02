@@ -1,0 +1,428 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "ARG-t01.wav": {
+      "duration": 11.4706875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cc231395-f794-4a3d-8eca-541a59b25a4e",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Oi"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "Get"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "that"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "dog"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "away"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "from"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "me"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "He's"
+        },
+        {
+          "end": 3.92,
+          "start": 3.6,
+          "text": "not"
+        },
+        {
+          "end": 4.32,
+          "start": 3.92,
+          "text": "doing"
+        },
+        {
+          "end": 4.8,
+          "start": 4.32,
+          "text": "nothing"
+        },
+        {
+          "end": 5.04,
+          "start": 5.04,
+          "text": "Leave"
+        },
+        {
+          "end": 5.04,
+          "start": 5.04,
+          "text": "him"
+        },
+        {
+          "end": 6.16,
+          "start": 5.92,
+          "text": "alone"
+        },
+        {
+          "end": 7.04,
+          "start": 6.88,
+          "text": "It"
+        },
+        {
+          "end": 7.36,
+          "start": 7.04,
+          "text": "went"
+        },
+        {
+          "end": 7.6,
+          "start": 7.36,
+          "text": "for"
+        },
+        {
+          "end": 8.16,
+          "start": 7.6,
+          "text": "me"
+        },
+        {
+          "end": 8.4,
+          "start": 8.4,
+          "text": "Keep"
+        },
+        {
+          "end": 8.64,
+          "start": 8.64,
+          "text": "it"
+        },
+        {
+          "end": 9.6,
+          "start": 8.8,
+          "text": "on"
+        },
+        {
+          "end": 9.6,
+          "start": 9.6,
+          "text": "a"
+        },
+        {
+          "end": 9.68,
+          "start": 9.6,
+          "text": "lead"
+        },
+        {
+          "end": 10.24,
+          "start": 9.84,
+          "text": "Oh"
+        },
+        {
+          "end": 10.72,
+          "start": 10.32,
+          "text": "piss"
+        },
+        {
+          "end": 11.36,
+          "start": 10.72,
+          "text": "off"
+        }
+      ],
+      "text": "[angry] [shouting] Oi! Get that dog away from me! He's not doing nothing! Leave him alone! It went for me! Keep it on a lead! Oh, piss off!"
+    },
+    "ARG-t02.wav": {
+      "duration": 10.8205,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2bb471ba-3b78-49a6-9e88-cc21f27902df",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Oi"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "Get"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "that"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "dog"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "away"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "from"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "me"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "He's"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "not"
+        },
+        {
+          "end": 4.24,
+          "start": 3.84,
+          "text": "doing"
+        },
+        {
+          "end": 4.72,
+          "start": 4.32,
+          "text": "nothing"
+        },
+        {
+          "end": 4.96,
+          "start": 4.96,
+          "text": "Leave"
+        },
+        {
+          "end": 5.04,
+          "start": 4.96,
+          "text": "him"
+        },
+        {
+          "end": 6.08,
+          "start": 5.84,
+          "text": "alone"
+        },
+        {
+          "end": 6.64,
+          "start": 6.56,
+          "text": "It"
+        },
+        {
+          "end": 7.12,
+          "start": 6.96,
+          "text": "went"
+        },
+        {
+          "end": 7.2,
+          "start": 7.12,
+          "text": "for"
+        },
+        {
+          "end": 7.76,
+          "start": 7.6,
+          "text": "me"
+        },
+        {
+          "end": 8.16,
+          "start": 8.0,
+          "text": "Keep"
+        },
+        {
+          "end": 8.16,
+          "start": 8.16,
+          "text": "it"
+        },
+        {
+          "end": 8.32,
+          "start": 8.16,
+          "text": "on"
+        },
+        {
+          "end": 9.12,
+          "start": 8.64,
+          "text": "a"
+        },
+        {
+          "end": 9.28,
+          "start": 9.12,
+          "text": "lead"
+        },
+        {
+          "end": 9.76,
+          "start": 9.44,
+          "text": "Oh"
+        },
+        {
+          "end": 10.16,
+          "start": 10.0,
+          "text": "piss"
+        },
+        {
+          "end": 10.72,
+          "start": 10.16,
+          "text": "off"
+        }
+      ],
+      "text": "[angry] [shouting] Oi! Get that dog away from me! He's not doing nothing! Leave him alone! It went for me! Keep it on a lead! Oh, piss off!"
+    },
+    "ARG-t03.wav": {
+      "duration": 9.89175,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3e07e33a-3349-4a0b-a04d-db3398947c5d",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Oi"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "Get"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "that"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "dog"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "away"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "from"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "me"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "He's"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "not"
+        },
+        {
+          "end": 4.0,
+          "start": 3.84,
+          "text": "doing"
+        },
+        {
+          "end": 4.08,
+          "start": 4.0,
+          "text": "nothing"
+        },
+        {
+          "end": 4.08,
+          "start": 4.08,
+          "text": "Leave"
+        },
+        {
+          "end": 5.36,
+          "start": 4.24,
+          "text": "him"
+        },
+        {
+          "end": 5.36,
+          "start": 5.36,
+          "text": "alone"
+        },
+        {
+          "end": 5.68,
+          "start": 5.52,
+          "text": "It"
+        },
+        {
+          "end": 6.0,
+          "start": 5.68,
+          "text": "went"
+        },
+        {
+          "end": 6.24,
+          "start": 6.0,
+          "text": "for"
+        },
+        {
+          "end": 6.72,
+          "start": 6.56,
+          "text": "me"
+        },
+        {
+          "end": 7.2,
+          "start": 6.96,
+          "text": "Keep"
+        },
+        {
+          "end": 7.28,
+          "start": 7.28,
+          "text": "it"
+        },
+        {
+          "end": 7.28,
+          "start": 7.28,
+          "text": "on"
+        },
+        {
+          "end": 8.08,
+          "start": 8.08,
+          "text": "a"
+        },
+        {
+          "end": 8.32,
+          "start": 8.08,
+          "text": "lead"
+        },
+        {
+          "end": 8.8,
+          "start": 8.4,
+          "text": "Oh"
+        },
+        {
+          "end": 8.88,
+          "start": 8.8,
+          "text": "piss"
+        },
+        {
+          "end": 9.84,
+          "start": 9.2,
+          "text": "off"
+        }
+      ],
+      "text": "[shouting] [angry] Oi! Get that dog away from me! [shouting] [angry] He's not doing nothing! Leave him alone! [angry] It went for me! Keep it on a lead! [angry] Oh, piss off!"
+    }
+  }
+}

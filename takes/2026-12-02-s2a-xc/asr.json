@@ -1,0 +1,1283 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "X-t01.wav": {
+      "duration": 13.653375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "05c5aef9-aed9-4590-8c63-c13329f4a15b",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 1.92,
+          "start": 1.28,
+          "text": "fronting"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "forked"
+        },
+        {
+          "end": 3.04,
+          "start": 2.48,
+          "text": "lightning"
+        },
+        {
+          "end": 3.84,
+          "start": 3.36,
+          "text": "owns"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "the"
+        },
+        {
+          "end": 4.56,
+          "start": 4.16,
+          "text": "horror"
+        },
+        {
+          "end": 4.72,
+          "start": 4.56,
+          "text": "and"
+        },
+        {
+          "end": 5.04,
+          "start": 4.72,
+          "text": "the"
+        },
+        {
+          "end": 5.44,
+          "start": 5.04,
+          "text": "havoc"
+        },
+        {
+          "end": 5.68,
+          "start": 5.52,
+          "text": "and"
+        },
+        {
+          "end": 5.84,
+          "start": 5.68,
+          "text": "the"
+        },
+        {
+          "end": 6.56,
+          "start": 5.84,
+          "text": "glory"
+        },
+        {
+          "end": 7.6,
+          "start": 7.36,
+          "text": "Don't"
+        },
+        {
+          "end": 7.76,
+          "start": 7.6,
+          "text": "get"
+        },
+        {
+          "end": 7.84,
+          "start": 7.76,
+          "text": "me"
+        },
+        {
+          "end": 8.64,
+          "start": 7.84,
+          "text": "started"
+        },
+        {
+          "end": 9.52,
+          "start": 9.44,
+          "text": "Can"
+        },
+        {
+          "end": 9.6,
+          "start": 9.52,
+          "text": "you"
+        },
+        {
+          "end": 10.0,
+          "start": 9.6,
+          "text": "feel"
+        },
+        {
+          "end": 10.16,
+          "start": 10.0,
+          "text": "it"
+        },
+        {
+          "end": 10.64,
+          "start": 10.56,
+          "text": "The"
+        },
+        {
+          "end": 11.52,
+          "start": 10.64,
+          "text": "electricity"
+        },
+        {
+          "end": 12.24,
+          "start": 12.16,
+          "text": "Do"
+        },
+        {
+          "end": 12.4,
+          "start": 12.24,
+          "text": "you"
+        },
+        {
+          "end": 12.64,
+          "start": 12.4,
+          "text": "feel"
+        },
+        {
+          "end": 12.8,
+          "start": 12.64,
+          "text": "it"
+        },
+        {
+          "end": 13.2,
+          "start": 12.8,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. [sigh] Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    },
+    "X-t02.wav": {
+      "duration": 14.210625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ac190546-0e53-4e73-9a09-b3f3a292a94e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "fronting"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "forked"
+        },
+        {
+          "end": 3.12,
+          "start": 2.48,
+          "text": "lightning"
+        },
+        {
+          "end": 3.84,
+          "start": 3.44,
+          "text": "owns"
+        },
+        {
+          "end": 4.08,
+          "start": 3.84,
+          "text": "the"
+        },
+        {
+          "end": 4.48,
+          "start": 4.08,
+          "text": "horror"
+        },
+        {
+          "end": 4.88,
+          "start": 4.72,
+          "text": "and"
+        },
+        {
+          "end": 5.12,
+          "start": 4.88,
+          "text": "the"
+        },
+        {
+          "end": 5.6,
+          "start": 5.12,
+          "text": "havoc"
+        },
+        {
+          "end": 6.0,
+          "start": 5.84,
+          "text": "and"
+        },
+        {
+          "end": 6.08,
+          "start": 6.0,
+          "text": "the"
+        },
+        {
+          "end": 6.8,
+          "start": 6.08,
+          "text": "glory"
+        },
+        {
+          "end": 7.52,
+          "start": 7.2,
+          "text": "Don't"
+        },
+        {
+          "end": 7.68,
+          "start": 7.52,
+          "text": "get"
+        },
+        {
+          "end": 7.76,
+          "start": 7.68,
+          "text": "me"
+        },
+        {
+          "end": 8.56,
+          "start": 7.76,
+          "text": "started"
+        },
+        {
+          "end": 9.68,
+          "start": 9.52,
+          "text": "Can"
+        },
+        {
+          "end": 9.84,
+          "start": 9.68,
+          "text": "you"
+        },
+        {
+          "end": 10.16,
+          "start": 9.84,
+          "text": "feel"
+        },
+        {
+          "end": 10.48,
+          "start": 10.16,
+          "text": "it"
+        },
+        {
+          "end": 10.96,
+          "start": 10.88,
+          "text": "The"
+        },
+        {
+          "end": 11.92,
+          "start": 10.96,
+          "text": "electricity"
+        },
+        {
+          "end": 12.56,
+          "start": 12.48,
+          "text": "Do"
+        },
+        {
+          "end": 12.72,
+          "start": 12.56,
+          "text": "you"
+        },
+        {
+          "end": 13.04,
+          "start": 12.72,
+          "text": "feel"
+        },
+        {
+          "end": 13.2,
+          "start": 13.04,
+          "text": "it"
+        },
+        {
+          "end": 13.6,
+          "start": 13.2,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    },
+    "X-t03.wav": {
+      "duration": 13.932,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "641b23c4-789e-48c3-8a0c-05798f2ab982",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "fronting"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "forked"
+        },
+        {
+          "end": 2.8,
+          "start": 2.24,
+          "text": "lightning"
+        },
+        {
+          "end": 3.6,
+          "start": 3.2,
+          "text": "owns"
+        },
+        {
+          "end": 3.84,
+          "start": 3.6,
+          "text": "the"
+        },
+        {
+          "end": 4.24,
+          "start": 3.84,
+          "text": "horror"
+        },
+        {
+          "end": 4.4,
+          "start": 4.24,
+          "text": "and"
+        },
+        {
+          "end": 4.64,
+          "start": 4.4,
+          "text": "the"
+        },
+        {
+          "end": 5.12,
+          "start": 4.64,
+          "text": "havoc"
+        },
+        {
+          "end": 5.36,
+          "start": 5.2,
+          "text": "and"
+        },
+        {
+          "end": 5.44,
+          "start": 5.36,
+          "text": "the"
+        },
+        {
+          "end": 6.08,
+          "start": 5.44,
+          "text": "glory"
+        },
+        {
+          "end": 7.92,
+          "start": 7.6,
+          "text": "Don't"
+        },
+        {
+          "end": 8.08,
+          "start": 7.92,
+          "text": "get"
+        },
+        {
+          "end": 8.16,
+          "start": 8.08,
+          "text": "me"
+        },
+        {
+          "end": 8.96,
+          "start": 8.16,
+          "text": "started"
+        },
+        {
+          "end": 9.68,
+          "start": 9.6,
+          "text": "Can"
+        },
+        {
+          "end": 9.76,
+          "start": 9.68,
+          "text": "you"
+        },
+        {
+          "end": 10.08,
+          "start": 9.76,
+          "text": "feel"
+        },
+        {
+          "end": 10.4,
+          "start": 10.08,
+          "text": "it"
+        },
+        {
+          "end": 10.72,
+          "start": 10.56,
+          "text": "The"
+        },
+        {
+          "end": 11.52,
+          "start": 10.72,
+          "text": "electricity"
+        },
+        {
+          "end": 12.24,
+          "start": 12.16,
+          "text": "Do"
+        },
+        {
+          "end": 12.48,
+          "start": 12.24,
+          "text": "you"
+        },
+        {
+          "end": 12.72,
+          "start": 12.48,
+          "text": "feel"
+        },
+        {
+          "end": 12.88,
+          "start": 12.72,
+          "text": "it"
+        },
+        {
+          "end": 13.36,
+          "start": 12.88,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. [chuckle] Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    },
+    "X-t04.wav": {
+      "duration": 15.0465625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "08ed68e0-b6b3-4d48-945a-a589b126b5a0",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "fronting"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "forked"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "lightning"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "owns"
+        },
+        {
+          "end": 4.24,
+          "start": 3.92,
+          "text": "the"
+        },
+        {
+          "end": 4.64,
+          "start": 4.24,
+          "text": "horror"
+        },
+        {
+          "end": 5.04,
+          "start": 4.88,
+          "text": "and"
+        },
+        {
+          "end": 5.28,
+          "start": 5.04,
+          "text": "the"
+        },
+        {
+          "end": 5.76,
+          "start": 5.28,
+          "text": "havoc"
+        },
+        {
+          "end": 6.16,
+          "start": 5.92,
+          "text": "and"
+        },
+        {
+          "end": 6.24,
+          "start": 6.16,
+          "text": "the"
+        },
+        {
+          "end": 7.04,
+          "start": 6.24,
+          "text": "glory"
+        },
+        {
+          "end": 8.8,
+          "start": 8.56,
+          "text": "Don't"
+        },
+        {
+          "end": 8.96,
+          "start": 8.8,
+          "text": "get"
+        },
+        {
+          "end": 9.12,
+          "start": 8.96,
+          "text": "me"
+        },
+        {
+          "end": 9.92,
+          "start": 9.12,
+          "text": "started"
+        },
+        {
+          "end": 10.96,
+          "start": 10.8,
+          "text": "Can"
+        },
+        {
+          "end": 11.04,
+          "start": 10.96,
+          "text": "you"
+        },
+        {
+          "end": 11.44,
+          "start": 11.04,
+          "text": "feel"
+        },
+        {
+          "end": 11.76,
+          "start": 11.44,
+          "text": "it"
+        },
+        {
+          "end": 12.16,
+          "start": 12.08,
+          "text": "The"
+        },
+        {
+          "end": 13.04,
+          "start": 12.16,
+          "text": "electricity"
+        },
+        {
+          "end": 13.52,
+          "start": 13.44,
+          "text": "Do"
+        },
+        {
+          "end": 13.68,
+          "start": 13.52,
+          "text": "you"
+        },
+        {
+          "end": 14.0,
+          "start": 13.68,
+          "text": "feel"
+        },
+        {
+          "end": 14.24,
+          "start": 14.0,
+          "text": "it"
+        },
+        {
+          "end": 14.64,
+          "start": 14.24,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. [laughing] Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    },
+    "X-t05.wav": {
+      "duration": 14.9536875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "18b69f51-0dbb-4b29-9557-4a07ed5769b4",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "fronting"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "forked"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "lightning"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "owns"
+        },
+        {
+          "end": 4.32,
+          "start": 4.08,
+          "text": "the"
+        },
+        {
+          "end": 4.72,
+          "start": 4.32,
+          "text": "horror"
+        },
+        {
+          "end": 5.2,
+          "start": 5.04,
+          "text": "and"
+        },
+        {
+          "end": 5.44,
+          "start": 5.2,
+          "text": "the"
+        },
+        {
+          "end": 5.92,
+          "start": 5.44,
+          "text": "havoc"
+        },
+        {
+          "end": 6.4,
+          "start": 6.16,
+          "text": "and"
+        },
+        {
+          "end": 6.4,
+          "start": 6.4,
+          "text": "the"
+        },
+        {
+          "end": 7.2,
+          "start": 6.4,
+          "text": "glory"
+        },
+        {
+          "end": 8.88,
+          "start": 8.56,
+          "text": "Don't"
+        },
+        {
+          "end": 9.04,
+          "start": 8.88,
+          "text": "get"
+        },
+        {
+          "end": 9.12,
+          "start": 9.04,
+          "text": "me"
+        },
+        {
+          "end": 9.92,
+          "start": 9.12,
+          "text": "started"
+        },
+        {
+          "end": 10.96,
+          "start": 10.8,
+          "text": "Can"
+        },
+        {
+          "end": 11.04,
+          "start": 10.96,
+          "text": "you"
+        },
+        {
+          "end": 11.36,
+          "start": 11.04,
+          "text": "feel"
+        },
+        {
+          "end": 11.68,
+          "start": 11.36,
+          "text": "it"
+        },
+        {
+          "end": 12.08,
+          "start": 12.0,
+          "text": "The"
+        },
+        {
+          "end": 12.96,
+          "start": 12.08,
+          "text": "electricity"
+        },
+        {
+          "end": 13.52,
+          "start": 13.36,
+          "text": "Do"
+        },
+        {
+          "end": 13.68,
+          "start": 13.52,
+          "text": "you"
+        },
+        {
+          "end": 14.0,
+          "start": 13.68,
+          "text": "feel"
+        },
+        {
+          "end": 14.16,
+          "start": 14.0,
+          "text": "it"
+        },
+        {
+          "end": 14.64,
+          "start": 14.16,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. [chuckle] Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    },
+    "X-t06.wav": {
+      "duration": 15.557375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "470cfb75-b186-4057-9439-de22e5ebdbe1",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "fronting"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "forked"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "lightning"
+        },
+        {
+          "end": 4.0,
+          "start": 3.6,
+          "text": "owns"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "the"
+        },
+        {
+          "end": 4.64,
+          "start": 4.32,
+          "text": "horror"
+        },
+        {
+          "end": 5.04,
+          "start": 4.96,
+          "text": "and"
+        },
+        {
+          "end": 5.12,
+          "start": 5.04,
+          "text": "the"
+        },
+        {
+          "end": 5.84,
+          "start": 5.12,
+          "text": "havoc"
+        },
+        {
+          "end": 6.16,
+          "start": 6.0,
+          "text": "and"
+        },
+        {
+          "end": 6.24,
+          "start": 6.16,
+          "text": "the"
+        },
+        {
+          "end": 6.96,
+          "start": 6.32,
+          "text": "glory"
+        },
+        {
+          "end": 8.8,
+          "start": 8.56,
+          "text": "Don't"
+        },
+        {
+          "end": 8.96,
+          "start": 8.8,
+          "text": "get"
+        },
+        {
+          "end": 9.12,
+          "start": 8.96,
+          "text": "me"
+        },
+        {
+          "end": 9.92,
+          "start": 9.12,
+          "text": "started"
+        },
+        {
+          "end": 11.12,
+          "start": 10.96,
+          "text": "Can"
+        },
+        {
+          "end": 11.2,
+          "start": 11.12,
+          "text": "you"
+        },
+        {
+          "end": 11.52,
+          "start": 11.2,
+          "text": "feel"
+        },
+        {
+          "end": 11.84,
+          "start": 11.52,
+          "text": "it"
+        },
+        {
+          "end": 12.4,
+          "start": 12.32,
+          "text": "The"
+        },
+        {
+          "end": 13.28,
+          "start": 12.4,
+          "text": "electricity"
+        },
+        {
+          "end": 14.0,
+          "start": 13.84,
+          "text": "Do"
+        },
+        {
+          "end": 14.16,
+          "start": 14.0,
+          "text": "you"
+        },
+        {
+          "end": 14.4,
+          "start": 14.16,
+          "text": "feel"
+        },
+        {
+          "end": 14.56,
+          "start": 14.4,
+          "text": "it"
+        },
+        {
+          "end": 15.04,
+          "start": 14.56,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. [chuckle] Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    },
+    "X-t07.wav": {
+      "duration": 15.65025,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "793b7343-1a65-497d-a4e2-2c0d79b6ceb2",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "fronting"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "forked"
+        },
+        {
+          "end": 3.52,
+          "start": 2.88,
+          "text": "lightning"
+        },
+        {
+          "end": 4.4,
+          "start": 3.84,
+          "text": "owns"
+        },
+        {
+          "end": 4.64,
+          "start": 4.4,
+          "text": "the"
+        },
+        {
+          "end": 5.12,
+          "start": 4.64,
+          "text": "horror"
+        },
+        {
+          "end": 5.44,
+          "start": 5.28,
+          "text": "and"
+        },
+        {
+          "end": 5.68,
+          "start": 5.44,
+          "text": "the"
+        },
+        {
+          "end": 6.24,
+          "start": 5.68,
+          "text": "havoc"
+        },
+        {
+          "end": 6.72,
+          "start": 6.56,
+          "text": "and"
+        },
+        {
+          "end": 6.8,
+          "start": 6.72,
+          "text": "the"
+        },
+        {
+          "end": 7.52,
+          "start": 6.8,
+          "text": "glory"
+        },
+        {
+          "end": 8.96,
+          "start": 8.64,
+          "text": "Don't"
+        },
+        {
+          "end": 9.12,
+          "start": 8.96,
+          "text": "get"
+        },
+        {
+          "end": 9.2,
+          "start": 9.12,
+          "text": "me"
+        },
+        {
+          "end": 10.0,
+          "start": 9.2,
+          "text": "started"
+        },
+        {
+          "end": 11.2,
+          "start": 11.04,
+          "text": "Can"
+        },
+        {
+          "end": 11.36,
+          "start": 11.2,
+          "text": "you"
+        },
+        {
+          "end": 11.76,
+          "start": 11.36,
+          "text": "feel"
+        },
+        {
+          "end": 12.08,
+          "start": 11.76,
+          "text": "it"
+        },
+        {
+          "end": 12.56,
+          "start": 12.48,
+          "text": "The"
+        },
+        {
+          "end": 13.52,
+          "start": 12.56,
+          "text": "electricity"
+        },
+        {
+          "end": 14.24,
+          "start": 14.08,
+          "text": "Do"
+        },
+        {
+          "end": 14.4,
+          "start": 14.24,
+          "text": "you"
+        },
+        {
+          "end": 14.72,
+          "start": 14.4,
+          "text": "feel"
+        },
+        {
+          "end": 14.88,
+          "start": 14.72,
+          "text": "it"
+        },
+        {
+          "end": 15.36,
+          "start": 14.88,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. [chuckle] Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    },
+    "X-t08.wav": {
+      "duration": 14.3035,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1526c576-6c9c-4878-bc7b-5b60aa307492",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "shepherd's"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "brow"
+        },
+        {
+          "end": 1.84,
+          "start": 1.36,
+          "text": "fronting"
+        },
+        {
+          "end": 2.4,
+          "start": 1.84,
+          "text": "forked"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "lightning"
+        },
+        {
+          "end": 3.76,
+          "start": 3.28,
+          "text": "owns"
+        },
+        {
+          "end": 4.0,
+          "start": 3.76,
+          "text": "the"
+        },
+        {
+          "end": 4.4,
+          "start": 4.0,
+          "text": "horror"
+        },
+        {
+          "end": 4.8,
+          "start": 4.64,
+          "text": "and"
+        },
+        {
+          "end": 5.12,
+          "start": 4.8,
+          "text": "the"
+        },
+        {
+          "end": 5.52,
+          "start": 5.12,
+          "text": "havoc"
+        },
+        {
+          "end": 6.0,
+          "start": 5.84,
+          "text": "and"
+        },
+        {
+          "end": 6.16,
+          "start": 6.0,
+          "text": "the"
+        },
+        {
+          "end": 6.88,
+          "start": 6.16,
+          "text": "glory"
+        },
+        {
+          "end": 8.4,
+          "start": 8.16,
+          "text": "Don't"
+        },
+        {
+          "end": 8.48,
+          "start": 8.4,
+          "text": "get"
+        },
+        {
+          "end": 8.64,
+          "start": 8.48,
+          "text": "me"
+        },
+        {
+          "end": 9.44,
+          "start": 8.64,
+          "text": "started"
+        },
+        {
+          "end": 10.4,
+          "start": 10.24,
+          "text": "Can"
+        },
+        {
+          "end": 10.48,
+          "start": 10.4,
+          "text": "you"
+        },
+        {
+          "end": 10.72,
+          "start": 10.48,
+          "text": "feel"
+        },
+        {
+          "end": 10.88,
+          "start": 10.72,
+          "text": "it"
+        },
+        {
+          "end": 11.52,
+          "start": 11.36,
+          "text": "The"
+        },
+        {
+          "end": 12.32,
+          "start": 11.52,
+          "text": "electricity"
+        },
+        {
+          "end": 12.88,
+          "start": 12.8,
+          "text": "Do"
+        },
+        {
+          "end": 13.12,
+          "start": 12.88,
+          "text": "you"
+        },
+        {
+          "end": 13.36,
+          "start": 13.12,
+          "text": "feel"
+        },
+        {
+          "end": 13.6,
+          "start": 13.36,
+          "text": "it"
+        },
+        {
+          "end": 14.0,
+          "start": 13.6,
+          "text": "too"
+        }
+      ],
+      "text": "The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. [chuckle] Don't get me started. Can you feel it? The electricity? Do you feel it too?"
+    }
+  }
+}

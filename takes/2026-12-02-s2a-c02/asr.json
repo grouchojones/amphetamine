@@ -1,0 +1,147 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-02-t01.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1206505d-37fc-4a16-beb9-ece7d5bb6fd4",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.0,
+          "text": "Sirens"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "Can"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "you"
+        },
+        {
+          "end": 2.16,
+          "start": 1.84,
+          "text": "hear"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "them"
+        }
+      ],
+      "text": "[whisper] Sirens. Can you hear them?"
+    },
+    "S2-02-t02.wav": {
+      "duration": 3.204375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "33c51a76-af86-44d7-8b1f-9bb96bd119e8",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Sirens"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "Can"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "you"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "hear"
+        },
+        {
+          "end": 2.16,
+          "start": 1.84,
+          "text": "them"
+        }
+      ],
+      "text": "[whisper] Sirens. Can you hear them?"
+    },
+    "S2-02-t03.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b24f9b4e-8586-4e8d-b84d-49c2295116b6",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sirens"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "Can"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "you"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "hear"
+        },
+        {
+          "end": 2.64,
+          "start": 2.24,
+          "text": "them"
+        }
+      ],
+      "text": "[low voice] Sirens. Can you hear them?"
+    },
+    "S2-02-t04.wav": {
+      "duration": 3.018625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "582f1b17-7172-46d0-84d7-f33c98e5caf9",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Sirens"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "Can"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "you"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "hear"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "them"
+        }
+      ],
+      "text": "[whisper] Sirens. Can you hear them?"
+    }
+  }
+}

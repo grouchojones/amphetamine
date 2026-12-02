@@ -1,0 +1,87 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-03-t01.wav": {
+      "duration": 1.8111875,
+      "language": "Italian",
+      "language_code": "it",
+      "request_id": "b0ce77db-bb5d-4924-b46d-adcc9e628846",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Distant"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "traffic"
+        }
+      ],
+      "text": "Distant traffic."
+    },
+    "S2-03-t02.wav": {
+      "duration": 1.7183125,
+      "language": "Italian",
+      "language_code": "it",
+      "request_id": "6983f066-198a-4fdc-941f-e18bef259ff5",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Distant"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "traffic"
+        }
+      ],
+      "text": "Distant traffic."
+    },
+    "S2-03-t03.wav": {
+      "duration": 2.043375,
+      "language": "Italian",
+      "language_code": "it",
+      "request_id": "0c454110-61bf-42af-a5c0-bfe527768491",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Distant"
+        },
+        {
+          "end": 1.36,
+          "start": 0.64,
+          "text": "traffic"
+        }
+      ],
+      "text": "Distant traffic."
+    },
+    "S2-03-t04.wav": {
+      "duration": 1.857625,
+      "language": "Italian",
+      "language_code": "it",
+      "request_id": "cbd807e1-ffa4-4160-a0a1-2aa56ea54391",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Distant"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "traffic"
+        }
+      ],
+      "text": "Distant traffic."
+    }
+  }
+}

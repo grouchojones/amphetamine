@@ -1,0 +1,273 @@
+{
+  "run": "2026-12-02-s2a-mix-a",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "37043b5887e668e1758227177c15ef2c030e10776550c254ff63efed4e63677e",
+  "sfx_sha256": "4ea812db6148179d3d40c73cb767cfd2dea08641338a68b914d51baa20b689a2",
+  "cues_file": "direction/scene2a-cues.json",
+  "cues": {
+    "_source": "Scene 2a cue list, engineer's picks: Ghost takes nearest scene 1's voicing (0.3-0.55), words checked; exchange take t01 is the only one with every turn in the right voice (who_voice.py). Sound cue offsets are seconds relative to the next line.",
+    "lead": 5.0,
+    "tail": 2.5,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 94.94,
+    "ghost_room": 1.0,
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "flicker",
+        -4.6,
+        -31
+      ],
+      [
+        "sfx",
+        "thunder",
+        -3.2,
+        -33
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-c01/S2-01-t02.wav",
+        1.2
+      ],
+      [
+        "sfx",
+        "siren",
+        -3.0,
+        -35
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-c02/S2-02-t02.wav",
+        1.1
+      ],
+      [
+        "sfx",
+        "car",
+        -3.8,
+        -31
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-b03/S2-03-t02.wav",
+        1.1
+      ],
+      [
+        "sfx",
+        "takes/2026-12-02-walla-arg/ARG-t01.wav",
+        -3.2,
+        -33
+      ],
+      [
+        "sfx",
+        "bark",
+        -1.6,
+        -33
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-c04/S2-04-t01.wav",
+        0.45
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-laugh/S2-05L-t03.wav",
+        0.3,
+        -27.0
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-c05/S2-05-t01.wav",
+        1.5
+      ],
+      [
+        "wind_drop",
+        -1.2,
+        -10
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
+        1.0
+      ],
+      [
+        "G",
+        "takes/2026-12-02-s2a-b07/S2-07-t02.wav",
+        1.6
+      ],
+      [
+        "sfx",
+        "flicker",
+        -1.3,
+        -33
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2a-x/X-t01.wav",
+        [
+          [
+            "M",
+            0.0,
+            7.8
+          ],
+          [
+            "W",
+            7.8,
+            10.04
+          ],
+          [
+            "M",
+            10.04,
+            13.16
+          ],
+          [
+            "W",
+            13.16,
+            15.04
+          ]
+        ],
+        0
+      ]
+    ]
+  },
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-c01/S2-01-t02.wav",
+      "sha256": "6847a1bfbc6a752e3aab281c28b5df92b45eb02f88877a81d16a6fae7cef7c9c",
+      "at_s": 5.0
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-c02/S2-02-t02.wav",
+      "sha256": "2f3aee2a7e88b81f6de9082f47c1400a21ffb39c416e87df8aff9e5ff17d1490",
+      "at_s": 7.64
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-b03/S2-03-t02.wav",
+      "sha256": "19f9d207dacd29e3df6a054cabd24f62c6056685dfa959d6a9ef00f0d228d4e5",
+      "at_s": 11.59
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-c04/S2-04-t01.wav",
+      "sha256": "0fc4b8418c6c7d837291b1771a469da7372fc4ea565876f29eed1acf3aeb3df4",
+      "at_s": 13.88
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-laugh/S2-05L-t03.wav",
+      "sha256": "c23418554cccd03e0d3df78bf92a3558820dde6bdf451160c76f05fb084b8898",
+      "at_s": 17.06
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-c05/S2-05-t01.wav",
+      "sha256": "0390a30091790ea6f3eba91e089bd0cc3c275df65da937d1a38dbf9aaf3109d9",
+      "at_s": 18.85
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
+      "sha256": "f6d42631cbf5d05c0bf3e3cfd0cdb9d766a7cc10372e83209cd9a531f6f6ea3c",
+      "at_s": 23.21
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-02-s2a-b07/S2-07-t02.wav",
+      "sha256": "428bffeee794a8cfb339dbe1fd02711d2e72d06a9f7ad959ca185a83724c96f6",
+      "at_s": 26.4
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-x/X-t01.wav",
+      "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
+      "span_s": [
+        0.0,
+        7.8
+      ],
+      "at_s": 30.56
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2a-x/X-t01.wav",
+      "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
+      "span_s": [
+        7.8,
+        10.04
+      ],
+      "at_s": 38.36
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-x/X-t01.wav",
+      "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
+      "span_s": [
+        10.04,
+        13.16
+      ],
+      "at_s": 40.6
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2a-x/X-t01.wav",
+      "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
+      "span_s": [
+        13.16,
+        15.04
+      ],
+      "at_s": 43.72
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "flicker",
+      "at_s": 0.4,
+      "db": -31
+    },
+    {
+      "cue": "thunder",
+      "at_s": 1.8,
+      "db": -33
+    },
+    {
+      "cue": "siren",
+      "at_s": 4.64,
+      "db": -35
+    },
+    {
+      "cue": "car",
+      "at_s": 7.79,
+      "db": -31
+    },
+    {
+      "cue": "takes/2026-12-02-walla-arg/ARG-t01.wav",
+      "sha256": "8293cd66451535fa43fc7ce432aa7c33c8388499e44487e5a97362a86b66d755",
+      "at_s": 10.68,
+      "db": -33
+    },
+    {
+      "cue": "bark",
+      "at_s": 12.28,
+      "db": -33
+    },
+    {
+      "cue": "wind_drop",
+      "at_s": 22.01,
+      "db": -10
+    },
+    {
+      "cue": "flicker",
+      "at_s": 29.26,
+      "db": -33
+    }
+  ],
+  "final_gain": 0.79
+}

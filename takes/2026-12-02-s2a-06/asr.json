@@ -1,0 +1,128 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-06-t01.wav": {
+      "duration": 2.55425,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a27a7c48-c427-4143-bc33-e678cb3bff36",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "sound"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "of"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "no"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "rain"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "falling"
+        }
+      ],
+      "text": "The sound of no rain falling."
+    },
+    "S2-06-t02.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "026a6e2c-62c3-4be5-9e30-46a2b7a7a197",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "sound"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "of"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "no"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "rain"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "falling"
+        }
+      ],
+      "text": "The sound of no rain falling."
+    },
+    "S2-06-t03.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c46aa83a-5672-4289-8ab2-2cf726356bbb",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "sound"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "of"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "no"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "rain"
+        },
+        {
+          "end": 1.84,
+          "start": 1.28,
+          "text": "falling"
+        }
+      ],
+      "text": "The sound of no rain falling."
+    }
+  }
+}

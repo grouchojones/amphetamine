@@ -1,0 +1,113 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2-02-t01.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "329c2a0b-3efd-432d-a5c0-a84a0e280b65",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Sirens"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "Can"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "you"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "hear"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "them"
+        }
+      ],
+      "text": "Sirens. Can you hear them?"
+    },
+    "S2-02-t02.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9872e092-2887-474d-a04e-56d8717706b3",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Sirens"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "Can"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "you"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "hear"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "them"
+        }
+      ],
+      "text": "Sirens. Can you hear them?"
+    },
+    "S2-02-t03.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3977c5b8-4342-40dd-911a-f1f19aa2a635",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.0,
+          "text": "Sirens"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "Can"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "you"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "hear"
+        },
+        {
+          "end": 2.32,
+          "start": 2.0,
+          "text": "them"
+        }
+      ],
+      "text": "Sirens. Can you hear them?"
+    }
+  }
+}

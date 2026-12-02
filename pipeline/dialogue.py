@@ -5,10 +5,10 @@ import argparse, datetime, hashlib, json, re, sys, urllib.error
 from pathlib import Path
 from generate import API, MODEL, PROMO_ENDS, PROMO_USD_PER_MB, ROOT, USD_PER_MB, api_key, call, wallet
 ap = argparse.ArgumentParser(); ap.add_argument("passages", type=Path); ap.add_argument("unit")
-ap.add_argument("--cast", nargs="+", required=True); ap.add_argument("--label", required=True); ap.add_argument("--takes", type=int, default=2)
+ap.add_argument("--cast", nargs="+", required=True); ap.add_argument("--label", required=True); ap.add_argument("--takes", type=int, default=2); ap.add_argument("--script", default="script/Amphetamine v4.txt", help="text the turns are checked against")
 a = ap.parse_args()
 norm = lambda s: " ".join(re.sub(r"[^a-z0-9']+", " ", s.replace("’", "'").lower()).split())
-script = norm((ROOT / "script" / "Amphetamine_v3.md").read_text(encoding="utf-8"))
+script = norm((ROOT / a.script).read_text(encoding="utf-8"))
 turns = json.loads(a.passages.read_text(encoding="utf-8"))[a.unit]
 for _, t in turns:
     for s in re.split(r"(?<=[.!?:])\s+", re.sub(r"\[[^\]]*\]|</?[a-z]+>", " ", t)):
@@ -24,7 +24,7 @@ key = api_key()
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 rate = PROMO_USD_PER_MB if datetime.datetime.now(datetime.timezone.utc) < PROMO_ENDS else USD_PER_MB
 man = {"run": out.name, "tool": "pipeline/dialogue.py", "endpoint": f"POST {API}/v1/tts", "passages": a.passages.as_posix(),
-       "passages_sha256": hashlib.sha256(a.passages.read_bytes()).hexdigest(), "unit": a.unit, "turns": turns,
+       "passages_sha256": hashlib.sha256(a.passages.read_bytes()).hexdigest(), "script": a.script, "script_sha256": hashlib.sha256((ROOT / a.script).read_bytes()).hexdigest(), "unit": a.unit, "turns": turns,
        "cast": {k: {"id": v["id"], "title": v["title"]} for k, v in cast.items()}, "model": MODEL,
        "request_headers": {"model": MODEL}, "request_body": body,
        "note": "No seed: rerunning reproduces the request, not the samples.", "wallet_before": wallet(key), "takes": []}

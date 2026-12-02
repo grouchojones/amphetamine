@@ -1,0 +1,88 @@
+{
+  "run": "2026-12-02-walla-arg",
+  "tool": "pipeline/walla.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "spec": "direction/walla-a.json",
+  "spec_sha256": "0356d096db27ae06142931a018bca2ed69e874055ec2088f45d0284a8437c995",
+  "unit": "ARG",
+  "turns": [
+    [
+      0,
+      "[shouting angrily across the street, drunk] Oi! Get that dog away from me!"
+    ],
+    [
+      1,
+      "[shouting back, furious] He's not doing nothing! Leave him alone!"
+    ],
+    [
+      0,
+      "[shouting, furious] It went for me! Keep it on a lead!"
+    ],
+    [
+      1,
+      "[shouting, contemptuous] Oh, piss off!"
+    ]
+  ],
+  "voices": {
+    "M2-gravel": {
+      "file": "takes/2026-11-30-man-design-a/M2-gravel.wav",
+      "sha256": "9d4d2762285c690cf03abedc6c6a0b63489f4b74fdb36164dab9efe2655e9f2a"
+    },
+    "W3-husky": {
+      "file": "takes/2026-11-30-woman-design-a/W3-husky.wav",
+      "sha256": "d6e6fe3e54d282b4419e6f5c0993955e8c5d685fc41864b6d64c7eb1c49062a2"
+    }
+  },
+  "model": "drama-3",
+  "request_body": {
+    "text": "<|speaker:0|>[shouting angrily across the street, drunk] Oi! Get that dog away from me!<|speaker:1|>[shouting back, furious] He's not doing nothing! Leave him alone!<|speaker:0|>[shouting, furious] It went for me! Keep it on a lead!<|speaker:1|>[shouting, contemptuous] Oh, piss off!",
+    "temperature": 0.8,
+    "top_p": 0.8,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "references sent as msgpack binary; no seed",
+  "wallet_before": {
+    "api_credit": "48.23977",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-02T01:11:04.861658+00:00",
+      "file": "ARG-t01.wav",
+      "sha256": "8293cd66451535fa43fc7ce432aa7c33c8388499e44487e5a97362a86b66d755",
+      "input_bytes": 283,
+      "cost_usd_estimated": 0.00283
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-02T01:11:07.275328+00:00",
+      "file": "ARG-t02.wav",
+      "sha256": "7d9bac5c61a8f3729ab37c1512fe75a3332e68ae32b6a7b3d6f5b4e825402408",
+      "input_bytes": 283,
+      "cost_usd_estimated": 0.00283
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-02T01:11:08.928219+00:00",
+      "file": "ARG-t03.wav",
+      "sha256": "af063869990e572ffad8d60217ec02f1fab09b8de7dce575068dd47073aead91",
+      "input_bytes": 283,
+      "cost_usd_estimated": 0.00283
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "48.23977",
+    "package_balance": 250000
+  }
+}
