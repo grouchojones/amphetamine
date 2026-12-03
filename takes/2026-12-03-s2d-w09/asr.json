@@ -1,0 +1,123 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-09-t01.wav": {
+      "duration": 1.0216875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "18a05f89-6895-4ee0-8e5e-d7720f485962",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "[low voice] Nothing."
+    },
+    "S2D-09-t02.wav": {
+      "duration": 1.1145625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c5c42bf9-bc4b-4735-a20f-a855a2cdfcb1",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t03.wav": {
+      "duration": 0.7895,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bae910da-f21e-46d6-aaa0-e4bf8ad3e4b9",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t04.wav": {
+      "duration": 0.882375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "caa306b4-543f-45de-951f-88a01fbdb4ba",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "[whisper] Nothing."
+    },
+    "S2D-09-t05.wav": {
+      "duration": 0.882375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6409daa0-1491-48aa-9d94-fe097b82a3f9",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t06.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "620549da-1147-4f6f-bb52-3cdd8c00d558",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "Nothing"
+        }
+      ],
+      "text": "[whisper] Nothing."
+    },
+    "S2D-09-t07.wav": {
+      "duration": 0.97525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6e5462a9-a6d6-47bd-ba6f-ada84696afb8",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t08.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d29e2952-7f28-491c-a6a9-59a0e1f4ae03",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "[low voice] Nothing."
+    }
+  }
+}

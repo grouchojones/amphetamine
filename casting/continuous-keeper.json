@@ -1,17 +1,21 @@
 {
-  "status": "keeper, director 2026-12-02: 'good. finished' (after two beats removed in 2c)",
-  "run": "takes/2026-12-02-stitch-i",
-  "audio_sha256": "a3a35dba1413d4d1a777d9abf8e09300d6a03d41e6ee33387b28223cfe586886",
+  "status": "keeper, director 2026-12-03: amnesia scene (2d) added",
+  "run": "takes/2026-12-03-stitch-j",
+  "audio_sha256": "19707d86f96fa587d0956f923524cd934aaee6ba15335704d967482ddf0d2cb2",
   "chain": [
     "takes/2026-12-02-stitch-d (pipeline/stitch.py: opening, scene 1, entrance-d)",
     "takes/2026-12-02-stitch-g (pipeline/append.py + s2a-mix-h, overlap 3.673)",
-    "takes/2026-12-02-stitch-i (pipeline/stitch_doof.py + s2b-mix-d + s2c-mix-d, one continuous doof)"
+    "takes/2026-12-03-stitch-j (pipeline/stitch_doof.py stitch-g + s2b-mix-d + s2c-mix-d + s2d-mix-h, one continuous doof)"
   ],
-  "ends_at": "'With the polis.' and the Pause; next [TAKE] is 'Why am I here?'",
+  "ends_at": "'Shut up, you know nothing at all.'; next [TAKE] is 'The GHOST examines his own hand'",
   "superseded": [
     {
       "run": "takes/2026-12-02-stitch-h",
       "audio_sha256": "6b4287aba919283209e9722a47d2d7d62bb1f1756c3ae0e2891161ebb60ab44b"
+    },
+    {
+      "run": "takes/2026-12-02-stitch-i",
+      "audio_sha256": "a3a35dba1413d4d1a777d9abf8e09300d6a03d41e6ee33387b28223cfe586886"
     }
   ]
 }

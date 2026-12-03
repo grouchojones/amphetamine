@@ -1,0 +1,95 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-09-t01.wav": {
+      "duration": 0.882375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1dff263a-9dd1-4448-a99b-49f6081cfca5",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t02.wav": {
+      "duration": 0.8359375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ca97c81a-2bc0-44ca-beca-51d43ff6b13c",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t03.wav": {
+      "duration": 0.8359375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c3f8d279-bd79-4f88-8def-7549995b7c70",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t04.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1ad1eb64-9852-44a0-ad5b-81974492a6b0",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t05.wav": {
+      "duration": 0.882375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f1c741f4-4946-46cf-a25a-1ef23d7ad406",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    },
+    "S2D-09-t06.wav": {
+      "duration": 0.9288125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9c4dbfcc-4ead-4009-b4b2-93298719ebf3",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Nothing"
+        }
+      ],
+      "text": "Nothing."
+    }
+  }
+}

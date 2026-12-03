@@ -1,0 +1,33 @@
+{
+  "run": "2026-12-03-stitch-j",
+  "tool": "pipeline/stitch_doof.py",
+  "tool_sha256": "7f67920d5934ee560e8052a1ebd6b88531b190717c7ace0194050d1688647b7b",
+  "sfx_sha256": "a614153cd52e899595f2e0e50b93b4b73e289d4af7ef67993e5a555771ef6f29",
+  "args": {
+    "base": "takes/2026-12-02-stitch-g/continuous.wav",
+    "sections": [
+      "takes/2026-12-02-s2b-mix-d",
+      "takes/2026-12-02-s2c-mix-d",
+      "takes/2026-12-03-s2d-mix-h"
+    ],
+    "overlap": 2.0,
+    "label": "stitch-j"
+  },
+  "inputs": {
+    "takes/2026-12-02-stitch-g/continuous.wav": "afa07d6d9896bcf9ca9db16c40ae333d36f0aa1cda24107a24525019fdd1eb72",
+    "takes/2026-12-02-s2b-mix-d/scene.wav": "dd2eac94852f4ab254d65fb3a2fdef9de83aaf6099a0f21afcba78c095e8b079",
+    "takes/2026-12-02-s2b-mix-d/stem-sfx.wav": "7428bc6f339e4e65042b39fbfff0650e991e7159e6a8022a36e1dbe74b794a50",
+    "takes/2026-12-02-s2c-mix-d/scene.wav": "fdaff09ca70ac49a247bc88d272c76e6490d94f71f1466615acfc643cce7ee57",
+    "takes/2026-12-02-s2c-mix-d/stem-sfx.wav": "726c557e72b077cfd86e459b0c33c72cfb932811c749ea8b4e085349f32da363",
+    "takes/2026-12-03-s2d-mix-h/scene.wav": "7e6bf96ab6deb4b50f6c80657524665ee671ba03b60553b5eac6691d51afa791",
+    "takes/2026-12-03-s2d-mix-h/stem-sfx.wav": "e08218fffcaea3f2db5e6f7d1c9cd2250baf6b38aae778cc42fe0dfb8feccfe8"
+  },
+  "sections_at_s": {
+    "takes/2026-12-02-s2b-mix-d": 234.58,
+    "takes/2026-12-02-s2c-mix-d": 299.7,
+    "takes/2026-12-03-s2d-mix-h": 331.18
+  },
+  "doof_at_s": 234.58,
+  "gain": 1,
+  "length_s": 401.54
+}

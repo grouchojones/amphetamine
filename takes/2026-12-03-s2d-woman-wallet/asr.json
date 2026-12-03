@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "W2DW-t01.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a7520eed-9380-4c15-a701-f6d258dd1806",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "your"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "wallet"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "You"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "got"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "a"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    },
+    "W2DW-t02.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "856c33d9-42ee-4037-ae4a-7e04f6fa3e20",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "your"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "wallet"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "You"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "got"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "a"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    },
+    "W2DW-t03.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b98cd666-1177-4d33-b8cf-ca9ac020a77c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "your"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "wallet"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "You"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "got"
+        },
+        {
+          "end": 1.68,
+          "start": 1.68,
+          "text": "a"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    },
+    "W2DW-t04.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6b7df837-b449-45bc-98a4-12ea5790ad8a",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "your"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "wallet"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "You"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "got"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "a"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    },
+    "W2DW-t05.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e3874906-3936-42ff-b8dd-688e603d6fe8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "your"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "wallet"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "You"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "got"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "a"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    },
+    "W2DW-t06.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "57decf83-6f51-4f6b-9cde-9274362d0f30",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "your"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "wallet"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "You"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "got"
+        },
+        {
+          "end": 1.6,
+          "start": 1.6,
+          "text": "a"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    },
+    "W2DW-t07.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "431f8ecf-cba8-40a8-8708-932d7ee6d0c4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "your"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "wallet"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "got"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "a"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    },
+    "W2DW-t08.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "52be7f7c-50bc-4fbb-bf3e-c4c6bbcecbe3",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "about"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "your"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "wallet"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "got"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "a"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "phone"
+        }
+      ],
+      "text": "What about your wallet? You got a phone?"
+    }
+  }
+}

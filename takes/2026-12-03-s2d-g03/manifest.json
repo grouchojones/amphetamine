@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2d-g03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself] <whisper>Whereof one cannot speak, thereof one must be silent.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:36.413161+00:00",
+      "file": "S2D-03-t01.wav",
+      "sha256": "004f2b94da39efd71f944b8d3e306f7ceafe486787d9deef0a6f4479f6212c7e",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself] <whisper>Whereof one cannot speak, thereof one must be silent.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:37.345221+00:00",
+      "file": "S2D-03-t02.wav",
+      "sha256": "b1c09ba13ada0fd4cfc725c138fa868d88a9ba81b94e6f5e31521b89fd3b7f9d",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself] <whisper>Whereof one cannot speak, thereof one must be silent.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:38.361554+00:00",
+      "file": "S2D-03-t03.wav",
+      "sha256": "fc61ce1d2a9df67f3f47c0cb7f0c958201e834b7b8431fe63e49f21e4a3727bc",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself] <whisper>Whereof one cannot speak, thereof one must be silent.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:39.417295+00:00",
+      "file": "S2D-03-t04.wav",
+      "sha256": "4409bc10b28d57a137aea72e6850d4379c4ba23cd8bd1355d07cc185b910a065",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself] <whisper>Whereof one cannot speak, thereof one must be silent.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:40.555687+00:00",
+      "file": "S2D-03-t05.wav",
+      "sha256": "661b8bcd52a824c743910039a42e91d12f79766b9f030ff1cffd6670527171b8",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, quoting, half to himself] <whisper>Whereof one cannot speak, thereof one must be silent.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:41.717375+00:00",
+      "file": "S2D-03-t06.wav",
+      "sha256": "a6156dc811d4a36a7e8e9b299a473fd0b7266ed25f6ecb5c3cbe5df3b82f7aef",
+      "input_bytes": 225,
+      "cost_usd_estimated": 0.00225,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  }
+}

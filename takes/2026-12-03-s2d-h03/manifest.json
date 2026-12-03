@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2d-h03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself] <soft>Whereof one cannot speak, thereof one must be silent.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:46.769355+00:00",
+      "file": "S2D-03-t01.wav",
+      "sha256": "aee1eeb51072784951ce76deaf841fe98c0126ffab805f05f5d380b73f444001",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself] <soft>Whereof one cannot speak, thereof one must be silent.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:47.959603+00:00",
+      "file": "S2D-03-t02.wav",
+      "sha256": "92d50a2836b20722af628c827db4de2da1021de5f28c1c8ceac2947762d0930a",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself] <soft>Whereof one cannot speak, thereof one must be silent.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:49.222625+00:00",
+      "file": "S2D-03-t03.wav",
+      "sha256": "d61d7fd59302be9fa11079d3216736f15ab86a669c1d0691348ceffaf2ec3769",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself] <soft>Whereof one cannot speak, thereof one must be silent.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:50.174079+00:00",
+      "file": "S2D-03-t04.wav",
+      "sha256": "ef43234ec9ad6a1c50c71c07fd3d1a087718ef3583f346f1e66f232e3f5d1c09",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself] <soft>Whereof one cannot speak, thereof one must be silent.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:51.271791+00:00",
+      "file": "S2D-03-t05.wav",
+      "sha256": "2a4cc00f9e5f39b20f58384aa8e9739b3d1af80da943f8b04b96f81fdb3f3fa9",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself] <soft>Whereof one cannot speak, thereof one must be silent.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:52.491560+00:00",
+      "file": "S2D-03-t06.wav",
+      "sha256": "6172c743cf0ae919568a9833dd247618eb0d4bdff22c691160594eeef09ada54",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  }
+}

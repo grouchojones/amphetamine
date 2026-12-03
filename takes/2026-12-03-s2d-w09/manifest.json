@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2d-w09",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.62097",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:18.088340+00:00",
+      "file": "S2D-09-t01.wav",
+      "sha256": "c8a5c66a7f841385e2c9359e1235ac44139aa9b8a1d794ae6a384daa93854c84",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:18.559203+00:00",
+      "file": "S2D-09-t02.wav",
+      "sha256": "a17296ffc5dc8b4575fc33cd3a2b40b94787c4bbce92c863a34d356841d8a18c",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:18.938587+00:00",
+      "file": "S2D-09-t03.wav",
+      "sha256": "a4ef7cea2e6a807f09ca16f6f13ccb27ee86febf14bb9af7153a581d1a5d14bc",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:19.252946+00:00",
+      "file": "S2D-09-t04.wav",
+      "sha256": "89e506fbbc874bc7c661c4899ecd4f919263c5b86bbfa6157090521d3ce5017c",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:19.594599+00:00",
+      "file": "S2D-09-t05.wav",
+      "sha256": "7eedc8bbd053ea7a5aed4ab5e1bbb25a1bbdd1d1d8cffaf183943d2effa4a644",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:20.054606+00:00",
+      "file": "S2D-09-t06.wav",
+      "sha256": "65a0028cb49fc43dfa35606d83f0b49d79a8c23186ceb23eb61d316e99058590",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:21.019588+00:00",
+      "file": "S2D-09-t07.wav",
+      "sha256": "d04202872cc3cd3269a813bc0ff92d38bf9362e43a0d4c2cb78b366a796ee70f",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-09",
+      "text": "Nothing.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>Nothing.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:21.371170+00:00",
+      "file": "S2D-09-t08.wav",
+      "sha256": "ae424593aebbc84410d884a9e9a0d7ec18dfe4696fac8aa5f0cdade0a4f7d850",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.00154,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.62097",
+    "package_balance": 250000
+  }
+}

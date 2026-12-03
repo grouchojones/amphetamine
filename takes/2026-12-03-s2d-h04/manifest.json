@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2d-h04",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-04",
+      "text": "How can I know what I don't remember?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question] <soft>How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:05.552639+00:00",
+      "file": "S2D-04-t01.wav",
+      "sha256": "a21d753c3f61f1f9d00dfca7b5a70b99ad3f074a59fa72fb3c6b53ed219cc93b",
+      "input_bytes": 185,
+      "cost_usd_estimated": 0.00185,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-04",
+      "text": "How can I know what I don't remember?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question] <soft>How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:06.230539+00:00",
+      "file": "S2D-04-t02.wav",
+      "sha256": "2af8332738c05074bc753cc85a354eccbac6499fca5c23ae09984262be681df7",
+      "input_bytes": 185,
+      "cost_usd_estimated": 0.00185,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-04",
+      "text": "How can I know what I don't remember?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question] <soft>How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:06.888197+00:00",
+      "file": "S2D-04-t03.wav",
+      "sha256": "af3d7f597b7f07df8f386b554a0ea472c338fdeeb7d81adba8ec95f3768f153f",
+      "input_bytes": 185,
+      "cost_usd_estimated": 0.00185,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-04",
+      "text": "How can I know what I don't remember?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question] <soft>How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:07.512464+00:00",
+      "file": "S2D-04-t04.wav",
+      "sha256": "38cbb3094506b1d8a49892cf21823784c06477b59fd527bdf19aa7df46cd0b47",
+      "input_bytes": 185,
+      "cost_usd_estimated": 0.00185,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-04",
+      "text": "How can I know what I don't remember?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question] <soft>How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:08.154871+00:00",
+      "file": "S2D-04-t05.wav",
+      "sha256": "1db2ff91fef949edf75fc53b64f4093a035d6b86a1075a165bf375979a1bbfac",
+      "input_bytes": 185,
+      "cost_usd_estimated": 0.00185,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-04",
+      "text": "How can I know what I don't remember?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine, almost naive question] <soft>How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:09.044071+00:00",
+      "file": "S2D-04-t06.wav",
+      "sha256": "db8734850f27cc3104cf08ac9603090e247dd6aab71b081f8736ba4373d46935",
+      "input_bytes": 185,
+      "cost_usd_estimated": 0.00185,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  }
+}

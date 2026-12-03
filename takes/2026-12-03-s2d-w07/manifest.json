@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2d-w07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.62097",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:19.597956+00:00",
+      "file": "S2D-07-t01.wav",
+      "sha256": "fae730afab3b4466bd8720704b3a91dc278ff4085578014f767566842aa26a97",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:20.221957+00:00",
+      "file": "S2D-07-t02.wav",
+      "sha256": "31c09f265a74991eb67f7b39d61469ebcabf43355d6bfdd7cb19fce0fd65043f",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:20.812556+00:00",
+      "file": "S2D-07-t03.wav",
+      "sha256": "fb558f4a69a4a9d601722def76ebb0a50ec1bad40a3c7d8196a7048ba9c3420a",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:21.452178+00:00",
+      "file": "S2D-07-t04.wav",
+      "sha256": "de8a6b26f1bc34750a6f3f5497b4db3fba59429502f82c7a5f21cb4bbdedc056",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:22.084271+00:00",
+      "file": "S2D-07-t05.wav",
+      "sha256": "fb67c82e3132d64e3cea246f2461a0cf5102c4c33433740f7640a445c4af13c1",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:22.637987+00:00",
+      "file": "S2D-07-t06.wav",
+      "sha256": "63a7c9242f02facda318dea5e44d7723b135cf9f06111a53847125e91c247c23",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:23.259951+00:00",
+      "file": "S2D-07-t07.wav",
+      "sha256": "66f1ecf2118701a3433f0b346463c77f7651b163c69a2668e9fa6cc74f9b15cc",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace] <whisper>I remember I have an injury.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:55:23.823442+00:00",
+      "file": "S2D-07-t08.wav",
+      "sha256": "5851a5eea1b2427a7b5a914fb11d2c236d47a18c2b19d4372b2b864fd845f3a5",
+      "input_bytes": 174,
+      "cost_usd_estimated": 0.00174,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.62097",
+    "package_balance": 250000
+  }
+}

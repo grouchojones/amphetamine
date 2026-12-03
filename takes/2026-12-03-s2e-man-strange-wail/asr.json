@@ -1,0 +1,240 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MSTR-t01.wav": {
+      "duration": 5.9443125,
+      "language": "Danish",
+      "language_code": "da",
+      "request_id": "e05d0175-e077-414e-9db5-a85bc3986ee4",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "have"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "this"
+        },
+        {
+          "end": 4.32,
+          "start": 0.8,
+          "text": "straaaaaange"
+        },
+        {
+          "end": 5.52,
+          "start": 4.32,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] straaaaaange sensation."
+    },
+    "MSTR-t02.wav": {
+      "duration": 6.8266875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "89bae91a-6ab1-4ace-978f-9fefa6b5627f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "this"
+        },
+        {
+          "end": 3.44,
+          "start": 0.96,
+          "text": "stra"
+        },
+        {
+          "end": 3.44,
+          "start": 3.44,
+          "text": "ah"
+        },
+        {
+          "end": 6.48,
+          "start": 4.8,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] stra~ ah~ sensation."
+    },
+    "MSTR-t03.wav": {
+      "duration": 4.8298125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c2891bb8-1750-462f-a01b-e4737f310265",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "have"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "this"
+        },
+        {
+          "end": 2.4,
+          "start": 0.96,
+          "text": "stra"
+        },
+        {
+          "end": 2.4,
+          "start": 2.4,
+          "text": "a"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "ge"
+        },
+        {
+          "end": 4.48,
+          "start": 3.2,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] stra~-a-ge sensation."
+    },
+    "MSTR-t04.wav": {
+      "duration": 5.99075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "26628b92-a6ab-4172-9861-56b314cd996d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "stra"
+        },
+        {
+          "end": 4.24,
+          "start": 1.12,
+          "text": "ange"
+        },
+        {
+          "end": 5.44,
+          "start": 4.24,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] stra~ ange sensation."
+    },
+    "MSTR-t05.wav": {
+      "duration": 5.2013125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9f5fa753-48fc-4190-a773-b983645a709e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "this"
+        },
+        {
+          "end": 2.56,
+          "start": 0.72,
+          "text": "straw"
+        },
+        {
+          "end": 3.68,
+          "start": 3.04,
+          "text": "and"
+        },
+        {
+          "end": 4.88,
+          "start": 3.68,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] straw~ and sensation."
+    },
+    "MSTR-t06.wav": {
+      "duration": 6.0836875,
+      "language": "Danish",
+      "language_code": "da",
+      "request_id": "d1e70b05-6cb4-417e-9b47-eb17b070bde6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "this"
+        },
+        {
+          "end": 4.4,
+          "start": 0.72,
+          "text": "straaaaaange"
+        },
+        {
+          "end": 5.6,
+          "start": 4.4,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] straaaaaange sensation."
+    }
+  }
+}

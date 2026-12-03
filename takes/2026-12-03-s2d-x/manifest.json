@@ -1,0 +1,195 @@
+{
+  "run": "2026-12-03-s2d-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2d-exchange.json",
+  "passages_sha256": "711ede6efd3ab08085241111a8ea80534011eb3efb5e6b71cc088e0c1a4e66cb",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "d6506e73811168aa84b6438d9bc5efb9849ab4943f6ce93128b5d65bf1d5c94b",
+  "unit": "X",
+  "turns": [
+    [
+      "G",
+      "[soft voiced murmur, at the window, lost] Why am I here?"
+    ],
+    [
+      "M",
+      "[a beat, then wired, mock thoughtful, grinning, playing the philosopher] Good question, Guv. It's the question du jour. Why the fuck are you here, in our casa? Is it amnesia? Forget who you are?"
+    ],
+    [
+      "G",
+      "[soft voiced murmur, at the window, lost] Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?"
+    ],
+    [
+      "M",
+      "[impressed, wired, nodding along] Very good point."
+    ],
+    [
+      "W",
+      "[dry, practical, a little impatient] There would be gaps, like your name. Can you remember your name?"
+    ],
+    [
+      "G",
+      "[soft voiced murmur, at the window, lost] What's in a name?"
+    ],
+    [
+      "W",
+      "[prim, precise, schoolmistress, stressing the word remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?"
+    ],
+    [
+      "M",
+      "[grinning, delighted with her, wired] She's made for this shit. Sherlock fucking Holmes."
+    ],
+    [
+      "W",
+      "[irritated, sharp, then back to the question] Do you remember anything at all?"
+    ],
+    [
+      "G",
+      "[soft voiced murmur, at the window, lost] I remember I have an injury."
+    ],
+    [
+      "M",
+      "[apologetic, softer, a little guilty, then wired advice] Yeah, you really should get that sorted. Mate, you shouldn't be messing round at free parties, not dressed like that. We get some right villains in here."
+    ],
+    [
+      "W",
+      "[practical, brisk, streetwise] What about your wallet? You got a phone?"
+    ],
+    [
+      "G",
+      "[soft voiced murmur, at the window, lost] Nothing."
+    ],
+    [
+      "M",
+      "[wired, certain, conspiratorial] He was robbed. I know it."
+    ],
+    [
+      "W",
+      "[flat, cutting, contemptuous, quick] Shut up, you know nothing at all."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    },
+    "G": {
+      "id": "<fish-voice:ghost-ref-a>",
+      "title": "ghost-ref-a"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:2|>[soft voiced murmur, at the window, lost] Why am I here?<|speaker:0|>[a beat, then wired, mock thoughtful, grinning, playing the philosopher] Good question, Guv. It's the question du jour. Why the fuck are you here, in our casa? Is it amnesia? Forget who you are?<|speaker:2|>[soft voiced murmur, at the window, lost] Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?<|speaker:0|>[impressed, wired, nodding along] Very good point.<|speaker:1|>[dry, practical, a little impatient] There would be gaps, like your name. Can you remember your name?<|speaker:2|>[soft voiced murmur, at the window, lost] What's in a name?<|speaker:1|>[prim, precise, schoolmistress, stressing the word remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?<|speaker:0|>[grinning, delighted with her, wired] She's made for this shit. Sherlock fucking Holmes.<|speaker:1|>[irritated, sharp, then back to the question] Do you remember anything at all?<|speaker:2|>[soft voiced murmur, at the window, lost] I remember I have an injury.<|speaker:0|>[apologetic, softer, a little guilty, then wired advice] Yeah, you really should get that sorted. Mate, you shouldn't be messing round at free parties, not dressed like that. We get some right villains in here.<|speaker:1|>[practical, brisk, streetwise] What about your wallet? You got a phone?<|speaker:2|>[soft voiced murmur, at the window, lost] Nothing.<|speaker:0|>[wired, certain, conspiratorial] He was robbed. I know it.<|speaker:1|>[flat, cutting, contemptuous, quick] Shut up, you know nothing at all.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>",
+      "<fish-voice:ghost-ref-a>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-02T16:02:19.615393+00:00",
+      "file": "X-t01.wav",
+      "sha256": "061d244bcceac583b1e13335c063b93a62a46cd50c877e03f8861e5b2addc1b9",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-02T16:02:29.174700+00:00",
+      "file": "X-t02.wav",
+      "sha256": "29c16a2af5baedd8f709749a8069d0e552b38ab9344153f94d0d93515c111826",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-02T16:02:38.412618+00:00",
+      "file": "X-t03.wav",
+      "sha256": "cb2a52d2b2f6cc03429a91c7b184799439f39cf441df1fa468c38ab68c6ba089",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-02T16:02:48.230346+00:00",
+      "file": "X-t04.wav",
+      "sha256": "e453b58bfa5cd6c80b0d6e2c9625bb12d60115267d7442f846b9435555d3ffae",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-02T16:02:58.048719+00:00",
+      "file": "X-t05.wav",
+      "sha256": "981aaba91c1891f19d5779cc0434706802f21fbf18afff8725afee2fe511ffbb",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-02T16:03:09.061285+00:00",
+      "file": "X-t06.wav",
+      "sha256": "d6f4259b5020a0a44e1fa3a8b99c4cbe4bfdf8a0303d63e884fb5f495bf6f699",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-02T16:03:18.895552+00:00",
+      "file": "X-t07.wav",
+      "sha256": "d8580a9741cceab96bd8e028c779b03993b4d7e892aa1b66ff7d2085ce966d2d",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-02T16:03:29.050704+00:00",
+      "file": "X-t08.wav",
+      "sha256": "b875d5ac9a9af593e201649031b976886734ccf7c55bec31f63d0ed288c1777e",
+      "input_bytes": 1637,
+      "cost_usd_estimated": 0.01637,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.99067",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2d-woman-wallet",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.46599",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:11.105903+00:00",
+      "file": "W2DW-t01.wav",
+      "sha256": "33114786b57ca7f15fee8e66efff5fce0722076a7695e42fb00d5a1a57f660da",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:11.667667+00:00",
+      "file": "W2DW-t02.wav",
+      "sha256": "c3ccd380600f449892bbf9acd513ad520ac6b6bde73ba24e0d47cd64b403cbb1",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:12.342457+00:00",
+      "file": "W2DW-t03.wav",
+      "sha256": "c276a6d94d20da736834d448d942c8d996ff3d3bbd2b027f949861c49c05bf63",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:12.915997+00:00",
+      "file": "W2DW-t04.wav",
+      "sha256": "561d08148db6c22deb96ea27dc4227cff4106cd9f12d520ca0e19b5ece4d0640",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:13.430409+00:00",
+      "file": "W2DW-t05.wav",
+      "sha256": "8ed331751f129cdbc3bd77a4c24a8962a339aa8b2eba1e806e1c2ca65a66bd06",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:14.146693+00:00",
+      "file": "W2DW-t06.wav",
+      "sha256": "d80a858f5960d0f7214f208bd31968e9679721114451db684a70b006f7e30332",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:16.108706+00:00",
+      "file": "W2DW-t07.wav",
+      "sha256": "2803e1c1ce540d893d01e24dc1ec11c60dc09e0dd121e608286e47728e616bc7",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "W2DW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, resigned, tired, almost a sigh, soft and low, not expecting an answer] What about your wallet? You got a phone?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:14:16.690451+00:00",
+      "file": "W2DW-t08.wav",
+      "sha256": "1947a245ceb98eb9c8494ea73a22286d954c25c47ac966ed0acf6f1a1868d191",
+      "input_bytes": 120,
+      "cost_usd_estimated": 0.0012,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.46599",
+    "package_balance": 250000
+  }
+}

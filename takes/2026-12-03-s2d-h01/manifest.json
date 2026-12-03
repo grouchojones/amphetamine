@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2d-h01",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-01",
+      "text": "Why am I here?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking] <soft>Why am I here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:29.090439+00:00",
+      "file": "S2D-01-t01.wav",
+      "sha256": "c9a13dbf613836784ab2569925a2ec8a37772b0f81e2659d23e6e87312810a1a",
+      "input_bytes": 152,
+      "cost_usd_estimated": 0.00152,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-01",
+      "text": "Why am I here?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking] <soft>Why am I here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:29.539146+00:00",
+      "file": "S2D-01-t02.wav",
+      "sha256": "25f9e614eba3350d012b85d4c9f6faa8435b2fb60fb3061d81caea507fc04cec",
+      "input_bytes": 152,
+      "cost_usd_estimated": 0.00152,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-01",
+      "text": "Why am I here?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking] <soft>Why am I here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:29.951664+00:00",
+      "file": "S2D-01-t03.wav",
+      "sha256": "01acb5233ff8f9f9b7e0bb77e5703646884b3e7951e625a63147aa5892f9fd6b",
+      "input_bytes": 152,
+      "cost_usd_estimated": 0.00152,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-01",
+      "text": "Why am I here?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking] <soft>Why am I here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:30.580556+00:00",
+      "file": "S2D-01-t04.wav",
+      "sha256": "5e23e7745ef93739e2f99dd2616a9fd6dbd37830869ccd79f6573f05012f9e07",
+      "input_bytes": 152,
+      "cost_usd_estimated": 0.00152,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-01",
+      "text": "Why am I here?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking] <soft>Why am I here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:31.170554+00:00",
+      "file": "S2D-01-t05.wav",
+      "sha256": "732272e0ea84726ea6dbb939e27f0d49569476dece008564d4c6cad95532d883",
+      "input_bytes": 152,
+      "cost_usd_estimated": 0.00152,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-01",
+      "text": "Why am I here?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, lost, genuinely asking] <soft>Why am I here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:02:31.777219+00:00",
+      "file": "S2D-01-t06.wav",
+      "sha256": "b5bb0d7a59def645cd54afe9657781f9e948f6f11c65d95e000b8d8c95579e29",
+      "input_bytes": 152,
+      "cost_usd_estimated": 0.00152,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "47.17799",
+    "package_balance": 250000
+  }
+}

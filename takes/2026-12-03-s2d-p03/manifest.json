@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2d-p03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.99067",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself] Whereof one cannot speak, thereof one must be silent.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:51.690173+00:00",
+      "file": "S2D-03-t01.wav",
+      "sha256": "b366d2fb4085d26d4c078795dddc2e0d899711ec302664d44926e084d7f5cb80",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself] Whereof one cannot speak, thereof one must be silent.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:52.850317+00:00",
+      "file": "S2D-03-t02.wav",
+      "sha256": "e6bcd93c6802dff3ba0b6ad6eeb960caa22febbac165f886da264c9a35ec6313",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself] Whereof one cannot speak, thereof one must be silent.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:53.960314+00:00",
+      "file": "S2D-03-t03.wav",
+      "sha256": "13c8560330bd2c85b563dc03e70d625347a50027943d70f6530dc754a7569f3a",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself] Whereof one cannot speak, thereof one must be silent.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:55.069437+00:00",
+      "file": "S2D-03-t04.wav",
+      "sha256": "448bd43dda23bd52c70925b90a0612ef0824b1b2f29366060fa47246dc7018ec",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself] Whereof one cannot speak, thereof one must be silent.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:56.252926+00:00",
+      "file": "S2D-03-t05.wav",
+      "sha256": "623efb935be7309db6852940017b9d2f3522c9e9b5860326f1a31a0071368e35",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-03",
+      "text": "Whereof one cannot speak, thereof one must be silent.",
+      "direction": "slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[slow, low, quiet. Sonorous, savouring the words, quoting from memory, a measured cadence, sincere, to himself as much as to them, quoting, half to himself] Whereof one cannot speak, thereof one must be silent.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:57.336207+00:00",
+      "file": "S2D-03-t06.wav",
+      "sha256": "505c6b0ae575cb04e765086a180c46aec46e0ccf8fadd6c5d5ac8e5b142df7c4",
+      "input_bytes": 210,
+      "cost_usd_estimated": 0.0021,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.99067",
+    "package_balance": 250000
+  }
+}

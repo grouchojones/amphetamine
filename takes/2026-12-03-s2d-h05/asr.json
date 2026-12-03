@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-05-t01.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7c51cde0-53fa-4dc8-9caa-675c739a621f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "in"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "name"
+        }
+      ],
+      "text": "What's in a name?"
+    },
+    "S2D-05-t02.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "71253da2-8589-4988-93cc-45a33948b010",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "in"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "a"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "name"
+        }
+      ],
+      "text": "What's in a name?"
+    },
+    "S2D-05-t03.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "75a156f9-426a-468d-9178-eb1092a9db92",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "in"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "name"
+        }
+      ],
+      "text": "What's in a name?"
+    },
+    "S2D-05-t04.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "83e7cf6f-b7d1-46e6-a9b8-ce591fa925a2",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "in"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "a"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "name"
+        }
+      ],
+      "text": "What's in a name?"
+    },
+    "S2D-05-t05.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6ed7382c-d97d-44cf-84cd-d4a77aad409f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "in"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "a"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "name"
+        }
+      ],
+      "text": "What's in a name?"
+    },
+    "S2D-05-t06.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e372f7b3-5828-4f00-aeaf-ed70ea17fcce",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "in"
+        },
+        {
+          "end": 0.48,
+          "start": 0.48,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "name"
+        }
+      ],
+      "text": "What's in a name?"
+    }
+  }
+}

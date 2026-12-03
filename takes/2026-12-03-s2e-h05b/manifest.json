@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2e-h05b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.19361",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:42.824032+00:00",
+      "file": "S2E-05-t01.wav",
+      "sha256": "5845bed6e44d6d2576db2c4a34a8035722a0c8a75f598573b10fb2783c54b21c",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:43.406772+00:00",
+      "file": "S2E-05-t02.wav",
+      "sha256": "866c20bce45c1ef8cddb5e833341f82daf4fb08111aacb635948904448227eb9",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:43.892040+00:00",
+      "file": "S2E-05-t03.wav",
+      "sha256": "dcdf6fb1e70af1e61e2e7ff983388cf9278aaeedfad4e4f3730a0a5163d1fb30",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:44.437900+00:00",
+      "file": "S2E-05-t04.wav",
+      "sha256": "e284124f196b9d87f8e3fe8cdb021808a5a47cda04dd7203c442702909745e60",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:44.894043+00:00",
+      "file": "S2E-05-t05.wav",
+      "sha256": "b37aa80e5b99f47988795a00058849dde1dc83d1ba952fee51cfc7374a037aaf",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:45.889699+00:00",
+      "file": "S2E-05-t06.wav",
+      "sha256": "4d992f16c170c5701c85065576127a668bfa9e497ab79e01b4eced7789ec28c4",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:46.536421+00:00",
+      "file": "S2E-05-t07.wav",
+      "sha256": "796169d8162313eac69dc4ce6dcb5902bbef0d535df4517bf199103c02a67d12",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2E-05",
+      "text": "Is that so bad?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace] <soft>Is that so bad?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:33:47.334189+00:00",
+      "file": "S2E-05-t08.wav",
+      "sha256": "1c9acde05a83c83b87155f9ce4be0b10ecea4052bf01ef7f967548c22d0ed2f0",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00129,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.19361",
+    "package_balance": 250000
+  }
+}

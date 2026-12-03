@@ -1,0 +1,305 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-04-t01.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b9ac51d0-75b8-4f2a-a601-6f01d3e4b51b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "How"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "can"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "know"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "what"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "I"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "don't"
+        },
+        {
+          "end": 2.16,
+          "start": 1.52,
+          "text": "remember"
+        }
+      ],
+      "text": "How can I know what I don't remember?"
+    },
+    "S2D-04-t02.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "10549347-bc07-43dd-bed8-48df05d5b059",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "How"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "can"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "know"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "what"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "I"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "don't"
+        },
+        {
+          "end": 2.08,
+          "start": 1.36,
+          "text": "remember"
+        }
+      ],
+      "text": "[low voice] How can I know what I don't remember?"
+    },
+    "S2D-04-t03.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f23c8891-eece-428a-b8a9-cf1e86b358b8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "How"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "can"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "know"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "what"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "I"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "don't"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "remember"
+        }
+      ],
+      "text": "How can I know what I don't remember?"
+    },
+    "S2D-04-t04.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7c6ecd52-1328-468b-be73-06351e310724",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "How"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "can"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "I"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "know"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "what"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "I"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "don't"
+        },
+        {
+          "end": 2.16,
+          "start": 1.44,
+          "text": "remember"
+        }
+      ],
+      "text": "[low voice] How can I know what I don't remember?"
+    },
+    "S2D-04-t05.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1135c3f5-8041-48bb-8590-b2ce436d8cba",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "How"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "can"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "know"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "what"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "I"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "don't"
+        },
+        {
+          "end": 2.24,
+          "start": 1.52,
+          "text": "remember"
+        }
+      ],
+      "text": "[low voice] How can I know what I don't remember?"
+    },
+    "S2D-04-t06.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "859fbcb3-b1d1-4aa2-ae0a-7dfdef84e07f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "How"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "can"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "know"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "what"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "I"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "don't"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "remember"
+        }
+      ],
+      "text": "How can I know what I don't remember?"
+    }
+  }
+}

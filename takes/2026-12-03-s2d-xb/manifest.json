@@ -1,0 +1,170 @@
+{
+  "run": "2026-12-03-s2d-xb",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2d-exchange-b.json",
+  "passages_sha256": "9ec3d5ad0f415f3b512752eaaac21adf73192f9eef7aedbe96e59a78829b3d79",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "d6506e73811168aa84b6438d9bc5efb9849ab4943f6ce93128b5d65bf1d5c94b",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[cocky, pleased with himself, ironic, grinning, relaxed] Good question, Guv. It's the question du jour. Why the fuck are you here, in our casa? Is it amnesia? Forget who you are?"
+    ],
+    [
+      "M",
+      "[cocky, ironic, amused, mock impressed] Very good point."
+    ],
+    [
+      "W",
+      "[solicitous, gentle, kind, concerned, soft] There would be gaps, like your name. Can you remember your name?"
+    ],
+    [
+      "W",
+      "[solicitous, gently prim, patient, kind, a soft stress on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?"
+    ],
+    [
+      "M",
+      "[cocky, delighted, ironic, grinning] She's made for this shit. Sherlock fucking Holmes."
+    ],
+    [
+      "W",
+      "[a flicker of irritation at him, then solicitous and gentle again] Do you remember anything at all?"
+    ],
+    [
+      "M",
+      "[cocky, a touch apologetic, ironic, man of the world] Yeah, you really should get that sorted. Mate, you shouldn't be messing round at free parties, not dressed like that. We get some right villains in here."
+    ],
+    [
+      "W",
+      "[solicitous, gentle, concerned] What about your wallet? You got a phone?"
+    ],
+    [
+      "M",
+      "[cocky, pleased with his theory, ironic] He was robbed. I know it."
+    ],
+    [
+      "W",
+      "[light, dismissive of him, almost fond, not angry] Shut up, you know nothing at all."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[cocky, pleased with himself, ironic, grinning, relaxed] Good question, Guv. It's the question du jour. Why the fuck are you here, in our casa? Is it amnesia? Forget who you are?<|speaker:0|>[cocky, ironic, amused, mock impressed] Very good point.<|speaker:1|>[solicitous, gentle, kind, concerned, soft] There would be gaps, like your name. Can you remember your name?<|speaker:1|>[solicitous, gently prim, patient, kind, a soft stress on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?<|speaker:0|>[cocky, delighted, ironic, grinning] She's made for this shit. Sherlock fucking Holmes.<|speaker:1|>[a flicker of irritation at him, then solicitous and gentle again] Do you remember anything at all?<|speaker:0|>[cocky, a touch apologetic, ironic, man of the world] Yeah, you really should get that sorted. Mate, you shouldn't be messing round at free parties, not dressed like that. We get some right villains in here.<|speaker:1|>[solicitous, gentle, concerned] What about your wallet? You got a phone?<|speaker:0|>[cocky, pleased with his theory, ironic] He was robbed. I know it.<|speaker:1|>[light, dismissive of him, almost fond, not angry] Shut up, you know nothing at all.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.75761",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-03T01:52:52.758654+00:00",
+      "file": "X-t01.wav",
+      "sha256": "6c16db557ac82b2bbab7f77d56eaaf87731b911bd9841d6b427a33e53e2991ec",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-03T01:52:59.079281+00:00",
+      "file": "X-t02.wav",
+      "sha256": "258a8a1c64aad567b1d6f8aab84155859e49207c3ca60ffd4d4e9d3a82f93601",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-03T01:53:04.512723+00:00",
+      "file": "X-t03.wav",
+      "sha256": "bff5f329721b953934ebbfd438ee7e4a1036edda9ca6ef065199cdf04486e414",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-03T01:53:10.518445+00:00",
+      "file": "X-t04.wav",
+      "sha256": "6a6fb745940a5a4da9541c7023efd9219b89d2f4c33fe8a1f1285ed05faed97f",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-03T01:53:16.177548+00:00",
+      "file": "X-t05.wav",
+      "sha256": "81d234f225096afa04d6913fc4b099c0499b9f0a90cc51ad2b202c3e366bde7d",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-03T01:53:21.896567+00:00",
+      "file": "X-t06.wav",
+      "sha256": "ce13634f799066aab7d7e51100de7f83777a4b539bb96c86b3ca86e940d3450b",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-03T01:53:27.445656+00:00",
+      "file": "X-t07.wav",
+      "sha256": "d6f4cac8e35772f3fb5d75ab792869a5cd903775d6c7258d874bc8cf30ade316",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-03T01:53:32.736073+00:00",
+      "file": "X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "input_bytes": 1248,
+      "cost_usd_estimated": 0.01248,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.75761",
+    "package_balance": 250000
+  }
+}

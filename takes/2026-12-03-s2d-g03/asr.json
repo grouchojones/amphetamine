@@ -1,0 +1,335 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-03-t01.wav": {
+      "duration": 5.7585625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f5ff0216-b64e-48aa-8a9e-9200b46186af",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Whereof"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "one"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "cannot"
+        },
+        {
+          "end": 1.84,
+          "start": 1.2,
+          "text": "speak"
+        },
+        {
+          "end": 3.28,
+          "start": 2.56,
+          "text": "thereof"
+        },
+        {
+          "end": 3.76,
+          "start": 3.52,
+          "text": "one"
+        },
+        {
+          "end": 4.16,
+          "start": 3.76,
+          "text": "must"
+        },
+        {
+          "end": 4.24,
+          "start": 4.16,
+          "text": "be"
+        },
+        {
+          "end": 4.96,
+          "start": 4.24,
+          "text": "silent"
+        }
+      ],
+      "text": "Whereof one cannot speak, thereof one must be silent."
+    },
+    "S2D-03-t02.wav": {
+      "duration": 5.6656875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "afb724a3-5ec0-49db-aadc-6cde550382ba",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Whereof"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "one"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "cannot"
+        },
+        {
+          "end": 1.92,
+          "start": 1.28,
+          "text": "speak"
+        },
+        {
+          "end": 3.36,
+          "start": 2.8,
+          "text": "thereof"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "one"
+        },
+        {
+          "end": 4.0,
+          "start": 3.6,
+          "text": "must"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "be"
+        },
+        {
+          "end": 4.96,
+          "start": 4.16,
+          "text": "silent"
+        }
+      ],
+      "text": "[low voice] Whereof one cannot speak, thereof one must be silent."
+    },
+    "S2D-03-t03.wav": {
+      "duration": 5.4799375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9e938c02-2ad0-47eb-9332-ce10678633ca",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Whereof"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "one"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "cannot"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "speak"
+        },
+        {
+          "end": 3.12,
+          "start": 2.56,
+          "text": "thereof"
+        },
+        {
+          "end": 3.44,
+          "start": 3.12,
+          "text": "one"
+        },
+        {
+          "end": 3.84,
+          "start": 3.44,
+          "text": "must"
+        },
+        {
+          "end": 3.92,
+          "start": 3.84,
+          "text": "be"
+        },
+        {
+          "end": 4.64,
+          "start": 3.92,
+          "text": "silent"
+        }
+      ],
+      "text": "Whereof one cannot speak, thereof one must be silent."
+    },
+    "S2D-03-t04.wav": {
+      "duration": 5.99075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f26460a2-c343-4f4b-ab22-c14651d51c02",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Whereof"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "one"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "cannot"
+        },
+        {
+          "end": 1.84,
+          "start": 1.2,
+          "text": "speak"
+        },
+        {
+          "end": 3.2,
+          "start": 2.64,
+          "text": "thereof"
+        },
+        {
+          "end": 3.52,
+          "start": 3.2,
+          "text": "one"
+        },
+        {
+          "end": 3.92,
+          "start": 3.52,
+          "text": "must"
+        },
+        {
+          "end": 4.08,
+          "start": 3.92,
+          "text": "be"
+        },
+        {
+          "end": 4.8,
+          "start": 4.08,
+          "text": "silent"
+        }
+      ],
+      "text": "[low voice] Whereof one cannot speak, thereof one must be silent."
+    },
+    "S2D-03-t05.wav": {
+      "duration": 5.99075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "527155f0-425c-47a4-910d-98f4d3770d0b",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Whereof"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "one"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "cannot"
+        },
+        {
+          "end": 2.0,
+          "start": 1.36,
+          "text": "speak"
+        },
+        {
+          "end": 3.6,
+          "start": 2.96,
+          "text": "thereof"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "one"
+        },
+        {
+          "end": 4.64,
+          "start": 4.16,
+          "text": "must"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "be"
+        },
+        {
+          "end": 5.6,
+          "start": 4.72,
+          "text": "silent"
+        }
+      ],
+      "text": "[low voice] Whereof one cannot speak, thereof one must be silent."
+    },
+    "S2D-03-t06.wav": {
+      "duration": 5.7585625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d0f49b6b-5c8e-4425-ac3f-82f6483fb91c",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Whereof"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "one"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "cannot"
+        },
+        {
+          "end": 1.92,
+          "start": 1.36,
+          "text": "speak"
+        },
+        {
+          "end": 3.28,
+          "start": 2.72,
+          "text": "thereof"
+        },
+        {
+          "end": 3.6,
+          "start": 3.28,
+          "text": "one"
+        },
+        {
+          "end": 4.0,
+          "start": 3.6,
+          "text": "must"
+        },
+        {
+          "end": 4.08,
+          "start": 4.0,
+          "text": "be"
+        },
+        {
+          "end": 4.96,
+          "start": 4.08,
+          "text": "silent"
+        }
+      ],
+      "text": "[low voice] Whereof one cannot speak, thereof one must be silent."
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-01-t01.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9b39a3cd-12d3-46a4-8285-9cb4f4606b12",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "Why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "am"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t02.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "33a116d9-e59e-4101-85f8-6bec6243e049",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t03.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5e013106-ad11-4c03-a0eb-30768e3d5e03",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t04.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e18b72dc-4ba0-4759-a25e-25685d27c053",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "am"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "I"
+        },
+        {
+          "end": 0.96,
+          "start": 0.96,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t05.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aa55425b-c51c-468b-ab23-9bc0d949815f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 1.2,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t06.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "429845fe-b550-45a3-819f-74809265ff66",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    }
+  }
+}

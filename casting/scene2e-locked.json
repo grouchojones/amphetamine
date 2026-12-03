@@ -1,0 +1,167 @@
+{
+  "status": "locked by the director, 2026-12-03: 'perfect i'll take that'",
+  "run": "takes/2026-12-03-s2e-mix-d",
+  "audio_sha256": "a5826e66d03fb3a599ad41b9263db1ee3a0f43772a24f61a4a166acc77100b6d",
+  "cues": "direction/scene2e-cues.json",
+  "cues_sha256": "3309958ae59b4ce83392b057f869d0c0853bb1423bb7e2e769766cd70445b184",
+  "built_by": "pipeline/build_s2b.py (the s2e command in its docstring), then the engineer's and director's changes by hand (see the cue file's _source); 'strange' edited with pipeline/join_cut.py (takes/2026-12-03-s2e-man-strange-edit/manifest.json)",
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2e-w01/S2E-01-t02.wav",
+      "sha256": "e7724cde1ff202429f91b81537dcb3336397cd6bad6a9f142168cb70f29a0c49",
+      "at_s": 1.5
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        0,
+        1.62
+      ],
+      "at_s": 4.73
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        2.04,
+        3.86
+      ],
+      "at_s": 7.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-woman-darling/W2ES-t06.wav",
+      "sha256": "9eb163b6f670805eea40ce75ed52bf570f30bde7192ea77a28ba82f4edfa5fea",
+      "span_s": [
+        0.02,
+        2.3
+      ],
+      "at_s": 9.47,
+      "match": [
+        3.8,
+        6.02
+      ],
+      "offset_db": -1.5
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-man-strange-edit/MSTR-t06-joined-b.wav",
+      "sha256": "cf674d2a71a38fd12ac594bd831f95283111ceeadad900ed6128c9696337bdbc",
+      "span_s": [
+        0.03,
+        4.2
+      ],
+      "at_s": 12.4,
+      "match": [
+        6.36,
+        9.54
+      ],
+      "offset_db": 0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-man-chuckle-amused/MCA-t01.wav",
+      "sha256": "b7af70579ee38df6e18276adf3554ea0a4d604f987e21747a4289cbae855b713",
+      "at_s": 16.77
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        9.8,
+        13.54
+      ],
+      "at_s": 18.73
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2e-n05/S2E-05-t04.wav",
+      "sha256": "b5ba6462fe1e48a8d3fbda2c601748ab2cb1dd249216baaec19d9f5970202611",
+      "at_s": 23.17
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2e-w06b/S2E-06-t04.wav",
+      "sha256": "3697db28cec6f059668fac82ce4d46b093814dfa864ab999893d52f148a04cfe",
+      "at_s": 25.18
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        13.72,
+        28.9
+      ],
+      "at_s": 27.54
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        29.08,
+        32.02
+      ],
+      "at_s": 43.52
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        32.44,
+        34.02
+      ],
+      "at_s": 46.76
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        34.84,
+        36.5
+      ],
+      "at_s": 48.99
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        36.84,
+        38.58
+      ],
+      "at_s": 51.3
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-woman-hmph-b/WHM-t04.wav",
+      "sha256": "0c880df56992ae9a077ec275d8ac78e0a2742f5faa265d31fc7963f8baab1260",
+      "span_s": [
+        0.03,
+        0.36
+      ],
+      "at_s": 53.69,
+      "match": [
+        38.84,
+        39.7
+      ],
+      "offset_db": -2.0
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.0,
+      "db": -32
+    }
+  ],
+  "script": "script/Amphetamine v4.txt, [TAKE] 'The GHOST examines his own hand' through 'Humph.' and the Pause"
+}

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2e-man-strange-slow",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.11165",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MSTR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a hammy spooky ghost voice, hollow and wavering, enjoying himself] I have this <slow>straaaaaaaaaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:41:09.497172+00:00",
+      "file": "MSTR-t01.wav",
+      "sha256": "c4be798cb05c0d6bfdc3310501d73e230071020073597fdd8d4ea83d41be72bb",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MSTR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a hammy spooky ghost voice, hollow and wavering, enjoying himself] I have this <slow>straaaaaaaaaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:41:10.411581+00:00",
+      "file": "MSTR-t02.wav",
+      "sha256": "a86b83bd719766d0bd17ae40179aa2ebe2f772cc43e8c11d35563df211f2b457",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MSTR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a hammy spooky ghost voice, hollow and wavering, enjoying himself] I have this <slow>straaaaaaaaaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:41:11.118431+00:00",
+      "file": "MSTR-t03.wav",
+      "sha256": "f50268e8ca03916d2523e8e87bebfe5bdbcc0d955de9f1326f68142c1227da5b",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MSTR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a hammy spooky ghost voice, hollow and wavering, enjoying himself] I have this <slow>straaaaaaaaaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:41:11.865286+00:00",
+      "file": "MSTR-t04.wav",
+      "sha256": "caae4ce327250021e76c0554b261594cfd9cda19984b742f8be080107ef6ef93",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MSTR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a hammy spooky ghost voice, hollow and wavering, enjoying himself] I have this <slow>straaaaaaaaaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:41:12.757669+00:00",
+      "file": "MSTR-t05.wav",
+      "sha256": "14916ba1e628d024472ef3566dd59e923002cd34ed487b432e3c2b273247dfad",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MSTR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a hammy spooky ghost voice, hollow and wavering, enjoying himself] I have this <slow>straaaaaaaaaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T06:41:14.539799+00:00",
+      "file": "MSTR-t06.wav",
+      "sha256": "b96ba0feaf227848bf6d8f3bd6c7e4a1256d25a30c74fe23b3c7971750ef25e8",
+      "input_bytes": 130,
+      "cost_usd_estimated": 0.0013,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.11165",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2d-h07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.99067",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact] <soft>I remember I have an injury.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:35.217427+00:00",
+      "file": "S2D-07-t01.wav",
+      "sha256": "763971a3f10a2b6cf745405aa961ce644cda058075ee8236f753d56321d3b636",
+      "input_bytes": 175,
+      "cost_usd_estimated": 0.00175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact] <soft>I remember I have an injury.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:35.736890+00:00",
+      "file": "S2D-07-t02.wav",
+      "sha256": "9a95b2efed6f06ea20f4e0a97d8405d122766ee094f8baf54d17b41548bcc479",
+      "input_bytes": 175,
+      "cost_usd_estimated": 0.00175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact] <soft>I remember I have an injury.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:36.304351+00:00",
+      "file": "S2D-07-t03.wav",
+      "sha256": "70f4819030ba4de514adac9b34de5f4eba1b329aac33631a6caacbecd25b2b99",
+      "input_bytes": 175,
+      "cost_usd_estimated": 0.00175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact] <soft>I remember I have an injury.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:36.837441+00:00",
+      "file": "S2D-07-t04.wav",
+      "sha256": "9e90a2c52389e7ae3dcfaa9ecee7000b53a67a48643e6250e83f225ad6bd7661",
+      "input_bytes": 175,
+      "cost_usd_estimated": 0.00175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact] <soft>I remember I have an injury.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:37.223728+00:00",
+      "file": "S2D-07-t05.wav",
+      "sha256": "e0a59d33a497daf2475e19ea2aca6ecfabe7b153fe3208c5903fa96438670512",
+      "input_bytes": 175,
+      "cost_usd_estimated": 0.00175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-07",
+      "text": "I remember I have an injury.",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, simple, puzzled, matter of fact] <soft>I remember I have an injury.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-02T16:03:37.684849+00:00",
+      "file": "S2D-07-t06.wav",
+      "sha256": "11b65cf9a4023792fb8d67749f25a25175772bf16dcca8dbb1ff5834a53276a6",
+      "input_bytes": 175,
+      "cost_usd_estimated": 0.00175,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.99067",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MSTR-t06-joined-b.wav": {
+      "duration": 4.6236875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0944edc6-5bbe-4e0e-8c21-7ec38e3c028f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "this"
+        },
+        {
+          "end": 2.96,
+          "start": 0.72,
+          "text": "strange"
+        },
+        {
+          "end": 4.08,
+          "start": 2.96,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] strange sensation."
+    },
+    "MSTR-t06-joined.wav": {
+      "duration": 4.923625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "255e842f-361e-4fe0-80c1-2ca8d830f36e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "this"
+        },
+        {
+          "end": 3.28,
+          "start": 0.72,
+          "text": "strange"
+        },
+        {
+          "end": 4.4,
+          "start": 3.28,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [drawl] strange sensation."
+    }
+  }
+}

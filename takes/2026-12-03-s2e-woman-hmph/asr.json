@@ -1,0 +1,104 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WHM-t01.wav": {
+      "duration": 1.0216875,
+      "language_code": "en",
+      "request_id": "20c16a21-e9af-4c70-8cb4-89479bb00889",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "Um"
+        }
+      ],
+      "text": "Um."
+    },
+    "WHM-t02.wav": {
+      "duration": 1.300375,
+      "language_code": "en",
+      "request_id": "5c817122-1dcb-4e40-9de3-42a98147821a",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Hmm"
+        }
+      ],
+      "text": "[sigh] Hmm."
+    },
+    "WHM-t03.wav": {
+      "duration": 1.76475,
+      "language_code": "en",
+      "request_id": "b10d18de-010d-48fe-98b4-ebadf71075c6",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "Mm"
+        }
+      ],
+      "text": "[singing] Mm~"
+    },
+    "WHM-t04.wav": {
+      "duration": 1.2539375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "bf4dc595-0982-4261-b77b-1e93b69d4447",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "嗯"
+        }
+      ],
+      "text": "嗯。"
+    },
+    "WHM-t05.wav": {
+      "duration": 1.1145625,
+      "language_code": "en",
+      "request_id": "146741b9-4e6f-44ee-aab6-d3221a5e811b",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Hmm"
+        }
+      ],
+      "text": "[sigh] Hmm."
+    },
+    "WHM-t06.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "615a675f-9ff7-4d87-b28e-0f1e217a9fb8",
+      "segments": [],
+      "text": "[sigh]"
+    },
+    "WHM-t07.wav": {
+      "duration": 1.4396875,
+      "language_code": "en",
+      "request_id": "a00b0e4e-fa89-42f3-8e23-64564ab4feef",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "Um"
+        }
+      ],
+      "text": "Um."
+    },
+    "WHM-t08.wav": {
+      "duration": 1.0216875,
+      "language_code": "en",
+      "request_id": "4d7ed475-21d6-43ab-aed9-b590710bd32f",
+      "segments": [],
+      "text": "[sigh]"
+    }
+  }
+}

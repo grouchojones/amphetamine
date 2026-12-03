@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2E-01-t01.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d07a95d0-9a7f-47a3-9d9f-42d09d0d5deb",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.4,
+          "start": 0.4,
+          "text": "a"
+        },
+        {
+          "end": 1.12,
+          "start": 0.4,
+          "text": "feeling"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "I'm"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "not"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "really"
+        },
+        {
+          "end": 2.8,
+          "start": 2.16,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] I have a feeling I'm not really here."
+    },
+    "S2E-01-t02.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dab30c99-ea64-4390-9ac7-be2651fdc1bc",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.4,
+          "start": 0.4,
+          "text": "a"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "feeling"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "I'm"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "not"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "really"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "here"
+        }
+      ],
+      "text": "I have a feeling I'm not really here."
+    },
+    "S2E-01-t03.wav": {
+      "duration": 3.390125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0e945ae3-d4b5-4466-b066-c3e2289e3d2f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "a"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "feeling"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "I'm"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "not"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "really"
+        },
+        {
+          "end": 2.8,
+          "start": 2.24,
+          "text": "here"
+        }
+      ],
+      "text": "I have a feeling I'm not really here."
+    },
+    "S2E-01-t04.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "54ed9eb5-3f9c-4087-b808-f4a34841679c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "a"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "feeling"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "I'm"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "not"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "really"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] I have a feeling I'm not really here."
+    },
+    "S2E-01-t05.wav": {
+      "duration": 3.018625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ee3f75c2-ab02-475e-ad21-c7fc6757b5fd",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.32,
+          "text": "a"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "feeling"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "I'm"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "not"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "really"
+        },
+        {
+          "end": 2.32,
+          "start": 1.76,
+          "text": "here"
+        }
+      ],
+      "text": "I have a feeling I'm not really here."
+    },
+    "S2E-01-t06.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "67a5dee7-bd48-40df-9e37-b3fcd05f26c2",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "a"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "feeling"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "I'm"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "not"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "really"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "here"
+        }
+      ],
+      "text": "I have a feeling I'm not really here."
+    },
+    "S2E-01-t07.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b21a2ab6-1767-4dd9-b16a-04646cb56e2c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.32,
+          "start": 0.32,
+          "text": "a"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "feeling"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "I'm"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "not"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "really"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "here"
+        }
+      ],
+      "text": "I have a feeling I'm not really here."
+    },
+    "S2E-01-t08.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c7d90ca1-9803-4087-96cf-48fc1e60ed11",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "a"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "feeling"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "I'm"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "not"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "really"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "here"
+        }
+      ],
+      "text": "I have a feeling I'm not really here."
+    }
+  }
+}

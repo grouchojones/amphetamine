@@ -1,0 +1,245 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-07-t01.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "21a25370-e113-4b28-9045-87a79867776d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.88,
+          "start": 0.16,
+          "text": "remember"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "I"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "have"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "an"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "injury"
+        }
+      ],
+      "text": "[whisper] I remember, I have an injury."
+    },
+    "S2D-07-t02.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "452a3b34-093b-45c5-a362-56ec0e1fefd9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.96,
+          "start": 0.16,
+          "text": "remember"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "I"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "have"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "an"
+        },
+        {
+          "end": 2.32,
+          "start": 1.68,
+          "text": "injury"
+        }
+      ],
+      "text": "[whisper] I remember, I have an injury."
+    },
+    "S2D-07-t03.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "373d6073-3304-4fd0-95d6-fa30bd4699f4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "remember"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "I"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "an"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "injury"
+        }
+      ],
+      "text": "I remember I have an injury."
+    },
+    "S2D-07-t04.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d8b54094-2443-428e-9a1b-96c48e68a25a",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "remember"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "I"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "have"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "an"
+        },
+        {
+          "end": 1.76,
+          "start": 1.04,
+          "text": "injury"
+        }
+      ],
+      "text": "I remember I have an injury."
+    },
+    "S2D-07-t05.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "310e832e-a417-45d3-9066-0e5ccd76b983",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "remember"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "I"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "have"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "an"
+        },
+        {
+          "end": 1.84,
+          "start": 1.12,
+          "text": "injury"
+        }
+      ],
+      "text": "[whisper] I remember I have an injury."
+    },
+    "S2D-07-t06.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "081a2a34-2e23-49b2-98ff-f90bb6b66263",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "remember"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "I"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "have"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "an"
+        },
+        {
+          "end": 2.32,
+          "start": 1.52,
+          "text": "injury"
+        }
+      ],
+      "text": "[whisper] I remember I have an injury."
+    }
+  }
+}

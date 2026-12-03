@@ -1,0 +1,111 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WHM-t01.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "11fc6840-235a-4151-b6e7-299b138d3f00",
+      "segments": [],
+      "text": "[chuckle]"
+    },
+    "WHM-t02.wav": {
+      "duration": 1.4396875,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "f9e7c82e-90f9-44af-a6fe-816ba2706303",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "哼"
+        }
+      ],
+      "text": "[sneer]哼！[吸气声]"
+    },
+    "WHM-t03.wav": {
+      "duration": 0.97525,
+      "language_code": "en",
+      "request_id": "2bb190c3-f1c1-4057-a725-e288e263a146",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "Hmm"
+        }
+      ],
+      "text": "[sneer] Hmm."
+    },
+    "WHM-t04.wav": {
+      "duration": 0.9288125,
+      "language_code": "en",
+      "request_id": "4120544d-9cda-475a-b894-3ce0d50bb119",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Hmph"
+        }
+      ],
+      "text": "[sneer] Hmph."
+    },
+    "WHM-t05.wav": {
+      "duration": 1.5325625,
+      "language_code": "en",
+      "request_id": "d50af911-673e-4765-816a-1949020c6a75",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Hmm"
+        }
+      ],
+      "text": "[sneer] Hmm. [sniff]"
+    },
+    "WHM-t06.wav": {
+      "duration": 1.579,
+      "language_code": "en",
+      "request_id": "1ac4b88c-da92-4b8b-ab5c-aab22438c7ed",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Hmm"
+        }
+      ],
+      "text": "[sigh] Hmm. [inhale]"
+    },
+    "WHM-t07.wav": {
+      "duration": 1.1145625,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "51f1f6aa-0166-440f-8abb-9886e3d421a8",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "哼"
+        }
+      ],
+      "text": "[sneer]哼。"
+    },
+    "WHM-t08.wav": {
+      "duration": 0.7430625,
+      "language_code": "en",
+      "request_id": "948a2cfb-3bfa-44cd-832d-674e4e33dc63",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Hmm"
+        }
+      ],
+      "text": "[sigh] Hmm."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "run": "2026-12-03-s2e-man-strange-edit",
+  "tool": "pipeline/join_cut.py",
+  "edits": [
+    {
+      "file": "MSTR-t06-joined.wav",
+      "source": "takes/2026-12-03-s2e-man-strange-wail/MSTR-t06.wav",
+      "source_sha256": "daf796e183d3bf97fa9ee48eae281b71ea7d7ea42198547597791fd75a192bda",
+      "keep_s": [
+        [
+          0.0,
+          2.3
+        ],
+        [
+          3.46,
+          6.0836281179138325
+        ]
+      ],
+      "fade_s": 0.08,
+      "length_s": 4.924
+    },
+    {
+      "file": "MSTR-t06-joined-b.wav",
+      "source": "takes/2026-12-03-s2e-man-strange-wail/MSTR-t06.wav",
+      "source_sha256": "daf796e183d3bf97fa9ee48eae281b71ea7d7ea42198547597791fd75a192bda",
+      "keep_s": [
+        [
+          0.0,
+          2.0
+        ],
+        [
+          3.46,
+          6.0836281179138325
+        ]
+      ],
+      "fade_s": 0.15,
+      "length_s": 4.624
+    }
+  ],
+  "tool_sha256": "4192171452fc02d008fa5c1c83dfa72d1a53db5bb890429b6a3e7500e4cf980d"
+}

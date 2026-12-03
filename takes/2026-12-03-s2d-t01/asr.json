@@ -1,0 +1,243 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-01-t01.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e7d3d7e5-bf77-4d30-864e-3a15208e3738",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t02.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8f7e92d4-b54d-4de2-a525-f4e160d5db9c",
+      "segments": [
+        {
+          "end": 0.0,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 1.12,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t03.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "db77691e-207d-4174-84c3-c72b77128825",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t04.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a158724c-250c-48ce-9a15-08ce90fec370",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 1.12,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t05.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bde1227b-67a6-46eb-a9ca-ee7aba18989b",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 1.2,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t06.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f5e62725-19be-45f6-87ca-2d3fa8af1eae",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t07.wav": {
+      "duration": 2.229125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f105c81c-43e2-4d65-a7c2-9e7a5902d8b0",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 1.2,
+          "start": 0.4,
+          "text": "I"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    },
+    "S2D-01-t08.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "66cac520-651c-4cf2-b1aa-a3ad9e487659",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "am"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "I"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "here"
+        }
+      ],
+      "text": "[low voice] Why am I here?"
+    }
+  }
+}

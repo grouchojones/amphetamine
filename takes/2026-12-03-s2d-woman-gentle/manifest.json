@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2d-woman-gentle",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.49379",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:46.850470+00:00",
+      "file": "W2DG-t01.wav",
+      "sha256": "1bb1be3c864b92e357544df9e5934538ebce26c7a3961bdd7a696d8411717c00",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:48.144306+00:00",
+      "file": "W2DG-t02.wav",
+      "sha256": "a6a83f6520283fd7a03a59d82de8af8a2f68ad21df8ab2272964558cef40fc58",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:49.650889+00:00",
+      "file": "W2DG-t03.wav",
+      "sha256": "52dc5580dbd8d2e7529b4da017dce2e6fd0923cbcb54c77b97a9bc35c79b0b2a",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:50.816778+00:00",
+      "file": "W2DG-t04.wav",
+      "sha256": "f60f45a4968a3c2547628fae2be3b1e5a416aaaef7031ec6d86bb4df87e16634",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:51.725174+00:00",
+      "file": "W2DG-t05.wav",
+      "sha256": "caa17b76def064e4c1a4eaa9c8e44a33e121aa620fc47d77d354ab37144182fa",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:52.692530+00:00",
+      "file": "W2DG-t06.wav",
+      "sha256": "596abde88f20fa32751c549afcca2517e0bbe67a249ae6125da8c5c1e6c1458a",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:53.878632+00:00",
+      "file": "W2DG-t07.wav",
+      "sha256": "eaf2b357548edfa84e43bec7879791144bb17834a043aaf9b33e8b88cd20fba0",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "W2DG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember] It doesn't matter what's in it. It matters if you can remember it. Do you remember your name?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T02:10:55.205462+00:00",
+      "file": "W2DG-t08.wav",
+      "sha256": "b39b26ee92924adcca2ce1a49ad8b74b9db9ee3313fbe66b6db26892474e8ed7",
+      "input_bytes": 190,
+      "cost_usd_estimated": 0.0019,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.49379",
+    "package_balance": 250000
+  }
+}

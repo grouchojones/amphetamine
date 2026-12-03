@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2d-woman-resigned",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.54813",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:32.329801+00:00",
+      "file": "W2DS-t01.wav",
+      "sha256": "a0413e4435f58fd5b7f38ad33bbe0f7a259f30f35c1bd08a91924b2b67fd5fe7",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:33.066705+00:00",
+      "file": "W2DS-t02.wav",
+      "sha256": "945369f6a85fd1caae12ee84531027d30f091ae74b99fce3f5abea96e719ba3a",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:33.848786+00:00",
+      "file": "W2DS-t03.wav",
+      "sha256": "f2bfed3cc204a4505a11ac51c8d51a3e371a8504b0ae1b26fe1e67f6ffd89e7a",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:35.239627+00:00",
+      "file": "W2DS-t04.wav",
+      "sha256": "ea34a04fe666916b0cbbd8dec2031d4a1992875d2dcbdb7a7dadcd912de52c8b",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:35.730837+00:00",
+      "file": "W2DS-t05.wav",
+      "sha256": "71ebdaf033843a6dcc5685ff7a48c8393b94799f62034cb7bdb39b7a86536e65",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:36.254603+00:00",
+      "file": "W2DS-t06.wav",
+      "sha256": "e4fed02667318cb6145d18477791bfb6d0952063df13ef8bdadbed88bba99cd9",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:36.732465+00:00",
+      "file": "W2DS-t07.wav",
+      "sha256": "856805582e3465d247f4b2fbdaa5e472ef99c6c407eba95c20442725120c7f90",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "W2DS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, a sigh in the voice, not angry] Shut up, you know nothing at all.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T01:59:38.595364+00:00",
+      "file": "W2DS-t08.wav",
+      "sha256": "6d8d28e9e254f18d5dc6523e3e020a3cee7819b207a3d484171353c89710fd90",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.54813",
+    "package_balance": 250000
+  }
+}

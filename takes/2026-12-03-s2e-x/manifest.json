@@ -1,0 +1,174 @@
+{
+  "run": "2026-12-03-s2e-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2e-exchange.json",
+  "passages_sha256": "1e6ca98fd3ca3d6fd21c448693fc5e50e6f784d4cfa0cb32a44c0090672e7df1",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "1c406d27d2cbe3b3f50cdfd786eb7a86fe20337d036321b77c078020bb242df3",
+  "unit": "X",
+  "turns": [
+    [
+      "W",
+      "[wistful, gentle, tender, a little sad, reassuring him] You've taken a knock to the head."
+    ],
+    [
+      "M",
+      "[cocky, ironic, delighted with himself] Or he's a ghost."
+    ],
+    [
+      "W",
+      "[weary, wistful, fond, not angry] Darling, please shut up."
+    ],
+    [
+      "M",
+      "[mocking, a hammy spooky voice, drawing out the word strange, enjoying himself] I have this straaange sensation."
+    ],
+    [
+      "W",
+      "[confiding, gentle, wistful, to the stranger, a little rueful] He fucks about like this because he can't deal with the real world."
+    ],
+    [
+      "M",
+      "[cocky, delighted, grinning, quick, on a roll] Well thank you, mister ghost! I reckon Banquo here should just go with the flow. Be who he wants. Like in the movies. At least till his memory comes in. How about it, Banquo? Fancy a bit of Mahatma Gandhi? Some Marlon fucking Brando?"
+    ],
+    [
+      "M",
+      "[suddenly quiet and sincere, the bravado gone for a moment, slower] Who would you be if you had your time over again?"
+    ],
+    [
+      "M",
+      "[back to cocky at once, grinning] Tony fucking Blair?"
+    ],
+    [
+      "W",
+      "[wistful, quiet, thoughtful, a little worried for him] And if it doesn't come back?"
+    ],
+    [
+      "M",
+      "[cocky, airy, pleased with the answer] Then he's a new man."
+    ],
+    [
+      "W",
+      "[a small sceptical sound, wistful, unconvinced] Humph."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:1|>[wistful, gentle, tender, a little sad, reassuring him] You've taken a knock to the head.<|speaker:0|>[cocky, ironic, delighted with himself] Or he's a ghost.<|speaker:1|>[weary, wistful, fond, not angry] Darling, please shut up.<|speaker:0|>[mocking, a hammy spooky voice, drawing out the word strange, enjoying himself] I have this straaange sensation.<|speaker:1|>[confiding, gentle, wistful, to the stranger, a little rueful] He fucks about like this because he can't deal with the real world.<|speaker:0|>[cocky, delighted, grinning, quick, on a roll] Well thank you, mister ghost! I reckon Banquo here should just go with the flow. Be who he wants. Like in the movies. At least till his memory comes in. How about it, Banquo? Fancy a bit of Mahatma Gandhi? Some Marlon fucking Brando?<|speaker:0|>[suddenly quiet and sincere, the bravado gone for a moment, slower] Who would you be if you had your time over again?<|speaker:0|>[back to cocky at once, grinning] Tony fucking Blair?<|speaker:1|>[wistful, quiet, thoughtful, a little worried for him] And if it doesn't come back?<|speaker:0|>[cocky, airy, pleased with the answer] Then he's a new man.<|speaker:1|>[a small sceptical sound, wistful, unconvinced] Humph.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.38589",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-03T06:31:03.417770+00:00",
+      "file": "X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-03T06:31:11.177309+00:00",
+      "file": "X-t02.wav",
+      "sha256": "a27087be269fe43d018e62d043e7ec840adbd6d3f6b8feb925154175fa4a2158",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-03T06:31:18.342963+00:00",
+      "file": "X-t03.wav",
+      "sha256": "ea58bf13ca8dbf129e502c90233ebbc45588415a90b7aa77b44c9c56404f4235",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-03T06:31:25.811697+00:00",
+      "file": "X-t04.wav",
+      "sha256": "e7b01fe4c4be1495a428c0b4c06d9c679b385b385d0ee71b0a64b87febe2a902",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-03T06:31:32.294539+00:00",
+      "file": "X-t05.wav",
+      "sha256": "4aa770bd5bb2b67d7d658b1f473b692fb655064aa3f40097d2521cf05ad9765f",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-03T06:31:39.146247+00:00",
+      "file": "X-t06.wav",
+      "sha256": "412dca4d9b844f37624ac1d363bef6f9030939eb6351d9ba15236e58e8969373",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-03T06:31:45.885242+00:00",
+      "file": "X-t07.wav",
+      "sha256": "941bc641384a8a3ecfc3d1b5ee00e436794050ce5c6bba411417351aba7a61d7",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-03T06:31:52.641062+00:00",
+      "file": "X-t08.wav",
+      "sha256": "8f7b203c9790e9c64b82a771bd40a0bb514eb6b149b40b63f777fca22f34a8c1",
+      "input_bytes": 1234,
+      "cost_usd_estimated": 0.01234,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.38589",
+    "package_balance": 250000
+  }
+}

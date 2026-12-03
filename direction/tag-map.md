@@ -93,3 +93,16 @@ Voice design: the API rejects `reference_text` over 150 characters, though the d
 | a short laugh | `--cue "[soft, short, rueful laugh]"` | 0.19 to 0.42 s, a breathy huff; ASR writes it in Chinese or Japanese. |
 
 Exchange X (Hopkins and the flirt): her lines swapped into his voice in 3 of 4 takes; t01 clean.
+
+## Scenes 2b-2d: Ghost single-voice lines and three-voice exchanges (2026-12-02/03)
+
+| Asked | Sent | Observed |
+|---|---|---|
+| Ghost yes/no question, whisper or soft recipe | S2-06 or scene1-o recipe, `<whisper>`/`<soft>` | Comes back as a statement in most takes ("Club promoters?" 12 of 12 flat). Adding "a real question, rising at the end" helps only partly. Filter by measured end rise (pipeline/rise.py, 2 to 12 st) and by the transcriber hearing "?". |
+| Ghost whisper with a line note | S2-06 recipe + "lost, genuinely asking" / "puzzled" / "querulous" | Tips into full whisper: bright (tilt +1 to +6 dB against -7), barely voiced. The exact S2-06 recipe with no notes keeps the voiced whisper better; "querulous" alone was the least harmful note. Short questions ("Why am I here?") go full whisper even with no notes: take those from the soft recipe. |
+| Ghost quotations in his poetic (soliloquy) register | B-unit style direction, no tags | Clean, but the director rejected it in this scene: his whisper throughout. |
+| Man in an exchange with the Ghost voice as context | three voices, Man "mock thoughtful, playing the philosopher" | 3 of 5 Man turns scored nearer the Ghost model than the Man's. The director heard it: "he almost sounds like the ghost". Leaving the Ghost out of the request (Man+Woman only) and directing "cocky, ironic" put every Man turn clearly back as himself. Check Man turns against the Ghost model whenever the Ghost is in the request. |
+| Speaker check alignment | who_voice.py | Aligns script and ASR words by matching, not counting: the ASR splits words ("anteroom" -> "anti room"), and counting shifted every later turn. |
+
+| Long drawn vowel ("straaange") | spelled long, `<slow>`, or "[...long wailing vowel of a cartoon ghost...] strrraaaa... aaaange" | Spelled long or `<slow>`: 1.0 to 1.7 s, no longer than plain. The ellipsis form held 3.5 to 3.7 s in 2 of 6 takes, but with a 0.5 to 0.7 s silence in the middle (heard as split). Fix in editing: pipeline/join_cut.py. |
+| A sound, not the word ("Humph") | "[a small sceptical sound through the nose ... no words]" (cue only) vs "[a short sceptical grunt through the nose, mouth closed] Hmph." | Cue only: sighs and "hmm"s. With the text "Hmph.": a real 0.1 s nasal scoff in 8 of 8 (ASR: "Hmph" or Chinese 哼). |

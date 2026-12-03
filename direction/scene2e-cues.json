@@ -1,0 +1,231 @@
+{
+  "_source": "Scene 2e (not really here / Banquo), script/Amphetamine v4.txt [TAKE] 'The GHOST examines his own hand' to the [TAKE] before 'So Sherlock, why's he not a ghost?'. Man and Woman from a Man+Woman exchange (s2e-x t01, the only take with every line in the right voice; every Man line clearly himself); Woman a step more wistful than 2d; Man cocky, his 'Who would you be...' the mask slipping (engineer's suggestion). Ghost single-voice in his whisper, nearest S2-06; his two questions only from takes that rise. Liquid pace as 2d (0.65 s gaps). Tail 3.5 s holds the script's Pause. The Man's three turns: a beat (0.8 s) before the sincere 'Who would you be...', then 'Tony fucking Blair?' close behind (0.3 s). Engineer, before the director's first listen: 'Darling, please shut up' came out annoyed in the exchange (the transcriber's tag), against her arc; single-voice W2ES-t06 (weary, wistful, fond: lowest, flattest, darkest of 8), 1.5 dB under. 2026-12-03, director on mix-b: a real ghostly 'straaaange' (single-voice MSTR-t06 from a 'long wailing vowel of a cartoon ghost' direction with the vowel spelled out: the word held 3.7 s; the slow tag and plain spelling gave 1.1-1.7 s); a self-satisfied chuckle after it (MCA-t01, the amused batch); her 'Humph' as the sound, not the word (WHM-t04: '[a short sceptical grunt through the nose, mouth closed] Hmph.', a 0.1 s nasal scoff, 2 dB under the word it replaces). Director on mix-c: 'strange' split in two and a bit too long: the take's 0.7 s gap closed and the held vowel shortened (pipeline/join_cut.py: keep 0-2.00 s and 3.46 s-end, 0.15 s crossfade), the word now 2.2 s unbroken against 3.7 s.",
+  "lead": 1.5,
+  "tail": 3.5,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 100.0,
+  "ghost_room": 1.0,
+  "ghost_away": false,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof_under",
+      -6.5,
+      -32
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2e-w01/S2E-01-t02.wav",
+      0.65,
+      -20.7
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "W",
+          0,
+          1.62
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "M",
+          2.04,
+          3.86
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "W",
+          0.02,
+          2.3,
+          {
+            "file": "takes/2026-12-03-s2e-woman-darling/W2ES-t06.wav",
+            "match": [
+              3.8,
+              6.02
+            ],
+            "offset_db": -1.5
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "M",
+          0.03,
+          4.2,
+          {
+            "file": "takes/2026-12-03-s2e-man-strange-edit/MSTR-t06-joined-b.wav",
+            "match": [
+              6.36,
+              9.54
+            ],
+            "offset_db": 0
+          }
+        ]
+      ],
+      0.2
+    ],
+    [
+      "M",
+      "takes/2026-12-02-s2a-man-chuckle-amused/MCA-t01.wav",
+      0.65,
+      -25.5
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "W",
+          9.8,
+          13.54
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2e-n05/S2E-05-t04.wav",
+      0.6,
+      -21.6
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2e-w06b/S2E-06-t04.wav",
+      0.65,
+      -21.8
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "M",
+          13.72,
+          28.9
+        ]
+      ],
+      0.8
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "M",
+          29.08,
+          32.02
+        ]
+      ],
+      0.3
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "M",
+          32.44,
+          34.02
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "W",
+          34.84,
+          36.5
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "M",
+          36.84,
+          38.58
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2e-x/X-t01.wav",
+      [
+        [
+          "W",
+          0.03,
+          0.36,
+          {
+            "file": "takes/2026-12-03-s2e-woman-hmph-b/WHM-t04.wav",
+            "match": [
+              38.84,
+              39.7
+            ],
+            "offset_db": -2.0
+          }
+        ]
+      ],
+      0.65
+    ]
+  ],
+  "ghost_picks": {
+    "01": {
+      "file": "takes/2026-12-03-s2e-w01/S2E-01-t02.wav",
+      "distance": 2.18,
+      "end_rise_st": -0.5,
+      "level": -20.7,
+      "candidates": 16
+    },
+    "05": {
+      "file": "takes/2026-12-03-s2e-n05/S2E-05-t04.wav",
+      "distance": 7.91,
+      "end_rise_st": 2.0,
+      "level": -21.6,
+      "candidates": 1
+    },
+    "06": {
+      "file": "takes/2026-12-03-s2e-w06b/S2E-06-t04.wav",
+      "distance": 3.01,
+      "end_rise_st": 2.0,
+      "level": -21.8,
+      "candidates": 13
+    }
+  }
+}

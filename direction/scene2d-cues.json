@@ -1,0 +1,260 @@
+{
+  "_source": "Scene 2d (amnesia), take b. Director on mix-a: Ghost in his whisper throughout (his approved window voice: picked by nearness to S2-06 'no rain falling' from the whisper and soft recipes; the exact recipe for 01, 07, 09 because line notes tipped it into full whisper); the Man did not sound like himself (measured: nearer the Ghost model), so his and her lines come from a Man+Woman exchange without the Ghost (s2d-xb t08: every line in the right voice, every Man line clearly himself; her darkest, gentlest delivery); Man at his cockiest, ironic; Woman at her most solicitous; a strange, contemplative, Kafkaesque scene, metaphysical banter; the pace liquid, not necessarily the speech: even gaps (0.65 s, 0.7 s before the Ghost), no snaps. The Man's '(Pause.)' before 'Good question': 1.3 s. 2026-12-03, director on mix-c: 'Why am I here?' slightly more whispery (u01-t01: 62% voiced against 83%, still dark, soft recipe + 'more breath than voice'); her last line resigned, defeated, not angry (single-voice W2DS-t02: quietest, lowest, falling, no stress on 'nothing'; 1.5 dB under the turn it replaces). 2026-12-03, director on mix-d: a short beat before 'We get some right villains' (0.45 s, cut at 34.56 s). 2026-12-03, director on mix-e: 'It doesn't matter what's in it...' still too accusatory, gentler (single-voice W2DG-t02: coaxing, as to a lost child; darker, narrower, slower than the take it replaces; 1 dB under it). 2026-12-03, director on mix-f: 'What about your wallet? You got a phone?' gentler, resigned, almost a sigh (single-voice W2DW-t05: lowest and flattest of 8, dark, breathier; 1.5 dB under the take it replaces). 2026-12-03, director on mix-g: the wallet line gentler again (W2DW-t03 from a 'very gentle, tender, barely above a murmur' batch: the softest-spoken take, low; 3 dB under the original turn so the murmur stays a murmur).",
+  "lead": 1.5,
+  "tail": 3.0,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 100.0,
+  "ghost_room": 1.0,
+  "ghost_away": false,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof_under",
+      -6.5,
+      -32
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2d-u01/S2D-01-t01.wav",
+      1.3,
+      -21.0
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "M",
+          0,
+          8.02
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2d-g03/S2D-03-t06.wav",
+      0.6,
+      -21.2
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2d-g04/S2D-04-t01.wav",
+      0.65,
+      -21.0
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "M",
+          8.28,
+          9.94
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "W",
+          10.12,
+          14.34
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2d-g05/S2D-05-t02.wav",
+      0.65,
+      -22.1
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "W",
+          0.01,
+          6.18,
+          {
+            "file": "takes/2026-12-03-s2d-woman-gentle/W2DG-t02.wav",
+            "match": [
+              15.08,
+              21.54
+            ],
+            "offset_db": -1.0
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "M",
+          21.64,
+          25.46
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "W",
+          25.8,
+          27.94
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2d-w07/S2D-07-t04.wav",
+      0.65,
+      -21.7
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "M",
+          27.96,
+          34.56
+        ],
+        [
+          "M",
+          34.56,
+          36.82,
+          {
+            "gap_before": 0.45
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "W",
+          0.04,
+          2.17,
+          {
+            "file": "takes/2026-12-03-s2d-woman-wallet-b/W2DW-t03.wav",
+            "match": [
+              37.0,
+              39.3
+            ],
+            "offset_db": -3.0
+          }
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2d-h09/S2D-09-t01.wav",
+      0.65,
+      -18.8
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "M",
+          39.56,
+          41.86
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2d-xb/X-t08.wav",
+      [
+        [
+          "W",
+          0.0,
+          2.29,
+          {
+            "file": "takes/2026-12-03-s2d-woman-resigned/W2DS-t02.wav",
+            "match": [
+              41.96,
+              44.26
+            ],
+            "offset_db": -1.5
+          }
+        ]
+      ],
+      0.65
+    ]
+  ],
+  "ghost_picks": {
+    "01": {
+      "file": "takes/2026-12-03-s2d-h01/S2D-01-t04.wav",
+      "distance": 5.34,
+      "end_rise_st": -2.1,
+      "level": -21.5,
+      "candidates": 20
+    },
+    "03": {
+      "file": "takes/2026-12-03-s2d-g03/S2D-03-t06.wav",
+      "distance": 2.13,
+      "end_rise_st": -0.5,
+      "level": -21.2,
+      "candidates": 12
+    },
+    "04": {
+      "file": "takes/2026-12-03-s2d-g04/S2D-04-t01.wav",
+      "distance": 4.86,
+      "end_rise_st": 7.7,
+      "level": -21.0,
+      "candidates": 12
+    },
+    "05": {
+      "file": "takes/2026-12-03-s2d-g05/S2D-05-t02.wav",
+      "distance": 2.61,
+      "end_rise_st": -0.8,
+      "level": -22.1,
+      "candidates": 12
+    },
+    "07": {
+      "file": "takes/2026-12-03-s2d-w07/S2D-07-t04.wav",
+      "distance": 2.47,
+      "end_rise_st": -2.8,
+      "level": -21.7,
+      "candidates": 20
+    },
+    "09": {
+      "file": "takes/2026-12-03-s2d-h09/S2D-09-t01.wav",
+      "distance": 2.64,
+      "end_rise_st": -0.8,
+      "level": -18.8,
+      "candidates": 28
+    }
+  }
+}
