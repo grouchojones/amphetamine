@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2f-man-sherlock",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.85031",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:16.226279+00:00",
+      "file": "MSH-t01.wav",
+      "sha256": "ae6436024a5ed9838b75cac96a9ae2abdf793ebb84bb9398a93e3e29eb9d8be4",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:17.653859+00:00",
+      "file": "MSH-t02.wav",
+      "sha256": "d52e5a40ea07a4fd97688b060571c723aedc1a5813a1ecdabd64663381f83384",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:18.391468+00:00",
+      "file": "MSH-t03.wav",
+      "sha256": "159c6fdb0c0b482ac27620cd71430fe1f21f980249504ffc190b653622b12c76",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:19.280534+00:00",
+      "file": "MSH-t04.wav",
+      "sha256": "4e2aa5949e868b741d4a87db7725985a294c5a8a01b5637de1af4c3aba15ce7b",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:20.055969+00:00",
+      "file": "MSH-t05.wav",
+      "sha256": "90d628ae906b81df260ed2416bda2d9c945d046a0b24368c7f02603a226effee",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:20.722269+00:00",
+      "file": "MSH-t06.wav",
+      "sha256": "9aa04e3b2f286c4f67ecd03c1a0b2ababab064d74696d8f43710b59029fe5c19",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:21.573262+00:00",
+      "file": "MSH-t07.wav",
+      "sha256": "3c49c6f3d608848cc09bdf1a9325977256cad86c213a2883de8c3df00bb9b872",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MSH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, dry, mock grave, teasing her, pleased with himself] So Sherlock... why's he not a ghost?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:22.525909+00:00",
+      "file": "MSH-t08.wav",
+      "sha256": "f8b7f0e88bde545f46c53b05e229fb209328e58463b2d2405665c03a44b97a5c",
+      "input_bytes": 100,
+      "cost_usd_estimated": 0.001,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.85031",
+    "package_balance": 250000
+  }
+}

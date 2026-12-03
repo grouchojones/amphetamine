@@ -62,7 +62,7 @@ for at, p in fx:
     if p[0] == "wind_drop":
         g = np.interp(tt, [at - 1.5, at], [1, 10 ** (p[2] / 20)]); st["wind"] = st["wind"] * g[:, None]; placed.append({"cue": "wind_drop", "at_s": round(at, 2), "db": p[2]}); continue
     name, db = p[1], p[3]
-    x = {"siren": lambda: sfx.siren(sr, db), "bark": lambda: sfx.bark(sr, db), "flicker": lambda: sfx.flicker(sr, db), "buzz": lambda: sfx.buzz(sr, db), "thunder": lambda: thunder.peal(sr, db, 1852),
+    x = {"siren": lambda: sfx.siren(sr, db), "bark": lambda: sfx.bark(sr, db), "flicker": lambda: sfx.flicker(sr, db), "buzz": lambda: sfx.buzz(sr, db), "pour": lambda: sfx.pour(sr, db), "thunder": lambda: thunder.peal(sr, db, 1852),
          "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at), "doof_under": lambda: sfx.doof(sr, db, seconds=n / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0))}.get(name)
     if x is None:   # a file: far-off voices
         y = rd(name); y = sosfilt(butter(2, (180, 1700), "band", fs=sr, output="sos"), y); y = y * 10 ** (db / 20) / act(y)

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2h-n01",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.48551",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:54.042795+00:00",
+      "file": "S2H-01-t01.wav",
+      "sha256": "22737292a6683d2d947dd4a050c3178d442620a00bba10157d502fd3efa5effe",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:54.878941+00:00",
+      "file": "S2H-01-t02.wav",
+      "sha256": "174dd6e3abda589b03e762995f980b1125b790614d9b5cdb5e124fdb0072f7e2",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:55.596811+00:00",
+      "file": "S2H-01-t03.wav",
+      "sha256": "a70dcbcd12c53930a182a38d3adad8caebcc097b6cd773e8ee036a41e47a6ef8",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:56.428171+00:00",
+      "file": "S2H-01-t04.wav",
+      "sha256": "069c6434ae078c83281d186ac2deb2468ab922d390e1b24dbf5044347394067c",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:57.831895+00:00",
+      "file": "S2H-01-t05.wav",
+      "sha256": "1b87a6e70c01e46a9c5eeadb8c36bc45fbfa4a2e0c819e8a78fa5c9efac37273",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:58.672707+00:00",
+      "file": "S2H-01-t06.wav",
+      "sha256": "5aa3be408be180b04776f48889dfd9d441e9a169191bbc82dafda15bb8292ec5",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:59.257993+00:00",
+      "file": "S2H-01-t07.wav",
+      "sha256": "1ddadce5c693a575b35de3b08ac71d414d93318218fbb1e7a09c4c33e9ecf7ae",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2H-01",
+      "text": "You want help with the questions I pose?",
+      "direction": "a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, a genuine question, gently curious, rising at the end] <soft>You want help with the questions I pose?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T11:41:59.857249+00:00",
+      "file": "S2H-01-t08.wav",
+      "sha256": "c3f96285a277ed9d5784c4883570a7e0d13208c1e5a16c32d3346735a0ab2438",
+      "input_bytes": 209,
+      "cost_usd_estimated": 0.00209,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.48551",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2H-04-t01.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8d9e59a1-2922-417d-9b59-cc42b525d2e8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.36,
+          "start": 0.24,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "[low voice] My metaphysics."
+    },
+    "S2H-04-t02.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "625a2d81-f06b-41d0-bc4f-87d9f8a77473",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.28,
+          "start": 0.24,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "[whisper] My metaphysics."
+    },
+    "S2H-04-t03.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "030d63cc-cbdf-4e2c-821c-e3c765744b99",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.44,
+          "start": 0.24,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "[whisper] My metaphysics."
+    },
+    "S2H-04-t04.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7d665946-753e-4deb-9e0f-83564ed23b76",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.28,
+          "start": 0.24,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "My metaphysics."
+    },
+    "S2H-04-t05.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "59baa74b-914c-40f2-a00b-390969a01b18",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.28,
+          "start": 0.24,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "[low voice] My metaphysics."
+    },
+    "S2H-04-t06.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d7176be9-56cb-45f4-bc68-396d97220888",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.36,
+          "start": 0.24,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "[low voice] My metaphysics."
+    },
+    "S2H-04-t07.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3670897d-3c22-4a15-ae3c-229f3811fcfd",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.28,
+          "start": 0.16,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "[low voice] My metaphysics."
+    },
+    "S2H-04-t08.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cfdaa31d-9377-4315-bf6a-b9bf37f137ac",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 1.12,
+          "start": 0.16,
+          "text": "metaphysics"
+        }
+      ],
+      "text": "My metaphysics."
+    }
+  }
+}

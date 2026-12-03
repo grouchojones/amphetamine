@@ -1,0 +1,305 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MDE-t01.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "98848b92-29c5-46bd-877e-57db95312fb6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "guess"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "but"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "not"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "for"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "him"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "He's"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "dead"
+        }
+      ],
+      "text": "I guess, but not for him. He's dead."
+    },
+    "MDE-t02.wav": {
+      "duration": 3.018625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "be283898-a6b6-4e4f-9184-9f7521ce9a44",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "guess"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "but"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "not"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "for"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "him"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "He's"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "dead"
+        }
+      ],
+      "text": "I guess, but not for him. He's dead."
+    },
+    "MDE-t03.wav": {
+      "duration": 2.55425,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6ec49171-3300-486e-bde9-4ed6beeb132d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "guess"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "but"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "not"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "for"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "him"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "He's"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "dead"
+        }
+      ],
+      "text": "I guess, but not for him. He's dead."
+    },
+    "MDE-t04.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e5a98f5a-3037-42b6-8abb-bf7a0e250156",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "guess"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "but"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "not"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "for"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "him"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "He's"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "dead"
+        }
+      ],
+      "text": "I guess, but not for him. He's dead."
+    },
+    "MDE-t05.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "38b0f530-a531-40bf-be8b-9188695d65c3",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "guess"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "but"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "not"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "for"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "him"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "He's"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "dead"
+        }
+      ],
+      "text": "I guess, but not for him. He's dead."
+    },
+    "MDE-t06.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3af561d9-3f96-4649-805f-10893ef0042f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "guess"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "But"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "not"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "for"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "him"
+        },
+        {
+          "end": 2.48,
+          "start": 2.24,
+          "text": "He's"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "dead"
+        }
+      ],
+      "text": "I guess. But not for him. He's dead."
+    }
+  }
+}

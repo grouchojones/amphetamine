@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2g-woman-wtf",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.61495",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:49:55.202269+00:00",
+      "file": "WWF-t01.wav",
+      "sha256": "692442e0a7dee8f95515162e6525df50057e4c2f3edd170eacb32b3d0f819c68",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:49:55.859776+00:00",
+      "file": "WWF-t02.wav",
+      "sha256": "3386ebc47cf9165c2bb140403abdb3f0b5bf1ca1b865c50702980456c6975035",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:49:56.594037+00:00",
+      "file": "WWF-t03.wav",
+      "sha256": "c6cc201dd388f60b05685f6f0965d1601c8eb4550b72beb88dc10c35b5ec88fe",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:49:57.961901+00:00",
+      "file": "WWF-t04.wav",
+      "sha256": "6b05ec7588be6e047cdc2b634e2d2b40d68519dccfb2150c686067e589942684",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:49:58.638352+00:00",
+      "file": "WWF-t05.wav",
+      "sha256": "ecedb98addfd4711e6baf4c649fa2cf343dc45da001dc4ff031cc7caf5a87f52",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:49:59.252303+00:00",
+      "file": "WWF-t06.wav",
+      "sha256": "75dfb211f7e2893f914d0767b735a27c033e17d47a7c2b2a8a914b5fd21f7a4b",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:49:59.952628+00:00",
+      "file": "WWF-t07.wav",
+      "sha256": "8f437014759c5d242b8fd79f86858b70645e253136980ffd04b3873af3e3f761",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "WWF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[incredulous but soft, half laughing, tired, fond, quiet, not angry at all] What the fuck are you talking about?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:50:00.565548+00:00",
+      "file": "WWF-t08.wav",
+      "sha256": "18b7c5d5cf4b69d16b83f1d1d319ca551ec1f1ac6ce73d2a33aa674324842f2c",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.00112,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.61495",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2H-03-t01.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2216bc20-a61f-47db-b19e-097cb66e942b",
+      "segments": [
+        {
+          "end": 1.2,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "[whisper] Metaphysics."
+    },
+    "S2H-03-t02.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6d879bc9-e0be-441f-85da-311cc6bc5e64",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "[low voice] Metaphysics."
+    },
+    "S2H-03-t03.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ba9a8e6f-d485-494d-a6e4-869724bb5787",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "Metaphysics."
+    },
+    "S2H-03-t04.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bfb36ae1-0e09-4a6f-b6c9-439d3f1cb03f",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "[whisper] Metaphysics."
+    },
+    "S2H-03-t05.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "03e10c00-f813-410e-97d0-2ef2921dc66a",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "Metaphysics."
+    },
+    "S2H-03-t06.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d0845603-9b37-4023-bff6-f292bb94310f",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "[whisper] Metaphysics."
+    },
+    "S2H-03-t07.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e98a38a4-a143-47fa-928d-d28620c1720b",
+      "segments": [
+        {
+          "end": 1.2,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "[whisper] Metaphysics."
+    },
+    "S2H-03-t08.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c198f980-0486-4769-8307-842b6f10e39e",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.0,
+          "text": "Metaphysics"
+        }
+      ],
+      "text": "Metaphysics."
+    }
+  }
+}

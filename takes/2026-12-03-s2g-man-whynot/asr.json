@@ -1,0 +1,245 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MWN-t01.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "26e14369-f8a5-4875-9d0e-d41f46f95166",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "not"
+        },
+        {
+          "end": 1.84,
+          "start": 1.28,
+          "text": "Alcohol"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "makes"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "people"
+        },
+        {
+          "end": 3.36,
+          "start": 2.48,
+          "text": "blurry"
+        }
+      ],
+      "text": "[excited tone] Why not? Alcohol makes people blurry!"
+    },
+    "MWN-t02.wav": {
+      "duration": 3.622375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d953e6c4-5806-4229-9511-8368e1015eb3",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "not"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "Alcohol"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "makes"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "people"
+        },
+        {
+          "end": 3.28,
+          "start": 2.48,
+          "text": "blurry"
+        }
+      ],
+      "text": "Why not? Alcohol makes people blurry."
+    },
+    "MWN-t03.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4910c584-b70d-41a2-a432-2d240a7e9b7f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "not"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "Alcohol"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "makes"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "people"
+        },
+        {
+          "end": 2.96,
+          "start": 2.24,
+          "text": "blurry"
+        }
+      ],
+      "text": "Why not? Alcohol makes people blurry."
+    },
+    "MWN-t04.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "71e3be86-059b-4f04-984d-27982feb4b72",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "Why"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "not"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "Alcohol"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "makes"
+        },
+        {
+          "end": 3.12,
+          "start": 2.72,
+          "text": "people"
+        },
+        {
+          "end": 4.0,
+          "start": 3.12,
+          "text": "blurry"
+        }
+      ],
+      "text": "[laughing] Why not? Alcohol makes people blurry."
+    },
+    "MWN-t05.wav": {
+      "duration": 3.808125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "61a0eed7-e5ee-4663-a089-338fb012d901",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "Why"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "not"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "Alcohol"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "makes"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "people"
+        },
+        {
+          "end": 3.36,
+          "start": 2.64,
+          "text": "blurry"
+        }
+      ],
+      "text": "[laughing] Why not? Alcohol makes people blurry."
+    },
+    "MWN-t06.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "75073651-0b56-4626-a39f-9554026c7aa4",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "not"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "Alcohol"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "makes"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "people"
+        },
+        {
+          "end": 2.72,
+          "start": 2.0,
+          "text": "blurry"
+        }
+      ],
+      "text": "Why not? Alcohol makes people blurry."
+    }
+  }
+}

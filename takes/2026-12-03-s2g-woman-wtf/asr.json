@@ -1,0 +1,363 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WWF-t01.wav": {
+      "duration": 2.55425,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "38c4a5b6-1b1c-421f-9ad2-cbe7aa9e470b",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 1.04,
+          "start": 1.04,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "you"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "talking"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "about"
+        }
+      ],
+      "text": "What the fuck are you talking about?"
+    },
+    "WWF-t02.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ac379356-6825-446f-b3ed-106b9deb0cdb",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "fuck"
+        },
+        {
+          "end": 0.88,
+          "start": 0.88,
+          "text": "are"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "you"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "talking"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "about"
+        }
+      ],
+      "text": "What the fuck are you talking about?"
+    },
+    "WWF-t03.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "17de33ed-97b9-46b1-9400-ecbf95dafee5",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "are"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "you"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "talking"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "about"
+        }
+      ],
+      "text": "What the fuck are you talking about?"
+    },
+    "WWF-t04.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3cd40d1c-deec-47d7-b30f-6d09c3fc17ff",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "the"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "fuck"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "you"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "talking"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "about"
+        }
+      ],
+      "text": "[angry] What the fuck are you talking about?"
+    },
+    "WWF-t05.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0f522bdb-03eb-4dfc-a777-269d6c714221",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "you"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "talking"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "about"
+        }
+      ],
+      "text": "What the fuck are you talking about?"
+    },
+    "WWF-t06.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "25bc605c-36a8-4035-a6be-6a8cf475bea8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 0.88,
+          "start": 0.88,
+          "text": "are"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "you"
+        },
+        {
+          "end": 1.68,
+          "start": 1.04,
+          "text": "talking"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "about"
+        }
+      ],
+      "text": "[angry] What the fuck are you talking about?"
+    },
+    "WWF-t07.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "870cb086-6b67-447f-8803-db4ec689df48",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 0.96,
+          "start": 0.96,
+          "text": "are"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "you"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "talking"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "about"
+        }
+      ],
+      "text": "What the [emphasis] fuck are you talking about?"
+    },
+    "WWF-t08.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cf47dd36-5802-40e1-9196-2c437bc8f281",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "are"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "you"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "talking"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "about"
+        }
+      ],
+      "text": "[angry] What the fuck are you talking about?"
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "run": "2026-12-03-s2g-mix-a",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "17521c07de697d0b49c9e474c730d15b9ed14f20475668ca4ed092fe36b2c55b",
+  "sfx_sha256": "a3c6b32780dc2a66944e6063de7ff7f6b0ce0299c592e92a64dfbd4b77021444",
+  "cues_file": "direction/scene2g-cues.json",
+  "cues": {
+    "_source": "Scene 2g (a ghost'd be good / the chances we take), script/Amphetamine v4.txt [TAKE] 'A ghost'd be good.' to the [TAKE] before '(To the GHOST.) Come on, work with us here.'. Man and Woman from s2g-x t03 (the only take of 8 with every turn in the right voice; her 'Good for who?' only just, and replaced). The Ghost silent at the window; the doof-doof continues under. Woman single-voice where the exchange failed her arc: 'Good for who? Good for us?' WGU-t08 (amused, soft: darkest, lowest of 8), 1.5 dB under; 'What the fuck are you talking about?' WWF-t02 (the exchange's was tagged angry in 7 of 8; incredulous but soft, half laughing: darkest of the untagged), 1 dB under. '(Laughs.)' single-voice MLA-t01 (a short amused laugh at his own dark joke). Beats for the stage directions: '(Pauses.)' 1.3 s; she gestures at the Ghost 1.2 s; the Man grins 0.9 s; engineer: 0.8 s before 'We become what we think' (his contemplation). Liquid pace (0.65 s). Tail short: the next section continues the Man's speech.",
+    "lead": 1.0,
+    "tail": 1.5,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            0,
+            1.38
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "W",
+            0.0,
+            2.65,
+            {
+              "file": "takes/2026-12-03-s2g-woman-goodfor/WGU-t08.wav",
+              "match": [
+                2.04,
+                4.26
+              ],
+              "offset_db": -1.5
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            4.92,
+            7.14
+          ]
+        ],
+        0.5
+      ],
+      [
+        "M",
+        "takes/2026-12-03-s2g-man-laugh/MLA-t01.wav",
+        0.35,
+        -23.5
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            7.32,
+            11.54
+          ]
+        ],
+        1.3
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            12.04,
+            13.86
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "W",
+            13.96,
+            16.26
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            16.6,
+            29.06
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            29.16,
+            33.14
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "W",
+            0.0,
+            2.41,
+            {
+              "file": "takes/2026-12-03-s2g-woman-wtf/WWF-t02.wav",
+              "match": [
+                33.32,
+                36.02
+              ],
+              "offset_db": -1.0
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            36.2,
+            38.34
+          ]
+        ],
+        1.2
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "W",
+            38.36,
+            43.14
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2g-x/X-t03.wav",
+        [
+          [
+            "M",
+            43.48,
+            45.62
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {}
+  },
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        0,
+        1.38
+      ],
+      "at_s": 1.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2g-woman-goodfor/WGU-t08.wav",
+      "sha256": "cbb52df9ec48227d0b51c5257aafe141c84c6de6a7c61c13169fac55561c499a",
+      "span_s": [
+        0.0,
+        2.65
+      ],
+      "at_s": 3.03,
+      "match": [
+        2.04,
+        4.26
+      ],
+      "offset_db": -1.5
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        4.92,
+        7.14
+      ],
+      "at_s": 6.33
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-man-laugh/MLA-t01.wav",
+      "sha256": "50f969ebe8d6c455d179739e8cd9b6a2306a65bcce6738b622ef96dc0f6c6e73",
+      "at_s": 9.05
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        7.32,
+        11.54
+      ],
+      "at_s": 11.42
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        12.04,
+        13.86
+      ],
+      "at_s": 16.94
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        13.96,
+        16.26
+      ],
+      "at_s": 19.41
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        16.6,
+        29.06
+      ],
+      "at_s": 22.36
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        29.16,
+        33.14
+      ],
+      "at_s": 35.62
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2g-woman-wtf/WWF-t02.wav",
+      "sha256": "3386ebc47cf9165c2bb140403abdb3f0b5bf1ca1b865c50702980456c6975035",
+      "span_s": [
+        0.0,
+        2.41
+      ],
+      "at_s": 40.25,
+      "match": [
+        33.32,
+        36.02
+      ],
+      "offset_db": -1.0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        36.2,
+        38.34
+      ],
+      "at_s": 43.31
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        38.36,
+        43.14
+      ],
+      "at_s": 46.65
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2g-x/X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "span_s": [
+        43.48,
+        45.62
+      ],
+      "at_s": 52.33
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

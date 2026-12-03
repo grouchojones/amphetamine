@@ -1,0 +1,323 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WGU-t01.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7c432718-f2de-425c-8a55-57e402dd13a1",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Good"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "for"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "who"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "Good"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "for"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    },
+    "WGU-t02.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fac0bfce-fd0f-4073-873c-da2d87d2d7b1",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Good"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "for"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "who"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "Good"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "for"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    },
+    "WGU-t03.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0172db04-459b-45d2-90a2-5f2bcac2ffe3",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Good"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "for"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "who"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "Good"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "for"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    },
+    "WGU-t04.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7d88a69d-9541-4bd3-8d8e-7e30143630ee",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Good"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "for"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "who"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "Good"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "for"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    },
+    "WGU-t05.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9e7ef0c4-60d4-4e39-942b-16b7c2feded8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Good"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "for"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "who"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "Good"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "for"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    },
+    "WGU-t06.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "904a4084-45e3-41c8-9ed2-90c81ed20169",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Good"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "for"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "who"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "Good"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "for"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    },
+    "WGU-t07.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "60452d27-cc47-4bcf-bbe3-bb9f7b6324ec",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Good"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "for"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "who"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "Good"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "for"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    },
+    "WGU-t08.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2cee6769-0bdf-4289-a527-9b9ed5f8fdbe",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Good"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "for"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "who"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "Good"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "for"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "us"
+        }
+      ],
+      "text": "Good for who? Good for us?"
+    }
+  }
+}

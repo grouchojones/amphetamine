@@ -1,0 +1,230 @@
+{
+  "_source": "Scene 2g (a ghost'd be good / the chances we take), script/Amphetamine v4.txt [TAKE] 'A ghost'd be good.' to the [TAKE] before '(To the GHOST.) Come on, work with us here.'. Man and Woman from s2g-x t03 (the only take of 8 with every turn in the right voice; her 'Good for who?' only just, and replaced). The Ghost silent at the window; the doof-doof continues under. Woman single-voice where the exchange failed her arc: 'Good for who? Good for us?' WGU-t08 (amused, soft: darkest, lowest of 8), 1.5 dB under; 'What the fuck are you talking about?' WWF-t02 (the exchange's was tagged angry in 7 of 8; incredulous but soft, half laughing: darkest of the untagged), 1 dB under. '(Laughs.)' single-voice MLA-t01 (a short amused laugh at his own dark joke). Beats for the stage directions: '(Pauses.)' 1.3 s; she gestures at the Ghost 1.2 s; the Man grins 0.9 s; engineer: 0.8 s before 'We become what we think' (his contemplation). Liquid pace (0.65 s). Tail short: the next section continues the Man's speech. Director on mix-a: 'ghost'd', not 'ghost would' (the transcriber heard 'would' in every exchange take). Respellings 'ghost'd', 'ghostud', 'ghost-de' still came back 'would' (12 takes, s2g-man-ghostd-a/b/c); the director's 'ghosted' came back heard as 'ghosted' in 4 of 6 (s2g-man-ghostd-d): MGD-t06.wav, nearest of those to his exchange turn. Director on mix-b: emphasis on 'good', not 'ghosted' (MGE, '<emphasis>good</emphasis>', a take heard with the emphasis on 'good'); 'But not for him, he's dead.' (MDE); 'What has chance got to do with it?' (WCH, the darkest, lowest, 1 dB under); 'Ecstasy makes you want him to be dead?' cut (her turn ends at 'For him?'); 'Why not? Alcohol makes people blurry.' (MWN, untagged takes only). v4 changed to match. Replacement Man takes picked nearest his exchange turn.",
+  "lead": 1.0,
+  "tail": 1.5,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 100.0,
+  "ghost_room": 1.0,
+  "ghost_away": false,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof_under",
+      -6.5,
+      -32
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          0.0,
+          1.91,
+          {
+            "file": "takes/2026-12-03-s2g-man-ghostd-good/MGE-t03.wav",
+            "match": [
+              0,
+              1.38
+            ]
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "W",
+          0.0,
+          2.65,
+          {
+            "file": "takes/2026-12-03-s2g-woman-goodfor/WGU-t08.wav",
+            "match": [
+              2.04,
+              4.26
+            ],
+            "offset_db": -1.5
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          0.0,
+          2.47,
+          {
+            "file": "takes/2026-12-03-s2g-man-dead/MDE-t04.wav",
+            "match": [
+              4.92,
+              7.14
+            ]
+          }
+        ]
+      ],
+      0.5
+    ],
+    [
+      "M",
+      "takes/2026-12-03-s2g-man-laugh/MLA-t01.wav",
+      0.35,
+      -23.5
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          7.32,
+          11.54
+        ]
+      ],
+      1.3
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          12.04,
+          13.86
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "W",
+          0.0,
+          1.91,
+          {
+            "file": "takes/2026-12-03-s2g-woman-chance/WCH-t05.wav",
+            "match": [
+              13.96,
+              16.26
+            ],
+            "offset_db": -1.0
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          16.6,
+          29.06
+        ]
+      ],
+      0.8
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          29.16,
+          33.14
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "W",
+          0.0,
+          2.41,
+          {
+            "file": "takes/2026-12-03-s2g-woman-wtf/WWF-t02.wav",
+            "match": [
+              33.32,
+              36.02
+            ],
+            "offset_db": -1.0
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          36.2,
+          38.34
+        ]
+      ],
+      1.2
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "W",
+          38.36,
+          40.66,
+          {
+            "match": [
+              38.36,
+              43.14
+            ]
+          }
+        ]
+      ],
+      0.9
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2g-x/X-t03.wav",
+      [
+        [
+          "M",
+          0.0,
+          3.11,
+          {
+            "file": "takes/2026-12-03-s2g-man-whynot/MWN-t03.wav",
+            "match": [
+              43.48,
+              45.62
+            ]
+          }
+        ]
+      ],
+      0.65
+    ]
+  ],
+  "ghost_picks": {}
+}

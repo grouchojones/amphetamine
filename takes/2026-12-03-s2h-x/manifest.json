@@ -1,0 +1,150 @@
+{
+  "run": "2026-12-03-s2h-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2h-exchange.json",
+  "passages_sha256": "08b4f38b82f49fdff30c3e16d395df435ff776c885dee1476f031b9671c0f14b",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "9e4cb492b671ceefc46a7abd0a0a1b9574378366b9cae238383293d91eb3aa33",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[to the stranger, cajoling, cocky, matey, grinning] Come on, work with us here."
+    ],
+    [
+      "M",
+      "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like?"
+    ],
+    [
+      "W",
+      "[laughing, warm, gently teasing, wistful] You just want some easy spirituality."
+    ],
+    [
+      "W",
+      "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radioactivity. How long will that be? A half-life?"
+    ],
+    [
+      "W",
+      "[amused, soft, a fond smile, dry] And he's your delivery man."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[to the stranger, cajoling, cocky, matey, grinning] Come on, work with us here.<|speaker:0|>[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like?<|speaker:1|>[laughing, warm, gently teasing, wistful] You just want some easy spirituality.<|speaker:1|>[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radioactivity. How long will that be? A half-life?<|speaker:1|>[amused, soft, a fond smile, dry] And he's your delivery man.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.48551",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-03T11:42:03.811969+00:00",
+      "file": "X-t01.wav",
+      "sha256": "7da22813bd1becfe407d823a8cfbed9474f81a976f83d379616c8331670ac493",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-03T11:42:06.865050+00:00",
+      "file": "X-t02.wav",
+      "sha256": "771585724e07d63c3c9c5f443e43cbe9b123cd3db6dce56f1436a86d8f672a67",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-03T11:42:09.703243+00:00",
+      "file": "X-t03.wav",
+      "sha256": "4e76acb8fcf84d0e97d0d263ab6eed47cbf04bb8e90851f8e2d85533a1e3c717",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-03T11:42:12.769253+00:00",
+      "file": "X-t04.wav",
+      "sha256": "98fda311d0e68820ffaaab4a80e721bb34ca936403cd18b1db4d9ee39c981e88",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-03T11:42:16.434367+00:00",
+      "file": "X-t05.wav",
+      "sha256": "d6b35ed4d799913ac4a1382c1d0764df990b370d59eed44c63629005b6d23724",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-03T11:42:19.674392+00:00",
+      "file": "X-t06.wav",
+      "sha256": "18e4deed543f45f7e208c99eda3a8bb6953e20fe4e33a67110930dfb65e66608",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-03T11:42:22.579802+00:00",
+      "file": "X-t07.wav",
+      "sha256": "a96ec61cede269e5fb44ace17c7b0ec16425d19da58b221f481fe99a9d55d59c",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-03T11:42:25.163194+00:00",
+      "file": "X-t08.wav",
+      "sha256": "8ce03a6560f7bf39ee67ae91e8343315ddff1d886ed1535c4ebc205fa69977d0",
+      "input_bytes": 520,
+      "cost_usd_estimated": 0.0052,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.48551",
+    "package_balance": 250000
+  }
+}

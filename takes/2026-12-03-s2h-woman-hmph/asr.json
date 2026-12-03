@@ -1,0 +1,130 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WHM2-t01.wav": {
+      "duration": 1.161,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "18eb2188-a29e-4368-8494-c3ec438a7dea",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "哼"
+        }
+      ],
+      "text": "[轻蔑]哼。"
+    },
+    "WHM2-t02.wav": {
+      "duration": 1.76475,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "d95665be-4674-47ad-a588-d6acdee4e748",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "哼"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "哼"
+        }
+      ],
+      "text": "[轻笑]哼，哼。"
+    },
+    "WHM2-t03.wav": {
+      "duration": 0.510875,
+      "language_code": "en",
+      "request_id": "ca27cffa-be96-455c-9a28-2b300c77473a",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Hmm"
+        }
+      ],
+      "text": "[chuckle] Hmm."
+    },
+    "WHM2-t04.wav": {
+      "duration": 1.671875,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "f53a1505-ed63-4ecd-b0f5-d17dfb4bcdc6",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "哼"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "哼"
+        }
+      ],
+      "text": "[轻蔑的笑]哼，哼。"
+    },
+    "WHM2-t05.wav": {
+      "duration": 1.0216875,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "802cf1a1-f97c-4270-8832-74098616b112",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "ふん"
+        }
+      ],
+      "text": "[軽く笑う]ふん。[息を吸う音]"
+    },
+    "WHM2-t06.wav": {
+      "duration": 0.696625,
+      "language_code": "en",
+      "request_id": "48549f20-0335-43fe-8087-a411c4bc6835",
+      "segments": [],
+      "text": "[chuckle]"
+    },
+    "WHM2-t07.wav": {
+      "duration": 1.6254375,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "25f1e867-0828-40fd-b162-d202d9ed096e",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 1.04,
+          "text": "ふん"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "ふん"
+        }
+      ],
+      "text": "[軽く笑う]ふん、ふん。"
+    },
+    "WHM2-t08.wav": {
+      "duration": 1.0216875,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "be40624e-4d5b-4f62-aa09-b09fa3c0c2c8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "哼"
+        }
+      ],
+      "text": "[sneer] 哼。"
+    }
+  }
+}

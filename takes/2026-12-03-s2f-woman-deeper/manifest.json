@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2f-woman-deeper",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.85031",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:15.792131+00:00",
+      "file": "WDM-t01.wav",
+      "sha256": "91b166a4c5bd0f2a5e283bd1d7e540e379f33aa42b1762ba8e5c11178d98aeea",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:17.717863+00:00",
+      "file": "WDM-t02.wav",
+      "sha256": "ed3cd1f397dc1cb06005f43f45b89d6d62fb1e0129518bc7a2587edc0b4f3c41",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:18.928536+00:00",
+      "file": "WDM-t03.wav",
+      "sha256": "28860f8befa095ac8c2b963eb3a0eb09e71209e7f065a9a3c7cfb64ee1847a90",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:19.929649+00:00",
+      "file": "WDM-t04.wav",
+      "sha256": "26ff2891e2a2b062db4591e46a194b222ed7086c9db540404817f74f3e197d0a",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:20.801143+00:00",
+      "file": "WDM-t05.wav",
+      "sha256": "aee3e7b4b1e63de7505c9a6b0060699d1a4c4860808b9d6c1111307111df05f9",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:21.800172+00:00",
+      "file": "WDM-t06.wav",
+      "sha256": "683515700b88e4d0f1bf9bb22122e99b5a4d463538546af6eaaf616f71878ad6",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:22.844410+00:00",
+      "file": "WDM-t07.wav",
+      "sha256": "9e9dee2b3f3fc81edff613defb8115a693fe0c5ef3f81d4d9e4f09355e5d0771",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "WDM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some deeper meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:34:25.082048+00:00",
+      "file": "WDM-t08.wav",
+      "sha256": "6b8a0c85bd76a693417c771286d2e3167716618da0bb4d15173937617061d64e",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.00118,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.85031",
+    "package_balance": 250000
+  }
+}

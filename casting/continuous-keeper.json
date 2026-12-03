@@ -1,13 +1,13 @@
 {
-  "status": "keeper, director 2026-12-03: amnesia scene (2d) added",
-  "run": "takes/2026-12-03-stitch-j",
-  "audio_sha256": "19707d86f96fa587d0956f923524cd934aaee6ba15335704d967482ddf0d2cb2",
+  "status": "keeper, director 2026-12-03: 2e, 2f, 2g added ('perfect improvement' on 2f's 'You know it.')",
+  "run": "takes/2026-12-03-stitch-l",
+  "audio_sha256": "43ccdfe7cadbafcfcaa866d654aa4dc0b73e3eba260418d9835b1a2bb38a0665",
   "chain": [
     "takes/2026-12-02-stitch-d (pipeline/stitch.py: opening, scene 1, entrance-d)",
     "takes/2026-12-02-stitch-g (pipeline/append.py + s2a-mix-h, overlap 3.673)",
-    "takes/2026-12-03-stitch-j (pipeline/stitch_doof.py stitch-g + s2b-mix-d + s2c-mix-d + s2d-mix-h, one continuous doof)"
+    "takes/2026-12-03-stitch-l (pipeline/stitch_doof.py stitch-g + s2b-mix-d + s2c-mix-d + s2d-mix-h + s2e-mix-d + s2f-mix-f + s2g-mix-c, one continuous doof)"
   ],
-  "ends_at": "'Shut up, you know nothing at all.'; next [TAKE] is 'The GHOST examines his own hand'",
+  "ends_at": "'Why not? Alcohol makes people blurry.'; next [TAKE] is '(To the GHOST.) Come on, work with us here.'",
   "superseded": [
     {
       "run": "takes/2026-12-02-stitch-h",
@@ -16,6 +16,10 @@
     {
       "run": "takes/2026-12-02-stitch-i",
       "audio_sha256": "a3a35dba1413d4d1a777d9abf8e09300d6a03d41e6ee33387b28223cfe586886"
+    },
+    {
+      "run": "takes/2026-12-03-stitch-j",
+      "audio_sha256": "19707d86f96fa587d0956f923524cd934aaee6ba15335704d967482ddf0d2cb2"
     }
   ]
 }

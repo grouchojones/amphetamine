@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-03-s2g-man-ghostd-good",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.54427",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MGE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[musing, mischievous, cocky, half to himself, the weight on 'good'] A ghosted be <emphasis>good</emphasis>.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T10:01:48.411964+00:00",
+      "file": "MGE-t01.wav",
+      "sha256": "64451d5616fccd3aa2e44a1f1baf19374a285866f51dcedf481b15495bdd924e",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MGE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[musing, mischievous, cocky, half to himself, the weight on 'good'] A ghosted be <emphasis>good</emphasis>.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T10:01:49.049599+00:00",
+      "file": "MGE-t02.wav",
+      "sha256": "a94396b28dbe73dc5b03cbf1e89bea83ec14947b5c691d236f09e6de603e2469",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MGE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[musing, mischievous, cocky, half to himself, the weight on 'good'] A ghosted be <emphasis>good</emphasis>.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T10:01:49.660222+00:00",
+      "file": "MGE-t03.wav",
+      "sha256": "8afd5b82c89c06a20c70d529e0b2e15f7e8b45d915f4dfc59cdbcd27c44e2f41",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MGE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[musing, mischievous, cocky, half to himself, the weight on 'good'] A ghosted be <emphasis>good</emphasis>.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T10:01:50.205243+00:00",
+      "file": "MGE-t04.wav",
+      "sha256": "ecf5dd7f0bd7261404f0b3aad3b5c29584c0acd6e32f46fb575415f574595f35",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MGE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[musing, mischievous, cocky, half to himself, the weight on 'good'] A ghosted be <emphasis>good</emphasis>.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T10:01:50.781729+00:00",
+      "file": "MGE-t05.wav",
+      "sha256": "96ce3f080fba198a7e646fec70e24d1921da65be4f0ca8bf633c7ef6168aece4",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MGE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[musing, mischievous, cocky, half to himself, the weight on 'good'] A ghosted be <emphasis>good</emphasis>.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T10:01:51.411173+00:00",
+      "file": "MGE-t06.wav",
+      "sha256": "16e666ace83a914ead119d46b46a42f274909d0ab85a062b7ad3914ba7d2a4a2",
+      "input_bytes": 107,
+      "cost_usd_estimated": 0.00107,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.54427",
+    "package_balance": 250000
+  }
+}

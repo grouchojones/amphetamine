@@ -1,0 +1,390 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MSH-t01.wav": {
+      "duration": 3.3436875,
+      "language_code": "en",
+      "request_id": "fda46355-d090-4e0f-b3de-1061a4d0ec7e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.96,
+          "start": 0.24,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "why"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "is"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "he"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "not"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "a"
+        },
+        {
+          "end": 2.64,
+          "start": 1.92,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why is he not a ghost?"
+    },
+    "MSH-t02.wav": {
+      "duration": 3.018625,
+      "language_code": "en",
+      "request_id": "ebebb59f-716a-4068-b230-41033aa95cea",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "why"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "is"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "he"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "not"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "a"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why is he not a ghost?"
+    },
+    "MSH-t03.wav": {
+      "duration": 3.3436875,
+      "language_code": "en",
+      "request_id": "23245cb6-d58e-4a86-8408-0a0f9c047fa4",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "why"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "is"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "he"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "not"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "a"
+        },
+        {
+          "end": 2.96,
+          "start": 2.24,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why is he not a ghost?"
+    },
+    "MSH-t04.wav": {
+      "duration": 3.575875,
+      "language_code": "en",
+      "request_id": "4e36c350-35c4-48ae-87a1-18fe12ed4bda",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.96,
+          "start": 0.24,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.68,
+          "start": 1.2,
+          "text": "why's"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "he"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "not"
+        },
+        {
+          "end": 2.24,
+          "start": 2.24,
+          "text": "a"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why's he not a ghost?"
+    },
+    "MSH-t05.wav": {
+      "duration": 2.9721875,
+      "language_code": "en",
+      "request_id": "b9058901-d9b0-46ea-b13e-b56161264502",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.96,
+          "start": 0.24,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "why"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "is"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "he"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "not"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "a"
+        },
+        {
+          "end": 2.64,
+          "start": 2.0,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why is he not a ghost?"
+    },
+    "MSH-t06.wav": {
+      "duration": 3.018625,
+      "language_code": "en",
+      "request_id": "ba0babf9-8c74-4cf2-863a-aec9a4904cbd",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "why"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "is"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "he"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "not"
+        },
+        {
+          "end": 2.0,
+          "start": 2.0,
+          "text": "a"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why is he not a ghost?"
+    },
+    "MSH-t07.wav": {
+      "duration": 3.1579375,
+      "language_code": "en",
+      "request_id": "b0f2c2d8-5603-4c33-858d-509e60c50443",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.96,
+          "start": 0.24,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "why"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "is"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "he"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "not"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "a"
+        },
+        {
+          "end": 2.72,
+          "start": 2.16,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why is he not a ghost?"
+    },
+    "MSH-t08.wav": {
+      "duration": 3.1115,
+      "language_code": "en",
+      "request_id": "e153daaa-3300-4a56-9ce8-cba7468642e3",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "Sherlock"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "why"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "is"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "he"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "not"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "a"
+        },
+        {
+          "end": 2.72,
+          "start": 1.92,
+          "text": "ghost"
+        }
+      ],
+      "text": "So, Sherlock, why is he not a ghost?"
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2H-02-t01.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fe82f370-6675-44f0-99d3-04165983d424",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "moral"
+        },
+        {
+          "end": 1.44,
+          "start": 0.64,
+          "text": "conundrum"
+        }
+      ],
+      "text": "My moral conundrum."
+    },
+    "S2H-02-t02.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8a38fadd-0467-473a-b86d-e72b91b0177c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "moral"
+        },
+        {
+          "end": 1.44,
+          "start": 0.64,
+          "text": "conundrum"
+        }
+      ],
+      "text": "My moral conundrum."
+    },
+    "S2H-02-t03.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5f20f25a-9b93-4ce6-a59f-e627ec99327c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "moral"
+        },
+        {
+          "end": 1.68,
+          "start": 0.8,
+          "text": "conundrum"
+        }
+      ],
+      "text": "My moral conundrum."
+    },
+    "S2H-02-t04.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "22984881-4e08-4669-a309-c9586c25b04a",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "moral"
+        },
+        {
+          "end": 1.6,
+          "start": 0.64,
+          "text": "conundrum"
+        }
+      ],
+      "text": "[low voice] My moral conundrum."
+    },
+    "S2H-02-t05.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2321264f-937e-4bee-8830-d56fb40194b2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "moral"
+        },
+        {
+          "end": 1.44,
+          "start": 0.64,
+          "text": "conundrum"
+        }
+      ],
+      "text": "My moral conundrum."
+    },
+    "S2H-02-t06.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "748971a0-200a-4419-a152-41f1a3032b76",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "moral"
+        },
+        {
+          "end": 1.52,
+          "start": 0.64,
+          "text": "conundrum"
+        }
+      ],
+      "text": "[whisper] My moral conundrum."
+    },
+    "S2H-02-t07.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "89952ac3-626d-443b-8c69-bff7cbf99ea1",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "moral"
+        },
+        {
+          "end": 1.44,
+          "start": 0.64,
+          "text": "conundrum"
+        }
+      ],
+      "text": "[low voice] My moral conundrum."
+    },
+    "S2H-02-t08.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dfc3914b-4cb3-44be-8960-6d4af1a7cfff",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "My"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "moral"
+        },
+        {
+          "end": 1.36,
+          "start": 0.56,
+          "text": "conundrum"
+        }
+      ],
+      "text": "My moral conundrum."
+    }
+  }
+}

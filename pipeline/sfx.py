@@ -80,3 +80,18 @@ def buzz(sr, db, seed=7007, seconds=1.4):
     hum = sum(np.sin(2 * np.pi * 100 * h * t + rng.uniform(0, 6)) / h for h in (1, 2, 3, 4, 5, 7))
     x = sosfilt(butter(4, 2500, fs=sr, output="sos"), sosfilt(butter(2, 70, "high", fs=sr, output="sos"), hum * on))
     return _lvl(np.stack([x * .9, x], 1), db)
+
+
+def pour(sr, db, seed=7008, seconds=2.6):
+    """She pours another Jack Daniel's: the bottle neck taps the glass, then a short pour - a trickle with bubbles whose
+    pitch rises as the glass fills. Close, a little left (the Woman's side), a touch of the room."""
+    rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr; y = np.zeros(n)
+    i = int(.15 * sr); m = int(.4 * sr); s = np.arange(m) / sr                                  # the clink
+    y[i:i + m] += .45 * sum(a * np.sin(2 * np.pi * f * s) * np.exp(-s * d) for f, a, d in ((3150, 1, 75), (5230, .7, 110), (7410, .4, 150)))   # glass on glass: a short high tick (the first, ringing version read as a gong)
+    p0, p1 = .45, 2.15; trick = sosfilt(butter(2, (900, 4200), "band", fs=sr, output="sos"), rng.standard_normal(n))   # the stream
+    env = np.clip((t - p0) / .08, 0, 1) * np.clip((p1 - t) / .25, 0, 1); y += trick * env * .2
+    for at in np.sort(rng.uniform(p0, p1 - .05, 34)):                                            # the bubbles, rising as it fills
+        f0 = 480 + 520 * (at - p0) / (p1 - p0); m = int(.05 * sr); s = np.arange(m) / sr; i = int(at * sr)
+        y[i:i + m] += rng.uniform(.25, .6) * np.sin(2 * np.pi * f0 * (1 + 1.5 * s) * s) * np.exp(-s * 70)
+    x = _far(y, sr, rng, 7000, sec=.6, decay=9, wet=.25)
+    return _lvl(x * np.array([1.25, .8]), db)

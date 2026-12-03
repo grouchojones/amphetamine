@@ -1,0 +1,45 @@
+{
+  "run": "2026-12-03-stitch-l",
+  "tool": "pipeline/stitch_doof.py",
+  "tool_sha256": "7f67920d5934ee560e8052a1ebd6b88531b190717c7ace0194050d1688647b7b",
+  "sfx_sha256": "a3c6b32780dc2a66944e6063de7ff7f6b0ce0299c592e92a64dfbd4b77021444",
+  "args": {
+    "base": "takes/2026-12-02-stitch-g/continuous.wav",
+    "sections": [
+      "takes/2026-12-02-s2b-mix-d",
+      "takes/2026-12-02-s2c-mix-d",
+      "takes/2026-12-03-s2d-mix-h",
+      "takes/2026-12-03-s2e-mix-d",
+      "takes/2026-12-03-s2f-mix-f",
+      "takes/2026-12-03-s2g-mix-c"
+    ],
+    "overlap": 2.0,
+    "label": "stitch-l"
+  },
+  "inputs": {
+    "takes/2026-12-02-stitch-g/continuous.wav": "afa07d6d9896bcf9ca9db16c40ae333d36f0aa1cda24107a24525019fdd1eb72",
+    "takes/2026-12-02-s2b-mix-d/scene.wav": "dd2eac94852f4ab254d65fb3a2fdef9de83aaf6099a0f21afcba78c095e8b079",
+    "takes/2026-12-02-s2b-mix-d/stem-sfx.wav": "7428bc6f339e4e65042b39fbfff0650e991e7159e6a8022a36e1dbe74b794a50",
+    "takes/2026-12-02-s2c-mix-d/scene.wav": "fdaff09ca70ac49a247bc88d272c76e6490d94f71f1466615acfc643cce7ee57",
+    "takes/2026-12-02-s2c-mix-d/stem-sfx.wav": "726c557e72b077cfd86e459b0c33c72cfb932811c749ea8b4e085349f32da363",
+    "takes/2026-12-03-s2d-mix-h/scene.wav": "7e6bf96ab6deb4b50f6c80657524665ee671ba03b60553b5eac6691d51afa791",
+    "takes/2026-12-03-s2d-mix-h/stem-sfx.wav": "e08218fffcaea3f2db5e6f7d1c9cd2250baf6b38aae778cc42fe0dfb8feccfe8",
+    "takes/2026-12-03-s2e-mix-d/scene.wav": "a5826e66d03fb3a599ad41b9263db1ee3a0f43772a24f61a4a166acc77100b6d",
+    "takes/2026-12-03-s2e-mix-d/stem-sfx.wav": "a4b05fc7b3b10c20af4dc040bbd1ce00a21fcc2cc6f65d423399d93069c502f4",
+    "takes/2026-12-03-s2f-mix-f/scene.wav": "e6c5da8b8f7c435cdb0655aabe29919b75912cc37930664aa2a6d89e220b469d",
+    "takes/2026-12-03-s2f-mix-f/stem-sfx.wav": "0b49e0b04d458b3e6cb2bb97e0539398d0cdb53c2a45f4257a72a78e6cc6f3da",
+    "takes/2026-12-03-s2g-mix-c/scene.wav": "ad8e427dfef95843ee59eb8d8212c8c97b097686a697bf8612fcd8c472ea65d3",
+    "takes/2026-12-03-s2g-mix-c/stem-sfx.wav": "2d9db535caa0f96f4ea0cb7a85e65c3fd1a59962870d0c7a23a9f030f70f326c"
+  },
+  "sections_at_s": {
+    "takes/2026-12-02-s2b-mix-d": 234.58,
+    "takes/2026-12-02-s2c-mix-d": 299.7,
+    "takes/2026-12-03-s2d-mix-h": 331.18,
+    "takes/2026-12-03-s2e-mix-d": 399.54,
+    "takes/2026-12-03-s2f-mix-f": 455.71,
+    "takes/2026-12-03-s2g-mix-c": 507.13
+  },
+  "doof_at_s": 234.58,
+  "gain": 1,
+  "length_s": 562.63
+}

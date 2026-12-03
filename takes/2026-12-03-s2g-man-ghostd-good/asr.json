@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MGE-t01.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "65b2cba0-0e4c-45bc-ab8d-11981fb7ced6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.96,
+          "start": 0.16,
+          "text": "ghosted"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "be"
+        },
+        {
+          "end": 1.84,
+          "start": 1.36,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    },
+    "MGE-t02.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ebb31f37-b1bc-4d28-8958-a918c2661d32",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "ghosted"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "be"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    },
+    "MGE-t03.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d244515b-51f8-40d7-9a8a-5fbdf31e3bbc",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.88,
+          "start": 0.24,
+          "text": "ghosted"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "be"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be [emphasis] good."
+    },
+    "MGE-t04.wav": {
+      "duration": 2.229125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c78c44c7-6655-4501-85cc-a257547a02a4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "ghosted"
+        },
+        {
+          "end": 1.2,
+          "start": 0.88,
+          "text": "be"
+        },
+        {
+          "end": 1.92,
+          "start": 1.28,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be [emphasis] good."
+    },
+    "MGE-t05.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "64cd9fcd-5f2b-4bb8-ac9f-0a7a6c8a31dc",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.08,
+          "text": "ghosted"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "be"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    },
+    "MGE-t06.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8ba65c24-d704-4053-92b8-97a7356a7176",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "ghosted"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "be"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    }
+  }
+}

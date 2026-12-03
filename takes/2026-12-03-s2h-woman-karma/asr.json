@@ -1,0 +1,683 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WCK-t01.wav": {
+      "duration": 6.2694375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "60568124-2b4c-4648-a16f-868809d4cb22",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "karma"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "please"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "Light"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "on"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "the"
+        },
+        {
+          "end": 2.8,
+          "start": 2.16,
+          "text": "physics"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "How"
+        },
+        {
+          "end": 3.76,
+          "start": 3.52,
+          "text": "long"
+        },
+        {
+          "end": 3.84,
+          "start": 3.76,
+          "text": "will"
+        },
+        {
+          "end": 4.08,
+          "start": 3.92,
+          "text": "that"
+        },
+        {
+          "end": 4.48,
+          "start": 4.08,
+          "text": "be"
+        },
+        {
+          "end": 4.88,
+          "start": 4.72,
+          "text": "A"
+        },
+        {
+          "end": 5.12,
+          "start": 4.88,
+          "text": "half"
+        },
+        {
+          "end": 5.6,
+          "start": 5.12,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the physics. How long will that be? A half-life?"
+    },
+    "WCK-t02.wav": {
+      "duration": 5.712125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dea011d0-ddb4-4f56-bb7b-f4bfdbddee30",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "karma"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "please"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "Light"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "on"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "physics"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "How"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "long"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "will"
+        },
+        {
+          "end": 3.84,
+          "start": 3.6,
+          "text": "that"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "be"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "A"
+        },
+        {
+          "end": 4.72,
+          "start": 4.48,
+          "text": "half"
+        },
+        {
+          "end": 5.12,
+          "start": 4.72,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the physics. How long will that be? A half-life?"
+    },
+    "WCK-t03.wav": {
+      "duration": 5.99075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f73893c9-057c-4c77-9ace-3e8210df484d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "karma"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "please"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "Light"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "on"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 2.0,
+          "text": "physics"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "How"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "long"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "will"
+        },
+        {
+          "end": 3.76,
+          "start": 3.6,
+          "text": "that"
+        },
+        {
+          "end": 4.16,
+          "start": 3.76,
+          "text": "be"
+        },
+        {
+          "end": 4.48,
+          "start": 4.4,
+          "text": "A"
+        },
+        {
+          "end": 4.8,
+          "start": 4.48,
+          "text": "half"
+        },
+        {
+          "end": 5.36,
+          "start": 4.8,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the physics. How long will that be? A half-life?"
+    },
+    "WCK-t04.wav": {
+      "duration": 5.2941875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d87fa040-97ca-4a39-b8d9-dca6e909d0af",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "karma"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "please"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "Light"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "on"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "physics"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "How"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "long"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "will"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "that"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "be"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "A"
+        },
+        {
+          "end": 4.48,
+          "start": 4.24,
+          "text": "half"
+        },
+        {
+          "end": 4.56,
+          "start": 4.48,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the physics. How long will that be? A half-life?"
+    },
+    "WCK-t05.wav": {
+      "duration": 5.4335,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "428203ad-5124-42f6-83e0-c12c9a5e44d2",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "karma"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "please"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "Light"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "on"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "physics"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "How"
+        },
+        {
+          "end": 3.28,
+          "start": 3.12,
+          "text": "long"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "will"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "that"
+        },
+        {
+          "end": 3.92,
+          "start": 3.6,
+          "text": "be"
+        },
+        {
+          "end": 4.24,
+          "start": 4.16,
+          "text": "A"
+        },
+        {
+          "end": 4.56,
+          "start": 4.24,
+          "text": "half"
+        },
+        {
+          "end": 4.64,
+          "start": 4.56,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the physics. How long will that be? A half-life?"
+    },
+    "WCK-t06.wav": {
+      "duration": 5.062,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fe29e355-c109-41bb-a2a7-5435965083f9",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "karma"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "please"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "Light"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "on"
+        },
+        {
+          "end": 1.76,
+          "start": 1.76,
+          "text": "the"
+        },
+        {
+          "end": 2.32,
+          "start": 1.76,
+          "text": "physics"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "How"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "long"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "will"
+        },
+        {
+          "end": 3.28,
+          "start": 3.12,
+          "text": "that"
+        },
+        {
+          "end": 3.6,
+          "start": 3.28,
+          "text": "be"
+        },
+        {
+          "end": 3.92,
+          "start": 3.76,
+          "text": "A"
+        },
+        {
+          "end": 4.16,
+          "start": 3.92,
+          "text": "half"
+        },
+        {
+          "end": 4.56,
+          "start": 4.16,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the physics. How long will that be? A half-life?"
+    },
+    "WCK-t07.wav": {
+      "duration": 5.3870625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b526c292-6ddc-48bc-8e8b-5b450ef7e7bc",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "Karma"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "please"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "Light"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "on"
+        },
+        {
+          "end": 1.76,
+          "start": 1.76,
+          "text": "the"
+        },
+        {
+          "end": 2.32,
+          "start": 1.76,
+          "text": "physics"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "How"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "long"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "will"
+        },
+        {
+          "end": 3.28,
+          "start": 3.12,
+          "text": "that"
+        },
+        {
+          "end": 3.6,
+          "start": 3.28,
+          "text": "be"
+        },
+        {
+          "end": 4.0,
+          "start": 3.84,
+          "text": "A"
+        },
+        {
+          "end": 4.24,
+          "start": 4.0,
+          "text": "half"
+        },
+        {
+          "end": 4.72,
+          "start": 4.24,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken Karma, please. Light on the physics. How long will that be? A half-life?"
+    },
+    "WCK-t08.wav": {
+      "duration": 5.4799375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "74ba1e7d-47e3-4150-8439-c98ed34d83cf",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "karma"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "please"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "Light"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "on"
+        },
+        {
+          "end": 1.76,
+          "start": 1.76,
+          "text": "the"
+        },
+        {
+          "end": 2.4,
+          "start": 1.76,
+          "text": "physics"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "How"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "long"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "will"
+        },
+        {
+          "end": 3.44,
+          "start": 3.28,
+          "text": "that"
+        },
+        {
+          "end": 3.84,
+          "start": 3.44,
+          "text": "be"
+        },
+        {
+          "end": 4.08,
+          "start": 3.92,
+          "text": "A"
+        },
+        {
+          "end": 4.4,
+          "start": 4.08,
+          "text": "half"
+        },
+        {
+          "end": 4.88,
+          "start": 4.4,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the physics. How long will that be? A half-life?"
+    }
+  }
+}

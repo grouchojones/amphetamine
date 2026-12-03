@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2f-man-care",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.82047",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:19.109939+00:00",
+      "file": "MCA2-t01.wav",
+      "sha256": "e0c6728bb2efc3063fb2de90f067ef300ce47ff980988fe0b59d4d2fa04c5bc9",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:20.678099+00:00",
+      "file": "MCA2-t02.wav",
+      "sha256": "27aadd0999796bb375f56d5f1648f197c371d4a24dd25ef43b05296b1fbe5bca",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:22.054823+00:00",
+      "file": "MCA2-t03.wav",
+      "sha256": "a20ea982e4ecf4c503a7c7e6063d8b6d523c7b4efb35a888910a3bd30621f9b6",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:23.477168+00:00",
+      "file": "MCA2-t04.wav",
+      "sha256": "9592e344b95a0cbef86a14f1316f3e5e231b9f8a116b72fc0caac5ebf3d62e96",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:24.913558+00:00",
+      "file": "MCA2-t05.wav",
+      "sha256": "484a22c00d98a2405f9ae81b0db6caa6db4573f1053b5a199ec4c86aaac4a4eb",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:26.339546+00:00",
+      "file": "MCA2-t06.wav",
+      "sha256": "69bc4107f761175af43a1bd757cba538f3d595a927ab4fb615abc807fba8a8fb",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:27.879065+00:00",
+      "file": "MCA2-t07.wav",
+      "sha256": "e694338a859bd018db27f832652b81764914c66642be67c632a3137aa1caac75",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MCA2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? He might not be the first. The boys are none too gentle themselves.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T09:41:29.124301+00:00",
+      "file": "MCA2-t08.wav",
+      "sha256": "c200379ad46a502b102b34b511f7bd9df1cab3dea01f541cd587b44881c3b06e",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.00166,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.82047",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "_source": "Scene 2f (why not a ghost / Occam's razor), script/Amphetamine v4.txt [TAKE] 'So Sherlock, why's he not a ghost?' to the [TAKE] before 'A ghost'd be good.'. Man and Woman only (the Ghost has no lines; he listens at the window). From s2f-x t04: every line in the right voice, no emotion tags from the transcriber. Woman a step more wistful; Man cocky, a small slip on 'You gotta stick with your kind'. Liquid pace (0.65 s gaps). Tail 3.5 s holds the script's Pause. Engineer: 'She thinks, pours another Jack Daniel's.' - a 3.2 s beat before 'Why did you say he was robbed?' with a synthesised pour (sfx.pour: bottle clink, glugs rising as the glass fills) starting 2.7 s before her line; a beat (0.7 s) between 'Because.' and 'You gotta stick with your kind.'. Director on mix-b: a beat before 'why's he not a ghost?' and the line sarcastic: single-voice MSH-t04 ('[sarcastic, dry, mock grave, teasing her] So Sherlock... why's he not a ghost?', the only take of 8 heard as 'why's'), split in its gap with 0.9 s more; the pour incongruous: out, the 3.2 s beat kept; 'moral agenda' now 'deeper meaning' (v4 changed): single-voice WDM-t03 (darkest, quietest of 8), 1.5 dB under; another 'Hmph' before 'Occam's razor' (the same WHM-t04 as 2e, 2 dB under). Both halves of MSH-t04 at one gain (the first half -1.19 dB: each half is levelled against the turn it replaces). Director on mix-c: a line added, 'He might not be the first.' (v4 changed): single-voice MCA2-t06, the whole turn re-recorded in the same direction, nearest of 8 to his exchange turn (pitch, tilt, voicing). Director on mix-d: the beat before 'Why did you say he was robbed?' slightly shorter: 3.2 to 2.7 s. Director after the lock: 'You know what I mean?' now 'You know it.' (v4 changed): the turn re-recorded in the same direction, MCA3-t02.wav (untagged; 2 of 8 were tagged angry), nearest of those to MCA2-t06.",
+  "lead": 1.0,
+  "tail": 3.5,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 100.0,
+  "ghost_room": 1.0,
+  "ghost_away": false,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof_under",
+      -6.5,
+      -32
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "M",
+          0.0,
+          1.08,
+          {
+            "file": "takes/2026-12-03-s2f-man-sherlock/MSH-t04.wav",
+            "match": [
+              0,
+              2.5
+            ],
+            "offset_db": -1.19
+          }
+        ],
+        [
+          "M",
+          1.08,
+          2.95,
+          {
+            "file": "takes/2026-12-03-s2f-man-sherlock/MSH-t04.wav",
+            "match": [
+              0,
+              2.5
+            ],
+            "gap_before": 0.9
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "W",
+          3.24,
+          5.54
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "M",
+          6.12,
+          15.22
+        ]
+      ],
+      2.7
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "W",
+          15.8,
+          17.86
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "M",
+          18.28,
+          19.22
+        ]
+      ],
+      0.7
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "M",
+          19.56,
+          21.3
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "W",
+          0.0,
+          3.85,
+          {
+            "file": "takes/2026-12-03-s2f-woman-deeper/WDM-t03.wav",
+            "match": [
+              21.88,
+              26.1
+            ],
+            "offset_db": -1.5
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "M",
+          0.0,
+          7.19,
+          {
+            "file": "takes/2026-12-03-s2f-man-care-b/MCA3-t02.wav",
+            "match": [
+              26.6,
+              32.1
+            ]
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "W",
+          32.2,
+          37.62
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "M",
+          38.12,
+          39.38
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2f-x/X-t04.wav",
+      [
+        [
+          "W",
+          0.03,
+          0.36,
+          {
+            "file": "takes/2026-12-03-s2e-woman-hmph-b/WHM-t04.wav",
+            "match": [
+              39.8,
+              40.98
+            ],
+            "offset_db": -2.0
+          }
+        ],
+        [
+          "W",
+          39.8,
+          40.98,
+          {
+            "gap_before": 0.45
+          }
+        ]
+      ],
+      0.65
+    ]
+  ],
+  "ghost_picks": {}
+}

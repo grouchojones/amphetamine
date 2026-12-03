@@ -106,3 +106,12 @@ Exchange X (Hopkins and the flirt): her lines swapped into his voice in 3 of 4 t
 
 | Long drawn vowel ("straaange") | spelled long, `<slow>`, or "[...long wailing vowel of a cartoon ghost...] strrraaaa... aaaange" | Spelled long or `<slow>`: 1.0 to 1.7 s, no longer than plain. The ellipsis form held 3.5 to 3.7 s in 2 of 6 takes, but with a 0.5 to 0.7 s silence in the middle (heard as split). Fix in editing: pipeline/join_cut.py. |
 | A sound, not the word ("Humph") | "[a small sceptical sound through the nose ... no words]" (cue only) vs "[a short sceptical grunt through the nose, mouth closed] Hmph." | Cue only: sighs and "hmm"s. With the text "Hmph.": a real 0.1 s nasal scoff in 8 of 8 (ASR: "Hmph" or Chinese 哼). |
+
+
+## Scene 2f lessons (2026-12-03)
+
+- A beat inside a line ("So Sherlock... why's he not a ghost?"): record it whole with an ellipsis, then split the take in its gap and add the beat in the cue (two segments of one file). Give both halves one gain: each segment is levelled against the turn it replaces, so offset the first by the halves' level difference (here -1.19 dB).
+- The transcriber hears 'why's' as 'why is' in 15 of 16 takes; pick the take it hears as written.
+- Stage business ('pours another Jack Daniel's') is better as a held beat than a synthesised sound: the director found the pour incongruous.
+- A line added to a turn: re-record the whole turn single-voice in the same direction and pick by nearness (pitch, tilt, voicing) to the exchange turn it replaces.
+- Contractions with 'd: 'ghost'd', 'ghostud', 'ghost-de' all come back 'ghost would' (12 takes). The director's spelling 'ghosted' gives the contraction (4 of 6; the mix is heard as "ghost'd"). Spell an 'd contraction as -ed.

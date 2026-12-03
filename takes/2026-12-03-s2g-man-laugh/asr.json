@@ -1,0 +1,118 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MLA-t01.wav": {
+      "duration": 2.043375,
+      "language_code": "en",
+      "request_id": "3dd7e180-e8e1-4829-847e-2ad7b3fc2177",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "MLA-t02.wav": {
+      "duration": 1.1145625,
+      "language_code": "en",
+      "request_id": "fd6bf12e-427d-469a-9cbd-82706152801c",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "MLA-t03.wav": {
+      "duration": 1.2075,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "8f82bf4f-105b-4f9b-a22e-43680bfc3afc",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "ハハハ"
+        }
+      ],
+      "text": "[笑い声]ハハハ。"
+    },
+    "MLA-t04.wav": {
+      "duration": 1.579,
+      "language_code": "en",
+      "request_id": "52648c58-f471-4475-830f-4411a868a2aa",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "MLA-t05.wav": {
+      "duration": 4.7833125,
+      "language_code": "en",
+      "request_id": "5a25df3a-2805-4ee5-ace6-7bd69ab65756",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "MLA-t06.wav": {
+      "duration": 1.4396875,
+      "language_code": "en",
+      "request_id": "29e0a03f-c625-4a91-83d7-7af9c87aa5c1",
+      "segments": [],
+      "text": "[laughing]"
+    },
+    "MLA-t07.wav": {
+      "duration": 1.4396875,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "c6ed680b-8d29-4b89-ac09-100e13587971",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "哈"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "哈"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "哈"
+        }
+      ],
+      "text": "[大笑]哈哈哈哈。"
+    },
+    "MLA-t08.wav": {
+      "duration": 1.2539375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "b4557c9b-c8a4-4ec6-a5e3-1a1e23b8b87d",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "哈"
+        },
+        {
+          "end": 0.56,
+          "start": 0.56,
+          "text": "哈"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "哈"
+        },
+        {
+          "end": 1.12,
+          "start": 1.12,
+          "text": "哈"
+        }
+      ],
+      "text": "[愉快地笑]哈哈哈哈。"
+    }
+  }
+}

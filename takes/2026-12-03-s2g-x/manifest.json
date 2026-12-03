@@ -1,0 +1,178 @@
+{
+  "run": "2026-12-03-s2g-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2g-exchange.json",
+  "passages_sha256": "1c50471393d4193668765a99b56b419aeff54517b6875f7a27ab66bc7a16a799",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "72ed528d60f08ed966618cbb6f009bc6eb857909db04eb7b8653f8db89962239",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[musing, mischievous, cocky, half to himself] A ghost'd be good."
+    ],
+    [
+      "W",
+      "[amused, soft, wistful, a tired smile] Good for who? Good for us?"
+    ],
+    [
+      "M",
+      "[a shrug, airy, then darkly playful] I guess. But not for him."
+    ],
+    [
+      "M",
+      "[grinning, suggestive, pleased with his own pun, ironic] Everyone needs a little death in their lives. La petite mort."
+    ],
+    [
+      "M",
+      "[quieter, contemplative, a real thought, the bravado gone for a moment] Look at the chances we take."
+    ],
+    [
+      "W",
+      "[wistful, curious, quiet, gently puzzled] What has chance got to do with anything?"
+    ],
+    [
+      "M",
+      "[wired, quick, bursts of thought while looking at the stranger, cocky, enjoying himself] We think we're safe. You come up here. There's a geezer. With blood on his face. Could be anyone. Could be the old bill. Could be the devil. How do you know? You give him a drink. Think about it."
+    ],
+    [
+      "M",
+      "[slower, contemplative, quietly pleased with the idea] We become what we think. A cult of acceptance."
+    ],
+    [
+      "W",
+      "[incredulous but soft, half laughing, tired, fond, not angry] What the fuck are you talking about?"
+    ],
+    [
+      "M",
+      "[airy, cocky, a shrug] It's all these drugs we take."
+    ],
+    [
+      "W",
+      "[gently teasing, incredulous, wistful, quiet] You're blaming the pills? For him? Ecstasy makes you want him to be dead?"
+    ],
+    [
+      "M",
+      "[grinning, cocky, ironic, pleased with himself] Alcohol makes people blurry."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[musing, mischievous, cocky, half to himself] A ghost'd be good.<|speaker:1|>[amused, soft, wistful, a tired smile] Good for who? Good for us?<|speaker:0|>[a shrug, airy, then darkly playful] I guess. But not for him.<|speaker:0|>[grinning, suggestive, pleased with his own pun, ironic] Everyone needs a little death in their lives. La petite mort.<|speaker:0|>[quieter, contemplative, a real thought, the bravado gone for a moment] Look at the chances we take.<|speaker:1|>[wistful, curious, quiet, gently puzzled] What has chance got to do with anything?<|speaker:0|>[wired, quick, bursts of thought while looking at the stranger, cocky, enjoying himself] We think we're safe. You come up here. There's a geezer. With blood on his face. Could be anyone. Could be the old bill. Could be the devil. How do you know? You give him a drink. Think about it.<|speaker:0|>[slower, contemplative, quietly pleased with the idea] We become what we think. A cult of acceptance.<|speaker:1|>[incredulous but soft, half laughing, tired, fond, not angry] What the fuck are you talking about?<|speaker:0|>[airy, cocky, a shrug] It's all these drugs we take.<|speaker:1|>[gently teasing, incredulous, wistful, quiet] You're blaming the pills? For him? Ecstasy makes you want him to be dead?<|speaker:0|>[grinning, cocky, ironic, pleased with himself] Alcohol makes people blurry.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.79539",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-03T09:47:32.553780+00:00",
+      "file": "X-t01.wav",
+      "sha256": "589d6d063d68401c99a1eb71d4bd90b6d8ac9175eec839cd6c083e5c66e50954",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-03T09:47:39.416107+00:00",
+      "file": "X-t02.wav",
+      "sha256": "78e18fa685178edd0c10c662642d560276deac1d425c124454ebd1068ef40f61",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-03T09:47:47.224083+00:00",
+      "file": "X-t03.wav",
+      "sha256": "dae7fb751621a926f8fa068576738b4c2cc3b363ab88152264e7b26afe3c4b2d",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-03T09:47:53.263165+00:00",
+      "file": "X-t04.wav",
+      "sha256": "97682d9bc9ef63175e944075154ac223ee39c7c8ae45b8bcd9b9de0d35ad5bf4",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-03T09:48:00.739446+00:00",
+      "file": "X-t05.wav",
+      "sha256": "cfdbc845620778de9046e52d911121b293662bbd7cf0842e434a9933d72c9210",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-03T09:48:07.702098+00:00",
+      "file": "X-t06.wav",
+      "sha256": "3b2983ba6a69802a4e4ba111279d87b84db2c52ec139594e5d7eeb6307960ea9",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-03T09:48:14.182130+00:00",
+      "file": "X-t07.wav",
+      "sha256": "93b4daa222db40fcc84c7c8934869c2dc915c7fddd18d788630d62b9f4644316",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-03T09:48:21.528563+00:00",
+      "file": "X-t08.wav",
+      "sha256": "6af99dff6c305830aaa635ca378ed004397a23bdaf0f04cc33f18a91544c9f1d",
+      "input_bytes": 1377,
+      "cost_usd_estimated": 0.01377,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.79539",
+    "package_balance": 250000
+  }
+}

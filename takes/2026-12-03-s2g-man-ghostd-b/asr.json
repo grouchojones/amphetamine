@@ -1,0 +1,147 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MGD-t01.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "561e251a-5512-406a-ae2e-70d58105e0ec",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "ghost"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "would"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "be"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "good"
+        }
+      ],
+      "text": "A ghost would be good."
+    },
+    "MGD-t02.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9c89c97d-82a3-44e6-877e-70c5a631b93e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "ghost"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "would"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "be"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "good"
+        }
+      ],
+      "text": "A ghost would be good."
+    },
+    "MGD-t03.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6d1a0b72-5e5f-4cd9-ae9c-c255baef552f",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "ghost"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "would"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "be"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "good"
+        }
+      ],
+      "text": "A ghost would be good."
+    },
+    "MGD-t04.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7c6075c0-f9bd-41f9-96cd-705e5bff176e",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "ghost"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "would"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "be"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "good"
+        }
+      ],
+      "text": "A ghost would be good."
+    }
+  }
+}

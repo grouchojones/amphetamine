@@ -1,0 +1,195 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MGD-t01.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0ed17557-af33-46d0-9c55-986942690a4e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "ghosted"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "be"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    },
+    "MGD-t02.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0491f686-6af5-4633-9975-9bc412496bef",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "ghosted"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "be"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    },
+    "MGD-t03.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "53bd45da-5997-45c2-97f4-bd8688a32740",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "ghost"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "would"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "be"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "good"
+        }
+      ],
+      "text": "A ghost would be good."
+    },
+    "MGD-t04.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3ea1fb45-d3b0-441d-9017-910ffbd0e3f2",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "ghosted"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "be"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    },
+    "MGD-t05.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "48c1f719-4ea9-45d7-887b-d352badf3ea5",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "ghost"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "would"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "be"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "good"
+        }
+      ],
+      "text": "A ghost would be good."
+    },
+    "MGD-t06.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "394d2fe2-90f9-456d-97d4-e808cca1e2ce",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "ghosted"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "be"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "good"
+        }
+      ],
+      "text": "A ghosted be good."
+    }
+  }
+}

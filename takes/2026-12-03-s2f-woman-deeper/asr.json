@@ -1,0 +1,523 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WDM-t01.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aaa33a57-e6bb-4cc4-af53-c028bf601545",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "think"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "his"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "being"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "beaten"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "up"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "has"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "some"
+        },
+        {
+          "end": 3.12,
+          "start": 2.8,
+          "text": "deeper"
+        },
+        {
+          "end": 3.68,
+          "start": 3.12,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think his being beaten up has some deeper meaning?"
+    },
+    "WDM-t02.wav": {
+      "duration": 5.062,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "86c28677-6a2f-4643-bbda-f27a3ef26d99",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "You"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "think"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "his"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "being"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "beaten"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "up"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "has"
+        },
+        {
+          "end": 3.36,
+          "start": 3.04,
+          "text": "some"
+        },
+        {
+          "end": 3.84,
+          "start": 3.44,
+          "text": "deeper"
+        },
+        {
+          "end": 4.4,
+          "start": 3.84,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think his being beaten up has some deeper meaning?"
+    },
+    "WDM-t03.wav": {
+      "duration": 4.179625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f9fbb298-8dd0-4f3b-a8ff-b2b08847f85f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "think"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "his"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "being"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "beaten"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "up"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "has"
+        },
+        {
+          "end": 2.8,
+          "start": 2.56,
+          "text": "some"
+        },
+        {
+          "end": 3.12,
+          "start": 2.8,
+          "text": "deeper"
+        },
+        {
+          "end": 3.76,
+          "start": 3.12,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think his being beaten up has some deeper meaning?"
+    },
+    "WDM-t04.wav": {
+      "duration": 3.575875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f7ef5778-9aa4-4399-b042-4bb0b662714d",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "You"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "think"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "he's"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "being"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "beaten"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "up"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "has"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "some"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "deeper"
+        },
+        {
+          "end": 3.12,
+          "start": 2.56,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think he's being beaten up has some deeper meaning?"
+    },
+    "WDM-t05.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "273071d0-0eb9-4295-b940-e0df9be511d8",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "You"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "think"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "his"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "being"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "beaten"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "up"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "has"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "some"
+        },
+        {
+          "end": 2.96,
+          "start": 2.56,
+          "text": "deeper"
+        },
+        {
+          "end": 3.44,
+          "start": 2.96,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think his being beaten up has some deeper meaning?"
+    },
+    "WDM-t06.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7acc19c0-7206-40d7-b9e8-46ebc80a9db4",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "think"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "his"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "being"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "beaten"
+        },
+        {
+          "end": 2.48,
+          "start": 2.16,
+          "text": "up"
+        },
+        {
+          "end": 2.56,
+          "start": 2.48,
+          "text": "has"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "some"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "deeper"
+        },
+        {
+          "end": 3.84,
+          "start": 3.28,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think his being beaten up has some deeper meaning?"
+    },
+    "WDM-t07.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8c1642a6-33c9-4f87-8a06-636717a6a37f",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "think"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "his"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "being"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "beaten"
+        },
+        {
+          "end": 2.48,
+          "start": 2.24,
+          "text": "up"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "has"
+        },
+        {
+          "end": 2.96,
+          "start": 2.64,
+          "text": "some"
+        },
+        {
+          "end": 3.36,
+          "start": 3.04,
+          "text": "deeper"
+        },
+        {
+          "end": 4.0,
+          "start": 3.36,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think his being beaten up has some [emphasis] deeper meaning?"
+    },
+    "WDM-t08.wav": {
+      "duration": 4.2260625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "351e3278-ca42-41e0-a701-52b35e3c5881",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "think"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "his"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "being"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "beaten"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "up"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "has"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "some"
+        },
+        {
+          "end": 3.12,
+          "start": 2.72,
+          "text": "deeper"
+        },
+        {
+          "end": 3.68,
+          "start": 3.12,
+          "text": "meaning"
+        }
+      ],
+      "text": "What? You think his being beaten up has some deeper meaning?"
+    }
+  }
+}

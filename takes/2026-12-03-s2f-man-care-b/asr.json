@@ -1,0 +1,1003 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MCA3-t01.wav": {
+      "duration": 7.56975,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "55b2cadb-b49f-4d52-b05b-5bc7adf6c1ac",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "don't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "take"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "care"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "of"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "anyone"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "here"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "You"
+        },
+        {
+          "end": 2.48,
+          "start": 2.24,
+          "text": "know"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "it"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "He"
+        },
+        {
+          "end": 3.44,
+          "start": 3.2,
+          "text": "might"
+        },
+        {
+          "end": 3.68,
+          "start": 3.44,
+          "text": "not"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "be"
+        },
+        {
+          "end": 3.92,
+          "start": 3.76,
+          "text": "the"
+        },
+        {
+          "end": 4.48,
+          "start": 3.92,
+          "text": "first"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "The"
+        },
+        {
+          "end": 5.2,
+          "start": 4.72,
+          "text": "boys"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "are"
+        },
+        {
+          "end": 5.68,
+          "start": 5.28,
+          "text": "none"
+        },
+        {
+          "end": 5.84,
+          "start": 5.68,
+          "text": "too"
+        },
+        {
+          "end": 6.32,
+          "start": 5.84,
+          "text": "gentle"
+        },
+        {
+          "end": 7.12,
+          "start": 6.32,
+          "text": "themselves"
+        }
+      ],
+      "text": "[angry] \"We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves.\""
+    },
+    "MCA3-t02.wav": {
+      "duration": 7.384,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0acc2c95-f8c9-4527-b0a8-a4eb1fb73937",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "take"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "care"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "of"
+        },
+        {
+          "end": 1.52,
+          "start": 1.12,
+          "text": "anyone"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "here"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "You"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "know"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "it"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "He"
+        },
+        {
+          "end": 3.44,
+          "start": 3.2,
+          "text": "might"
+        },
+        {
+          "end": 3.6,
+          "start": 3.44,
+          "text": "not"
+        },
+        {
+          "end": 3.68,
+          "start": 3.6,
+          "text": "be"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "the"
+        },
+        {
+          "end": 4.4,
+          "start": 3.84,
+          "text": "first"
+        },
+        {
+          "end": 4.8,
+          "start": 4.72,
+          "text": "The"
+        },
+        {
+          "end": 5.12,
+          "start": 4.8,
+          "text": "boys"
+        },
+        {
+          "end": 5.2,
+          "start": 5.12,
+          "text": "are"
+        },
+        {
+          "end": 5.6,
+          "start": 5.2,
+          "text": "none"
+        },
+        {
+          "end": 5.76,
+          "start": 5.6,
+          "text": "too"
+        },
+        {
+          "end": 6.24,
+          "start": 5.76,
+          "text": "gentle"
+        },
+        {
+          "end": 7.04,
+          "start": 6.24,
+          "text": "themselves"
+        }
+      ],
+      "text": "\"We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves.\""
+    },
+    "MCA3-t03.wav": {
+      "duration": 7.476875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4373ae3a-052f-4548-83f3-585e71ed1310",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "take"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "care"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "of"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "anyone"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "here"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "You"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "know"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "He"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "might"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "not"
+        },
+        {
+          "end": 3.68,
+          "start": 3.6,
+          "text": "be"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "the"
+        },
+        {
+          "end": 4.4,
+          "start": 3.84,
+          "text": "first"
+        },
+        {
+          "end": 4.8,
+          "start": 4.72,
+          "text": "The"
+        },
+        {
+          "end": 5.2,
+          "start": 4.8,
+          "text": "boys"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "are"
+        },
+        {
+          "end": 5.6,
+          "start": 5.28,
+          "text": "none"
+        },
+        {
+          "end": 5.84,
+          "start": 5.6,
+          "text": "too"
+        },
+        {
+          "end": 6.32,
+          "start": 5.84,
+          "text": "gentle"
+        },
+        {
+          "end": 7.12,
+          "start": 6.32,
+          "text": "themselves"
+        }
+      ],
+      "text": "We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves."
+    },
+    "MCA3-t04.wav": {
+      "duration": 7.2446875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "08d63375-8aec-4641-b30b-d9782341e639",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "take"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "care"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "of"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "anyone"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "here"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "You"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "know"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "it"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "He"
+        },
+        {
+          "end": 3.2,
+          "start": 2.96,
+          "text": "might"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "not"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "be"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "the"
+        },
+        {
+          "end": 4.24,
+          "start": 3.6,
+          "text": "first"
+        },
+        {
+          "end": 4.48,
+          "start": 4.48,
+          "text": "The"
+        },
+        {
+          "end": 4.88,
+          "start": 4.48,
+          "text": "boys"
+        },
+        {
+          "end": 4.96,
+          "start": 4.88,
+          "text": "are"
+        },
+        {
+          "end": 5.28,
+          "start": 4.96,
+          "text": "none"
+        },
+        {
+          "end": 5.52,
+          "start": 5.36,
+          "text": "too"
+        },
+        {
+          "end": 6.0,
+          "start": 5.52,
+          "text": "gentle"
+        },
+        {
+          "end": 6.8,
+          "start": 6.0,
+          "text": "themselves"
+        }
+      ],
+      "text": "We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves."
+    },
+    "MCA3-t05.wav": {
+      "duration": 6.5945,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6170ae81-7812-4de5-860b-3816b7135341",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "take"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "care"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "of"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "anyone"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "here"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "You"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "know"
+        },
+        {
+          "end": 2.32,
+          "start": 2.16,
+          "text": "it"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "He"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "might"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "not"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "be"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.84,
+          "start": 3.28,
+          "text": "first"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "The"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "boys"
+        },
+        {
+          "end": 4.56,
+          "start": 4.48,
+          "text": "are"
+        },
+        {
+          "end": 4.8,
+          "start": 4.56,
+          "text": "none"
+        },
+        {
+          "end": 4.96,
+          "start": 4.8,
+          "text": "too"
+        },
+        {
+          "end": 5.36,
+          "start": 4.96,
+          "text": "gentle"
+        },
+        {
+          "end": 6.16,
+          "start": 5.36,
+          "text": "themselves"
+        }
+      ],
+      "text": "\"We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves.\""
+    },
+    "MCA3-t06.wav": {
+      "duration": 6.78025,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f807dd63-c5e1-4137-a536-c465c62134b7",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "take"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "care"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "of"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "anyone"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "here"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "You"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "know"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "it"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "He"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "might"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "not"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "be"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.92,
+          "start": 3.36,
+          "text": "first"
+        },
+        {
+          "end": 4.16,
+          "start": 4.16,
+          "text": "The"
+        },
+        {
+          "end": 4.56,
+          "start": 4.16,
+          "text": "boys"
+        },
+        {
+          "end": 4.56,
+          "start": 4.56,
+          "text": "are"
+        },
+        {
+          "end": 4.96,
+          "start": 4.56,
+          "text": "none"
+        },
+        {
+          "end": 5.12,
+          "start": 4.96,
+          "text": "too"
+        },
+        {
+          "end": 5.52,
+          "start": 5.12,
+          "text": "gentle"
+        },
+        {
+          "end": 6.32,
+          "start": 5.52,
+          "text": "themselves"
+        }
+      ],
+      "text": "\"We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves.\""
+    },
+    "MCA3-t07.wav": {
+      "duration": 7.1053125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b1cda76c-0760-4f01-bfe3-d4347b9ff907",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "take"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "care"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "of"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "anyone"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "here"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "You"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "know"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "He"
+        },
+        {
+          "end": 3.2,
+          "start": 2.96,
+          "text": "might"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "not"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "be"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "the"
+        },
+        {
+          "end": 4.16,
+          "start": 3.6,
+          "text": "first"
+        },
+        {
+          "end": 4.48,
+          "start": 4.4,
+          "text": "The"
+        },
+        {
+          "end": 4.88,
+          "start": 4.48,
+          "text": "boys"
+        },
+        {
+          "end": 4.96,
+          "start": 4.88,
+          "text": "are"
+        },
+        {
+          "end": 5.28,
+          "start": 4.96,
+          "text": "none"
+        },
+        {
+          "end": 5.44,
+          "start": 5.28,
+          "text": "too"
+        },
+        {
+          "end": 5.92,
+          "start": 5.44,
+          "text": "gentle"
+        },
+        {
+          "end": 6.72,
+          "start": 5.92,
+          "text": "themselves"
+        }
+      ],
+      "text": "[angry] We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves."
+    },
+    "MCA3-t08.wav": {
+      "duration": 6.687375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aff66a8a-981a-4f01-90dc-d2be22f1cb99",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "take"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "care"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "of"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "anyone"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "here"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "You"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "know"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "it"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "He"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "might"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "not"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "be"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.92,
+          "start": 3.28,
+          "text": "first"
+        },
+        {
+          "end": 4.16,
+          "start": 4.16,
+          "text": "The"
+        },
+        {
+          "end": 4.56,
+          "start": 4.16,
+          "text": "boys"
+        },
+        {
+          "end": 4.56,
+          "start": 4.56,
+          "text": "are"
+        },
+        {
+          "end": 4.88,
+          "start": 4.56,
+          "text": "none"
+        },
+        {
+          "end": 5.12,
+          "start": 4.88,
+          "text": "too"
+        },
+        {
+          "end": 5.52,
+          "start": 5.12,
+          "text": "gentle"
+        },
+        {
+          "end": 6.32,
+          "start": 5.52,
+          "text": "themselves"
+        }
+      ],
+      "text": "We don't take care of anyone here. You know it. He might not be the first. The boys are none too gentle themselves."
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "status": "locked by the director, 2026-12-03: 'perfect'",
+  "run": "takes/2026-12-03-s2h-mix-f",
+  "audio_sha256": "6e13931241eba0db9c03ff2929c60b0dec1806cccbeab64df0dd200e70397554",
+  "cues": "direction/scene2h-cues.json",
+  "cues_sha256": "f9f9e7cb1d17a5bfedcef51ea07c442e416b24fcdc83f7be64f34bf873c95c5c",
+  "built_by": "pipeline/build_s2b.py (units 01+04, question 01,04), then the engineer's and director's changes by hand (see the cue file's _source)",
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2h-x/X-t01.wav",
+      "sha256": "7da22813bd1becfe407d823a8cfbed9474f81a976f83d379616c8331670ac493",
+      "span_s": [
+        0,
+        1.7
+      ],
+      "at_s": 1.0
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2h-w01/S2H-01-t02.wav",
+      "sha256": "bdb9ed2a31c063ebea434c2bee35e7fbb92ce186214bdd3d028e614984696996",
+      "at_s": 3.4
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2h-n04/S2H-04-t08.wav",
+      "sha256": "f3cd66d1abf7c8991cb722796e7a44829dbc34cb792e03b6f3de998f487dac47",
+      "at_s": 6.34
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2h-x/X-t01.wav",
+      "sha256": "7da22813bd1becfe407d823a8cfbed9474f81a976f83d379616c8331670ac493",
+      "span_s": [
+        2.12,
+        4.74
+      ],
+      "at_s": 8.36
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-easy/WES-t06.wav",
+      "sha256": "cc60deb52d3af7684543f733e388644f3559dee9ee946746b48d76d0561d9038",
+      "span_s": [
+        0.0,
+        3.76
+      ],
+      "at_s": 11.98,
+      "match": [
+        5.48,
+        8.18
+      ],
+      "offset_db": -1.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-radium/WCR-t01.wav",
+      "sha256": "cde87c0133eabe3509b2e64c5fc083b23f064e0e76b1b7b4f209be6942285637",
+      "span_s": [
+        0.0,
+        5.86
+      ],
+      "at_s": 16.24,
+      "match": [
+        8.68,
+        14.26
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-hmph/WHM2-t03.wav",
+      "sha256": "f52a862b3457ba086bda1fef9a18981ccb30524816766dbb47627eabed49bed2",
+      "span_s": [
+        0.0,
+        0.6
+      ],
+      "at_s": 23.3,
+      "match": [
+        14.68,
+        16.5
+      ],
+      "offset_db": -2.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-banquo-boy/WBB-t08.wav",
+      "sha256": "23d8a15b78f4c0f2fccaec6c40841a2992cc1968987167d1458b12c1001c67ef",
+      "span_s": [
+        0.0,
+        1.94
+      ],
+      "at_s": 24.31,
+      "match": [
+        14.68,
+        16.5
+      ],
+      "gap_before": 0.5,
+      "offset_db": -1.0
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.5,
+      "db": -32
+    }
+  ],
+  "script": "script/Amphetamine v4.txt, [TAKE] '(To the GHOST.) Come on, work with us here.' through 'And Banquo's your delivery boy.'",
+  "superseded": [
+    "takes/2026-12-03-s2h-mix-a",
+    "takes/2026-12-03-s2h-mix-b",
+    "takes/2026-12-03-s2h-mix-c",
+    "takes/2026-12-03-s2h-mix-d",
+    "takes/2026-12-03-s2h-mix-e"
+  ]
+}

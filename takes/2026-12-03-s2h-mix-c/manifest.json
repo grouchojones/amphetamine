@@ -1,0 +1,248 @@
+{
+  "run": "2026-12-03-s2h-mix-c",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "17521c07de697d0b49c9e474c730d15b9ed14f20475668ca4ed092fe36b2c55b",
+  "sfx_sha256": "a3c6b32780dc2a66944e6063de7ff7f6b0ce0299c592e92a64dfbd4b77021444",
+  "cues_file": "direction/scene2h-cues.json",
+  "cues": {
+    "_source": "Scene 2h (work with us / chicken karma), script/Amphetamine v4.txt [TAKE] '(To the GHOST.) Come on, work with us here.' to the [TAKE] before 'The GHOST remains silent.'. Man and Woman from a Man+Woman exchange, s2h-x t01 (every turn in the right voice; in 6 of 8 her phone voice scored as the Man's); her '(Laughing.)' line from t05, where the transcriber hears a chuckle (that turn in her voice). The Ghost single-voice in his whisper, his questions only from takes that rise (01: see ghost_picks). Woman a step more wistful, here warm and playful; Man cocky, 'What's it like?' a real question (engineer's suggestion). Beats: 0.5 s as she mimics a phone. Tail 2 s: the Ghost's silence opens the next section. Director on mix-a (v4 saved): the Ghost's 'My moral conundrum? Metaphysics?' now 'My metaphysics?' (S2H-04, n run t08, rises 4.5 st, nearest S2-06); a pause before her laughing line (0.65 -> 1.5 s); a pause and a hmph before 'And he's your delivery man.' (1.2 s, then WHM2-t03: '[a short amused grunt through the nose, mouth closed, a fond smile, wistful] Hmph.', nearest of the single grunts to 2e's WHM-t04, 2 dB under, 0.5 s before the line). Director, considering (v4 not changed): 'And Banquo's your delivery man.' - the first time she uses the Man's name for the stranger. WBQ-t01 (amused, soft, fond, dry: darkest, lowest of 8, every take heard as 'Banquo's'), 1 dB under.",
+    "lead": 1.0,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "M",
+            0,
+            1.7
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2h-w01/S2H-01-t02.wav",
+        0.6,
+        -20.9
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2h-n04/S2H-04-t08.wav",
+        0.65,
+        -20.8
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "M",
+            2.12,
+            4.74
+          ]
+        ],
+        1.5
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "W",
+            7.4,
+            10.34,
+            {
+              "file": "takes/2026-12-03-s2h-x/X-t05.wav",
+              "match": [
+                5.48,
+                8.18
+              ]
+            }
+          ]
+        ],
+        0.5
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "W",
+            8.68,
+            14.26
+          ]
+        ],
+        1.2
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "W",
+            0.0,
+            0.6,
+            {
+              "file": "takes/2026-12-03-s2h-woman-hmph/WHM2-t03.wav",
+              "match": [
+                14.68,
+                16.5
+              ],
+              "offset_db": -2.0
+            }
+          ],
+          [
+            "W",
+            0.0,
+            1.9,
+            {
+              "file": "takes/2026-12-03-s2h-woman-banquo/WBQ-t01.wav",
+              "match": [
+                14.68,
+                16.5
+              ],
+              "gap_before": 0.5,
+              "offset_db": -1.0
+            }
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-03-s2h-w01/S2H-01-t02.wav",
+        "end_rise_st": 1.9,
+        "level": -20.9,
+        "note": "engineer: of 24 takes only one rose 2+ st, far from S2-06 (distance 10.3); this one rises 1.9 st, is heard as a question, distance 4.3"
+      },
+      "04": {
+        "file": "takes/2026-12-03-s2h-n04/S2H-04-t08.wav",
+        "distance": 2.89,
+        "end_rise_st": 4.5,
+        "level": -20.8,
+        "candidates": 12
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2h-x/X-t01.wav",
+      "sha256": "7da22813bd1becfe407d823a8cfbed9474f81a976f83d379616c8331670ac493",
+      "span_s": [
+        0,
+        1.7
+      ],
+      "at_s": 1.0
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2h-w01/S2H-01-t02.wav",
+      "sha256": "bdb9ed2a31c063ebea434c2bee35e7fbb92ce186214bdd3d028e614984696996",
+      "at_s": 3.4
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2h-n04/S2H-04-t08.wav",
+      "sha256": "f3cd66d1abf7c8991cb722796e7a44829dbc34cb792e03b6f3de998f487dac47",
+      "at_s": 6.34
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2h-x/X-t01.wav",
+      "sha256": "7da22813bd1becfe407d823a8cfbed9474f81a976f83d379616c8331670ac493",
+      "span_s": [
+        2.12,
+        4.74
+      ],
+      "at_s": 8.36
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-x/X-t05.wav",
+      "sha256": "d6b35ed4d799913ac4a1382c1d0764df990b370d59eed44c63629005b6d23724",
+      "span_s": [
+        7.4,
+        10.34
+      ],
+      "at_s": 12.48,
+      "match": [
+        5.48,
+        8.18
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-x/X-t01.wav",
+      "sha256": "7da22813bd1becfe407d823a8cfbed9474f81a976f83d379616c8331670ac493",
+      "span_s": [
+        8.68,
+        14.26
+      ],
+      "at_s": 15.92
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-hmph/WHM2-t03.wav",
+      "sha256": "f52a862b3457ba086bda1fef9a18981ccb30524816766dbb47627eabed49bed2",
+      "span_s": [
+        0.0,
+        0.6
+      ],
+      "at_s": 22.7,
+      "match": [
+        14.68,
+        16.5
+      ],
+      "offset_db": -2.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-banquo/WBQ-t01.wav",
+      "sha256": "ea76cf312d8de3a9cbf3a38d65c5052dc82037ebcaa0a753b4521ef9f12ce9b5",
+      "span_s": [
+        0.0,
+        1.9
+      ],
+      "at_s": 23.71,
+      "match": [
+        14.68,
+        16.5
+      ],
+      "gap_before": 0.5,
+      "offset_db": -1.0
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

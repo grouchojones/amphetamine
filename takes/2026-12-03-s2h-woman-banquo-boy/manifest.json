@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2h-woman-banquo-boy",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.15243",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:40.003718+00:00",
+      "file": "WBB-t01.wav",
+      "sha256": "44acf9eeb9df8956c7cdf37c60cb964e0ba60a0bf92000329f80a27ba012200f",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:40.806640+00:00",
+      "file": "WBB-t02.wav",
+      "sha256": "d5797307e162e4d874286871c29fc71d5d7a772f9db9dede247dc3580c72afba",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:41.445576+00:00",
+      "file": "WBB-t03.wav",
+      "sha256": "d20ca35a9bc2e1467038d17feb2d5d83744acf8e3579c5d672ba3ecb46ee4713",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:42.520160+00:00",
+      "file": "WBB-t04.wav",
+      "sha256": "2dabfab973084ecb0003a86f83851029600775cf1d1a314da2f6b8edbe02f599",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:43.148731+00:00",
+      "file": "WBB-t05.wav",
+      "sha256": "ace9fe50dc768d0380dbe5cd325923129055c370e85901ce77704696b5a8e343",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:44.240424+00:00",
+      "file": "WBB-t06.wav",
+      "sha256": "ee5d920d8078439d7e474901e2f94450886fb1222705c3fdd67573ba42d18dc4",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:44.999698+00:00",
+      "file": "WBB-t07.wav",
+      "sha256": "225014aeb98bcd113c57fad2239f88968d91e07de961f655d13a06b0f6937259",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "WBB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[amused, soft, a fond smile, dry, borrowing his nickname for the stranger] And Banquo's your delivery boy.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T14:00:45.719933+00:00",
+      "file": "WBB-t08.wav",
+      "sha256": "23d8a15b78f4c0f2fccaec6c40841a2992cc1968987167d1458b12c1001c67ef",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.00106,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.15243",
+    "package_balance": 250000
+  }
+}

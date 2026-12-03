@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-03-s2h-woman-radium",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.18343",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:36.005763+00:00",
+      "file": "WCR-t01.wav",
+      "sha256": "cde87c0133eabe3509b2e64c5fc083b23f064e0e76b1b7b4f209be6942285637",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:37.606551+00:00",
+      "file": "WCR-t02.wav",
+      "sha256": "9475bff4e4ec41aa0fd21b7f05c0597523fa21df37fbf16fd14120a35e202067",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:39.011785+00:00",
+      "file": "WCR-t03.wav",
+      "sha256": "a263374598522ccc9acadd635a1060c90379fe321e73f8bcbce8aac6ae86a239",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:40.375042+00:00",
+      "file": "WCR-t04.wav",
+      "sha256": "274ac4f2dcd4f7f1a7587b7087c6d61c296a44f25908d187f5a943c4203203e8",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:42.078657+00:00",
+      "file": "WCR-t05.wav",
+      "sha256": "338be0e6d4d363df67bc79fb6a9690acde51b81c4e8aa626142b89898c3e2ab0",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:43.299735+00:00",
+      "file": "WCR-t06.wav",
+      "sha256": "f0a36806a6eeed4393365f9df505dae2de8193f8bfe1c383d4d48da45e5b27da",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:45.330090+00:00",
+      "file": "WCR-t07.wav",
+      "sha256": "4cd8317e45ccb3969297688d97c952ecdd41cebde2cf68f16d5d7b7b4058192a",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "WCR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the radium. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-03T13:57:47.252663+00:00",
+      "file": "WCR-t08.wav",
+      "sha256": "0f4afbd3aee657568607040dc4e8ac0769f2df9174022ab64edde21ecdeaf0b7",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.17253",
+    "package_balance": 250000
+  }
+}

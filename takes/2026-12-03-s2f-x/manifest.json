@@ -1,0 +1,174 @@
+{
+  "run": "2026-12-03-s2f-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2f-exchange.json",
+  "passages_sha256": "6e4839aa5f1a22875f33289633b496b948c8fd1e8cf7c0d38ac33817eb34cb84",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "33ca4f87d5d01936e89f2b08a0336a26b6c61ad56ce2e10f75475ca45a40b439",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[cocky, ironic, teasing her, pleased with himself] So Sherlock, why's he not a ghost?"
+    ],
+    [
+      "W",
+      "[wistful, gently incredulous, tired, half amused] Are you actually being serious?"
+    ],
+    [
+      "M",
+      "[cocky, mock indignant, on a roll, ironic] Damn right I am. When am I not serious? Not that I think he's a ghost. That's insane. But why not? Who makes the rules? God?"
+    ],
+    [
+      "W",
+      "[thoughtful, quiet, wistful, curious, not accusing] Why did you say he was robbed?"
+    ],
+    [
+      "M",
+      "[a shrug, cocky, airy] Because."
+    ],
+    [
+      "M",
+      "[quieter, half serious, the bravado slipping a little] You gotta stick with your kind."
+    ],
+    [
+      "W",
+      "[gently sceptical, wistful, puzzled, not accusing] What? You think his being beaten up has some moral agenda?"
+    ],
+    [
+      "M",
+      "[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? The boys are none too gentle themselves."
+    ],
+    [
+      "W",
+      "[weary, wistful, gently reasonable, a little sad] They're gangsters, what do you expect? Street violence is the most likely explanation."
+    ],
+    [
+      "M",
+      "[cocky, ironic, a teasing challenge, grinning] But a ghost isn't?"
+    ],
+    [
+      "W",
+      "[quiet, wistful, dry, a tired smile] Occam's razor."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[cocky, ironic, teasing her, pleased with himself] So Sherlock, why's he not a ghost?<|speaker:1|>[wistful, gently incredulous, tired, half amused] Are you actually being serious?<|speaker:0|>[cocky, mock indignant, on a roll, ironic] Damn right I am. When am I not serious? Not that I think he's a ghost. That's insane. But why not? Who makes the rules? God?<|speaker:1|>[thoughtful, quiet, wistful, curious, not accusing] Why did you say he was robbed?<|speaker:0|>[a shrug, cocky, airy] Because.<|speaker:0|>[quieter, half serious, the bravado slipping a little] You gotta stick with your kind.<|speaker:1|>[gently sceptical, wistful, puzzled, not accusing] What? You think his being beaten up has some moral agenda?<|speaker:0|>[cocky, matter of fact, man of the world] We don't take care of anyone here. You know what I mean? The boys are none too gentle themselves.<|speaker:1|>[weary, wistful, gently reasonable, a little sad] They're gangsters, what do you expect? Street violence is the most likely explanation.<|speaker:0|>[cocky, ironic, a teasing challenge, grinning] But a ghost isn't?<|speaker:1|>[quiet, wistful, dry, a tired smile] Occam's razor.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "46.02271",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-03T07:06:24.289618+00:00",
+      "file": "X-t01.wav",
+      "sha256": "eb4bc14a35c91bdf97cad0f748ce0e0398024730ce2106fb0b229ef492387276",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-03T07:06:31.116988+00:00",
+      "file": "X-t02.wav",
+      "sha256": "a6b67247d855f9b09a31cd4737ecfefa2d628ad29d6fa5ed73ab3ded6dea2931",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-03T07:06:37.550364+00:00",
+      "file": "X-t03.wav",
+      "sha256": "2c85998f0a9710d21a83f031b1ccba892e758f97c2e2c41eb6c590d0ad15ef0a",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-03T07:06:45.171994+00:00",
+      "file": "X-t04.wav",
+      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-03T07:06:53.092383+00:00",
+      "file": "X-t05.wav",
+      "sha256": "ef8167804e3bed5e38c68c4292f749e77edeb62887f14a31308a9b566dee9971",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-03T07:06:59.038904+00:00",
+      "file": "X-t06.wav",
+      "sha256": "45cc0a7bee6e76208c6910a14cb86a8696182c4143c609947a5e32b55cb3ffc8",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-03T07:07:05.929810+00:00",
+      "file": "X-t07.wav",
+      "sha256": "dc504f01003e66d0695798c130d1f019c98d352335834f524d12ccc925f95971",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-03T07:07:11.894722+00:00",
+      "file": "X-t08.wav",
+      "sha256": "1400180b1fcb164285a18adeeab0a95d3bef42908034658e99e76106def19b84",
+      "input_bytes": 1175,
+      "cost_usd_estimated": 0.01175,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "46.02271",
+    "package_balance": 250000
+  }
+}

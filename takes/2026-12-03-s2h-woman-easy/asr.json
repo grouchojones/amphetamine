@@ -1,0 +1,338 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WES-t01.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "154366b2-27e9-4c57-87c5-fe48945099a6",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "Ha"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "just"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "want"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "some"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "easy"
+        },
+        {
+          "end": 3.28,
+          "start": 2.16,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] Ha. You just want some [emphasis] easy spirituality."
+    },
+    "WES-t02.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d9ee450f-f6c7-491b-b1ca-2995a898c691",
+      "segments": [
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "just"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "want"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "some"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "easy"
+        },
+        {
+          "end": 3.36,
+          "start": 2.24,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] You just want some easy spirituality."
+    },
+    "WES-t03.wav": {
+      "duration": 3.575875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "eb768c79-e859-4676-a0cd-abe96768c7ab",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "just"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "want"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "some"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "easy"
+        },
+        {
+          "end": 3.2,
+          "start": 2.16,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] You just want some [emphasis] easy spirituality."
+    },
+    "WES-t04.wav": {
+      "duration": 3.901,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3baa6926-905c-4a29-b2ea-e897acf61f05",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "Ha"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "just"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "want"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "some"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "easy"
+        },
+        {
+          "end": 3.52,
+          "start": 2.4,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] Ha. You just want some [emphasis] easy spirituality."
+    },
+    "WES-t05.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b8a30f2c-ea0a-4c1c-8fad-23cfba9dbb4c",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "just"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "want"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "some"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "easy"
+        },
+        {
+          "end": 3.36,
+          "start": 2.24,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] You just want some easy spirituality."
+    },
+    "WES-t06.wav": {
+      "duration": 3.7616875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c0cedc10-311b-44fd-928d-022817d6c81c",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "Ha"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "You"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "just"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "want"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "some"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "easy"
+        },
+        {
+          "end": 3.28,
+          "start": 2.16,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] Ha. You just want some easy spirituality."
+    },
+    "WES-t07.wav": {
+      "duration": 3.622375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "28b3f511-689b-457d-b1a3-e69d20c6c73d",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "You"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "just"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "want"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "some"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "easy"
+        },
+        {
+          "end": 2.88,
+          "start": 1.84,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] You just want some easy spirituality."
+    },
+    "WES-t08.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "08e7a323-72ab-4ac7-8135-dd605a784121",
+      "segments": [
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "just"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "want"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "some"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "easy"
+        },
+        {
+          "end": 3.36,
+          "start": 2.24,
+          "text": "spirituality"
+        }
+      ],
+      "text": "[chuckle] You just want some easy spirituality."
+    }
+  }
+}

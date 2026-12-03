@@ -1,0 +1,288 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WBB-t01.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8f4ab653-355f-4225-8446-d6e31bddc153",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "And"
+        },
+        {
+          "end": 0.96,
+          "start": 0.24,
+          "text": "Banquo's"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "your"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "delivery"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo's your delivery boy."
+    },
+    "WBB-t02.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c5c413bf-d5f2-4a3d-8a24-2308cbf7fc8c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "And"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "Banquo's"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "your"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "delivery"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo's your delivery boy."
+    },
+    "WBB-t03.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "882972f4-6958-4284-a218-f443d4cf578f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "And"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "Banquo"
+        },
+        {
+          "end": 0.72,
+          "start": 0.72,
+          "text": "is"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "your"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "delivery"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo is your delivery boy."
+    },
+    "WBB-t04.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "221ab49a-2605-463c-b9c4-64a983324b48",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "And"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "Banquo's"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "your"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "delivery"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo's your delivery boy."
+    },
+    "WBB-t05.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e4d7d654-1ab7-46ce-92c6-4a35a927f559",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "And"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "Banquo's"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "your"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "delivery"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo's your delivery boy."
+    },
+    "WBB-t06.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "272804a6-f63c-4146-afed-8b03aa8c348d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "And"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "Banquo's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "your"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "delivery"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo's your delivery boy."
+    },
+    "WBB-t07.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aa28f6ee-0389-4561-b415-ea1bad9c0d2e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "And"
+        },
+        {
+          "end": 0.88,
+          "start": 0.24,
+          "text": "Banquo's"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "your"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "delivery"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo's your delivery boy."
+    },
+    "WBB-t08.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "598e51e2-323a-4a8f-965f-6830439b7ac6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "And"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "Banquo's"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "your"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "delivery"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "boy"
+        }
+      ],
+      "text": "And Banquo's your delivery boy."
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2H-01-t01.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5694fa39-ad96-4287-83fb-73a931e701ae",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "help"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "questions"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "I"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose?"
+    },
+    "S2H-01-t02.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f0713436-42d0-4f46-aec9-a60885228725",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "help"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "questions"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "I"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose?"
+    },
+    "S2H-01-t03.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1e2ec43c-975e-435c-b010-712301c76dd6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "help"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "with"
+        },
+        {
+          "end": 0.96,
+          "start": 0.96,
+          "text": "the"
+        },
+        {
+          "end": 1.6,
+          "start": 0.96,
+          "text": "questions"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "I"
+        },
+        {
+          "end": 2.4,
+          "start": 1.76,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose."
+    },
+    "S2H-01-t04.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b836aa51-5603-4d06-8288-68ed326b0361",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "help"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "questions"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "I"
+        },
+        {
+          "end": 2.16,
+          "start": 1.52,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose?"
+    },
+    "S2H-01-t05.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b78e706f-2683-49a3-9a0d-ce043c321b75",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "help"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "with"
+        },
+        {
+          "end": 0.8,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "questions"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "I"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose?"
+    },
+    "S2H-01-t06.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c9f2c5f7-2eed-4951-bf18-9069446ff759",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "help"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "with"
+        },
+        {
+          "end": 0.8,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "questions"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "I"
+        },
+        {
+          "end": 2.16,
+          "start": 1.52,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose."
+    },
+    "S2H-01-t07.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3101b07c-242e-4369-8363-472eeda22cda",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "help"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "questions"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "I"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose?"
+    },
+    "S2H-01-t08.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b848e154-7f6d-4425-ad89-a8f348b79065",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "want"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "help"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "questions"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "I"
+        },
+        {
+          "end": 2.16,
+          "start": 1.52,
+          "text": "pose"
+        }
+      ],
+      "text": "You want help with the questions I pose?"
+    }
+  }
+}
