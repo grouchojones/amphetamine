@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-promo-blurb-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.82353",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a hint of mischief] Who is the ghost? Amphetamine. A ghost story. A room, in London. 1998. New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:13:58.767261+00:00",
+      "file": "PROMO-BLURB-t01.wav",
+      "sha256": "0a482e56e7cb8c03681daff0fac461fe36dc0ab59842c771ed6e45fe7254ecb8",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a hint of mischief] Who is the ghost? Amphetamine. A ghost story. A room, in London. 1998. New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:14:02.281169+00:00",
+      "file": "PROMO-BLURB-t02.wav",
+      "sha256": "6ed6409d55b95cae30069ad9842271ee281a703694e5967db4d8dd03e181608b",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a hint of mischief] Who is the ghost? Amphetamine. A ghost story. A room, in London. 1998. New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:14:04.424168+00:00",
+      "file": "PROMO-BLURB-t03.wav",
+      "sha256": "59393ff2b8c7244ab9d4f6d616526755488d47c691a07544a8a7cd7032a5b510",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a hint of mischief] Who is the ghost? Amphetamine. A ghost story. A room, in London. 1998. New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:14:06.958426+00:00",
+      "file": "PROMO-BLURB-t04.wav",
+      "sha256": "31bd84f6e2d393bd486ee3021f920c5f73a4d256a81e77e38a0faa61778d5993",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a hint of mischief] Who is the ghost? Amphetamine. A ghost story. A room, in London. 1998. New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:14:09.527350+00:00",
+      "file": "PROMO-BLURB-t05.wav",
+      "sha256": "73d8c116f8e2ad8a839dcec6b3bf773adc3873aa4766e3df7766ef90c80cd9ef",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a hint of mischief] Who is the ghost? Amphetamine. A ghost story. A room, in London. 1998. New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:14:11.921262+00:00",
+      "file": "PROMO-BLURB-t06.wav",
+      "sha256": "7fa6ef454bb8fcbbd6d5499dfc7cfe6d8992c930d46a14aa8dabe48a5a1a6e1a",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00183,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.82353",
+    "package_balance": 250000
+  }
+}

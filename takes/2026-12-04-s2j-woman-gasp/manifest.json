@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-04-s2j-woman-gasp",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "44.87991",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:00.326459+00:00",
+      "file": "WGS-t01.wav",
+      "sha256": "4d3cbb94ce8d35b266b2d14716e6a50666e9a925aadf92fb5aff02e47d66409b",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:03.103036+00:00",
+      "file": "WGS-t02.wav",
+      "sha256": "b26cb4d9b6ab9596f91862439f9c46875f21ae83404f504910e2e17da9c10752",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:03.628413+00:00",
+      "file": "WGS-t03.wav",
+      "sha256": "e4592fdfb9acd84ce93e1684c79bb304f51c4f5588512370c992d1216a02fb00",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:04.044684+00:00",
+      "file": "WGS-t04.wav",
+      "sha256": "3822a7b6663962744826fd4368cf436b5a6e35776086953bec92fc6fffa08411",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:04.507235+00:00",
+      "file": "WGS-t05.wav",
+      "sha256": "a0c42d009e2709b6e9010eecfef1b604516acb23a82affc32e92ee74396992b4",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:04.874955+00:00",
+      "file": "WGS-t06.wav",
+      "sha256": "2940363466d9db226c26351b994ef61b7c761dcf950dfe96e84b20a6bcfd2ec2",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:05.899140+00:00",
+      "file": "WGS-t07.wav",
+      "sha256": "729f4e498d176069b683d32baadec18a090963d6c6f76f8068aefdbf883f2773",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "WGS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a sharp shocked intake of breath, a gasp, then she turns away]",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T05:58:06.505953+00:00",
+      "file": "WGS-t08.wav",
+      "sha256": "f5bc4be1ce09d1b2f50fc89134ade5dd053865cf963bf69c4eba6e7e8a591730",
+      "input_bytes": 63,
+      "cost_usd_estimated": 0.00063,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "44.87991",
+    "package_balance": 250000
+  }
+}

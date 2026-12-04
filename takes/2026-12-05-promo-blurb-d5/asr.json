@@ -1,0 +1,187 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PD5-t01.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0536d2ca-84e1-4f59-886f-811ec73e5321",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "New"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "every"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "day"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "wherever"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "you"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    },
+    "PD5-t02.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e382ef45-23a9-49f2-91ea-5c0bb28a25b2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "New"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "every"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "day"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "wherever"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "you"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    },
+    "PD5-t03.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9b3b3e88-7a9a-4666-84bf-f9442c82fed2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "New"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "every"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "day"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "wherever"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "you"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    },
+    "PD5-t04.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8b89ff08-6120-4f7d-b63b-be9dbadf4016",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "New"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "every"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "day"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "wherever"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "you"
+        },
+        {
+          "end": 2.4,
+          "start": 2.0,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    }
+  }
+}

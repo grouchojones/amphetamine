@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-04-s2j-woman-dead",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "44.29551",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:32.538241+00:00",
+      "file": "WDD-t01.wav",
+      "sha256": "f02a83092ffb899534a8991d5720a8204b30c2e02d03eb28f8dbfb76d2a01adf",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:36.142620+00:00",
+      "file": "WDD-t02.wav",
+      "sha256": "14b2d0203e3886475b52589e0006fa564d10d352ada77d6bbc50faa9dbc73ff4",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:38.252159+00:00",
+      "file": "WDD-t03.wav",
+      "sha256": "15a8d82170d1140817ebab53d3f05b3c3bf1e39fcaa5e58fb9dffc3024642786",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:40.565211+00:00",
+      "file": "WDD-t04.wav",
+      "sha256": "a43ddae25dc0cbb42a475f290a77ec9f46ef8fd58593367e770b6a6204f88335",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:42.429707+00:00",
+      "file": "WDD-t05.wav",
+      "sha256": "e410b7db7122aabd2f7031483bc32d1350491573b69064cfbbe7212e874fefc3",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:43.911151+00:00",
+      "file": "WDD-t06.wav",
+      "sha256": "0ab39d3711383f4d382b245e807302955a5e22460a23076d17f2b979025ad5fd",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:45.706644+00:00",
+      "file": "WDD-t07.wav",
+      "sha256": "fd271377072939143cdcc70b808ddaa0b5e19d855f6d48215bb45e606349276c",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "WDD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, quiet, faraway, looking out into the night, not a joke] Over there are markets by day. In the week the vans would already be here. Now they're dead.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T07:06:47.136767+00:00",
+      "file": "WDD-t08.wav",
+      "sha256": "11aa03989441bc9b060f18d40b98c6e4ea19b5f07bc28bf7e2f6cbb5e12cd47c",
+      "input_bytes": 158,
+      "cost_usd_estimated": 0.00158,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "44.29551",
+    "package_balance": 250000
+  }
+}

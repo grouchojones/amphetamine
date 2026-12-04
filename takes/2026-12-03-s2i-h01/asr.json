@@ -1,0 +1,283 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2I-01-t01.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1ef4e23d-421e-4df7-b9db-91eed8c1b4bf",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "that"
+        },
+        {
+          "end": 1.68,
+          "start": 0.96,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t02.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "504d276a-c38d-4e88-a80a-bd7123a64afb",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "that"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t03.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "16814d36-3e59-46ad-8c95-ffea5a7af143",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "that"
+        },
+        {
+          "end": 1.36,
+          "start": 0.72,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t04.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cd4820a0-69a0-498c-bc74-ede4daac827b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "that"
+        },
+        {
+          "end": 1.52,
+          "start": 0.8,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t05.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "755b6692-9244-4db1-bce3-778bbcb65d1c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "that"
+        },
+        {
+          "end": 1.36,
+          "start": 0.72,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t06.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cb0bcc93-a881-4372-9314-9d37605a7296",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "that"
+        },
+        {
+          "end": 1.52,
+          "start": 0.8,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t07.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "70c1a3aa-120b-4f30-b45c-8988dcb76364",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "that"
+        },
+        {
+          "end": 1.52,
+          "start": 0.8,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t08.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a964ecdc-69a4-432c-bb9d-13cb3b5842c9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "that"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    }
+  }
+}

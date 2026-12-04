@@ -4,7 +4,7 @@
 import json, sys
 from pathlib import Path
 import requests
-from generate import API, api_key
+from generate import API, api_key, asr_bytes
 key = api_key()
 for d in map(Path, sys.argv[1:]):
     out = {"endpoint": f"POST {API}/v1/asr", "model": "transcribe-1-pro",
@@ -13,7 +13,7 @@ for d in map(Path, sys.argv[1:]):
         r = requests.post(f"{API}/v1/asr", data=out["params"], timeout=180,
                           headers={"Authorization": f"Bearer {key}", "model": out["model"],
                                    "User-Agent": "python-client"},
-                          files={"audio": (p.name, p.read_bytes(), "audio/wav")})
+                          files={"audio": (p.name, asr_bytes(p), "audio/wav")})
         if r.status_code != 200:
             sys.exit(f"{p.name}: {r.status_code} {r.text[:300]}")
         out["results"][p.name] = r.json()

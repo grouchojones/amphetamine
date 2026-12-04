@@ -1,0 +1,204 @@
+{
+  "_source": "Scene 2k (the storm / heat death), script/Amphetamine v4.txt [TAKE] 'A crackling flash of lightning' to the [TAKE] before 'Banquo, you obviously like your philosophy straight.'. Man and Woman from s2k-x t06: every turn in the right voice but 'We do?' (heard in the Man's voice), which is single-voice WDO-t07 (one of two heard as a question; rises 1.3 st; her pitch). t01 rejected: flagged twice at the margin, and all her turns score weakly (her voice drifting toward his). The storm: thunder.strike at -24 (a dense ripping crack 1 dB under, then after 1.6 s a nearer, heavier basso peal than 2a's distant one), 4.5 s before her first line; the director's v4 now has thunder here ('not distant, not close. A basso rumble'). Mine, for veto: the room light falters with the flash (buzz, -33), 'the electricity is palpable'. Beats: 0.9 s after 'Why isn't it here?'; 'Yeah, that's the one.' runs on (0.35 s); 1.6 s for the *Pause.* after 'We're all gonna die.'; tail 2.0 s for the *Pause.* before 'Banquo'. Directions are the engineer's: Woman a step more wistful than 2j, never emphatic; Man contemplative at 'We try too hard.', wired for the butterfly, contemplative for heat death, flat at 'We're all gonna die.', the bluster back for the party line. Mix b, director on mix a: 'i can't hear the thunder. there needs to be a reasonable thud. not loud. rolling.' -> thunder.THUD ('thud' cue) at -19, crack at -25 as before. v4 text: 'old girl', 'Like that butterfly.', 'What's that called?', 'So... what?' from exchange b (s2k-xb) t07, whose Woman turns all read as Woman; 'He's off on one.' from xb t06 (off 6-9 dB over its neighbours; t07's only 3), 'Yeah, that's the one.' from xb t07 ('one' 0.56 s, the line's loudest word after 'Yeah'). Beats: 1.4 s before 'We try too hard.' (was 0.65), 1.0 before 'We do?' (0.65), 0.25 before 'It flaps its wings' (0.65), 0.2 before 'Yeah, that's the one.' (0.65). Mix c, director on mix b: 'the thunder isn't quite right. it's a crash. i want a rolling, liquid sound. a line of dialog, by the storm.' -> no crack, no thud: thunder.roll ('roll' cue, -22), a 6 s swell whose low bands glide, starting 1 s before 'Where is that storm?' and rolling under it; the flash is the light faltering alone (buzz, 1.2 s before her line). Lead 5.0 -> 2.5.",
+  "lead": 2.5,
+  "tail": 2.0,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 90.0,
+  "ghost_room": 1.0,
+  "ghost_away": false,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof_under",
+      -6.5,
+      -32
+    ],
+    [
+      "sfx",
+      "roll",
+      -1.0,
+      -22
+    ],
+    [
+      "sfx",
+      "buzz",
+      -1.2,
+      -33
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-x/X-t06.wav",
+      [
+        [
+          "W",
+          0.04,
+          3.22
+        ]
+      ],
+      0.9
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-xb/X-t07.wav",
+      [
+        [
+          "W",
+          3.96,
+          8.02
+        ]
+      ],
+      1.4
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-x/X-t06.wav",
+      [
+        [
+          "M",
+          8.52,
+          10.1
+        ]
+      ],
+      1.0
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-x/X-t06.wav",
+      [
+        [
+          "W",
+          0.0,
+          0.98,
+          {
+            "file": "takes/2026-12-04-s2k-woman-we-do/WDO-t07.wav",
+            "match": [
+              10.92,
+              11.7
+            ]
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-xb/X-t07.wav",
+      [
+        [
+          "M",
+          11.56,
+          18.9
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-xb/X-t06.wav",
+      [
+        [
+          "W",
+          19.32,
+          21.06
+        ]
+      ],
+      0.25
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-xb/X-t07.wav",
+      [
+        [
+          "M",
+          21.24,
+          24.74
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-x/X-t06.wav",
+      [
+        [
+          "W",
+          25.4,
+          26.9
+        ]
+      ],
+      0.2
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-xb/X-t07.wav",
+      [
+        [
+          "M",
+          26.92,
+          28.5
+        ]
+      ],
+      0.35
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-x/X-t06.wav",
+      [
+        [
+          "M",
+          29.16,
+          38.34
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-xb/X-t07.wav",
+      [
+        [
+          "W",
+          39.24,
+          42.5
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-x/X-t06.wav",
+      [
+        [
+          "M",
+          41.24,
+          44.18
+        ]
+      ],
+      1.6
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2k-x/X-t06.wav",
+      [
+        [
+          "M",
+          44.52,
+          50.1
+        ]
+      ],
+      0.65
+    ]
+  ],
+  "ghost_picks": {}
+}

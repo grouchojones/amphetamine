@@ -1,0 +1,203 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WTF-t01.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0714cd41-a0a3-41a8-90f4-f4e00e701710",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "the"
+        },
+        {
+          "end": 2.8,
+          "start": 1.68,
+          "text": "fuck"
+        }
+      ],
+      "text": "[shocked] What the fuck?"
+    },
+    "WTF-t02.wav": {
+      "duration": 3.390125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6ca8a37f-6466-4b0f-a311-57f127842d1e",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.6,
+          "start": 0.96,
+          "text": "the"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "fuck"
+        }
+      ],
+      "text": "[shocked] [angry] What the fuck?"
+    },
+    "WTF-t03.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6224b83f-cd95-4d6e-a1f1-0afe68ad7b01",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "the"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "fuck"
+        }
+      ],
+      "text": "[angry] What the fuck?"
+    },
+    "WTF-t04.wav": {
+      "duration": 3.808125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "438481ca-d193-4ba3-9419-3dc5e472b0ce",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "the"
+        },
+        {
+          "end": 2.48,
+          "start": 1.84,
+          "text": "fuck"
+        }
+      ],
+      "text": "[angry] What the fuck?"
+    },
+    "WTF-t05.wav": {
+      "duration": 3.1579375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ecd8a136-c37c-4589-bc31-f84aec7680d2",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "the"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "fuck"
+        }
+      ],
+      "text": "[shocked] What the fuck?"
+    },
+    "WTF-t06.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f22c5331-2fa6-4f2a-9b91-24f0c02c4ff0",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.52,
+          "start": 0.88,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 1.6,
+          "text": "fuck"
+        }
+      ],
+      "text": "What the fuck?"
+    },
+    "WTF-t07.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c1798b7f-a412-4071-b24c-481bd88afac9",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "The"
+        },
+        {
+          "end": 2.4,
+          "start": 1.28,
+          "text": "fuck"
+        }
+      ],
+      "text": "[shocked] What? The fuck?"
+    },
+    "WTF-t08.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "77a50af0-7e9a-4947-b10f-199d8ef8bb10",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "the"
+        },
+        {
+          "end": 2.48,
+          "start": 1.76,
+          "text": "fuck"
+        }
+      ],
+      "text": "[shocked] What the [emphasis] fuck?"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "run": "2026-12-05-promo-g3",
+  "tool": "pipeline/promo.py",
+  "tool_sha256": "a1159235ed396896754541109d8f0c29de5f9f0497fdd14fba5b6f619e53de8e",
+  "source": "takes/2026-12-03-stitch-l/continuous.wav",
+  "source_sha256": "43ccdfe7cadbafcfcaa866d654aa4dc0b73e3eba260418d9835b1a2bb38a0665",
+  "blurb": "takes/2026-12-05-promo-blurb-c/blurb.wav",
+  "blurb_db": -19.0,
+  "music_db": -24.0,
+  "siren_db": -27.0,
+  "cuts": [
+    [
+      112.3,
+      122.45,
+      0.4,
+      0.25,
+      0.3
+    ],
+    [
+      38.6,
+      98.9,
+      0.5,
+      0.8,
+      0.0
+    ],
+    [
+      154.5451612903226,
+      162.45,
+      0.4,
+      0.08,
+      0.0
+    ]
+  ],
+  "times_s": {
+    "ghost": 10.450000000000001,
+    "man": 70.75,
+    "blurb": 80.25482993197278,
+    "siren": 100.11804988662131,
+    "cut": 106.31804988662131
+  },
+  "gain": 0.9390623390005152,
+  "length_s": 108.31804988662131
+}

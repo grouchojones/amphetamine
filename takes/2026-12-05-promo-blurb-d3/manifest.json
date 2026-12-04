@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-05-promo-blurb-d3",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "PD3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] A room, in London.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:10.056291+00:00",
+      "file": "PD3-t01.wav",
+      "sha256": "db0cfc2593a98f3dd0e664ea6887c9077a80c2ec51aa2535b72fa7f740c2052e",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "PD3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] A room, in London.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:11.345515+00:00",
+      "file": "PD3-t02.wav",
+      "sha256": "4cf57fbf5f5f6573f421b3c2aba0c7b16605df1f1127459c2454fe46129778a7",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "PD3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] A room, in London.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:12.044286+00:00",
+      "file": "PD3-t03.wav",
+      "sha256": "88daa7447e6f222a29b48db2781dcf07a56edae1b9e89fdf300c82973137b214",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "PD3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] A room, in London.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:12.972017+00:00",
+      "file": "PD3-t04.wav",
+      "sha256": "3ee17183d4ca04bef93eebb506caaf0e70a716f5ec30b68bb7f926b5de51321f",
+      "input_bytes": 143,
+      "cost_usd_estimated": 0.00143,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PB1-t01.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c6b548d9-1d0b-45e6-b04c-ba55ce66725c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "ghost"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "story"
+        }
+      ],
+      "text": "A ghost story."
+    },
+    "PB1-t02.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "676de844-dc27-45e2-9a64-f1790d0f8eda",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "ghost"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "story"
+        }
+      ],
+      "text": "A ghost story."
+    },
+    "PB1-t03.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4366ccaf-6d53-4800-829f-5a8b543dc20e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "ghost"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "story"
+        }
+      ],
+      "text": "A ghost story."
+    },
+    "PB1-t04.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "743be5da-516a-4fa8-9a8d-c446c4f46a45",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "ghost"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "story"
+        }
+      ],
+      "text": "A ghost story."
+    }
+  }
+}

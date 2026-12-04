@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2J-01-t01.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "28babe1c-4d63-4d3a-9b02-4bb7149e2db3",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "what's"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "happening"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "there"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "I"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "don't"
+        },
+        {
+          "end": 3.44,
+          "start": 2.72,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    },
+    "S2J-01-t02.wav": {
+      "duration": 3.390125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aacf450b-fd0e-4fad-b3c5-e3b55b48ef24",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "what's"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "happening"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "there"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "I"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "don't"
+        },
+        {
+          "end": 2.96,
+          "start": 2.24,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    },
+    "S2J-01-t03.wav": {
+      "duration": 3.808125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "46d6a250-4ded-4bda-af07-3114494b05af",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "what's"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "happening"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "there"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "I"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "don't"
+        },
+        {
+          "end": 3.04,
+          "start": 2.32,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    },
+    "S2J-01-t04.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2cc8e46f-6912-41e1-a2a7-2f024054c4a0",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Tell"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "what's"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "happening"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "there"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "I"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "don't"
+        },
+        {
+          "end": 3.04,
+          "start": 2.32,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    },
+    "S2J-01-t05.wav": {
+      "duration": 4.08675,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3affe924-b9c9-4e3d-b7c1-88bf1a0a4d51",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "me"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "what's"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "happening"
+        },
+        {
+          "end": 1.2,
+          "start": 0.88,
+          "text": "there"
+        },
+        {
+          "end": 2.32,
+          "start": 2.32,
+          "text": "I"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "don't"
+        },
+        {
+          "end": 3.28,
+          "start": 2.56,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    },
+    "S2J-01-t06.wav": {
+      "duration": 4.551125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d8a010f0-053a-403f-ae5e-de9b11589381",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Tell"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "what's"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "happening"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "there"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "I"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "don't"
+        },
+        {
+          "end": 3.44,
+          "start": 2.64,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    },
+    "S2J-01-t07.wav": {
+      "duration": 4.644,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "422545b3-6949-48be-8a93-0d2dec00bded",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "what's"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "happening"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "there"
+        },
+        {
+          "end": 2.56,
+          "start": 2.48,
+          "text": "I"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "don't"
+        },
+        {
+          "end": 3.68,
+          "start": 2.88,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    },
+    "S2J-01-t08.wav": {
+      "duration": 3.4365625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4c189f5d-be37-470f-b100-66ecb5b2a244",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "what's"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "happening"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "there"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "I"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "don't"
+        },
+        {
+          "end": 2.96,
+          "start": 2.24,
+          "text": "understand"
+        }
+      ],
+      "text": "Tell me what's happening there. I don't understand."
+    }
+  }
+}

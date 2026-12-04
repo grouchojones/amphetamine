@@ -1,0 +1,203 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WTQ-t01.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7199cbaa-49f7-41dc-a5cf-bfba2c8056f1",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "the"
+        },
+        {
+          "end": 2.72,
+          "start": 2.16,
+          "text": "fuck"
+        }
+      ],
+      "text": "[surprised] [whisper] What the fuck?"
+    },
+    "WTQ-t02.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3a8ed25d-5242-4507-96ba-8643ccff8d08",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 1.6,
+          "text": "fuck"
+        }
+      ],
+      "text": "What the fuck?"
+    },
+    "WTQ-t03.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a9f68d0b-1a62-413d-ae04-9df734b19cb4",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "the"
+        },
+        {
+          "end": 2.08,
+          "start": 1.04,
+          "text": "fuck"
+        }
+      ],
+      "text": "What the fuck?"
+    },
+    "WTQ-t04.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "62c9dc94-b39a-46e4-b630-da0178eb3e6e",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "the"
+        },
+        {
+          "end": 2.32,
+          "start": 1.2,
+          "text": "fuck"
+        }
+      ],
+      "text": "[whisper] What the fuck?"
+    },
+    "WTQ-t05.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3314e0a4-2bfa-4c00-9814-1e3355f5b620",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "the"
+        },
+        {
+          "end": 2.08,
+          "start": 1.12,
+          "text": "fuck"
+        }
+      ],
+      "text": "What the fuck?"
+    },
+    "WTQ-t06.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3e099ae4-f8d0-4ed6-a79e-bee03add3a7d",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "the"
+        },
+        {
+          "end": 2.32,
+          "start": 1.12,
+          "text": "fuck"
+        }
+      ],
+      "text": "What the fuck?"
+    },
+    "WTQ-t07.wav": {
+      "duration": 3.204375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "80b690c2-5599-4194-bd7b-3754ff81d816",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "the"
+        },
+        {
+          "end": 2.8,
+          "start": 1.68,
+          "text": "fuck"
+        }
+      ],
+      "text": "What the fuck?"
+    },
+    "WTQ-t08.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "426a0e7a-1a29-4c65-8e08-dd386dc113de",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "the"
+        },
+        {
+          "end": 2.32,
+          "start": 1.12,
+          "text": "fuck"
+        }
+      ],
+      "text": "What the fuck?"
+    }
+  }
+}

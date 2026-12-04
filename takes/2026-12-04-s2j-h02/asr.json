@@ -1,0 +1,563 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2J-02-t01.wav": {
+      "duration": 4.4118125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4c778331-187b-457c-a068-fdd5e10ba92d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "so"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "quiet"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "out"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "there"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "with"
+        },
+        {
+          "end": 2.4,
+          "start": 2.4,
+          "text": "a"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "rave"
+        },
+        {
+          "end": 3.28,
+          "start": 2.96,
+          "text": "going"
+        },
+        {
+          "end": 3.6,
+          "start": 3.28,
+          "text": "on"
+        }
+      ],
+      "text": "Why is it so quiet out there, with a rave going on?"
+    },
+    "S2J-02-t02.wav": {
+      "duration": 4.644,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b5842123-eec6-460b-8a65-4cde63058b52",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "so"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "quiet"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "out"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "there"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "with"
+        },
+        {
+          "end": 2.56,
+          "start": 2.48,
+          "text": "a"
+        },
+        {
+          "end": 3.04,
+          "start": 2.56,
+          "text": "rave"
+        },
+        {
+          "end": 3.36,
+          "start": 3.04,
+          "text": "going"
+        },
+        {
+          "end": 3.68,
+          "start": 3.36,
+          "text": "on"
+        }
+      ],
+      "text": "[low voice] Why is it so quiet out there, with a rave going on?"
+    },
+    "S2J-02-t03.wav": {
+      "duration": 4.4118125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a444acd4-8e22-4050-9493-271f2be3123a",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Why"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "it"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "so"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "quiet"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "out"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "there"
+        },
+        {
+          "end": 2.8,
+          "start": 2.64,
+          "text": "with"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "a"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "rave"
+        },
+        {
+          "end": 3.68,
+          "start": 3.36,
+          "text": "going"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "on"
+        }
+      ],
+      "text": "Why is it so quiet out there [pause] with a rave going on?"
+    },
+    "S2J-02-t04.wav": {
+      "duration": 3.7616875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e8a3aa38-093c-4bcc-8f82-ec44bd3f2633",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Why"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "so"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "quiet"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "out"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "there"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "with"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "a"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "rave"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "going"
+        },
+        {
+          "end": 3.12,
+          "start": 2.8,
+          "text": "on"
+        }
+      ],
+      "text": "Why is it so quiet out there with a rave going on?"
+    },
+    "S2J-02-t05.wav": {
+      "duration": 3.5294375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "82cd1b19-66fc-48a7-9ef5-218ffd997328",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "so"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "quiet"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "out"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "there"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "with"
+        },
+        {
+          "end": 2.08,
+          "start": 2.08,
+          "text": "a"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "rave"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "going"
+        },
+        {
+          "end": 3.12,
+          "start": 2.88,
+          "text": "on"
+        }
+      ],
+      "text": "Why is it so quiet out there with a rave going on?"
+    },
+    "S2J-02-t06.wav": {
+      "duration": 3.8545625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e0350a68-1d17-4fea-b89e-ce7ceff122c9",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "so"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "quiet"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "out"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "there"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "with"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "a"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "rave"
+        },
+        {
+          "end": 3.2,
+          "start": 2.88,
+          "text": "going"
+        },
+        {
+          "end": 3.52,
+          "start": 3.2,
+          "text": "on"
+        }
+      ],
+      "text": "Why is it so quiet out there [pause] with a rave going on?"
+    },
+    "S2J-02-t07.wav": {
+      "duration": 3.5294375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "77be475c-7ab1-4336-b8b0-7ee5083ffe74",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "it"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "so"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "quiet"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "out"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "there"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "with"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "a"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "rave"
+        },
+        {
+          "end": 2.8,
+          "start": 2.56,
+          "text": "going"
+        },
+        {
+          "end": 3.04,
+          "start": 2.8,
+          "text": "on"
+        }
+      ],
+      "text": "Why is it so quiet out there, with a rave going on?"
+    },
+    "S2J-02-t08.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "09db839d-29ab-42ba-af3a-1e84f4dbae5f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Why"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "so"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "quiet"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "out"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "there"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "with"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "a"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "rave"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "going"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "on"
+        }
+      ],
+      "text": "Why is it so quiet out there with a rave going on?"
+    }
+  }
+}

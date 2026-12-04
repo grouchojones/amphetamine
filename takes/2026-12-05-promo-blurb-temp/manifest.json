@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-05-promo-blurb-temp",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.85947",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a little amused] Amphetamine. A ghost story. London, before dawn, summer 1998.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:10:59.902513+00:00",
+      "file": "PROMO-BLURB-t01.wav",
+      "sha256": "bdbf4c062aadfcc3d9582afe1f304083130f2cb44fd841b7b043005a59313b87",
+      "input_bytes": 126,
+      "cost_usd_estimated": 0.00126,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a little amused] Amphetamine. A ghost story. London, before dawn, summer 1998.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:11:01.532669+00:00",
+      "file": "PROMO-BLURB-t02.wav",
+      "sha256": "a16865b7aa564ab93a506b649c4c475710c4ea48e1a24fa49cc196502014edc6",
+      "input_bytes": 126,
+      "cost_usd_estimated": 0.00126,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a little amused] Amphetamine. A ghost story. London, before dawn, summer 1998.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:11:03.924882+00:00",
+      "file": "PROMO-BLURB-t03.wav",
+      "sha256": "7ac2b950cacfe5acbf251511b89df96e7219bec2f33c8f83638a10bf6a357990",
+      "input_bytes": 126,
+      "cost_usd_estimated": 0.00126,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "PROMO-BLURB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[calm, low, intimate, unhurried, a storyteller, a little amused] Amphetamine. A ghost story. London, before dawn, summer 1998.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:11:05.650883+00:00",
+      "file": "PROMO-BLURB-t04.wav",
+      "sha256": "cae455d754377791202377605a29f839ecce080f26bc3d255592f943576cb6ac",
+      "input_bytes": 126,
+      "cost_usd_estimated": 0.00126,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.85947",
+    "package_balance": 250000
+  }
+}

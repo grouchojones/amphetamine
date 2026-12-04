@@ -14,9 +14,14 @@ ap = argparse.ArgumentParser(); ap.add_argument("base"); ap.add_argument("sectio
 ap.add_argument("--overlap", type=float, default=2.0, help="bed overlap at every join"); ap.add_argument("--label", required=True); a = ap.parse_args()
 J = lambda p: json.loads((ROOT / p / "manifest.json").read_text(encoding="utf-8")); H = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
 A, _ = sf.read(ROOT / a.base)
+KEEP = {"siren_pass": lambda c: sfx.siren_pass(sr, c[3], **(c[4] if len(c) > 4 else {}))}   # other sfx a section may carry, re-made exactly
 def nodoof(d):
-    m = J(d); assert [s["cue"] for s in m["sfx"]] in (["doof"], ["doof_under"]), "stem-sfx must hold only the doof"
-    x, _ = sf.read(ROOT / d / "scene.wav"); s, _ = sf.read(ROOT / d / "stem-sfx.wav"); return x - s, m
+    m = J(d); cs = [s["cue"] for s in m["sfx"]]; assert cs[0] in ("doof", "doof_under") and cs.count("doof") + cs.count("doof_under") == 1 and all(c in KEEP for c in cs[1:]), "stem-sfx: the doof plus only sfx in KEEP"
+    x, _ = sf.read(ROOT / d / "scene.wav"); s, _ = sf.read(ROOT / d / "stem-sfx.wav"); y = x - s
+    cue = {c[1]: c for c in m["cues"]["cues"] if c[0] == "sfx"}
+    for p in m["sfx"][1:]:   # the stem held these too: put them back (synthesised, so identical to the mix's: residual -95 dB on 2j)
+        z = KEEP[p["cue"]](cue[p["cue"]]) * m["final_gain"]; i = int(p["at_s"] * sr); j0 = max(0, -i); i = max(i, 0); k = max(0, min(len(z) - j0, len(y) - i)); y[i:i + k] += z[j0:j0 + k]
+    return y, m
 S = [nodoof(d) for d in a.sections]; mb = S[0][1]
 assert mb["sfx"][0]["cue"] == "doof" and mb["cues"]["cues"][0][3] == -25 and all(m["cues"]["cues"][0][3] == -32 for _, m in S[1:])   # first: -25 at full, settles 7 dB; the rest: the settled level
 assert all(abs(m["final_gain"] - mb["final_gain"]) < 1e-6 for _, m in S)

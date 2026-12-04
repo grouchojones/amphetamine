@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-05-promo-blurb-d1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "PD1",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Amphetamine.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:09.862281+00:00",
+      "file": "PD1-t01.wav",
+      "sha256": "4e089ceb51f899eee5f64795ed2bb7329b7d2631d6ebd5cf4316feeca1a2491e",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "PD1",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Amphetamine.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:11.599083+00:00",
+      "file": "PD1-t02.wav",
+      "sha256": "8d87bde72b5b83e1a6f81c3e0a949947360f91cb3c4131a085157a77e4e48b8a",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "PD1",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Amphetamine.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:12.142876+00:00",
+      "file": "PD1-t03.wav",
+      "sha256": "ea5bafdad2523fb8af9513b2fe88781c4fa2c9ac1f4f96b09506de67a0f8cbde",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "PD1",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Amphetamine.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:12.924780+00:00",
+      "file": "PD1-t04.wav",
+      "sha256": "62a5dd889c4b4385d1c180762c9b3dfa54dcc7e20ffb412285ec6122ef3bd1bf",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  }
+}

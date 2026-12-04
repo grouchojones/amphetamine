@@ -1,0 +1,243 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WIF-t01.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e4b8b382-cbcd-443b-8f44-b4f9a2981a1d",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "know"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "you're"
+        },
+        {
+          "end": 2.32,
+          "start": 0.96,
+          "text": "infuriating"
+        }
+      ],
+      "text": "[laughing tone] You know you're infuriating."
+    },
+    "WIF-t02.wav": {
+      "duration": 2.55425,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ec2c7943-05b9-4a8d-95ba-e397a5b04838",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "You"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "know"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "you're"
+        },
+        {
+          "end": 2.0,
+          "start": 0.8,
+          "text": "infuriating"
+        }
+      ],
+      "text": "You know you're infuriating."
+    },
+    "WIF-t03.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "20b9229b-a149-4ea0-9e48-e6edd2e47a31",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "know"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "you're"
+        },
+        {
+          "end": 1.76,
+          "start": 0.64,
+          "text": "infuriating"
+        }
+      ],
+      "text": "You know you're infuriating."
+    },
+    "WIF-t04.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5464f1b3-667d-4d9e-96fd-5ce683ccc933",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "You"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "know"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "you're"
+        },
+        {
+          "end": 2.4,
+          "start": 1.2,
+          "text": "infuriating"
+        }
+      ],
+      "text": "[chuckle] You know you're infuriating."
+    },
+    "WIF-t05.wav": {
+      "duration": 3.808125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "370b35ec-d836-4868-9cd0-e3da99834c57",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "You"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "know"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "you're"
+        },
+        {
+          "end": 3.36,
+          "start": 1.92,
+          "text": "infuriating"
+        }
+      ],
+      "text": "[laughing] You know you're [emphasis] infuriating."
+    },
+    "WIF-t06.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "532e267b-d016-4d32-99cb-6480a2ae4abb",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "You"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "know"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "you're"
+        },
+        {
+          "end": 2.32,
+          "start": 1.12,
+          "text": "infuriating"
+        }
+      ],
+      "text": "[chuckle] You know you're infuriating."
+    },
+    "WIF-t07.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ea8f67f5-2644-453e-b651-443c4fa61a08",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "You"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "know"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "you're"
+        },
+        {
+          "end": 2.16,
+          "start": 0.8,
+          "text": "infuriating"
+        }
+      ],
+      "text": "You know you're infuriating."
+    },
+    "WIF-t08.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "679f52c9-3af0-40a6-b1ce-e75a28f4c512",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "know"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "you're"
+        },
+        {
+          "end": 1.68,
+          "start": 0.56,
+          "text": "infuriating"
+        }
+      ],
+      "text": "You know you're infuriating."
+    }
+  }
+}

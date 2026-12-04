@@ -1,0 +1,156 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WGS-t01.wav": {
+      "duration": 8.823625,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "3ed21a45-9386-4813-afa8-a94a3c3d6569",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 0.0,
+          "text": "はぁ"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "はぁ"
+        },
+        {
+          "end": 2.72,
+          "start": 2.08,
+          "text": "はぁ"
+        },
+        {
+          "end": 7.36,
+          "start": 5.92,
+          "text": "はぁ"
+        },
+        {
+          "end": 7.84,
+          "start": 7.84,
+          "text": "はぁ"
+        },
+        {
+          "end": 7.84,
+          "start": 7.84,
+          "text": "はぁ"
+        },
+        {
+          "end": 7.84,
+          "start": 7.84,
+          "text": "はぁ"
+        },
+        {
+          "end": 7.84,
+          "start": 7.84,
+          "text": "はぁ"
+        },
+        {
+          "end": 8.8,
+          "start": 7.84,
+          "text": "はぁ"
+        }
+      ],
+      "text": "[2秒間、激しく息を吐く]はぁ、はぁ、はぁ、はぁ、はぁ、はぁ、はぁ、はぁ、はぁ。"
+    },
+    "WGS-t02.wav": {
+      "duration": 0.5573125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "ac46dc72-e66c-4c2e-b872-9241b44725aa",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "はっ"
+        }
+      ],
+      "text": "[驚き]はっ！"
+    },
+    "WGS-t03.wav": {
+      "duration": 0.6501875,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "e72bd2ef-f294-4885-9e53-7ec2ec5a4304",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "あっ"
+        }
+      ],
+      "text": "[驚き]あっ！"
+    },
+    "WGS-t04.wav": {
+      "duration": 1.2075,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "e21afcd0-5925-4ca0-b704-04508ac5969f",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 0.0,
+          "text": "はぁ"
+        }
+      ],
+      "text": "[吸気音]はぁ…"
+    },
+    "WGS-t05.wav": {
+      "duration": 0.5573125,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "5bf4ddb8-d565-4fa0-918f-e33214646cc9",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "啊"
+        }
+      ],
+      "text": "[惊愕]啊？"
+    },
+    "WGS-t06.wav": {
+      "duration": 4.365375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "08bfba1e-a958-4d73-a0e8-c6cf85185a96",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "啊"
+        }
+      ],
+      "text": "[惊讶]啊？[急促的喘息声]"
+    },
+    "WGS-t07.wav": {
+      "duration": 1.300375,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "8340c780-4a47-4608-bed6-e3f3d79b8846",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "あっ"
+        }
+      ],
+      "text": "[驚き]あっ！[息を吸う音]"
+    },
+    "WGS-t08.wav": {
+      "duration": 7.8019375,
+      "language_code": "en",
+      "request_id": "7a7c4c94-1892-45b7-bff7-0fe1c544f8de",
+      "segments": [],
+      "text": "[8秒続く：喘ぐ]"
+    }
+  }
+}

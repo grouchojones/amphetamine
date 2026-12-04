@@ -1,0 +1,128 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WGA-t01.wav": {
+      "duration": 0.5573125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "06081a89-dedd-4943-97d9-a8afa4aff2b6",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "はっ"
+        }
+      ],
+      "text": "[驚き]はっ！"
+    },
+    "WGA-t02.wav": {
+      "duration": 0.696625,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "3c68d8f2-0802-4887-abaa-b5b251b7d46c",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "あっ"
+        }
+      ],
+      "text": "[驚き]あっ！"
+    },
+    "WGA-t03.wav": {
+      "duration": 1.579,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "8636e029-7b11-49a0-a692-eb638184ac2a",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 0.16,
+          "text": "あっ"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "はぁ"
+        }
+      ],
+      "text": "[驚き]あっ！[ため息]はぁ…"
+    },
+    "WGA-t04.wav": {
+      "duration": 0.7895,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "bf1b9cfe-93c2-4a11-b207-2e65d93de408",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "啊"
+        }
+      ],
+      "text": "[惊吓]啊！"
+    },
+    "WGA-t05.wav": {
+      "duration": 0.60375,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "3fd55e90-2c25-4263-b976-43f21b8c4945",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "はっ"
+        }
+      ],
+      "text": "[驚き]はっ！"
+    },
+    "WGA-t06.wav": {
+      "duration": 0.7430625,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "4daa7d34-a8e2-4390-bf0a-e084d6022357",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "あっ"
+        }
+      ],
+      "text": "[驚き]あっ！"
+    },
+    "WGA-t07.wav": {
+      "duration": 0.60375,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "7c017f78-a05c-45a6-9baf-f012c7fe2378",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "あっ"
+        }
+      ],
+      "text": "[驚き]あっ！"
+    },
+    "WGA-t08.wav": {
+      "duration": 0.8359375,
+      "language": "Chinese",
+      "language_code": "zh",
+      "request_id": "5e8ce273-b54f-4b7a-8072-383fd2272d01",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "啊"
+        }
+      ],
+      "text": "[惊愕]啊！"
+    }
+  }
+}

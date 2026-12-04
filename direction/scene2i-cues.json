@@ -1,0 +1,221 @@
+{
+  "_source": "Scene 2i (no fucking spoon), script/Amphetamine v4.txt [TAKE] 'The GHOST remains silent. After a while the WOMAN smiles.' to the [TAKE] before 'The WOMAN looks outside and gasps.'. Man and Woman from s2i-x t06 (every turn in the right voice, and the only take where the transcriber does not hear 'Fuck you' as angry); his laughing 'That's the spirit!' and '(Laughing.) Innit?' from t03 (also all in the right voice, both heard laughing). Her '(Laughing.) You know you're infuriating?' single-voice, WIF-t01.wav (laughing, fond: darkest, lowest of the laughing takes), 1 dB under. The Ghost single-voice in his whisper, nearest S2-06. Woman a step more wistful; Man on a roll, 'Energy all the way down.' a touch of real wonder (engineer's suggestion). Beats: the Ghost's silence 'after a while' (lead 3 s); 0.8 s as the Man grins; 0.8 s as he holds up his hand. Tail 1.5 s: the gasp opens the next section.",
+  "lead": 3.0,
+  "tail": 1.5,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 100.0,
+  "ghost_room": 1.0,
+  "ghost_away": false,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof_under",
+      -6.5,
+      -32
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "W",
+          0,
+          2.82
+        ]
+      ],
+      0.8
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          3.4,
+          4.5
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "W",
+          5.08,
+          6.66
+        ]
+      ],
+      0.8
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          7.0,
+          18.02
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          18.6,
+          20.98
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          21.4,
+          25.14
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "W",
+          25.64,
+          30.18
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          30.6,
+          42.34
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-03-s2i-h01/S2I-01-t04.wav",
+      0.65,
+      -19.6
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          44.52,
+          46.02,
+          {
+            "file": "takes/2026-12-03-s2i-x/X-t03.wav",
+            "match": [
+              42.44,
+              43.94
+            ]
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "W",
+          44.44,
+          48.42
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          48.68,
+          54.26
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "W",
+          0.0,
+          2.74,
+          {
+            "file": "takes/2026-12-03-s2i-woman-infuriating/WIF-t01.wav",
+            "match": [
+              54.6,
+              56.82
+            ],
+            "offset_db": -1.0
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-03-s2i-x/X-t06.wav",
+      [
+        [
+          "M",
+          60.04,
+          60.74,
+          {
+            "file": "takes/2026-12-03-s2i-x/X-t03.wav",
+            "match": [
+              57.0,
+              57.86
+            ]
+          }
+        ]
+      ],
+      0.65
+    ]
+  ],
+  "ghost_picks": {
+    "01": {
+      "file": "takes/2026-12-03-s2i-h01/S2I-01-t04.wav",
+      "distance": 3.71,
+      "end_rise_st": -1.7,
+      "level": -19.6,
+      "candidates": 16
+    }
+  }
+}

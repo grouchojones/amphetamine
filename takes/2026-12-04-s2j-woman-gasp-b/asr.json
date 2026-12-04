@@ -1,0 +1,95 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WGB-t01.wav": {
+      "duration": 0.7895,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "59a60395-2824-4922-8252-b6883a011f69",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "はっ"
+        }
+      ],
+      "text": "[驚き]はっ！"
+    },
+    "WGB-t02.wav": {
+      "duration": 1.39325,
+      "language_code": "en",
+      "request_id": "c6bf3df7-c324-4289-8fcc-028acf14b933",
+      "segments": [],
+      "text": "[吸気音]"
+    },
+    "WGB-t03.wav": {
+      "duration": 1.7183125,
+      "language_code": "en",
+      "request_id": "5ea50433-1ea4-4c75-8fad-56a6063d4c30",
+      "segments": [],
+      "text": "[3秒続く：ため息]"
+    },
+    "WGB-t04.wav": {
+      "duration": 2.322,
+      "language_code": "en",
+      "request_id": "2a21c779-f95c-4334-a0b0-cfbfa3b7ed0a",
+      "segments": [],
+      "text": "[4秒続く：荒い息遣い]"
+    },
+    "WGB-t05.wav": {
+      "duration": 1.068125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "f906ace4-3fd3-49d0-b9a2-5a60b97baced",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "はっ"
+        }
+      ],
+      "text": "[驚き]はっ！"
+    },
+    "WGB-t06.wav": {
+      "duration": 3.0650625,
+      "language_code": "en",
+      "request_id": "c23fff0e-8707-441b-9a1e-8f3fa88356b1",
+      "segments": [],
+      "text": "[2秒続く：驚きで息をのむ]"
+    },
+    "WGB-t07.wav": {
+      "duration": 0.9288125,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "00361225-a1c6-4de4-a1dd-d3bc9fef5c24",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "あっ"
+        }
+      ],
+      "text": "[驚き]あっ！"
+    },
+    "WGB-t08.wav": {
+      "duration": 1.2075,
+      "language": "Japanese",
+      "language_code": "ja",
+      "request_id": "64db43f6-7769-4346-91ec-416b36cab01f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "あっ"
+        }
+      ],
+      "text": "[驚き]あっ！"
+    }
+  }
+}

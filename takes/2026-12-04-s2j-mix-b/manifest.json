@@ -1,0 +1,340 @@
+{
+  "run": "2026-12-04-s2j-mix-b",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "17521c07de697d0b49c9e474c730d15b9ed14f20475668ca4ed092fe36b2c55b",
+  "sfx_sha256": "a3c6b32780dc2a66944e6063de7ff7f6b0ce0299c592e92a64dfbd4b77021444",
+  "cues_file": "direction/scene2j-cues.json",
+  "cues": {
+    "_source": "Scene 2j (the street / the vaults), script/Amphetamine v4.txt [TAKE] 'The WOMAN looks outside and gasps.' to the [TAKE] before 'A crackling flash of lightning'. Man and Woman from s2j-x t04 (the only take with every turn in the right voice). The vaults speech single-voice with the director's 'It's mad.' (the exchange says 'made'): s2j-man-vaults-mad t03, nearest the exchange turn, heard sniggering. Director (mix a): the gasp was 'more like a caught breath', wanted 'a more classical single intake gasp', and added her line 'What. The. Fuck?' (v4 updated). Gasp WGA-t01 (cue '[gasps]', a short aspirated 'hah', 0.23 s); 0.35 s; her line WTF-t07 ('[appalled, quiet, disbelieving, each word on its own, not shouted]', heard as 'What? The fuck?', words apart, her normal pitch, not tagged angry); 1.0 s as she turns away and covers her eyes; nothing explains the street (the Ghost's blindness is the listener's). The Ghost single-voice by build_s2b (01 soft h01 t01, 02 soft + gently curious n02 t04). Beat 0.9 s as the Man gestures up at the view. Tail 1.5 s: the lightning opens the next section. Directions are the engineer's.",
+    "lead": 1.0,
+    "tail": 1.5,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "W",
+        "takes/2026-12-04-s2j-woman-gasp-a/WGA-t01.wav",
+        0.35,
+        -24.0
+      ],
+      [
+        "W",
+        "takes/2026-12-04-s2j-woman-wtf/WTF-t07.wav",
+        1.0,
+        -19.0
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "M",
+            0,
+            4.82
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-04-s2j-h01/S2J-01-t01.wav",
+        0.65,
+        -21.2
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "M",
+            5.24,
+            8.82
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "M",
+            8.84,
+            16.42
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-04-s2j-n02/S2J-02-t04.wav",
+        0.65,
+        -20.3
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "W",
+            16.44,
+            21.78
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "M",
+            22.04,
+            23.78
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "W",
+            24.04,
+            25.22
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "M",
+            0.0,
+            12.26,
+            {
+              "file": "takes/2026-12-04-s2j-man-vaults-mad/MVM-t03.wav",
+              "match": [
+                25.4,
+                34.74
+              ]
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "W",
+            36.92,
+            38.18
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "M",
+            38.28,
+            43.54
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2j-x/X-t04.wav",
+        [
+          [
+            "W",
+            43.64,
+            50.34
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-04-s2j-h01/S2J-01-t01.wav",
+        "distance": 5.89,
+        "end_rise_st": -1.1,
+        "level": -21.2,
+        "candidates": 16
+      },
+      "02": {
+        "file": "takes/2026-12-04-s2j-n02/S2J-02-t04.wav",
+        "distance": 4.93,
+        "end_rise_st": -3.6,
+        "level": -20.3,
+        "candidates": 24
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2j-woman-gasp-a/WGA-t01.wav",
+      "sha256": "7276ca61d7960b80a4a4fd99615f71c2075f086bab4736fdd45524660f11de93",
+      "at_s": 1.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2j-woman-wtf/WTF-t07.wav",
+      "sha256": "6e0b345ecdb4e2264a69a9fd52206c0ce92d1b541edc8fdf9e226f4270cf4c18",
+      "at_s": 1.75
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        0,
+        4.82
+      ],
+      "at_s": 5.1
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-04-s2j-h01/S2J-01-t01.wav",
+      "sha256": "e478f80171bfb17ccf8a31ddc206f5f582dbbd9ceada9254f74bb000278d93b9",
+      "at_s": 10.62
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        5.24,
+        8.82
+      ],
+      "at_s": 14.79
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        8.84,
+        16.42
+      ],
+      "at_s": 19.27
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-04-s2j-n02/S2J-02-t04.wav",
+      "sha256": "a896815bf3a34cd14a5202a65a46cf9e3c9ee44476071b4df8eaf66a56ea9c95",
+      "at_s": 27.55
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        16.44,
+        21.78
+      ],
+      "at_s": 31.68
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        22.04,
+        23.78
+      ],
+      "at_s": 37.67
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        24.04,
+        25.22
+      ],
+      "at_s": 40.06
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2j-man-vaults-mad/MVM-t03.wav",
+      "sha256": "d0211374ecf434321451f1d2001e1627412026255a7dc26004d37156c08955b9",
+      "span_s": [
+        0.0,
+        12.26
+      ],
+      "at_s": 41.89,
+      "match": [
+        25.4,
+        34.74
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        36.92,
+        38.18
+      ],
+      "at_s": 54.8
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        38.28,
+        43.54
+      ],
+      "at_s": 56.71
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2j-x/X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "span_s": [
+        43.64,
+        50.34
+      ],
+      "at_s": 62.62
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

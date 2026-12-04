@@ -1,0 +1,182 @@
+{
+  "run": "2026-12-04-s2k-xb",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2k-exchange-b.json",
+  "passages_sha256": "48ff1a65c991120b0d2e82db6b46bafc24ba4f7b6787bd4d4c68ca47c523cc49",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "d1df687b64541120929901370900e168386dac6f83ebab850be11f9e060c7437",
+  "unit": "X",
+  "turns": [
+    [
+      "W",
+      "[restless, wistful, quiet, looking out at the sky, a real question, not emphatic] Where is that storm? Why isn't it here?"
+    ],
+    [
+      "W",
+      "[wistful, faraway, quiet, tired, a little sad] London's such an old girl. Even the weather's worn out."
+    ],
+    [
+      "M",
+      "[contemplative, quiet, unhurried, half to himself] We try too hard."
+    ],
+    [
+      "W",
+      "[amused, gently, curious, quiet] We do?"
+    ],
+    [
+      "M",
+      "[wired, quick, bursts of thought, eyes on the room, a pause between ideas] We want it all. Like that butterfly. All the people in China, jumping up and down at the same time."
+    ],
+    [
+      "W",
+      "[dry, sarcastic, fond, an aside to a stranger, quiet] He's <emphasis>off</emphasis> on one."
+    ],
+    [
+      "M",
+      "[wired, quick, searching for the word, impatient] It flaps its wings and there's a storm. What's that called?"
+    ],
+    [
+      "W",
+      "[resigned, flat, tired, quiet] The butterfly effect."
+    ],
+    [
+      "M",
+      "[pleased, quick, easy] Yeah, that's the <emphasis>one</emphasis>."
+    ],
+    [
+      "M",
+      "[contemplative, slower, real questions, quietly, darker] Wouldn't it be better for everyone if the butterfly just stayed still? Isn't that where we're all headed anyway? Heat death? Why fuck around?"
+    ],
+    [
+      "W",
+      "[quiet, wistful, a little hurt, not arguing] So... what? We shouldn't try at all?"
+    ],
+    [
+      "M",
+      "[flat, quiet, plain, the bluster gone] I don't see the point. We're all gonna die."
+    ],
+    [
+      "M",
+      "[the grin back, cocky, bright, a party slogan, pleased with himself] In the meantime we party. Can't have no entropy without no ecstasy!"
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:1|>[restless, wistful, quiet, looking out at the sky, a real question, not emphatic] Where is that storm? Why isn't it here?<|speaker:1|>[wistful, faraway, quiet, tired, a little sad] London's such an old girl. Even the weather's worn out.<|speaker:0|>[contemplative, quiet, unhurried, half to himself] We try too hard.<|speaker:1|>[amused, gently, curious, quiet] We do?<|speaker:0|>[wired, quick, bursts of thought, eyes on the room, a pause between ideas] We want it all. Like that butterfly. All the people in China, jumping up and down at the same time.<|speaker:1|>[dry, sarcastic, fond, an aside to a stranger, quiet] He's <emphasis>off</emphasis> on one.<|speaker:0|>[wired, quick, searching for the word, impatient] It flaps its wings and there's a storm. What's that called?<|speaker:1|>[resigned, flat, tired, quiet] The butterfly effect.<|speaker:0|>[pleased, quick, easy] Yeah, that's the <emphasis>one</emphasis>.<|speaker:0|>[contemplative, slower, real questions, quietly, darker] Wouldn't it be better for everyone if the butterfly just stayed still? Isn't that where we're all headed anyway? Heat death? Why fuck around?<|speaker:1|>[quiet, wistful, a little hurt, not arguing] So... what? We shouldn't try at all?<|speaker:0|>[flat, quiet, plain, the bluster gone] I don't see the point. We're all gonna die.<|speaker:0|>[the grin back, cocky, bright, a party slogan, pleased with himself] In the meantime we party. Can't have no entropy without no ecstasy!",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "44.07895",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-04T09:28:09.872763+00:00",
+      "file": "X-t01.wav",
+      "sha256": "abd587abe8884c1094d80c92ac03fd3dbd742bf763d7a4f5ab808cb5a536966a",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-04T09:28:18.653379+00:00",
+      "file": "X-t02.wav",
+      "sha256": "0c0cf5f592c99e6ee66502d06adbf2828a2958b57829cede2ac269d550c15881",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-04T09:28:27.138027+00:00",
+      "file": "X-t03.wav",
+      "sha256": "03b0e25e293574e5c4952ce8b4ca0fe69e67e2d3439d872cbba461487eee76b1",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-04T09:28:35.201543+00:00",
+      "file": "X-t04.wav",
+      "sha256": "5c0ab0b62e5b7169fb26e53fff8bcb78c6510a59d5b6d050f2b5271d60931d89",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-04T09:28:43.616988+00:00",
+      "file": "X-t05.wav",
+      "sha256": "e7cb56edb6f06266a8254cd79a2cfb9f282229f6a207ae7ff6b14a6b4e540463",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-04T09:28:51.771320+00:00",
+      "file": "X-t06.wav",
+      "sha256": "72bc5845ab68c35314d23a732d7550f67f0690343b414034bf92f074b1d2ec86",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-04T09:29:00.312047+00:00",
+      "file": "X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-04T09:29:09.402254+00:00",
+      "file": "X-t08.wav",
+      "sha256": "55e7352e3f3caa7430d1eea3fe29c8520588233b877ceb9beeec2141481f77ad",
+      "input_bytes": 1486,
+      "cost_usd_estimated": 0.01486,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "44.07895",
+    "package_balance": 250000
+  }
+}

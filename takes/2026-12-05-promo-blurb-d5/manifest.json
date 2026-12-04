@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-05-promo-blurb-d5",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "PD5",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:17.755001+00:00",
+      "file": "PD5-t01.wav",
+      "sha256": "b953bc56ae3c6cc67eba3d17289fef84a4e47f889f0051d86584634746650b01",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "PD5",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:18.626674+00:00",
+      "file": "PD5-t02.wav",
+      "sha256": "2a5be7d2e4ab94412383217b41dcc00cf19154e4fd19aa506b6c3c3f11e4af63",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "PD5",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:19.301641+00:00",
+      "file": "PD5-t03.wav",
+      "sha256": "b8641d26f7176136c49a033fba250b2bf28f6ab867b5ce84325db56603ac2701",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "PD5",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] New episodes every day, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:20.081994+00:00",
+      "file": "PD5-t04.wav",
+      "sha256": "d938c8fb3baa211a681b30c0e4cb96ba63738c77a3292ee7a3dfe35dcfda07d8",
+      "input_bytes": 169,
+      "cost_usd_estimated": 0.00169,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  }
+}

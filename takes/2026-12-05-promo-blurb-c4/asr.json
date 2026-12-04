@@ -1,0 +1,187 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PB4-t01.wav": {
+      "duration": 3.3436875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b34da21a-a4c6-456e-9eba-7deaea6382bd",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "New"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "every"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "day"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "wherever"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "you"
+        },
+        {
+          "end": 2.64,
+          "start": 2.16,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    },
+    "PB4-t02.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "94bec743-6d7d-4857-9678-5521446de1c9",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "New"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "every"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "day"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "wherever"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "you"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    },
+    "PB4-t03.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "17fe21c0-9725-4ee3-8f16-0086514681ba",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "New"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "every"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "day"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "wherever"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "you"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    },
+    "PB4-t04.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6cac8329-1e66-43b0-8c60-fbe9fdcf0428",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "New"
+        },
+        {
+          "end": 0.8,
+          "start": 0.24,
+          "text": "episodes"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "every"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "day"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "wherever"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "you"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "listen"
+        }
+      ],
+      "text": "New episodes every day, wherever you listen."
+    }
+  }
+}

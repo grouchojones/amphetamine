@@ -1,0 +1,123 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PD3-t01.wav": {
+      "duration": 1.9040625,
+      "language_code": "en",
+      "request_id": "238aaabe-8d3e-4ca0-b52b-69f853e8a4f9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "in"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "London"
+        }
+      ],
+      "text": "A room in London."
+    },
+    "PD3-t02.wav": {
+      "duration": 2.043375,
+      "language_code": "en",
+      "request_id": "b03ea552-8b6d-41b5-8d85-efc44b5e6b53",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "room"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "London"
+        }
+      ],
+      "text": "A room in London."
+    },
+    "PD3-t03.wav": {
+      "duration": 2.229125,
+      "language_code": "en",
+      "request_id": "9f08d7b4-7038-410c-a72b-11872a4bdf16",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "in"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "London"
+        }
+      ],
+      "text": "A room in London."
+    },
+    "PD3-t04.wav": {
+      "duration": 1.857625,
+      "language_code": "en",
+      "request_id": "5636f81b-f034-41bb-81eb-279e3825dc83",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "in"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "London"
+        }
+      ],
+      "text": "A room in London."
+    }
+  }
+}

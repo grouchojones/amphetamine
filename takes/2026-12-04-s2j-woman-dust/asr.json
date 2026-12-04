@@ -1,0 +1,883 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WDU-t01.wav": {
+      "duration": 7.7555,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "12896c03-430d-458b-a035-eace1235c23a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "there"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "markets"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "by"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "day"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "In"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "the"
+        },
+        {
+          "end": 3.36,
+          "start": 3.04,
+          "text": "week"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "the"
+        },
+        {
+          "end": 3.84,
+          "start": 3.44,
+          "text": "vans"
+        },
+        {
+          "end": 4.0,
+          "start": 3.84,
+          "text": "would"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "already"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "be"
+        },
+        {
+          "end": 4.88,
+          "start": 4.56,
+          "text": "here"
+        },
+        {
+          "end": 5.84,
+          "start": 5.68,
+          "text": "And"
+        },
+        {
+          "end": 6.32,
+          "start": 5.84,
+          "text": "now"
+        },
+        {
+          "end": 6.48,
+          "start": 6.32,
+          "text": "they're"
+        },
+        {
+          "end": 6.72,
+          "start": 6.48,
+          "text": "all"
+        },
+        {
+          "end": 7.36,
+          "start": 6.72,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here. And now, they're all dust."
+    },
+    "WDU-t02.wav": {
+      "duration": 7.7555,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6d62d1b2-48ef-47d0-833a-fce7e4eb0bd1",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.72,
+          "start": 0.24,
+          "text": "there"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "are"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "markets"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "by"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "day"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "In"
+        },
+        {
+          "end": 2.88,
+          "start": 2.88,
+          "text": "the"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "week"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "the"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "vans"
+        },
+        {
+          "end": 4.0,
+          "start": 3.92,
+          "text": "would"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "already"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "be"
+        },
+        {
+          "end": 4.88,
+          "start": 4.56,
+          "text": "here"
+        },
+        {
+          "end": 5.68,
+          "start": 5.52,
+          "text": "And"
+        },
+        {
+          "end": 5.92,
+          "start": 5.68,
+          "text": "now"
+        },
+        {
+          "end": 6.16,
+          "start": 5.92,
+          "text": "they're"
+        },
+        {
+          "end": 6.4,
+          "start": 6.16,
+          "text": "all"
+        },
+        {
+          "end": 6.96,
+          "start": 6.4,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here. And now they're all dust."
+    },
+    "WDU-t03.wav": {
+      "duration": 7.6161875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fb36cc35-2335-4658-9f8b-2e139b363b47",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "there"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "markets"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "by"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "day"
+        },
+        {
+          "end": 2.8,
+          "start": 2.72,
+          "text": "In"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "the"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "week"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "the"
+        },
+        {
+          "end": 3.84,
+          "start": 3.36,
+          "text": "vans"
+        },
+        {
+          "end": 3.92,
+          "start": 3.84,
+          "text": "would"
+        },
+        {
+          "end": 4.24,
+          "start": 3.92,
+          "text": "already"
+        },
+        {
+          "end": 4.48,
+          "start": 4.24,
+          "text": "be"
+        },
+        {
+          "end": 4.88,
+          "start": 4.48,
+          "text": "here"
+        },
+        {
+          "end": 5.76,
+          "start": 5.6,
+          "text": "and"
+        },
+        {
+          "end": 5.92,
+          "start": 5.76,
+          "text": "now"
+        },
+        {
+          "end": 6.16,
+          "start": 5.92,
+          "text": "they're"
+        },
+        {
+          "end": 6.32,
+          "start": 6.16,
+          "text": "all"
+        },
+        {
+          "end": 6.96,
+          "start": 6.32,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here, and now they're all dust."
+    },
+    "WDU-t04.wav": {
+      "duration": 8.0805625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0215dd69-5770-4139-a1c6-8db03df86a67",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "there"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.36,
+          "start": 0.72,
+          "text": "markets"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "by"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "day"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "In"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "the"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "week"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "the"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "vans"
+        },
+        {
+          "end": 4.0,
+          "start": 3.92,
+          "text": "would"
+        },
+        {
+          "end": 4.4,
+          "start": 4.0,
+          "text": "already"
+        },
+        {
+          "end": 4.72,
+          "start": 4.4,
+          "text": "be"
+        },
+        {
+          "end": 5.12,
+          "start": 4.72,
+          "text": "here"
+        },
+        {
+          "end": 6.0,
+          "start": 5.84,
+          "text": "and"
+        },
+        {
+          "end": 6.32,
+          "start": 6.0,
+          "text": "now"
+        },
+        {
+          "end": 6.56,
+          "start": 6.32,
+          "text": "they're"
+        },
+        {
+          "end": 6.72,
+          "start": 6.56,
+          "text": "all"
+        },
+        {
+          "end": 7.36,
+          "start": 6.8,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here, and now they're all dust."
+    },
+    "WDU-t05.wav": {
+      "duration": 7.1053125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b33f0358-eec5-46c7-9168-eadc95173dfc",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "there"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "markets"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "by"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "day"
+        },
+        {
+          "end": 2.56,
+          "start": 2.48,
+          "text": "In"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "the"
+        },
+        {
+          "end": 3.04,
+          "start": 2.64,
+          "text": "week"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "the"
+        },
+        {
+          "end": 3.52,
+          "start": 3.12,
+          "text": "vans"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "would"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "already"
+        },
+        {
+          "end": 4.24,
+          "start": 4.0,
+          "text": "be"
+        },
+        {
+          "end": 4.56,
+          "start": 4.24,
+          "text": "here"
+        },
+        {
+          "end": 5.28,
+          "start": 5.12,
+          "text": "And"
+        },
+        {
+          "end": 5.52,
+          "start": 5.28,
+          "text": "now"
+        },
+        {
+          "end": 5.76,
+          "start": 5.52,
+          "text": "they're"
+        },
+        {
+          "end": 5.92,
+          "start": 5.76,
+          "text": "all"
+        },
+        {
+          "end": 6.56,
+          "start": 5.92,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here. And now they're all dust."
+    },
+    "WDU-t06.wav": {
+      "duration": 6.873125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b24a5bae-6002-499f-91fd-7b8ad246fed9",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "there"
+        },
+        {
+          "end": 0.56,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "markets"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "by"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "day"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "In"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "week"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "the"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "vans"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "would"
+        },
+        {
+          "end": 3.76,
+          "start": 3.44,
+          "text": "already"
+        },
+        {
+          "end": 4.0,
+          "start": 3.76,
+          "text": "be"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "here"
+        },
+        {
+          "end": 5.04,
+          "start": 4.88,
+          "text": "and"
+        },
+        {
+          "end": 5.28,
+          "start": 5.04,
+          "text": "now"
+        },
+        {
+          "end": 5.44,
+          "start": 5.28,
+          "text": "they're"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "all"
+        },
+        {
+          "end": 6.16,
+          "start": 5.6,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here, and now they're all dust."
+    },
+    "WDU-t07.wav": {
+      "duration": 6.6409375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c40106a4-1160-4dc2-959e-e324437d387a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "there"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "markets"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "by"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "day"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "In"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "the"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "week"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "the"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "vans"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "would"
+        },
+        {
+          "end": 3.76,
+          "start": 3.36,
+          "text": "already"
+        },
+        {
+          "end": 3.92,
+          "start": 3.76,
+          "text": "be"
+        },
+        {
+          "end": 4.24,
+          "start": 3.92,
+          "text": "here"
+        },
+        {
+          "end": 5.04,
+          "start": 4.88,
+          "text": "And"
+        },
+        {
+          "end": 5.28,
+          "start": 5.04,
+          "text": "now"
+        },
+        {
+          "end": 5.44,
+          "start": 5.28,
+          "text": "they're"
+        },
+        {
+          "end": 5.68,
+          "start": 5.44,
+          "text": "all"
+        },
+        {
+          "end": 6.24,
+          "start": 5.68,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here. And now they're all dust."
+    },
+    "WDU-t08.wav": {
+      "duration": 7.7555,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a05089c9-3783-47c0-8961-d728b852f08d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Over"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "there"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "markets"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "by"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "day"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "In"
+        },
+        {
+          "end": 2.72,
+          "start": 2.72,
+          "text": "the"
+        },
+        {
+          "end": 3.12,
+          "start": 2.72,
+          "text": "week"
+        },
+        {
+          "end": 3.2,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "vans"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "would"
+        },
+        {
+          "end": 4.16,
+          "start": 3.76,
+          "text": "already"
+        },
+        {
+          "end": 4.4,
+          "start": 4.16,
+          "text": "be"
+        },
+        {
+          "end": 4.72,
+          "start": 4.4,
+          "text": "here"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "And"
+        },
+        {
+          "end": 5.92,
+          "start": 5.6,
+          "text": "now"
+        },
+        {
+          "end": 6.08,
+          "start": 5.92,
+          "text": "they're"
+        },
+        {
+          "end": 6.4,
+          "start": 6.08,
+          "text": "all"
+        },
+        {
+          "end": 6.96,
+          "start": 6.4,
+          "text": "dust"
+        }
+      ],
+      "text": "Over there are markets by day. In the week, the vans would already be here. And now they're all dust."
+    }
+  }
+}

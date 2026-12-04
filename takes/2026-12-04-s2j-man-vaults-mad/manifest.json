@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-04-s2j-man-vaults-mad",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "44.69609",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:20.318521+00:00",
+      "file": "MVM-t01.wav",
+      "sha256": "1c553e263e860f034cbce3bdfa60dc3f63ff8cd0e09b7508bc4c844fbe7b49e4",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:23.437035+00:00",
+      "file": "MVM-t02.wav",
+      "sha256": "84303f94db8b4cf644e0ee113ccb1290c55709f044c31e95ca9f71736e97e22f",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:26.832306+00:00",
+      "file": "MVM-t03.wav",
+      "sha256": "d0211374ecf434321451f1d2001e1627412026255a7dc26004d37156c08955b9",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:29.748960+00:00",
+      "file": "MVM-t04.wav",
+      "sha256": "b936f1caf12b93a1618227ab71ddf994ca9756c0ed0901efeb4e4b67a003361c",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:32.501538+00:00",
+      "file": "MVM-t05.wav",
+      "sha256": "e82967fc12f26b343feb756cd396298767d5175f5bd597bd66c7594c3dbd67ee",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:36.020281+00:00",
+      "file": "MVM-t06.wav",
+      "sha256": "24011257f02d55387623cfacfd5c397ec75d967b1940fc4bdf0a61cbbdd6a5d9",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:38.819178+00:00",
+      "file": "MVM-t07.wav",
+      "sha256": "d0f8625bb47c6d2b0b83c833f7ba2e405f224aacaae39b959cdc79d44e8a94ec",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MVM",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:02:41.191892+00:00",
+      "file": "MVM-t08.wav",
+      "sha256": "e06827d6fdd7d0150806a58bdfb989de39520948e3b447fc9771537b92aeb036",
+      "input_bytes": 193,
+      "cost_usd_estimated": 0.00193,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "44.69609",
+    "package_balance": 250000
+  }
+}

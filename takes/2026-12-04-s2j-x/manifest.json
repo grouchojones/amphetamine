@@ -1,0 +1,170 @@
+{
+  "run": "2026-12-04-s2j-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2j-exchange.json",
+  "passages_sha256": "1b63530e5b6941c515a879fad5dd7fe0bb94c5eb5a4c38d3a4d1679a183b05b1",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "a63cf38561da2672ef0c71569586c6aed707c69f4652943fcda7bf37637c38c0",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[amused, fascinated, cocky, looking down at the street] Look at that. In the street. The strangest things happen to people on drugs."
+    ],
+    [
+      "M",
+      "[extremely amused, delighted, laughing a little] What I wouldn't pay, to be down there right now."
+    ],
+    [
+      "M",
+      "[proud, expansive, showing off the view, cocky] You can see forever from here. This room is right under the eaves. From inside, you'd never know it was here."
+    ],
+    [
+      "W",
+      "[quiet, wistful, explaining gently, a little tired] Our party is mostly below street level, in a complex of abandoned meat lockers."
+    ],
+    [
+      "M",
+      "[cocky, grinning, a quip] We're the Underground."
+    ],
+    [
+      "W",
+      "[dry, a tired smile] But faster."
+    ],
+    [
+      "M",
+      "[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's made. Destroyed by a fire - in 1851."
+    ],
+    [
+      "W",
+      "[quiet, wistful, a little haunted] People died."
+    ],
+    [
+      "M",
+      "[airy, cocky, ironic, brushing it off] The local meatpacking glitterati. You think it would smell, but it's dust."
+    ],
+    [
+      "W",
+      "[wistful, quiet, faraway, looking out into the night] Over there are markets by day. In the week the vans would already be here. Now they're all dead."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[amused, fascinated, cocky, looking down at the street] Look at that. In the street. The strangest things happen to people on drugs.<|speaker:0|>[extremely amused, delighted, laughing a little] What I wouldn't pay, to be down there right now.<|speaker:0|>[proud, expansive, showing off the view, cocky] You can see forever from here. This room is right under the eaves. From inside, you'd never know it was here.<|speaker:1|>[quiet, wistful, explaining gently, a little tired] Our party is mostly below street level, in a complex of abandoned meat lockers.<|speaker:0|>[cocky, grinning, a quip] We're the Underground.<|speaker:1|>[dry, a tired smile] But faster.<|speaker:0|>[sniggering, pleased with himself, a tour guide on a roll] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's made. Destroyed by a fire - in 1851.<|speaker:1|>[quiet, wistful, a little haunted] People died.<|speaker:0|>[airy, cocky, ironic, brushing it off] The local meatpacking glitterati. You think it would smell, but it's dust.<|speaker:1|>[wistful, quiet, faraway, looking out into the night] Over there are markets by day. In the week the vans would already be here. Now they're all dead.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "44.87991",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-04T05:58:29.482207+00:00",
+      "file": "X-t01.wav",
+      "sha256": "8cdfb3621e1cface2f73bd9ba787cfdb9bb802753721d4d48777d8c7d50036e1",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-04T05:58:36.688634+00:00",
+      "file": "X-t02.wav",
+      "sha256": "6be8b9192fa98239d775cf34dea8fad14a99d43ca35a88553819fa8d8dcbc691",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-04T05:58:44.979267+00:00",
+      "file": "X-t03.wav",
+      "sha256": "c0f1b5d65cc13b51617147ba91636afcf2ca7075bc20bbdc18e3d4d8ebdf658a",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-04T05:58:52.581889+00:00",
+      "file": "X-t04.wav",
+      "sha256": "a7f8cb72a0146ddd45155caa29a985ff317a9e7bf45c4db11771e143fa701a61",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-04T05:58:59.860803+00:00",
+      "file": "X-t05.wav",
+      "sha256": "2f5b566fb8458325d1f61d6aeb9ef162ec8e8e70811bf2725fdb624cb0d17884",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-04T05:59:07.313794+00:00",
+      "file": "X-t06.wav",
+      "sha256": "4deb089d25a38f564bfb712241c1bd1ffa2b0071d8355f248f89dd0396188dfd",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-04T05:59:14.492364+00:00",
+      "file": "X-t07.wav",
+      "sha256": "effe938dc832f3cbfe801d8250b713a13352e9b07ed24b00664036b3eb85b2b9",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-04T05:59:20.994610+00:00",
+      "file": "X-t08.wav",
+      "sha256": "f8f92f291e9e387e622338c55b9c4c3bbc58ef0a187d4241743b5876d6bd6857",
+      "input_bytes": 1231,
+      "cost_usd_estimated": 0.01231,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "44.78439",
+    "package_balance": 250000
+  }
+}

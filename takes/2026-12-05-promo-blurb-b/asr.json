@@ -1,0 +1,665 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PROMO-BLURB-t01.wav": {
+      "duration": 13.5140625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e3fa0052-a9fa-44dd-ac32-0999877cfa93",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Who"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "ghost"
+        },
+        {
+          "end": 2.56,
+          "start": 1.68,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "A"
+        },
+        {
+          "end": 3.84,
+          "start": 3.44,
+          "text": "ghost"
+        },
+        {
+          "end": 4.4,
+          "start": 3.84,
+          "text": "story"
+        },
+        {
+          "end": 5.68,
+          "start": 5.6,
+          "text": "A"
+        },
+        {
+          "end": 6.32,
+          "start": 5.68,
+          "text": "room"
+        },
+        {
+          "end": 6.56,
+          "start": 6.4,
+          "text": "in"
+        },
+        {
+          "end": 7.12,
+          "start": 6.56,
+          "text": "London"
+        },
+        {
+          "end": 9.04,
+          "start": 7.84,
+          "text": "1998"
+        },
+        {
+          "end": 10.32,
+          "start": 10.08,
+          "text": "New"
+        },
+        {
+          "end": 10.8,
+          "start": 10.32,
+          "text": "episodes"
+        },
+        {
+          "end": 11.12,
+          "start": 10.88,
+          "text": "every"
+        },
+        {
+          "end": 11.52,
+          "start": 11.12,
+          "text": "day"
+        },
+        {
+          "end": 12.32,
+          "start": 12.0,
+          "text": "wherever"
+        },
+        {
+          "end": 12.48,
+          "start": 12.32,
+          "text": "you"
+        },
+        {
+          "end": 12.96,
+          "start": 12.48,
+          "text": "listen"
+        }
+      ],
+      "text": "Who is the ghost? Amphetamine. A ghost story. A room in London. 1998. New episodes every day, wherever you listen."
+    },
+    "PROMO-BLURB-t02.wav": {
+      "duration": 11.9815,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "47c36206-49ee-45e7-b145-3d3a1810dea4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Who"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "ghost"
+        },
+        {
+          "end": 2.48,
+          "start": 1.6,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "A"
+        },
+        {
+          "end": 3.6,
+          "start": 3.2,
+          "text": "ghost"
+        },
+        {
+          "end": 4.16,
+          "start": 3.6,
+          "text": "story"
+        },
+        {
+          "end": 4.96,
+          "start": 4.8,
+          "text": "A"
+        },
+        {
+          "end": 5.44,
+          "start": 4.96,
+          "text": "room"
+        },
+        {
+          "end": 5.68,
+          "start": 5.52,
+          "text": "in"
+        },
+        {
+          "end": 6.16,
+          "start": 5.68,
+          "text": "London"
+        },
+        {
+          "end": 7.76,
+          "start": 6.56,
+          "text": "1998"
+        },
+        {
+          "end": 8.8,
+          "start": 8.56,
+          "text": "New"
+        },
+        {
+          "end": 9.36,
+          "start": 8.8,
+          "text": "episodes"
+        },
+        {
+          "end": 9.6,
+          "start": 9.36,
+          "text": "every"
+        },
+        {
+          "end": 10.0,
+          "start": 9.6,
+          "text": "day"
+        },
+        {
+          "end": 10.72,
+          "start": 10.4,
+          "text": "wherever"
+        },
+        {
+          "end": 10.88,
+          "start": 10.72,
+          "text": "you"
+        },
+        {
+          "end": 11.28,
+          "start": 10.88,
+          "text": "listen"
+        }
+      ],
+      "text": "Who is the ghost? Amphetamine. A ghost story. A room in London, 1998. New episodes every day, wherever you listen."
+    },
+    "PROMO-BLURB-t03.wav": {
+      "duration": 12.6316875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2c79e324-dafa-47db-a8ea-010d7df8625e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Who"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "the"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "ghost"
+        },
+        {
+          "end": 2.64,
+          "start": 1.76,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "A"
+        },
+        {
+          "end": 3.68,
+          "start": 3.28,
+          "text": "ghost"
+        },
+        {
+          "end": 4.24,
+          "start": 3.68,
+          "text": "story"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "A"
+        },
+        {
+          "end": 5.84,
+          "start": 5.28,
+          "text": "room"
+        },
+        {
+          "end": 6.08,
+          "start": 5.84,
+          "text": "in"
+        },
+        {
+          "end": 6.56,
+          "start": 6.08,
+          "text": "London"
+        },
+        {
+          "end": 8.24,
+          "start": 6.96,
+          "text": "1998"
+        },
+        {
+          "end": 9.52,
+          "start": 9.28,
+          "text": "New"
+        },
+        {
+          "end": 10.08,
+          "start": 9.52,
+          "text": "episodes"
+        },
+        {
+          "end": 10.4,
+          "start": 10.08,
+          "text": "every"
+        },
+        {
+          "end": 10.8,
+          "start": 10.4,
+          "text": "day"
+        },
+        {
+          "end": 11.44,
+          "start": 11.12,
+          "text": "wherever"
+        },
+        {
+          "end": 11.6,
+          "start": 11.44,
+          "text": "you"
+        },
+        {
+          "end": 12.08,
+          "start": 11.6,
+          "text": "listen"
+        }
+      ],
+      "text": "Who is the ghost? Amphetamine. A ghost story. A room in London, 1998. New episodes every day, wherever you listen."
+    },
+    "PROMO-BLURB-t04.wav": {
+      "duration": 13.235375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "125880b3-745f-401e-9d4b-b3c927c34878",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Who"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "ghost"
+        },
+        {
+          "end": 2.8,
+          "start": 2.0,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 3.68,
+          "start": 3.6,
+          "text": "A"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "ghost"
+        },
+        {
+          "end": 4.48,
+          "start": 4.0,
+          "text": "story"
+        },
+        {
+          "end": 5.6,
+          "start": 5.52,
+          "text": "A"
+        },
+        {
+          "end": 6.16,
+          "start": 5.6,
+          "text": "room"
+        },
+        {
+          "end": 6.4,
+          "start": 6.24,
+          "text": "in"
+        },
+        {
+          "end": 6.96,
+          "start": 6.4,
+          "text": "London"
+        },
+        {
+          "end": 8.64,
+          "start": 7.44,
+          "text": "1998"
+        },
+        {
+          "end": 9.84,
+          "start": 9.6,
+          "text": "New"
+        },
+        {
+          "end": 10.4,
+          "start": 9.84,
+          "text": "episodes"
+        },
+        {
+          "end": 10.72,
+          "start": 10.48,
+          "text": "every"
+        },
+        {
+          "end": 11.2,
+          "start": 10.72,
+          "text": "day"
+        },
+        {
+          "end": 12.0,
+          "start": 11.6,
+          "text": "wherever"
+        },
+        {
+          "end": 12.16,
+          "start": 12.0,
+          "text": "you"
+        },
+        {
+          "end": 12.56,
+          "start": 12.16,
+          "text": "listen"
+        }
+      ],
+      "text": "Who is the ghost? Amphetamine. A ghost story. A room in London, 1998. New episodes every day, wherever you listen."
+    },
+    "PROMO-BLURB-t05.wav": {
+      "duration": 12.771,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a48d3ded-7755-4bb7-b99d-32554d820673",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Who"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.4,
+          "text": "ghost"
+        },
+        {
+          "end": 2.72,
+          "start": 1.84,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "A"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "ghost"
+        },
+        {
+          "end": 4.48,
+          "start": 3.92,
+          "text": "story"
+        },
+        {
+          "end": 5.52,
+          "start": 5.44,
+          "text": "A"
+        },
+        {
+          "end": 6.16,
+          "start": 5.52,
+          "text": "room"
+        },
+        {
+          "end": 6.48,
+          "start": 6.24,
+          "text": "in"
+        },
+        {
+          "end": 6.96,
+          "start": 6.48,
+          "text": "London"
+        },
+        {
+          "end": 8.48,
+          "start": 7.28,
+          "text": "1998"
+        },
+        {
+          "end": 9.52,
+          "start": 9.28,
+          "text": "New"
+        },
+        {
+          "end": 10.08,
+          "start": 9.52,
+          "text": "episodes"
+        },
+        {
+          "end": 10.4,
+          "start": 10.08,
+          "text": "every"
+        },
+        {
+          "end": 10.88,
+          "start": 10.4,
+          "text": "day"
+        },
+        {
+          "end": 11.44,
+          "start": 11.04,
+          "text": "wherever"
+        },
+        {
+          "end": 11.6,
+          "start": 11.44,
+          "text": "you"
+        },
+        {
+          "end": 12.08,
+          "start": 11.6,
+          "text": "listen"
+        }
+      ],
+      "text": "Who is the ghost? Amphetamine. A ghost story. A room in London, 1998. New episodes every day, wherever you listen."
+    },
+    "PROMO-BLURB-t06.wav": {
+      "duration": 12.678125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2f4ee910-df69-41f3-aec2-bd4446dba06d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Who"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "the"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "ghost"
+        },
+        {
+          "end": 2.96,
+          "start": 2.16,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "A"
+        },
+        {
+          "end": 4.08,
+          "start": 3.76,
+          "text": "ghost"
+        },
+        {
+          "end": 4.56,
+          "start": 4.08,
+          "text": "story"
+        },
+        {
+          "end": 5.44,
+          "start": 5.36,
+          "text": "A"
+        },
+        {
+          "end": 6.08,
+          "start": 5.44,
+          "text": "room"
+        },
+        {
+          "end": 6.32,
+          "start": 6.08,
+          "text": "in"
+        },
+        {
+          "end": 6.88,
+          "start": 6.32,
+          "text": "London"
+        },
+        {
+          "end": 8.32,
+          "start": 7.04,
+          "text": "1998"
+        },
+        {
+          "end": 9.36,
+          "start": 9.12,
+          "text": "New"
+        },
+        {
+          "end": 10.0,
+          "start": 9.36,
+          "text": "episodes"
+        },
+        {
+          "end": 10.32,
+          "start": 10.0,
+          "text": "every"
+        },
+        {
+          "end": 10.8,
+          "start": 10.32,
+          "text": "day"
+        },
+        {
+          "end": 11.44,
+          "start": 11.04,
+          "text": "wherever"
+        },
+        {
+          "end": 11.6,
+          "start": 11.44,
+          "text": "you"
+        },
+        {
+          "end": 12.08,
+          "start": 11.6,
+          "text": "listen"
+        }
+      ],
+      "text": "Who is the ghost? Amphetamine. A ghost story. A room in London, 1998. New episodes every day, wherever you listen."
+    }
+  }
+}

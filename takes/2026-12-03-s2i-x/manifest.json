@@ -1,0 +1,182 @@
+{
+  "run": "2026-12-03-s2i-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2i-exchange.json",
+  "passages_sha256": "28740f716b889ebd0637becf9d21251fe7d69e36a6cffdfc4bbc815be5aa26c1",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "6a61b615534396c16ce75d1e4e0f2b05a90712cac73655b28bb7e384e5001230",
+  "unit": "X",
+  "turns": [
+    [
+      "W",
+      "[smiling, wistful, quiet, gently superior, warm] Unlike you, I live in the physical world."
+    ],
+    [
+      "M",
+      "[grinning, cocky, a knowing tease] You think."
+    ],
+    [
+      "W",
+      "[amused, wistful, curious, not accusing] What's that supposed to mean?"
+    ],
+    [
+      "M",
+      "[on a roll, cocky, mock theatrical, pleased with himself] You think this is too solid flesh? Fuck you. Look inside the molecules, it's empty space. Go right down, inside the nuclei, it's energy."
+    ],
+    [
+      "M",
+      "[slower, quieter, a touch of real wonder] Energy all the way down."
+    ],
+    [
+      "M",
+      "[cocky again, grinning, delivering a punchline] The fact is, Neo, there's no fucking spoon."
+    ],
+    [
+      "W",
+      "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my logic?"
+    ],
+    [
+      "M",
+      "[cocky, wired, quick, ironic, pleased with himself] Babe, what I'm saying is you think you see things the way they are, but you don't. The whole world's a theory. I'm a theory. You're a theory. Banquo's a theory. Logic's a fucking theory."
+    ],
+    [
+      "M",
+      "[delighted, cocky, laughing at it] That's the spirit!"
+    ],
+    [
+      "W",
+      "[to the stranger, dry, fond, a confiding smile, wistful] My man thinks non sequiturs are things you prune roses with."
+    ],
+    [
+      "M",
+      "[placating, grinning, easy, ironic] Alright, I'll concede I'm talking shit. But so what? Logic's your tipple, not mine."
+    ],
+    [
+      "W",
+      "[laughing, fond, warm, tired, wistful] You know you're infuriating?"
+    ],
+    [
+      "M",
+      "[laughing, pleased with himself] Innit?"
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:1|>[smiling, wistful, quiet, gently superior, warm] Unlike you, I live in the physical world.<|speaker:0|>[grinning, cocky, a knowing tease] You think.<|speaker:1|>[amused, wistful, curious, not accusing] What's that supposed to mean?<|speaker:0|>[on a roll, cocky, mock theatrical, pleased with himself] You think this is too solid flesh? Fuck you. Look inside the molecules, it's empty space. Go right down, inside the nuclei, it's energy.<|speaker:0|>[slower, quieter, a touch of real wonder] Energy all the way down.<|speaker:0|>[cocky again, grinning, delivering a punchline] The fact is, Neo, there's no fucking spoon.<|speaker:1|>[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my logic?<|speaker:0|>[cocky, wired, quick, ironic, pleased with himself] Babe, what I'm saying is you think you see things the way they are, but you don't. The whole world's a theory. I'm a theory. You're a theory. Banquo's a theory. Logic's a fucking theory.<|speaker:0|>[delighted, cocky, laughing at it] That's the spirit!<|speaker:1|>[to the stranger, dry, fond, a confiding smile, wistful] My man thinks non sequiturs are things you prune roses with.<|speaker:0|>[placating, grinning, easy, ironic] Alright, I'll concede I'm talking shit. But so what? Logic's your tipple, not mine.<|speaker:1|>[laughing, fond, warm, tired, wistful] You know you're infuriating?<|speaker:0|>[laughing, pleased with himself] Innit?",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "45.13875",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-03T14:03:42.795636+00:00",
+      "file": "X-t01.wav",
+      "sha256": "3066fc40b04b62a2dbaaed5d9860b0c782e891b6295f1cf9b23b0e6cc9a59bdb",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-03T14:03:52.376971+00:00",
+      "file": "X-t02.wav",
+      "sha256": "fa55fe6ad05a62e5051c1e4f0f3c444f4d4ca93b20181cbeeb7987294f6b6e7b",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-03T14:04:02.542573+00:00",
+      "file": "X-t03.wav",
+      "sha256": "610b85587f135ec2901ce392801903cdbc9cec3ecac61b9e35f3066747b87e35",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-03T14:04:13.311212+00:00",
+      "file": "X-t04.wav",
+      "sha256": "a207181ed34e04d6174cfde8d8981d4309fa91eb4b22214e23647dcbf58f7082",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-03T14:04:24.621347+00:00",
+      "file": "X-t05.wav",
+      "sha256": "0fbe8d31341d7f5ad9005506a9196bf1211891bea383ad27f273fb44dca7fc09",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-03T14:04:36.672346+00:00",
+      "file": "X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-03T14:04:46.813475+00:00",
+      "file": "X-t07.wav",
+      "sha256": "e2efa18b0b4c8877838a8558d4b00b8caeb191a49718207858a610f0db9b2a42",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-03T14:04:57.399479+00:00",
+      "file": "X-t08.wav",
+      "sha256": "754d634f45f11e0d0098f81ba0b4fa010d1147b1620f3c428a5f528d2fd54d49",
+      "input_bytes": 1454,
+      "cost_usd_estimated": 0.01454,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "45.02639",
+    "package_balance": 250000
+  }
+}

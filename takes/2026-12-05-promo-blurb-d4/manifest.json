@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-05-promo-blurb-d4",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "PD4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Nineteen ninety-eight.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:16.834606+00:00",
+      "file": "PD4-t01.wav",
+      "sha256": "4dfec1349c7f78cc98cf05b8dbf7518186b892e7b559c439ba46fd599a8706dc",
+      "input_bytes": 147,
+      "cost_usd_estimated": 0.00147,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "PD4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Nineteen ninety-eight.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:17.582775+00:00",
+      "file": "PD4-t02.wav",
+      "sha256": "649a7fbfbea0930fb0edbe589a46202079b5ee341e6be27910ad4db5ab3c1244",
+      "input_bytes": 147,
+      "cost_usd_estimated": 0.00147,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "PD4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Nineteen ninety-eight.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:18.272760+00:00",
+      "file": "PD4-t03.wav",
+      "sha256": "debc86ceb7c82ae33fc6ce36d9328059c8a57d73d2d7812a9523f99f373aacf3",
+      "input_bytes": 147,
+      "cost_usd_estimated": 0.00147,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "PD4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, confident, a salesman proud of a fine product, gently persuasive, a twinkle, an undertaker's dignified charm] Nineteen ninety-eight.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T16:43:18.955276+00:00",
+      "file": "PD4-t04.wav",
+      "sha256": "4d4c5f7702b2143555f7402f6603fca00a01e0dfc22ff0c2336743c168144d1b",
+      "input_bytes": 147,
+      "cost_usd_estimated": 0.00147,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.74151",
+    "package_balance": 250000
+  }
+}

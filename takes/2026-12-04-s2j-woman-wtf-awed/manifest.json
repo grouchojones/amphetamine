@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-04-s2j-woman-wtf-awed",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "44.32785",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:06.894465+00:00",
+      "file": "WTA-t01.wav",
+      "sha256": "cfa6c15b82069d670087aade3c9e06044841e662c9da1e4acba3559fc9f93e10",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:08.318793+00:00",
+      "file": "WTA-t02.wav",
+      "sha256": "570af467c6f44273faedbda41f16fd59f88d4afe4cb471a71ffac17b122be1af",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:09.459461+00:00",
+      "file": "WTA-t03.wav",
+      "sha256": "1ad49d71fa49c8fc8a575fbd8faf72cf21b6427efc2eb6f29b90c3d78655e679",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:10.513100+00:00",
+      "file": "WTA-t04.wav",
+      "sha256": "761dd48e04c44d758414a99cef89449916e78cee5de41a0267085e456a50c57b",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:11.547647+00:00",
+      "file": "WTA-t05.wav",
+      "sha256": "4c99a979c4da1eb66d6a095dc5c89607bca477f3e8e54428aa11ff18e23c500c",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:12.679399+00:00",
+      "file": "WTA-t06.wav",
+      "sha256": "de8eafeaf2b0e3e44ef91ad9bd92c6d6a7e90ef70fb4ca39d5cea0fe41dc8555",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:13.635670+00:00",
+      "file": "WTA-t07.wav",
+      "sha256": "4a6299ea453a8f7d44a423bedc6df5f30a83206362966fa3c6673839601e3958",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "WTA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted] What. The. Fuck?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:38:14.636499+00:00",
+      "file": "WTA-t08.wav",
+      "sha256": "1babbd6d28487cb1458bc53e207f6f02078c74d9b37a40ae4405e4b8facf253c",
+      "input_bytes": 110,
+      "cost_usd_estimated": 0.0011,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "44.32785",
+    "package_balance": 250000
+  }
+}

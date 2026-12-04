@@ -1,5 +1,6 @@
 """Synthesised cues for scene 2a, each from its own seed, stereo, levelled to an active RMS in dBFS.
 siren: a 1990s British two-tone, far off, passing with a slight Doppler drop and a city echo.
+siren_pass: the same two-tone passing close under the window (2j), real Doppler.
 bark: a medium dog a street away, a few barks.  flicker: the ceiling light faltering, an electrical crackle and buzz.
 """
 import numpy as np
@@ -26,6 +27,27 @@ def siren(sr, db, seed=7001, seconds=11.0):
     env = np.exp(-((t - seconds * .55) / (seconds * .3)) ** 2) * np.clip(t / 1.5, 0, 1) * np.clip((seconds - t) / 1.5, 0, 1)
     x = _far(y * env, sr, rng, 1600); pan = np.interp(t, [0, seconds], [.25, .7])
     x = np.stack([x[:, 0] * np.sqrt(2 * (1 - pan)), x[:, 1] * np.sqrt(2 * pan)], 1); return _lvl(x, db)
+
+
+def siren_pass(sr, db, seed=7011, seconds=14.0, v=18.0, D=18.0, t_pass=5.0):
+    """The two-tone passing close: a source at v m/s along the street, D m from the window at its nearest, t_pass s in.
+    Real propagation: each output sample hears the siren as emitted r/c earlier (the Doppler drop falls out of it), level 1/r,
+    duller and wetter with distance, panned left to right with the car."""
+    rng = np.random.default_rng(seed); c = 343.0; n = int(seconds * sr); t = np.arange(n) / sr
+    tau = np.arange(-2.0, seconds, 1 / sr); x_ = v * (tau - t_pass); r = np.sqrt(x_ ** 2 + D ** 2)
+    te = np.interp(t, tau + r / c, tau); xr = v * (te - t_pass); rr = np.sqrt(xr ** 2 + D ** 2)
+    hi, lo, half = 940.0, 705.0, .52
+    fe = np.where(((tau + 9.0) // half) % 2 == 0, hi, lo); k = int(.02 * sr); fe = np.convolve(fe, np.ones(k) / k, "same")
+    ph = np.interp(te, tau, 2 * np.pi * np.cumsum(fe) / sr)
+    y = sum(np.sin(h * ph) / h ** 1.2 for h in (1, 2, 3, 4, 5)) * (D / rr)
+    near = np.clip(1 - (rr - D) / 90, 0, 1)                                    # 1 at the pass, 0 past ~110 m
+    bright = sosfilt(butter(2, 5000, fs=sr, output="sos"), y); dull = sosfilt(butter(2, 1400, fs=sr, output="sos"), y)
+    d = bright * near + dull * (1 - near)
+    w = _far(d, sr, rng, 2200, decay=1.8, wet=1.0) / 3                         # the street's echo, always there
+    pan = .5 + .45 * xr / rr; dry = np.stack([d * np.sqrt(2 * (1 - pan)), d * np.sqrt(2 * pan)], 1) * .5
+    out = dry * (.35 + .65 * near)[:, None] + w * (.25 + .35 * (1 - near))[:, None]
+    out *= (np.clip(t / .8, 0, 1) * np.clip((seconds - t) / 2.5, 0, 1))[:, None]
+    return _lvl(out, db)
 
 
 def bark(sr, db, seed=7002, times=(0, .38, 1.5, 1.85, 2.3)):

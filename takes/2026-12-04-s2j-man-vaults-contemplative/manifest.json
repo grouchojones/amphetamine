@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-04-s2j-man-vaults-contemplative",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "44.52425",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:08.998693+00:00",
+      "file": "MVC-t01.wav",
+      "sha256": "cefb731026b775b33f1c40ae8e575cc232286c2badb70d2e433a79f143493b4f",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:11.672620+00:00",
+      "file": "MVC-t02.wav",
+      "sha256": "55f29d608009b0f2f01ceeddb7e4e41d9788036f5742b52f3a110357bdeadde4",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:14.169024+00:00",
+      "file": "MVC-t03.wav",
+      "sha256": "0b44f5e3c133340af5003487a41abf1487c5a628ea3f5ba8f65f5c2d82fac6cd",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:16.233551+00:00",
+      "file": "MVC-t04.wav",
+      "sha256": "5c2fda3a0f7ea8b3788795327496e58a483d4b97a821797a2bb68df9d6deca5b",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:18.961659+00:00",
+      "file": "MVC-t05.wav",
+      "sha256": "a5859ba8978815e3287bf351171d69c68afcf6bd9a2b838d62d902d20b8eb81f",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:21.944486+00:00",
+      "file": "MVC-t06.wav",
+      "sha256": "1f948586d333672a5c75d80a7590c55db50eb3ee2b910d7c5d37befacd66addc",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:25.215164+00:00",
+      "file": "MVC-t07.wav",
+      "sha256": "61843dc028a8674cbc54c45a44301e62ab929444cba8a055fbf64879dcc648a6",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MVC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic, a soft snigger to himself] The vaults under here go as far as the eye can see. We've hardly started to explore them yet. It's mad. Destroyed by a fire - in 1851.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T06:25:27.701421+00:00",
+      "file": "MVC-t08.wav",
+      "sha256": "b9e0802f4eb6be511f3787264613235503379665188d932441eda36bc1c75ffc",
+      "input_bytes": 241,
+      "cost_usd_estimated": 0.00241,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "44.52425",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PB3-t01.wav": {
+      "duration": 2.1826875,
+      "language_code": "en",
+      "request_id": "d58f79a6-3dbf-4d0e-909e-eabe26014dba",
+      "segments": [
+        {
+          "end": 1.36,
+          "start": 0.08,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    },
+    "PB3-t02.wav": {
+      "duration": 1.6254375,
+      "language_code": "en",
+      "request_id": "ff80d265-8b57-4993-8c7c-c7c68368107b",
+      "segments": [
+        {
+          "end": 1.28,
+          "start": 0.0,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    },
+    "PB3-t03.wav": {
+      "duration": 2.229125,
+      "language_code": "en",
+      "request_id": "fa83ddc4-72ec-464f-bc29-b67890f33fd4",
+      "segments": [
+        {
+          "end": 1.28,
+          "start": 0.0,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    },
+    "PB3-t04.wav": {
+      "duration": 1.8111875,
+      "language_code": "en",
+      "request_id": "160940d6-9a8d-4cd7-af98-2d4c0c3ff9c2",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 0.0,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    }
+  }
+}

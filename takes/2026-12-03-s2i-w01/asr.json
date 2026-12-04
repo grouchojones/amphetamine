@@ -1,0 +1,283 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2I-01-t01.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a5358be0-d9e4-4ae1-893a-84b22a5ffdf5",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "think"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "that"
+        },
+        {
+          "end": 1.76,
+          "start": 0.96,
+          "text": "follows"
+        }
+      ],
+      "text": "[whisper] I don't think that follows."
+    },
+    "S2I-01-t02.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7368b140-e101-46ba-946c-cd160a73398a",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "that"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t03.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d35e9513-e2f8-491f-aae1-26c50f9cd44f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "that"
+        },
+        {
+          "end": 1.68,
+          "start": 0.96,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t04.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "48b544f9-1962-44f0-8081-1a12bb7b4530",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "think"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "that"
+        },
+        {
+          "end": 1.76,
+          "start": 0.96,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t05.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7bb89e42-53a4-4439-92e3-6a0bed26ae90",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "that"
+        },
+        {
+          "end": 1.76,
+          "start": 0.96,
+          "text": "follows"
+        }
+      ],
+      "text": "[whisper] I don't think that follows."
+    },
+    "S2I-01-t06.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "86ecfb8b-d6b5-49f2-b841-ec4579471f81",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "that"
+        },
+        {
+          "end": 1.68,
+          "start": 0.96,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t07.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b2da66d5-688d-444d-9f53-860b3035a970",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "think"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "that"
+        },
+        {
+          "end": 1.76,
+          "start": 1.04,
+          "text": "follows"
+        }
+      ],
+      "text": "I don't think that follows."
+    },
+    "S2I-01-t08.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f256cf0b-c468-4b98-88cd-572cea586284",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "don't"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "think"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "that"
+        },
+        {
+          "end": 1.92,
+          "start": 1.04,
+          "text": "follows"
+        }
+      ],
+      "text": "[low voice] I don't think that follows."
+    }
+  }
+}

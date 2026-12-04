@@ -4,7 +4,7 @@
 import json, re, sys
 from pathlib import Path
 import numpy as np, requests, soundfile as sf
-from generate import API, api_key
+from generate import API, api_key, asr_bytes
 key = api_key(); W = lambda s: re.sub(r"[^a-z' ]+", " ", re.sub(r"\[[^\]]*\]", " ", s).replace("’", "'").lower()).split()
 def f0(x, sr):
     o = []
@@ -18,7 +18,7 @@ for d in map(Path, sys.argv[1:]):
     man = json.loads((d / "manifest.json").read_text(encoding="utf-8")); res = {}
     for k in man["takes"]:
         p = d / k["file"]; x, sr = sf.read(p); x = x if x.ndim == 1 else x.mean(1)
-        r = requests.post(f"{API}/v1/asr", data={"language": "en", "ignore_timestamps": "false", "diarize": "true"}, timeout=180, headers={"Authorization": f"Bearer {key}", "model": "transcribe-1-pro", "User-Agent": "python-client"}, files={"audio": (p.name, p.read_bytes(), "audio/wav")})
+        r = requests.post(f"{API}/v1/asr", data={"language": "en", "ignore_timestamps": "false", "diarize": "true"}, timeout=180, headers={"Authorization": f"Bearer {key}", "model": "transcribe-1-pro", "User-Agent": "python-client"}, files={"audio": (p.name, asr_bytes(p), "audio/wav")})
         if r.status_code != 200: sys.exit(f"{r.status_code} {r.text[:300]}")
         j = r.json(); segs = [s for s in j["segments"] if W(s["text"])]; res[p.name] = {"asr": j, "turns": []}
         print(p.name, list(segs[0])); w = [(q, s) for s in segs for q in W(s["text"])]; c = 0

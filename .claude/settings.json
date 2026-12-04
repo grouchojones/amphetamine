@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/pipeline/archive_sessions.py\" --hook",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}

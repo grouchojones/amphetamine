@@ -15,6 +15,17 @@ PROMO_USD_PER_MB = 10.0
 PROMO_ENDS = datetime.datetime(2026, 12, 15, 8, tzinfo=datetime.timezone.utc)
 
 
+def asr_bytes(p):
+    """The upload for Fish ASR: a 16 kHz mono WAV made in memory (the audio on disk is untouched).
+    From 2026-12-04 the service answered 502 to uploads of about 4 MB and over (44.1 kHz takes past ~45 s); 16 kHz keeps a minute near 1.9 MB.
+    Timestamps come back in seconds, so nothing downstream changes."""
+    import io, soundfile as sf
+    from scipy.signal import resample_poly
+    x, sr = sf.read(p); x = x if x.ndim == 1 else x.mean(1)
+    if sr != 16000: x = resample_poly(x, 16000, sr)
+    b = io.BytesIO(); sf.write(b, x, 16000, subtype="PCM_16", format="WAV"); return b.getvalue()
+
+
 def api_key():
     for line in (ROOT / ".env").read_text(encoding="utf-8-sig").splitlines():
         name, _, value = line.partition("=")

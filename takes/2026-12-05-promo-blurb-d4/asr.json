@@ -1,0 +1,63 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PD4-t01.wav": {
+      "duration": 2.0898125,
+      "language_code": "en",
+      "request_id": "1d0dcc7e-dc81-4ccf-8820-ccef6642640d",
+      "segments": [
+        {
+          "end": 1.28,
+          "start": 0.0,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    },
+    "PD4-t02.wav": {
+      "duration": 1.9969375,
+      "language_code": "en",
+      "request_id": "c840275d-a1be-45c8-93ee-1d21a59214f2",
+      "segments": [
+        {
+          "end": 1.28,
+          "start": 0.0,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    },
+    "PD4-t03.wav": {
+      "duration": 1.9040625,
+      "language_code": "en",
+      "request_id": "295fe0c0-1937-4514-82f1-9a8b3d91a668",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.0,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    },
+    "PD4-t04.wav": {
+      "duration": 1.9969375,
+      "language_code": "en",
+      "request_id": "ff6a03d4-9641-43fa-aee2-82316c3ca617",
+      "segments": [
+        {
+          "end": 1.28,
+          "start": 0.08,
+          "text": "1998"
+        }
+      ],
+      "text": "1998."
+    }
+  }
+}

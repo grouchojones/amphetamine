@@ -1,0 +1,67 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "PD1-t01.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e2b43839-e2c3-4180-b368-5efcf2809238",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.0,
+          "text": "Amphetamine"
+        }
+      ],
+      "text": "Amphetamine."
+    },
+    "PD1-t02.wav": {
+      "duration": 1.2075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "37b3a0b7-f7a1-4cb5-9bd4-75016a86fb6c",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.0,
+          "text": "Amphetamine"
+        }
+      ],
+      "text": "Amphetamine."
+    },
+    "PD1-t03.wav": {
+      "duration": 1.2539375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aa25442f-82d6-4bb6-ae99-7e78d223e600",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.0,
+          "text": "Amphetamine"
+        }
+      ],
+      "text": "Amphetamine."
+    },
+    "PD1-t04.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "eb6e5545-7580-43b4-979a-72791f91f261",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Amphetamine"
+        }
+      ],
+      "text": "Amphetamine."
+    }
+  }
+}

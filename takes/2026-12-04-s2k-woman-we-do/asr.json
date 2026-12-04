@@ -1,0 +1,155 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WDO-t01.wav": {
+      "duration": 1.161,
+      "language_code": "en",
+      "request_id": "0b5f3663-b224-4ce7-9832-42f54d47f21f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "do"
+        }
+      ],
+      "text": "We do."
+    },
+    "WDO-t02.wav": {
+      "duration": 0.9288125,
+      "language_code": "en",
+      "request_id": "47dda628-565d-4d65-b524-eb1fbca6d9b7",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "do"
+        }
+      ],
+      "text": "We do."
+    },
+    "WDO-t03.wav": {
+      "duration": 0.882375,
+      "language_code": "en",
+      "request_id": "3e58ba6d-3742-4ead-bd86-b2e6fd6b112b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "do"
+        }
+      ],
+      "text": "We do."
+    },
+    "WDO-t04.wav": {
+      "duration": 1.0216875,
+      "language_code": "en",
+      "request_id": "d75d6a11-b3c0-488f-8db4-59954d42c35b",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "do"
+        }
+      ],
+      "text": "We do."
+    },
+    "WDO-t05.wav": {
+      "duration": 0.9288125,
+      "language_code": "en",
+      "request_id": "0c2e647e-66a1-4a43-962c-6d187f2c70e7",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "do"
+        }
+      ],
+      "text": "We do."
+    },
+    "WDO-t06.wav": {
+      "duration": 1.1145625,
+      "language_code": "en",
+      "request_id": "dd61600f-b26e-4b9f-89dd-c95379317092",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "do"
+        }
+      ],
+      "text": "We do?"
+    },
+    "WDO-t07.wav": {
+      "duration": 0.97525,
+      "language_code": "en",
+      "request_id": "297161d9-cee9-40c9-a269-3151a6e3086b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "do"
+        }
+      ],
+      "text": "We do?"
+    },
+    "WDO-t08.wav": {
+      "duration": 0.97525,
+      "language_code": "en",
+      "request_id": "e99b65de-5e2f-4eb2-a2c9-1764a3a3d1b0",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "do"
+        }
+      ],
+      "text": "We do."
+    }
+  }
+}

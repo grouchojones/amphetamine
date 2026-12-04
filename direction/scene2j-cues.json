@@ -1,0 +1,232 @@
+{
+  "_source": "Scene 2j (the street / the vaults), script/Amphetamine v4.txt [TAKE] 'The WOMAN looks outside and gasps.' to the [TAKE] before 'A crackling flash of lightning'. Man and Woman from s2j-x t04 (the only take with every turn in the right voice). The vaults speech single-voice with the director's 'It's mad.' (the exchange says 'made'): s2j-man-vaults-mad t03, nearest the exchange turn, heard sniggering. Director (mix a): the gasp was 'more like a caught breath', wanted 'a more classical single intake gasp', and added her line 'What. The. Fuck?' (v4 updated). Gasp WGA-t01 (cue '[gasps]', a short aspirated 'hah', 0.23 s); 0.35 s; her line WTF-t07 ('[appalled, quiet, disbelieving, each word on its own, not shouted]', heard as 'What? The fuck?', words apart, her normal pitch, not tagged angry); 1.0 s as she turns away and covers her eyes; nothing explains the street (the Ghost's blindness is the listener's). The Ghost single-voice by build_s2b (01 soft h01 t01, 02 soft + gently curious n02 t04). Beat 0.9 s as the Man gestures up at the view. Tail 1.5 s: the lightning opens the next section. Directions are the engineer's. Mix c (director: the Man contemplative from 'We're the Underground'; her last line 'And now they're all dust.' with a pause before it, 'although it's not comic'; a siren dopplering close then disappearing to preface the section): siren_pass (sfx.py, real Doppler, 18 m/s, 18 m from the window), the gasp 8.5 s into it as it recedes, lead 9 s. His three turns from s2j-xb t08 (direction '[contemplative, relaxed, unhurried, quietly pleased with himself, not emphatic]', 2a's register; the lowest, quietest of the 8 throughout), one gain for the take so his drop in level stays. Her 'But faster.', 'People died.' still from s2j-x t04 (no xb take had every turn in the right voice). Mix d: the director changed her last line to 'Now they're dust.'; single-voice WDV-t07 (nearest her s2j-x delivery), split at the sentence break, about 1.3 s before it. His vaults turn ends at 14.2 s (who.py had cut it at the pause inside 'eighteen... fifty-one'). Mix e (director, on the engineer's advice): the gasp lighter (6 dB down, 0.3 s to her line); the siren separated from her reaction: it passes and is gone, about 1.5 s of plain doof, then she looks out (siren 13.5 s before the gasp, lead 14 s). Bed offset 90 s (the longer lead ran past the end of the 180 s ambience at 100). Mix f (director: 'make the siren shorter'; her line 'softer... awed, and slightly scared'): siren_pass 8 s, passing at 3 s, ~1.5 s of plain doof after it, lead 9.5 s. Her line re-recorded '[awed, slightly scared, soft, hushed, breathless, staring, each word on its own, not shouted]': WTA-t08 (heard 'surprised', quiet, her pitch, widest word gaps; t02 the alternative, breathier and more scared), 2 dB under her mix b level. Mix g (director: her line 'softer and faster... too emphatic: it steals the show'): re-recorded '[under her breath, quick, murmured to herself, awed, a little scared, not emphatic]' with the text sent as 'What the fuck?' (the full stops forced pauses; recording only, the script keeps 'What. The. Fuck?'): WTR-t01 (1.0 s against 3.6 s, no ASR tag, half voiced, her pitch), 4 dB under her mix b level. Mix h (director): 'But faster.' follows straight on from 'We're the Underground.' (gap -0.22: ~0.08 s of silence), finishing his sentence; 'People died.' cut ('we know that already'; v4 updated: the Man's two speeches now one); her last line restored as 'Now they're dead.' (director's wording; v3 had 'Now they're all dead.'), single-voice WDD-t08 (nearest her s2j-x delivery), split at the sentence break, ~1.3 s before it; 0.8 s between his vaults and glitterati lines. Mix i (director: 'narrow the gap between But faster and the vaults. they are finishing each other's sentences'): gap -0.2 (~0.1 s).",
+  "lead": 9.5,
+  "tail": 1.5,
+  "gain": 0.79,
+  "ambience": "takes/2026-11-30-ambience-c",
+  "bed_offset": 90.0,
+  "ghost_room": 1.0,
+  "ghost_away": false,
+  "mute_bed": [
+    "music",
+    "bass"
+  ],
+  "levels": {
+    "G": -23.0,
+    "W": -18.6,
+    "M": -16.7,
+    "X": -16.9
+  },
+  "cues": [
+    [
+      "sfx",
+      "doof_under",
+      -6.5,
+      -32
+    ],
+    [
+      "sfx",
+      "siren_pass",
+      -9.0,
+      -25,
+      {
+        "seconds": 8.0,
+        "t_pass": 3.0
+      }
+    ],
+    [
+      "W",
+      "takes/2026-12-04-s2j-woman-gasp-a/WGA-t01.wav",
+      0.3,
+      -30.0
+    ],
+    [
+      "W",
+      "takes/2026-12-04-s2j-woman-wtf-run/WTR-t01.wav",
+      1.0,
+      -23.0
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "M",
+          0,
+          4.82
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-04-s2j-h01/S2J-01-t01.wav",
+      0.65,
+      -21.2
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "M",
+          5.24,
+          8.82
+        ]
+      ],
+      0.9
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "M",
+          8.84,
+          16.42
+        ]
+      ],
+      0.7
+    ],
+    [
+      "G",
+      "takes/2026-12-04-s2j-n02/S2J-02-t04.wav",
+      0.65,
+      -20.3
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "W",
+          16.44,
+          21.78
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "M",
+          0,
+          1.46,
+          {
+            "file": "takes/2026-12-04-s2j-xb/X-t08.wav",
+            "match": [
+              22.04,
+              23.78
+            ],
+            "offset_db": -3.67
+          }
+        ]
+      ],
+      -0.22
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "W",
+          24.04,
+          25.22
+        ]
+      ],
+      -0.2
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "M",
+          3.56,
+          14.2,
+          {
+            "file": "takes/2026-12-04-s2j-xb/X-t08.wav",
+            "match": [
+              25.4,
+              34.74
+            ],
+            "offset_db": 1.9
+          }
+        ]
+      ],
+      0.8
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "M",
+          16.28,
+          21.94,
+          {
+            "file": "takes/2026-12-04-s2j-xb/X-t08.wav",
+            "match": [
+              38.28,
+              43.54
+            ],
+            "offset_db": 1.33
+          }
+        ]
+      ],
+      0.65
+    ],
+    [
+      "X",
+      "takes/2026-12-04-s2j-x/X-t04.wav",
+      [
+        [
+          "W",
+          0.0,
+          4.91,
+          {
+            "file": "takes/2026-12-04-s2j-woman-dead/WDD-t08.wav",
+            "match": [
+              43.64,
+              50.34
+            ],
+            "offset_db": 0.44
+          }
+        ],
+        [
+          "W",
+          4.91,
+          6.78,
+          {
+            "file": "takes/2026-12-04-s2j-woman-dead/WDD-t08.wav",
+            "match": [
+              43.64,
+              50.34
+            ],
+            "offset_db": -3.1,
+            "gap_before": 0.54
+          }
+        ]
+      ],
+      0.65
+    ]
+  ],
+  "ghost_picks": {
+    "01": {
+      "file": "takes/2026-12-04-s2j-h01/S2J-01-t01.wav",
+      "distance": 5.89,
+      "end_rise_st": -1.1,
+      "level": -21.2,
+      "candidates": 16
+    },
+    "02": {
+      "file": "takes/2026-12-04-s2j-n02/S2J-02-t04.wav",
+      "distance": 4.93,
+      "end_rise_st": -3.6,
+      "level": -20.3,
+      "candidates": 24
+    }
+  }
+}
