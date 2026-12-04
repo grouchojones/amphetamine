@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2k-man-thats-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.66711",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:10.757532+00:00",
+      "file": "MYU-t01.wav",
+      "sha256": "3aa1cd714d65fbac0d8512a9f3c34aed8fadad9206690afbe02b6dabb60da3b6",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:11.411021+00:00",
+      "file": "MYU-t02.wav",
+      "sha256": "fd12a9814ea0fe56db8509bf3ac84c2e79cef2eae5ca4c1be01f2ef48aeff783",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:12.014197+00:00",
+      "file": "MYU-t03.wav",
+      "sha256": "16e79a692a95c715603eee2887f95f19b6938f46fad0fe5d3217117942230150",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:12.649840+00:00",
+      "file": "MYU-t04.wav",
+      "sha256": "56104ba0a7736cd302a6b8599ed1723f52025bd73fda40846839e5abd619d76f",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:13.289711+00:00",
+      "file": "MYU-t05.wav",
+      "sha256": "b955df177f05c20120570644771795ff7866cdd8a43c7ee7d5fafe9f56e8748b",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:13.947124+00:00",
+      "file": "MYU-t06.wav",
+      "sha256": "9daf1a425dfeefadd66310f47255efe0740982d594944578b98ad0500f401490",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:15.471459+00:00",
+      "file": "MYU-t07.wav",
+      "sha256": "c5f1b0d5918fccf8d21467e91f58f7d298e9058aa2546ea0267f6d614e88b66d",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MYU",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wired, excited, bright, pleased with himself, quick] Yeah, <emphasis>that's</emphasis> the one!",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-04T17:03:16.079646+00:00",
+      "file": "MYU-t08.wav",
+      "sha256": "a2e19cf0aef2a24c1392a13f1647a2e131ed59b07867c5ec613fd939a2258a15",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.00096,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.66711",
+    "package_balance": 250000
+  }
+}

@@ -65,13 +65,16 @@ def strike(sr, db, seed=1853, delay=1.6, seconds=11.0, rolls=None, crack_db=-1.0
     return out
 
 
-def roll(sr, db, seed=1854, seconds=6.0):
+def roll(sr, db, seed=1854, seconds=6.0, bright=False):
     """2k, director on mix b: "it's a crash. i want a rolling, liquid sound. a line of dialog, by the storm." No crack, no thud:
     a smooth swell that rolls for about a line's length. Liquid = the rumble's colour glides: four low bands (70-420 Hz) whose
     weights drift on slow, smooth curves, so the sound surges and turns over rather than hitting."""
     rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr
     out = np.zeros((n, 2))
-    for lo, hi, w in ((40, 110, 1.0), (90, 190, .8), (160, 300, .55), (260, 420, .3)):
+    bands = ((40, 110, 1.0), (90, 190, .8), (160, 300, .55), (260, 420, .3))
+    if bright:   # 2k mix e, director: "i still can't hear that thunder. i want it to be a feature." Body up to 900 Hz so any speaker carries it
+        bands = ((40, 110, 1.0), (90, 190, .9), (160, 300, .8), (260, 480, .45))   # mix f: the 420-900 band read as a crash: gone
+    for lo, hi, w in bands:
         k = np.arange(0, seconds + 1, .35)                                  # slow knots: surges, not flutter
         drift = np.interp(t, k, rng.uniform(.2, 1, len(k)))
         from scipy.signal import fftconvolve; h = np.hanning(int(.25 * sr)); drift = fftconvolve(drift, h / h.sum(), "same")
@@ -80,7 +83,27 @@ def roll(sr, db, seed=1854, seconds=6.0):
             x = sosfilt(butter(2, (lo, hi), "band", fs=sr, output="sos"), .8 * shared + .6 * rng.standard_normal(n))
             out[:, c] += w * x / x.std() * drift
     env = np.interp(t, [0, 1.1, 2.2, 3.4, seconds], [0, .85, 1, .6, 0]) ** 1.5   # swells in, rolls, dies away
+    if bright:   # a longer roll: two surges, the second turning over as she speaks, then a long fall
+        env = np.interp(t, [0, .9, 2.0, 3.0, 4.2, 5.4, seconds], [0, .8, 1, .7, .85, .5, 0]) ** 1.5
     out *= env[:, None]
     out = sosfilt(butter(2, 32, "high", fs=sr, output="sos"), out, axis=0)
     e = np.sqrt((out ** 2).mean(1))
     return out * 10 ** (db / 20) / np.sqrt((out[e > .3 * e.max()] ** 2).mean())
+
+
+def boom(sr, db, seed=1855, seconds=5.0):
+    """2k mix f, director on mix e: "it still sounds like a crash. i want a boom in there." A tonal boom, not noise: a deep
+    sine falling 72 -> 36 Hz over a second, soft-clipped so its harmonics (to ~300 Hz) carry on small speakers, a little dark
+    rumble inside it, then a long, dark room around it. db = level of its first second."""
+    from scipy.signal import fftconvolve
+    rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr
+    f = 36 + 36 * np.exp(-t / .45); ph = 2 * np.pi * np.cumsum(f) / sr
+    y = np.sin(ph) * np.exp(-t / 1.1) * np.clip(t / .012, 0, 1)
+    y = np.tanh(2.2 * y) / np.tanh(2.2)                                                       # harmonics, not hiss
+    rum = sosfilt(butter(2, (40, 160), "band", fs=sr, output="sos"), rng.standard_normal(n)); y += .25 * rum / rum.std() * np.exp(-t / .8) * np.abs(y).max()
+    ir = rng.standard_normal((int(3.0 * sr), 2)) * np.exp(-np.arange(int(3.0 * sr)) / sr * 1.6)[:, None]
+    ir = sosfilt(butter(2, 500, fs=sr, output="sos"), ir, axis=0); ir /= np.sqrt((ir ** 2).sum(0))
+    out = np.stack([fftconvolve(y, ir[:, j])[:n] for j in (0, 1)], 1) * .9 + np.stack([y, y], 1) * .8
+    out = sosfilt(butter(2, 28, "high", fs=sr, output="sos"), out, axis=0)
+    out *= np.clip((seconds - t) / 1.0, 0, 1)[:, None]
+    return out * 10 ** (db / 20) / np.sqrt((out[:sr] ** 2).mean())

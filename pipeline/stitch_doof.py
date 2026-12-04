@@ -14,7 +14,10 @@ ap = argparse.ArgumentParser(); ap.add_argument("base"); ap.add_argument("sectio
 ap.add_argument("--overlap", type=float, default=2.0, help="bed overlap at every join"); ap.add_argument("--label", required=True); a = ap.parse_args()
 J = lambda p: json.loads((ROOT / p / "manifest.json").read_text(encoding="utf-8")); H = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
 A, _ = sf.read(ROOT / a.base)
-KEEP = {"siren_pass": lambda c: sfx.siren_pass(sr, c[3], **(c[4] if len(c) > 4 else {}))}   # other sfx a section may carry, re-made exactly
+import thunder
+KW = lambda c: c[4] if len(c) > 4 else {}
+KEEP = {"siren_pass": lambda c: sfx.siren_pass(sr, c[3], **KW(c)), "buzz": lambda c: sfx.buzz(sr, c[3]),
+        "roll": lambda c: thunder.roll(sr, c[3], **KW(c)), "boom": lambda c: thunder.boom(sr, c[3], **KW(c))}   # other sfx a section may carry, re-made exactly
 def nodoof(d):
     m = J(d); cs = [s["cue"] for s in m["sfx"]]; assert cs[0] in ("doof", "doof_under") and cs.count("doof") + cs.count("doof_under") == 1 and all(c in KEEP for c in cs[1:]), "stem-sfx: the doof plus only sfx in KEEP"
     x, _ = sf.read(ROOT / d / "scene.wav"); s, _ = sf.read(ROOT / d / "stem-sfx.wav"); y = x - s

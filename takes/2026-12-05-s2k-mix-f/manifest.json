@@ -1,0 +1,380 @@
+{
+  "run": "2026-12-05-s2k-mix-f",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "513d5bebe0a3883afadcc56ca3dd24e69fc3f45523f377225ffd74186d8a3de1",
+  "sfx_sha256": "bf75152711d393051fccd551e406dbe1ff3ccef0f0aaa6e32111644bd2201603",
+  "cues_file": "direction/scene2k-cues.json",
+  "cues": {
+    "_source": "Scene 2k (the storm / heat death), script/Amphetamine v4.txt [TAKE] 'A crackling flash of lightning' to the [TAKE] before 'Banquo, you obviously like your philosophy straight.'. Man and Woman from s2k-x t06: every turn in the right voice but 'We do?' (heard in the Man's voice), which is single-voice WDO-t07 (one of two heard as a question; rises 1.3 st; her pitch). t01 rejected: flagged twice at the margin, and all her turns score weakly (her voice drifting toward his). The storm: thunder.strike at -24 (a dense ripping crack 1 dB under, then after 1.6 s a nearer, heavier basso peal than 2a's distant one), 4.5 s before her first line; the director's v4 now has thunder here ('not distant, not close. A basso rumble'). Mine, for veto: the room light falters with the flash (buzz, -33), 'the electricity is palpable'. Beats: 0.9 s after 'Why isn't it here?'; 'Yeah, that's the one.' runs on (0.35 s); 1.6 s for the *Pause.* after 'We're all gonna die.'; tail 2.0 s for the *Pause.* before 'Banquo'. Directions are the engineer's: Woman a step more wistful than 2j, never emphatic; Man contemplative at 'We try too hard.', wired for the butterfly, contemplative for heat death, flat at 'We're all gonna die.', the bluster back for the party line. Mix b, director on mix a: 'i can't hear the thunder. there needs to be a reasonable thud. not loud. rolling.' -> thunder.THUD ('thud' cue) at -19, crack at -25 as before. v4 text: 'old girl', 'Like that butterfly.', 'What's that called?', 'So... what?' from exchange b (s2k-xb) t07, whose Woman turns all read as Woman; 'He's off on one.' from xb t06 (off 6-9 dB over its neighbours; t07's only 3), 'Yeah, that's the one.' from xb t07 ('one' 0.56 s, the line's loudest word after 'Yeah'). Beats: 1.4 s before 'We try too hard.' (was 0.65), 1.0 before 'We do?' (0.65), 0.25 before 'It flaps its wings' (0.65), 0.2 before 'Yeah, that's the one.' (0.65). Mix c, director on mix b: 'the thunder isn't quite right. it's a crash. i want a rolling, liquid sound. a line of dialog, by the storm.' -> no crack, no thud: thunder.roll ('roll' cue, -22), a 6 s swell whose low bands glide, starting 1 s before 'Where is that storm?' and rolling under it; the flash is the light faltering alone (buzz, 1.2 s before her line). Lead 5.0 -> 2.5. Mix d, director on mix c: 'beat before he's off on one' -> 1.3 s after the butterfly turn (was 0.65). Mix e, director on mix d: 'i still can't hear that thunder. i want it to be a feature.' -> thunder.roll bright (body to 900 Hz, two surges, 9 s) at -16 (was -22); the flash and the roll now come 3.6-3.8 s before her first line, so it rolls alone first and turns over under 'Where is that storm?'. Lead 2.5 -> 4.4. Mix f, director on mix e: 'that's the right volume. but it still sounds like a crash. i want a boom in there.' -> thunder.boom (a tonal boom: sine 72->36 Hz, soft-clipped for harmonics, long dark room) at -17, 0.3 s after the flash, inside the roll's first surge; the roll's 420-900 Hz band (the crash) removed.",
+    "lead": 4.4,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 90.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "sfx",
+        "roll",
+        -3.6,
+        -16,
+        {
+          "seconds": 9.0,
+          "bright": true
+        }
+      ],
+      [
+        "sfx",
+        "boom",
+        -3.3,
+        -17
+      ],
+      [
+        "sfx",
+        "buzz",
+        -3.8,
+        -33
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "W",
+            0.04,
+            3.22
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "W",
+            3.96,
+            8.02
+          ]
+        ],
+        1.4
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            8.52,
+            10.1
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "W",
+            0.0,
+            0.98,
+            {
+              "file": "takes/2026-12-04-s2k-woman-we-do/WDO-t07.wav",
+              "match": [
+                10.92,
+                11.7
+              ]
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "M",
+            11.56,
+            18.9
+          ]
+        ],
+        1.3
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t06.wav",
+        [
+          [
+            "W",
+            19.32,
+            21.06
+          ]
+        ],
+        0.25
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "M",
+            21.24,
+            24.74
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "W",
+            25.4,
+            26.9
+          ]
+        ],
+        0.2
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "M",
+            26.92,
+            28.5
+          ]
+        ],
+        0.35
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            29.16,
+            38.34
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "W",
+            39.24,
+            42.5
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            41.24,
+            44.18
+          ]
+        ],
+        1.6
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            44.52,
+            50.1
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {}
+  },
+  "lines": [
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        0.04,
+        3.22
+      ],
+      "at_s": 4.4
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        3.96,
+        8.02
+      ],
+      "at_s": 8.48
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        8.52,
+        10.1
+      ],
+      "at_s": 13.94
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-woman-we-do/WDO-t07.wav",
+      "sha256": "d20c5c8b18c954f3c9a133d907e640993954f62f2985ecb51c1e9c1f26a5f207",
+      "span_s": [
+        0.0,
+        0.98
+      ],
+      "at_s": 16.52,
+      "match": [
+        10.92,
+        11.7
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        11.56,
+        18.9
+      ],
+      "at_s": 18.15
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-xb/X-t06.wav",
+      "sha256": "72bc5845ab68c35314d23a732d7550f67f0690343b414034bf92f074b1d2ec86",
+      "span_s": [
+        19.32,
+        21.06
+      ],
+      "at_s": 26.79
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        21.24,
+        24.74
+      ],
+      "at_s": 28.78
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        25.4,
+        26.9
+      ],
+      "at_s": 32.93
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        26.92,
+        28.5
+      ],
+      "at_s": 34.63
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        29.16,
+        38.34
+      ],
+      "at_s": 36.56
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        39.24,
+        42.5
+      ],
+      "at_s": 46.39
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        41.24,
+        44.18
+      ],
+      "at_s": 50.3
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        44.52,
+        50.1
+      ],
+      "at_s": 54.84
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -2.1,
+      "db": -32
+    },
+    {
+      "cue": "roll",
+      "at_s": 0.8,
+      "db": -16
+    },
+    {
+      "cue": "boom",
+      "at_s": 1.1,
+      "db": -17
+    },
+    {
+      "cue": "buzz",
+      "at_s": 0.6,
+      "db": -33
+    }
+  ],
+  "final_gain": 0.79
+}
