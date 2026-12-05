@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2l-h03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.29839",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2L-03",
+      "text": "No.",
+      "direction": "a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer] <soft>No.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:11.334402+00:00",
+      "file": "S2L-03-t01.wav",
+      "sha256": "e292566f9bce80cdc6c48f52fc3f06416363ccd50eeaa326d226bec0b1186e9e",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2L-03",
+      "text": "No.",
+      "direction": "a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer] <soft>No.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:12.426136+00:00",
+      "file": "S2L-03-t02.wav",
+      "sha256": "f4056f2e85df89fe818d58f426fcda3cbd77f8070831e6bb47619534528ff783",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2L-03",
+      "text": "No.",
+      "direction": "a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer] <soft>No.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:12.918154+00:00",
+      "file": "S2L-03-t03.wav",
+      "sha256": "f01585b1c7309467b21af914c783a381e71d807d6a4c54b92b0922becee7ca7c",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2L-03",
+      "text": "No.",
+      "direction": "a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer] <soft>No.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:13.589720+00:00",
+      "file": "S2L-03-t04.wav",
+      "sha256": "8a7b04613d5d2b6dbc344362097b2a7c59f59bf497f180af09cfd393c34316b4",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2L-03",
+      "text": "No.",
+      "direction": "a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer] <soft>No.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:14.092472+00:00",
+      "file": "S2L-03-t05.wav",
+      "sha256": "0f060391f7d4dfed0f33fcbd04f9c944553752c87dec97c23850c3f4f7bc585f",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2L-03",
+      "text": "No.",
+      "direction": "a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, plain, half voice and half breath, a quiet answer] <soft>No.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:14.650408+00:00",
+      "file": "S2L-03-t06.wav",
+      "sha256": "36b01586527486e617a8198d63b263b436a8bfe5153578af87ee745441d84f6c",
+      "input_bytes": 116,
+      "cost_usd_estimated": 0.00116,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.29839",
+    "package_balance": 250000
+  }
+}

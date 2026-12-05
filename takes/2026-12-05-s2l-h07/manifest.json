@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2l-h07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.19181",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:09:53.817466+00:00",
+      "file": "S2L-07-t01.wav",
+      "sha256": "c47cdd2ec071e1ba5b5abc3bb4aaf80e055b11bb02bda59f0aea39f71081b80e",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:09:55.979996+00:00",
+      "file": "S2L-07-t02.wav",
+      "sha256": "8a82ad89fc2eccba45ab6cfc87694ca4920eac9e66985e5a255e774a2c7ecdf9",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:09:57.040563+00:00",
+      "file": "S2L-07-t03.wav",
+      "sha256": "983fc475eed81cdf9c3fdc5f494b183980f5b407e8776dd29817038ddd8db08d",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:09:58.204477+00:00",
+      "file": "S2L-07-t04.wav",
+      "sha256": "f77572c2e28ab7ca627c6484eba238e643a48a5ece7ff414840d667b1bdd155d",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:09:59.309173+00:00",
+      "file": "S2L-07-t05.wav",
+      "sha256": "7e6912551d1ffcfc85843a83617bdc66d1ecb8bf34a028fd742e6e236c636bcc",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:10:00.417401+00:00",
+      "file": "S2L-07-t06.wav",
+      "sha256": "8ed19733004b7183ddf7feb0f945ff65a634db01891a6a859cf0989e934c653f",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:10:01.543378+00:00",
+      "file": "S2L-07-t07.wav",
+      "sha256": "7cd2d585a33c2f7d9ab01fe2faba7f5bd65e8b951435213c56d07f11bd50c2b8",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2L-07",
+      "text": "Is that what you mean? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you mean? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:10:02.625349+00:00",
+      "file": "S2L-07-t08.wav",
+      "sha256": "840796bbea5426a701d156cd7ba2f1d8e79fa96dcf50f8a1b8839b5d1f2d917e",
+      "input_bytes": 199,
+      "cost_usd_estimated": 0.00199,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.19181",
+    "package_balance": 250000
+  }
+}

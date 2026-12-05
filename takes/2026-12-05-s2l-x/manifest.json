@@ -1,0 +1,177 @@
+{
+  "run": "2026-12-05-s2l-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2l-exchange.json",
+  "passages_sha256": "3b8259fbce36a8270579dec0324e5a6e64e19eefca57e26229ce75d9f0e059e6",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "ae7a4ec77edfbf2fdb1ed6aedd906ac0bc03bc2630b360e874d6174d478acd4b",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[turning to him, eager, a showman] Banquo, you obviously like your philosophy straight. How's this?"
+    ],
+    [
+      "M",
+      "[reciting, beautifully: the rough voice softened, quiet, moved, unhurried, every word felt] For a long time now our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe: restlessly, violently, tempestuously, like a mighty river desiring the end of its journey."
+    ],
+    [
+      "M",
+      "[snapping back, grinning] Any clues?"
+    ],
+    [
+      "M",
+      "[pleased, quick] Nietzsche."
+    ],
+    [
+      "M",
+      "[chatty, cheeky] A sadly underrated race, the Krauts. More than just Hitler and beer."
+    ],
+    [
+      "M",
+      "[reciting beautifully again, quiet, moved, slower, the mask off] I foresee something terrible, chaos everywhere. Nothing left which is of any value; nothing which commands: Thou shalt!"
+    ],
+    [
+      "M",
+      "[buzzing, wired, delighted] Man, that stuff is like electricity!"
+    ],
+    [
+      "M",
+      "[sincere, plain, a little defensive, the mask slipping] I do. I know I come across as a right geezer, but that shit matters to me."
+    ],
+    [
+      "M",
+      "[curious, gentle, leaning in] Banquo, what do you think about God? I mean, you're half way there already. Dead, I mean. What do you see?"
+    ],
+    [
+      "M",
+      "[bright, a storyteller, cheeky] I'll tell you my favourite graffiti. Saw it once on a pisshouse wall:"
+    ],
+    [
+      "M",
+      "[savouring the punchline] God is dead, signed Nietzsche. Nietzsche's dead, signed God."
+    ],
+    [
+      "M",
+      "[laughing, delighted with himself] That fucking cracks me up. I write it everywhere. You see that on the wall of Wandsworth nick, you'll know it was me."
+    ],
+    [
+      "M",
+      "[shrugging, cheerful, honest] Fuck knows. I can't make head nor tail of it. I like the look of the words on the page."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[turning to him, eager, a showman] Banquo, you obviously like your philosophy straight. How's this?<|speaker:0|>[reciting, beautifully: the rough voice softened, quiet, moved, unhurried, every word felt] For a long time now our whole civilization has been driving, with a tortured intensity growing from decade to decade, as if towards a catastrophe: restlessly, violently, tempestuously, like a mighty river desiring the end of its journey.<|speaker:0|>[snapping back, grinning] Any clues?<|speaker:0|>[pleased, quick] Nietzsche.<|speaker:0|>[chatty, cheeky] A sadly underrated race, the Krauts. More than just Hitler and beer.<|speaker:0|>[reciting beautifully again, quiet, moved, slower, the mask off] I foresee something terrible, chaos everywhere. Nothing left which is of any value; nothing which commands: Thou shalt!<|speaker:0|>[buzzing, wired, delighted] Man, that stuff is like electricity!<|speaker:0|>[sincere, plain, a little defensive, the mask slipping] I do. I know I come across as a right geezer, but that shit matters to me.<|speaker:0|>[curious, gentle, leaning in] Banquo, what do you think about God? I mean, you're half way there already. Dead, I mean. What do you see?<|speaker:0|>[bright, a storyteller, cheeky] I'll tell you my favourite graffiti. Saw it once on a pisshouse wall:<|speaker:0|>[savouring the punchline] God is dead, signed Nietzsche. Nietzsche's dead, signed God.<|speaker:0|>[laughing, delighted with himself] That fucking cracks me up. I write it everywhere. You see that on the wall of Wandsworth nick, you'll know it was me.<|speaker:0|>[shrugging, cheerful, honest] Fuck knows. I can't make head nor tail of it. I like the look of the words on the page.",
+    "reference_id": [
+      "<fish-voice:man-t4>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.60223",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-05T03:20:04.380763+00:00",
+      "file": "X-t01.wav",
+      "sha256": "abf9168218573a4f9694185b075e9f6ae6a7ddee6f8074b3e86bea8572a74534",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-05T03:20:17.620594+00:00",
+      "file": "X-t02.wav",
+      "sha256": "64f45cfc5c138b372dd47f19edecdb322473f879a82a2117c5c5d6be6a673333",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-05T03:20:29.771343+00:00",
+      "file": "X-t03.wav",
+      "sha256": "e4d48ef003c9936ab740b00de4c6deeb2513ffb669bcb3a72ae0d2119e4baa0a",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-05T03:20:41.923974+00:00",
+      "file": "X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-05T03:20:55.232891+00:00",
+      "file": "X-t05.wav",
+      "sha256": "1d72f946443dc6a21e9af86a095fc0aa5fbaaaa7832ae6b470eb7c4fb638f8ae",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-05T03:21:06.195407+00:00",
+      "file": "X-t06.wav",
+      "sha256": "ffa871ebc10285c59569af7bd8cc6eecf18dbed023b7ae28957682d403dcbfdd",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-05T03:21:19.166471+00:00",
+      "file": "X-t07.wav",
+      "sha256": "90d018c7befea8bf6b925ed8a9015ff286b7beecff67b71c970af93a982f2f6f",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-05T03:21:30.701191+00:00",
+      "file": "X-t08.wav",
+      "sha256": "416d98815d8c8ec251242fe5fccc7c850b6ef0664c730188f19fe4bc62509ace",
+      "input_bytes": 1715,
+      "cost_usd_estimated": 0.01715,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.49704",
+    "package_balance": 250000
+  }
+}

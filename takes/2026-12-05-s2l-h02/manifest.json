@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2l-h02",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.60223",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2L-02",
+      "text": "Is that what he meant? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question] <soft>Is that what he meant? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T03:20:11.516271+00:00",
+      "file": "S2L-02-t01.wav",
+      "sha256": "ca404f1ea3b4d3b88510d6bf6b1ba6d85661014575b8ca2b6e83df7f90debff9",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2L-02",
+      "text": "Is that what he meant? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question] <soft>Is that what he meant? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T03:20:12.617281+00:00",
+      "file": "S2L-02-t02.wav",
+      "sha256": "f0c2a81f993c9d84433c510b872435baeb9b5d4ba028f5e8cd792c9e504626bb",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2L-02",
+      "text": "Is that what he meant? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question] <soft>Is that what he meant? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T03:20:14.431945+00:00",
+      "file": "S2L-02-t03.wav",
+      "sha256": "5f070775631b7308e5a6daeb21383763d9e98968d3c4ee730fdac3c0b8a1fa6a",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2L-02",
+      "text": "Is that what he meant? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question] <soft>Is that what he meant? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T03:20:15.534655+00:00",
+      "file": "S2L-02-t04.wav",
+      "sha256": "4c2693cb9a6e5c5310087c57cb8575fa606ab4662a0c84be324cdefa7ce61603",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2L-02",
+      "text": "Is that what he meant? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question] <soft>Is that what he meant? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T03:20:16.731777+00:00",
+      "file": "S2L-02-t05.wav",
+      "sha256": "6bc59552ca1e2dc2ba12a4acbca464854b39bfbaa22e23ca5bbc0d483c3a28ad",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2L-02",
+      "text": "Is that what he meant? God lived and died?",
+      "direction": "a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, wondering, pensive, half voice and half breath, normal pace, a real question] <soft>Is that what he meant? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T03:20:17.805114+00:00",
+      "file": "S2L-02-t06.wav",
+      "sha256": "b0d8c3a95e506559b9ac04e15984b07a875bfc2fce60a1ab7a72e71ff0d254c5",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.60223",
+    "package_balance": 250000
+  }
+}

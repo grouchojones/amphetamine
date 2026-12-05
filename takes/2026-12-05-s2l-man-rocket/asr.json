@@ -1,0 +1,363 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MRF-t01.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "623c35ed-b2b8-4dad-9a22-e9d5f7577698",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Man"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "that"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "stuff"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "is"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "like"
+        },
+        {
+          "end": 1.92,
+          "start": 1.36,
+          "text": "rocket"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "fuel"
+        }
+      ],
+      "text": "Man, that stuff is like [emphasis] rocket fuel!"
+    },
+    "MRF-t02.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b48386be-c04d-4180-b90b-27ab356e9a78",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Man"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "that"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "stuff"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "is"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "like"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "rocket"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "fuel"
+        }
+      ],
+      "text": "[excited] Man, that stuff is like [emphasis] rocket fuel!"
+    },
+    "MRF-t03.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8d25090e-cac9-49d1-bb4f-03978c8fc55a",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Man"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "that"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "stuff"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "is"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "like"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "rocket"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "fuel"
+        }
+      ],
+      "text": "Man, that stuff is like [emphasis] rocket fuel."
+    },
+    "MRF-t04.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b0f16d05-3e2d-4253-bf24-8260392ee309",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Man"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "that"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "stuff"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "is"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "like"
+        },
+        {
+          "end": 1.84,
+          "start": 1.28,
+          "text": "rocket"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "fuel"
+        }
+      ],
+      "text": "[excited] Man, that stuff is like [emphasis] rocket fuel!"
+    },
+    "MRF-t05.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "df24f1f2-8f29-4bce-a177-ae8da6f60fdf",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "Man"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "that"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "stuff"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "is"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "like"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "rocket"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "fuel"
+        }
+      ],
+      "text": "[excited] Man, that stuff is like [emphasis] rocket fuel!"
+    },
+    "MRF-t06.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c67ebc41-691f-49b3-892b-973f24272b0e",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Man"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "that"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "stuff"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "is"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "like"
+        },
+        {
+          "end": 1.92,
+          "start": 1.36,
+          "text": "rocket"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "fuel"
+        }
+      ],
+      "text": "Man, that stuff is like [emphasis] rocket fuel!"
+    },
+    "MRF-t07.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e56e300a-7434-45d2-98b3-ff47808f04db",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Man"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "that"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "stuff"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "is"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "like"
+        },
+        {
+          "end": 1.92,
+          "start": 1.36,
+          "text": "rocket"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "fuel"
+        }
+      ],
+      "text": "Man, that stuff is like [emphasis] rocket fuel!"
+    },
+    "MRF-t08.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "eeb1d1a5-5dbe-4e32-b086-8a21ee35beb3",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Man"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "that"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "stuff"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "is"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "like"
+        },
+        {
+          "end": 1.68,
+          "start": 1.2,
+          "text": "rocket"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "fuel"
+        }
+      ],
+      "text": "[excited] Man, that stuff is like [emphasis] rocket fuel!"
+    }
+  }
+}

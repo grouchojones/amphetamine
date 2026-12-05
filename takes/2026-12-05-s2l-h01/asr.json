@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2L-01-t01.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "71c02929-c82c-497b-86d3-a59857a30ca4",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "You"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "agree"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "with"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "it"
+        }
+      ],
+      "text": "You agree with it?"
+    },
+    "S2L-01-t02.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "31dd27c0-01dd-46df-a2c9-0ccd4d0de43e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "agree"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "You agree with it?"
+    },
+    "S2L-01-t03.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d9b16f02-3640-4cbf-9ad6-f9da94a1787a",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "agree"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "You agree with it?"
+    },
+    "S2L-01-t04.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "03911611-972c-4e90-b457-f7130d522c5e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "agree"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "You agree with it?"
+    },
+    "S2L-01-t05.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "596e0046-b3e8-4185-9c17-d7eac7b31a4d",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "agree"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "with"
+        },
+        {
+          "end": 0.88,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "You agree with it?"
+    },
+    "S2L-01-t06.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e06ae9e5-0d10-4494-991b-5e3e5a77fa1f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "You"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "agree"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "with"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "it"
+        }
+      ],
+      "text": "You agree with it."
+    }
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "run": "2026-12-05-s2l-mix-d",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "0015b5ececeb4c94e18ffc935129ac73af5f3468293ab7acf5bdb5bcc9b29eb8",
+  "sfx_sha256": "bf75152711d393051fccd551e406dbe1ff3ccef0f0aaa6e32111644bd2201603",
+  "cues_file": "direction/scene2l-cues.json",
+  "cues": {
+    "_source": "Scene 2l (Nietzsche), mix a. The Man from s2l-x t04 (all 8 takes word-perfect; t04 sets the recitations furthest apart: 3.6 dB quieter and 1.4x slower than his other turns; t06 said 'Nietzsche is', t07 tagged as an impersonation). Ghost: 'You agree with it?' S2L-01 t03 (rises 5.0 st), 'Is that what he meant? God lived and died?' S2L-02 t03 (3.3 st), the soft recipe. Beats (engineer's): 0.9 into the first recitation; 1.8 for the Ghost shaking his head after 'Any clues?'; 1.0 into the second recitation; 2.0 after 'that shit matters to me' for the Woman refilling his glass (silent, no pour); 1.4 after 'What do you see?' (no answer comes); 0.5 from the punchline into his laugh. Bed offset 40 (the section runs ~95 s; the 180 s bed ran out from 90). Mix b, the director's notes and lines 2026-12-05: Ghost 'No.' (soft) after the head-shake, S2L-03 t02 (the softest: voiced 0.42); the Man laughs into 'Friedrich Nietzsche.' (single-voice man-t4, MFN t08, nearest his pitch in the take: 196 vs 182 Hz); Ghost murmurs 'Nothing.' after 'What do you see?', S2L-04 t04 (voiced 0.26); 'Is that what he meant? God lived and died? Or he never existed at all.' soft, downbeat, not challenging, seeing the abyss: S2L-05 t06 (falls 3.7 st at the end, the least questioning). 'Man, that stuff is like rocket fuel!' (director, was 'electricity'): single-voice man-t4, MRF t04 (his pitch in the take: 205 vs 208 Hz). Mix c, director: 'a beat before Or he never existed at all and make it more downbeat': the questions cut from S2L-05 t06 before 'or', then 1.3 s, then 'Or he never existed at all.' alone (S2L-06: 'very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss'), t04: falls 2.1 st, quiet; 1 dB under his other lines. Mix d, director: 'Is that what he meant?' -> 'Is that what you mean?': S2L-07 (same direction), t07: falls 3.8 st at the end, the quietest; the beat and 'Or he never existed at all.' unchanged.",
+    "lead": 2.0,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 40.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            0,
+            4.18
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            4.6,
+            23.06
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            23.16,
+            24.34
+          ]
+        ],
+        1.0
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2l-h03/S2L-03-t02.wav",
+        0.5,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            0,
+            6.85,
+            {
+              "file": "takes/2026-12-05-s2l-man-friedrich/MFN-t08.wav",
+              "match": [
+                24.52,
+                30.5
+              ]
+            }
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            30.68,
+            40.42
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            0,
+            2.42,
+            {
+              "file": "takes/2026-12-05-s2l-man-rocket/MRF-t04.wav",
+              "match": [
+                41.16,
+                44.1
+              ]
+            }
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2l-h01/S2L-01-t03.wav",
+        0.6,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            44.6,
+            49.38
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            50.2,
+            57.78
+          ]
+        ],
+        1.0
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2l-h04/S2L-04-t04.wav",
+        1.0,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            58.28,
+            62.58
+          ]
+        ],
+        1.4
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            62.76,
+            68.02
+          ]
+        ],
+        0.7
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            69.8,
+            77.7
+          ]
+        ],
+        0.9
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2l-h07/S2L-07-t07.wav",
+        1.3,
+        -21.0
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2l-h06/S2L-06-t04.wav",
+        0.7,
+        -22.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            78.12,
+            83.38
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {}
+  },
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        0,
+        4.18
+      ],
+      "at_s": 2.0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        4.6,
+        23.06
+      ],
+      "at_s": 7.08
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        23.16,
+        24.34
+      ],
+      "at_s": 26.34
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2l-h03/S2L-03-t02.wav",
+      "sha256": "f4056f2e85df89fe818d58f426fcda3cbd77f8070831e6bb47619534528ff783",
+      "at_s": 28.52
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-man-friedrich/MFN-t08.wav",
+      "sha256": "08a634e38a482c6b168877f91f56e65972197cbca6f550e89762b4fbe64d322e",
+      "span_s": [
+        0,
+        6.85
+      ],
+      "at_s": 29.58,
+      "match": [
+        24.52,
+        30.5
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        30.68,
+        40.42
+      ],
+      "at_s": 37.43
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-man-rocket/MRF-t04.wav",
+      "sha256": "3e4ab26abfc3961be08cbc862c558ea496cc5dc46afc3e6d08c35d22aa782794",
+      "span_s": [
+        0,
+        2.42
+      ],
+      "at_s": 48.07,
+      "match": [
+        41.16,
+        44.1
+      ]
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2l-h01/S2L-01-t03.wav",
+      "sha256": "7e1639d977cd6152cdb1f2bd8c3f080348afcfced15ca47917be9fe3c99feb4b",
+      "at_s": 51.19
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        44.6,
+        49.38
+      ],
+      "at_s": 52.68
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        50.2,
+        57.78
+      ],
+      "at_s": 58.11
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2l-h04/S2L-04-t04.wav",
+      "sha256": "68a5a91d1f7de32ff881172290f275d7c7965797625e5db159a2ab84a4d4d7d9",
+      "at_s": 66.69
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        58.28,
+        62.58
+      ],
+      "at_s": 68.52
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        62.76,
+        68.02
+      ],
+      "at_s": 74.22
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        69.8,
+        77.7
+      ],
+      "at_s": 80.18
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2l-h07/S2L-07-t07.wav",
+      "sha256": "7cd2d585a33c2f7d9ab01fe2faba7f5bd65e8b951435213c56d07f11bd50c2b8",
+      "at_s": 88.98
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2l-h06/S2L-06-t04.wav",
+      "sha256": "c351a67e0c549ddb6ddfc59ffda85993436ecbb05634f82129673665e3d32f1a",
+      "at_s": 93.94
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        78.12,
+        83.38
+      ],
+      "at_s": 96.4
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

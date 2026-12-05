@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2l-h05",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.29839",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2L-05",
+      "text": "Is that what he meant? God lived and died? Or he never existed at all.",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what he meant? God lived and died? Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:11.443765+00:00",
+      "file": "S2L-05-t01.wav",
+      "sha256": "12241d430d28c91146af269597ae44fe95890f8d44c9755aa9ac4ca434fba7e3",
+      "input_bytes": 227,
+      "cost_usd_estimated": 0.00227,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2L-05",
+      "text": "Is that what he meant? God lived and died? Or he never existed at all.",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what he meant? God lived and died? Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:13.713703+00:00",
+      "file": "S2L-05-t02.wav",
+      "sha256": "fda7968a4f2cb7afceca4e9d7616941622ddde2a7e55be2fc4c07d6ada1f3bbd",
+      "input_bytes": 227,
+      "cost_usd_estimated": 0.00227,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2L-05",
+      "text": "Is that what he meant? God lived and died? Or he never existed at all.",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what he meant? God lived and died? Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:15.181732+00:00",
+      "file": "S2L-05-t03.wav",
+      "sha256": "89ecbc3269f34d81966c89ad9445cc18b48ebd0ddc12cdc9d4f21a8e59c76b4c",
+      "input_bytes": 227,
+      "cost_usd_estimated": 0.00227,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2L-05",
+      "text": "Is that what he meant? God lived and died? Or he never existed at all.",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what he meant? God lived and died? Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:16.290996+00:00",
+      "file": "S2L-05-t04.wav",
+      "sha256": "046cc5441ec5c04ebc06582ee97530705f552964fef02c7ef89c158202719134",
+      "input_bytes": 227,
+      "cost_usd_estimated": 0.00227,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2L-05",
+      "text": "Is that what he meant? God lived and died? Or he never existed at all.",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what he meant? God lived and died? Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:17.502166+00:00",
+      "file": "S2L-05-t05.wav",
+      "sha256": "24374f711631651b5306f8627c70f64b0be30172f285e50da3c65f0819186705",
+      "input_bytes": 227,
+      "cost_usd_estimated": 0.00227,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2L-05",
+      "text": "Is that what he meant? God lived and died? Or he never existed at all.",
+      "direction": "a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what he meant? God lived and died? Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:18.800126+00:00",
+      "file": "S2L-05-t06.wav",
+      "sha256": "3de9236125b97096065598a8255d3ccab048e0ba93fd1c1d4c63e48a83f517a4",
+      "input_bytes": 227,
+      "cost_usd_estimated": 0.00227,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.29839",
+    "package_balance": 250000
+  }
+}

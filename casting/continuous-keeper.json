@@ -1,30 +1,7 @@
 {
-  "status": "keeper, director 2026-12-05: stitch-n 'good' (2h, 2i, 2j, 2k added)",
-  "run": "takes/2026-12-05-stitch-n",
-  "audio_sha256": "cd7ba67ba7e4f357620edc271787a9655ddcf94b89b05bafee53a047de60ff21",
-  "chain": [
-    "takes/2026-12-02-stitch-d (pipeline/stitch.py: opening, scene 1, entrance-d)",
-    "takes/2026-12-02-stitch-g (pipeline/append.py + s2a-mix-h, overlap 3.673)",
-    "takes/2026-12-03-stitch-l (pipeline/stitch_doof.py stitch-g + s2b-mix-d + s2c-mix-d + s2d-mix-h + s2e-mix-d + s2f-mix-f + s2g-mix-c, one continuous doof)",
-    "takes/2026-12-05-stitch-n (pipeline/stitch_doof.py stitch-g + s2b..s2k, one continuous doof; s2i from its restored run folder)"
-  ],
-  "ends_at": "'Can't have no entropy without no ecstasy!'; next [TAKE] is 'Banquo, you obviously like your philosophy straight.'",
-  "superseded": [
-    {
-      "run": "takes/2026-12-02-stitch-h",
-      "audio_sha256": "6b4287aba919283209e9722a47d2d7d62bb1f1756c3ae0e2891161ebb60ab44b"
-    },
-    {
-      "run": "takes/2026-12-02-stitch-i",
-      "audio_sha256": "a3a35dba1413d4d1a777d9abf8e09300d6a03d41e6ee33387b28223cfe586886"
-    },
-    {
-      "run": "takes/2026-12-03-stitch-j",
-      "audio_sha256": "19707d86f96fa587d0956f923524cd934aaee6ba15335704d967482ddf0d2cb2"
-    },
-    {
-      "run": "takes/2026-12-03-stitch-l",
-      "audio_sha256": "43ccdfe7cadbafcfcaa866d654aa4dc0b73e3eba260418d9835b1a2bb38a0665"
-    }
-  ]
+  "keeper": "takes/2026-12-05-stitch-o",
+  "audio_sha256": "9ce413260a6f3af9d06a01342b3265819240d25837186a788ba3f55ef475696f",
+  "through": "2l (Nietzsche), ends 'I like the look of the words on the page.'",
+  "length_s": 891.4,
+  "note": "director 2026-12-05: 'stitch it in'. Identical to stitch-n before 2l; 2j siren and 2k thunder verified. Not yet heard by the director."
 }

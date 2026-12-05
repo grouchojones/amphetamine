@@ -1,0 +1,515 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2L-05-t01.wav": {
+      "duration": 5.8514375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "68c87c1a-754d-47f3-aefd-ab3b5a79eb16",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Is"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "what"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "meant"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "God"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "lived"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "and"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "died"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "or"
+        },
+        {
+          "end": 3.92,
+          "start": 3.84,
+          "text": "he"
+        },
+        {
+          "end": 4.16,
+          "start": 3.92,
+          "text": "never"
+        },
+        {
+          "end": 4.64,
+          "start": 4.16,
+          "text": "existed"
+        },
+        {
+          "end": 4.8,
+          "start": 4.64,
+          "text": "at"
+        },
+        {
+          "end": 5.2,
+          "start": 4.8,
+          "text": "all"
+        }
+      ],
+      "text": "Is that what he meant? God lived and died, or he never existed at all?"
+    },
+    "S2L-05-t02.wav": {
+      "duration": 6.966,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ad7eb04d-4c38-490c-95a4-1e9fcc24669d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "what"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "meant"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "God"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "lived"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "and"
+        },
+        {
+          "end": 3.52,
+          "start": 2.96,
+          "text": "died"
+        },
+        {
+          "end": 4.64,
+          "start": 4.48,
+          "text": "or"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "he"
+        },
+        {
+          "end": 4.96,
+          "start": 4.72,
+          "text": "never"
+        },
+        {
+          "end": 5.52,
+          "start": 4.96,
+          "text": "existed"
+        },
+        {
+          "end": 5.6,
+          "start": 5.52,
+          "text": "at"
+        },
+        {
+          "end": 6.0,
+          "start": 5.6,
+          "text": "all"
+        }
+      ],
+      "text": "Is that what he meant? God lived and died, or he never existed at all?"
+    },
+    "S2L-05-t03.wav": {
+      "duration": 6.78025,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bade8068-2a0f-4247-878e-9e8b901c3347",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Is"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "what"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "meant"
+        },
+        {
+          "end": 2.32,
+          "start": 2.0,
+          "text": "God"
+        },
+        {
+          "end": 2.72,
+          "start": 2.32,
+          "text": "lived"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "and"
+        },
+        {
+          "end": 3.44,
+          "start": 2.88,
+          "text": "died"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "or"
+        },
+        {
+          "end": 4.56,
+          "start": 4.48,
+          "text": "he"
+        },
+        {
+          "end": 4.88,
+          "start": 4.56,
+          "text": "never"
+        },
+        {
+          "end": 5.44,
+          "start": 4.88,
+          "text": "existed"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "at"
+        },
+        {
+          "end": 6.0,
+          "start": 5.6,
+          "text": "all"
+        }
+      ],
+      "text": "Is that what he meant? God lived and died, or he never existed at all?"
+    },
+    "S2L-05-t04.wav": {
+      "duration": 6.501625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "27625600-f19c-4f1a-aa32-d990e16b85db",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "he"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "meant"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "God"
+        },
+        {
+          "end": 2.64,
+          "start": 2.24,
+          "text": "lived"
+        },
+        {
+          "end": 2.8,
+          "start": 2.64,
+          "text": "and"
+        },
+        {
+          "end": 3.36,
+          "start": 2.8,
+          "text": "died"
+        },
+        {
+          "end": 4.24,
+          "start": 4.08,
+          "text": "or"
+        },
+        {
+          "end": 4.32,
+          "start": 4.24,
+          "text": "he"
+        },
+        {
+          "end": 4.64,
+          "start": 4.32,
+          "text": "never"
+        },
+        {
+          "end": 5.2,
+          "start": 4.64,
+          "text": "existed"
+        },
+        {
+          "end": 5.36,
+          "start": 5.2,
+          "text": "at"
+        },
+        {
+          "end": 5.76,
+          "start": 5.36,
+          "text": "all"
+        }
+      ],
+      "text": "Is that what he meant? God lived and died, or he never existed at all?"
+    },
+    "S2L-05-t05.wav": {
+      "duration": 6.5480625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "87141e72-b61a-42ca-86fb-ce9016259ba2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "he"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "meant"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "God"
+        },
+        {
+          "end": 2.72,
+          "start": 2.32,
+          "text": "lived"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "and"
+        },
+        {
+          "end": 3.44,
+          "start": 2.88,
+          "text": "died"
+        },
+        {
+          "end": 4.08,
+          "start": 3.92,
+          "text": "or"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "he"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "never"
+        },
+        {
+          "end": 5.04,
+          "start": 4.48,
+          "text": "existed"
+        },
+        {
+          "end": 5.2,
+          "start": 5.04,
+          "text": "at"
+        },
+        {
+          "end": 5.6,
+          "start": 5.2,
+          "text": "all"
+        }
+      ],
+      "text": "Is that what he meant? God lived and died, or he never existed at all?"
+    },
+    "S2L-05-t06.wav": {
+      "duration": 6.501625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "11b329f2-cc4b-4f3c-9caa-b4fc724474c3",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "what"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "meant"
+        },
+        {
+          "end": 2.32,
+          "start": 2.0,
+          "text": "God"
+        },
+        {
+          "end": 2.72,
+          "start": 2.32,
+          "text": "lived"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "and"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "died"
+        },
+        {
+          "end": 4.32,
+          "start": 4.16,
+          "text": "or"
+        },
+        {
+          "end": 4.32,
+          "start": 4.32,
+          "text": "he"
+        },
+        {
+          "end": 4.64,
+          "start": 4.32,
+          "text": "never"
+        },
+        {
+          "end": 5.2,
+          "start": 4.64,
+          "text": "existed"
+        },
+        {
+          "end": 5.36,
+          "start": 5.2,
+          "text": "at"
+        },
+        {
+          "end": 5.76,
+          "start": 5.36,
+          "text": "all"
+        }
+      ],
+      "text": "Is that what he meant? God lived and died, or he never existed at all?"
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "run": "2026-12-05-s2l-mix-a",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "0015b5ececeb4c94e18ffc935129ac73af5f3468293ab7acf5bdb5bcc9b29eb8",
+  "sfx_sha256": "bf75152711d393051fccd551e406dbe1ff3ccef0f0aaa6e32111644bd2201603",
+  "cues_file": "direction/scene2l-cues.json",
+  "cues": {
+    "_source": "Scene 2l (Nietzsche), mix a. The Man from s2l-x t04 (all 8 takes word-perfect; t04 sets the recitations furthest apart: 3.6 dB quieter and 1.4x slower than his other turns; t06 said 'Nietzsche is', t07 tagged as an impersonation). Ghost: 'You agree with it?' S2L-01 t03 (rises 5.0 st), 'Is that what he meant? God lived and died?' S2L-02 t03 (3.3 st), the soft recipe. Beats (engineer's): 0.9 into the first recitation; 1.8 for the Ghost shaking his head after 'Any clues?'; 1.0 into the second recitation; 2.0 after 'that shit matters to me' for the Woman refilling his glass (silent, no pour); 1.4 after 'What do you see?' (no answer comes); 0.5 from the punchline into his laugh. Bed offset 40 (the section runs ~95 s; the 180 s bed ran out from 90).",
+    "lead": 2.0,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 40.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            0,
+            4.18
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            4.6,
+            23.06
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            23.16,
+            24.34
+          ]
+        ],
+        1.8
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            24.52,
+            30.5
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            30.68,
+            40.42
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            41.16,
+            44.1
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2l-h01/S2L-01-t03.wav",
+        0.6,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            44.6,
+            49.38
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            50.2,
+            57.78
+          ]
+        ],
+        2.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            58.28,
+            62.58
+          ]
+        ],
+        1.4
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            62.76,
+            68.02
+          ]
+        ],
+        0.7
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            69.8,
+            77.7
+          ]
+        ],
+        0.9
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2l-h02/S2L-02-t03.wav",
+        0.6,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2l-x/X-t04.wav",
+        [
+          [
+            "M",
+            78.12,
+            83.38
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {}
+  },
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        0,
+        4.18
+      ],
+      "at_s": 2.0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        4.6,
+        23.06
+      ],
+      "at_s": 7.08
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        23.16,
+        24.34
+      ],
+      "at_s": 26.34
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        24.52,
+        30.5
+      ],
+      "at_s": 29.32
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        30.68,
+        40.42
+      ],
+      "at_s": 36.3
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        41.16,
+        44.1
+      ],
+      "at_s": 46.94
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2l-h01/S2L-01-t03.wav",
+      "sha256": "7e1639d977cd6152cdb1f2bd8c3f080348afcfced15ca47917be9fe3c99feb4b",
+      "at_s": 50.58
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        44.6,
+        49.38
+      ],
+      "at_s": 52.07
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        50.2,
+        57.78
+      ],
+      "at_s": 57.5
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        58.28,
+        62.58
+      ],
+      "at_s": 67.08
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        62.76,
+        68.02
+      ],
+      "at_s": 72.78
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        69.8,
+        77.7
+      ],
+      "at_s": 78.74
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2l-h02/S2L-02-t03.wav",
+      "sha256": "5f070775631b7308e5a6daeb21383763d9e98968d3c4ee730fdac3c0b8a1fa6a",
+      "at_s": 87.54
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2l-x/X-t04.wav",
+      "sha256": "c2c36e6676bcc66438a35347c3cee9f52fa6d043a536a7a07aed4c25a047a9ca",
+      "span_s": [
+        78.12,
+        83.38
+      ],
+      "at_s": 91.5
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

@@ -1,0 +1,443 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2L-07-t01.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "124c185b-2c71-4e14-8638-375bb43702fd",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Is"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "that"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "what"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "mean"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "God"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "lived"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "and"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    },
+    "S2L-07-t02.wav": {
+      "duration": 3.5294375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "979f82d1-bd07-4f29-9433-21c339f97bfd",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "mean"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "God"
+        },
+        {
+          "end": 2.4,
+          "start": 2.0,
+          "text": "lived"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "and"
+        },
+        {
+          "end": 3.12,
+          "start": 2.56,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    },
+    "S2L-07-t03.wav": {
+      "duration": 4.2260625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "896ab1bb-820b-41dc-a69a-9cd3f86776d6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "mean"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "God"
+        },
+        {
+          "end": 2.8,
+          "start": 2.32,
+          "text": "lived"
+        },
+        {
+          "end": 3.04,
+          "start": 2.8,
+          "text": "and"
+        },
+        {
+          "end": 3.6,
+          "start": 3.04,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    },
+    "S2L-07-t04.wav": {
+      "duration": 4.45825,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2205851e-8e49-4d50-a873-1a0dd1feec8f",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "you"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "mean"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "God"
+        },
+        {
+          "end": 2.88,
+          "start": 2.32,
+          "text": "lived"
+        },
+        {
+          "end": 3.12,
+          "start": 2.88,
+          "text": "and"
+        },
+        {
+          "end": 3.68,
+          "start": 3.12,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    },
+    "S2L-07-t05.wav": {
+      "duration": 4.6904375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e144c5b9-c6d0-442a-bfa6-1d2ec33f13f5",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "mean"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "God"
+        },
+        {
+          "end": 3.04,
+          "start": 2.56,
+          "text": "lived"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "and"
+        },
+        {
+          "end": 3.84,
+          "start": 3.36,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    },
+    "S2L-07-t06.wav": {
+      "duration": 4.6904375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cd464876-1ce1-41a5-aa4e-a7ef1431c6e2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "mean"
+        },
+        {
+          "end": 2.48,
+          "start": 2.16,
+          "text": "God"
+        },
+        {
+          "end": 3.04,
+          "start": 2.48,
+          "text": "lived"
+        },
+        {
+          "end": 3.44,
+          "start": 3.28,
+          "text": "and"
+        },
+        {
+          "end": 4.0,
+          "start": 3.44,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    },
+    "S2L-07-t07.wav": {
+      "duration": 4.551125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "042b8199-c881-4732-ad2e-53299356eddb",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "mean"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "God"
+        },
+        {
+          "end": 2.8,
+          "start": 2.24,
+          "text": "lived"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "and"
+        },
+        {
+          "end": 3.68,
+          "start": 3.12,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    },
+    "S2L-07-t08.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e8385077-5909-4430-97a1-5b6f0c9ff8f9",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Is"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "that"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "what"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "mean"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "God"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "lived"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "and"
+        },
+        {
+          "end": 2.88,
+          "start": 2.32,
+          "text": "died"
+        }
+      ],
+      "text": "Is that what you mean? God lived and died?"
+    }
+  }
+}

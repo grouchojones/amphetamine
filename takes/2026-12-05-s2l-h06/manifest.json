@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2l-h06",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.21933",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:06.094119+00:00",
+      "file": "S2L-06-t01.wav",
+      "sha256": "a512c35c7d945180a73fddf05901966f714353e21510e7596d99bde519aa1949",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:07.630830+00:00",
+      "file": "S2L-06-t02.wav",
+      "sha256": "e1fe6bede41de48735b0251f7a0d9676fe8db60441db4ab8751e1c0459f55514",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:08.398312+00:00",
+      "file": "S2L-06-t03.wav",
+      "sha256": "795463f3d447595946917306eb3bf0bdfe8cb5d09087412a4cd0a544d2ff9442",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:09.343805+00:00",
+      "file": "S2L-06-t04.wav",
+      "sha256": "c351a67e0c549ddb6ddfc59ffda85993436ecbb05634f82129673665e3d32f1a",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:10.054421+00:00",
+      "file": "S2L-06-t05.wav",
+      "sha256": "30da0a132aa3b8309d0effb15dc58c6b554e89d5134da424e832094c54cc6e58",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:11.913514+00:00",
+      "file": "S2L-06-t06.wav",
+      "sha256": "63dacb55a11c2f2297e8d0fe645bda8c93ccaaa05ee968d71469018626d1b05c",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:12.668565+00:00",
+      "file": "S2L-06-t07.wav",
+      "sha256": "63de762a6a1693c17d44dc862cc56668565a87facebb389ff3a964f296fb2f2d",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2L-06",
+      "text": "Or he never existed at all.",
+      "direction": "a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, very quiet, heavy, flat, downbeat, falling, no question in it, staring into the abyss, half voice and half breath, slow] <soft>Or he never existed at all.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:08:13.501711+00:00",
+      "file": "S2L-06-t08.wav",
+      "sha256": "4e73296434925b3c56d86c8b2fc0e33068304b161726e2672290708fa3535e19",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.00184,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.21933",
+    "package_balance": 250000
+  }
+}

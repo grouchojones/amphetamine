@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2l-man-friedrich",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.29839",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:23.254598+00:00",
+      "file": "MFN-t01.wav",
+      "sha256": "a30a7e344e336a99d8e912687734bea7a26f531dfea1bb2daccd7e76c62f0e03",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:24.688415+00:00",
+      "file": "MFN-t02.wav",
+      "sha256": "dd2295764de1a14b0503572139b0d61fa2bfd932194b70c40eb85fa272d480b2",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:26.118512+00:00",
+      "file": "MFN-t03.wav",
+      "sha256": "99dfb0d068e70d5c837ac659cea730a191ad9317801d6d43fe84f36a0f9732f1",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:27.573069+00:00",
+      "file": "MFN-t04.wav",
+      "sha256": "cf8e2ba8310ffbc750ddeeb5bd097c0a5c12e7f9a7d2d42a1f2c7f4b7ea31580",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:29.065125+00:00",
+      "file": "MFN-t05.wav",
+      "sha256": "51bfee596ef3f510f9d205347c2e5fbfd7ddb26a597b27b47fe279aca76769d7",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:30.560328+00:00",
+      "file": "MFN-t06.wav",
+      "sha256": "ad23bbdd7aed2f4db27dca8604eb6ca5646ce036463a3a0529a25602d763004c",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:31.993008+00:00",
+      "file": "MFN-t07.wav",
+      "sha256": "cfe116f0cdadceba75cd4ac7ed4d008476e14cc39abd059836179e9023e6c9c0",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MFN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Krauts. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:03:33.331159+00:00",
+      "file": "MFN-t08.wav",
+      "sha256": "08a634e38a482c6b168877f91f56e65972197cbca6f550e89762b4fbe64d322e",
+      "input_bytes": 137,
+      "cost_usd_estimated": 0.00137,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.29839",
+    "package_balance": 250000
+  }
+}

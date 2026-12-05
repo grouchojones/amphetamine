@@ -1,0 +1,89 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2L-03-t01.wav": {
+      "duration": 0.97525,
+      "language_code": "en",
+      "request_id": "9b4076bb-4a2c-4762-898b-2cf3719fa5ce",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "No"
+        }
+      ],
+      "text": "No."
+    },
+    "S2L-03-t02.wav": {
+      "duration": 0.97525,
+      "language_code": "en",
+      "request_id": "c4264d0e-557c-40ad-b6f4-caa827382e4d",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "No"
+        }
+      ],
+      "text": "No."
+    },
+    "S2L-03-t03.wav": {
+      "duration": 0.882375,
+      "language_code": "en",
+      "request_id": "5cb46914-deb6-4b15-ad21-1618ea2489db",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "No"
+        }
+      ],
+      "text": "No."
+    },
+    "S2L-03-t04.wav": {
+      "duration": 0.7430625,
+      "language_code": "en",
+      "request_id": "fe7e31e2-c534-45ae-a78a-5eafcd93bd76",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "No"
+        }
+      ],
+      "text": "No."
+    },
+    "S2L-03-t05.wav": {
+      "duration": 0.882375,
+      "language_code": "en",
+      "request_id": "58305a27-fa33-423c-af4d-80f7317622b7",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "No"
+        }
+      ],
+      "text": "No."
+    },
+    "S2L-03-t06.wav": {
+      "duration": 0.882375,
+      "language_code": "en",
+      "request_id": "230ae441-0402-4d23-88ba-f3d536934ae8",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "No"
+        }
+      ],
+      "text": "No."
+    }
+  }
+}
