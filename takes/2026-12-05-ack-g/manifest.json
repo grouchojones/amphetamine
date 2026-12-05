@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-ack-g",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.03594",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "ACK-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, conversational, his own voice, not playing a role any more, unhurried] The voices in this production are synthetic, made with Fish Audio and directed by an agent. The Man and the Woman were designed from written descriptions. No recording of any person went into them. The Ghost is cloned from the author. Every take is on the record. [pause] This is a substantially revised text. The first version was written in 2011. A second edition was published in 2022. The third edition, 2026, restores the original's temperature and completes the structural work the earlier versions left unfinished. [pause] It's spent enough time locked in my basement. [pause] Cover art by Tom McCreery. [pause] Amphetamine is set in the past.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:38:20.105637+00:00",
+      "file": "ACK-G-t01.wav",
+      "sha256": "7a0d4f74e598d4a5bcd4dc012beffa1145f5a483b849aa7affabf9767f5502ff",
+      "input_bytes": 746,
+      "cost_usd_estimated": 0.00746,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "ACK-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, conversational, his own voice, not playing a role any more, unhurried] The voices in this production are synthetic, made with Fish Audio and directed by an agent. The Man and the Woman were designed from written descriptions. No recording of any person went into them. The Ghost is cloned from the author. Every take is on the record. [pause] This is a substantially revised text. The first version was written in 2011. A second edition was published in 2022. The third edition, 2026, restores the original's temperature and completes the structural work the earlier versions left unfinished. [pause] It's spent enough time locked in my basement. [pause] Cover art by Tom McCreery. [pause] Amphetamine is set in the past.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:38:26.860313+00:00",
+      "file": "ACK-G-t02.wav",
+      "sha256": "b34b54196aa43eb0470d1b181aeeda6cb4a7e293b88a7fbf186cb9e5103f5d48",
+      "input_bytes": 746,
+      "cost_usd_estimated": 0.00746,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "ACK-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, conversational, his own voice, not playing a role any more, unhurried] The voices in this production are synthetic, made with Fish Audio and directed by an agent. The Man and the Woman were designed from written descriptions. No recording of any person went into them. The Ghost is cloned from the author. Every take is on the record. [pause] This is a substantially revised text. The first version was written in 2011. A second edition was published in 2022. The third edition, 2026, restores the original's temperature and completes the structural work the earlier versions left unfinished. [pause] It's spent enough time locked in my basement. [pause] Cover art by Tom McCreery. [pause] Amphetamine is set in the past.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:38:33.613250+00:00",
+      "file": "ACK-G-t03.wav",
+      "sha256": "92402ec9d21fa6b355633554f3907c3ee585e9fd8c8edde5fa3cdfeef47685c2",
+      "input_bytes": 746,
+      "cost_usd_estimated": 0.00746,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "ACK-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, conversational, his own voice, not playing a role any more, unhurried] The voices in this production are synthetic, made with Fish Audio and directed by an agent. The Man and the Woman were designed from written descriptions. No recording of any person went into them. The Ghost is cloned from the author. Every take is on the record. [pause] This is a substantially revised text. The first version was written in 2011. A second edition was published in 2022. The third edition, 2026, restores the original's temperature and completes the structural work the earlier versions left unfinished. [pause] It's spent enough time locked in my basement. [pause] Cover art by Tom McCreery. [pause] Amphetamine is set in the past.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:38:40.975468+00:00",
+      "file": "ACK-G-t04.wav",
+      "sha256": "07dc8dc304c1a862a68a0bf7014c21261aaa29cd5b6ecb8873663096c7fef2b6",
+      "input_bytes": 746,
+      "cost_usd_estimated": 0.00746,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "ACK-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, conversational, his own voice, not playing a role any more, unhurried] The voices in this production are synthetic, made with Fish Audio and directed by an agent. The Man and the Woman were designed from written descriptions. No recording of any person went into them. The Ghost is cloned from the author. Every take is on the record. [pause] This is a substantially revised text. The first version was written in 2011. A second edition was published in 2022. The third edition, 2026, restores the original's temperature and completes the structural work the earlier versions left unfinished. [pause] It's spent enough time locked in my basement. [pause] Cover art by Tom McCreery. [pause] Amphetamine is set in the past.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:38:48.416897+00:00",
+      "file": "ACK-G-t05.wav",
+      "sha256": "458740cc278f09e845a77d17b6f19cf1cc441066d6c155a49d70dc056b4254e1",
+      "input_bytes": 746,
+      "cost_usd_estimated": 0.00746,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "ACK-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, conversational, his own voice, not playing a role any more, unhurried] The voices in this production are synthetic, made with Fish Audio and directed by an agent. The Man and the Woman were designed from written descriptions. No recording of any person went into them. The Ghost is cloned from the author. Every take is on the record. [pause] This is a substantially revised text. The first version was written in 2011. A second edition was published in 2022. The third edition, 2026, restores the original's temperature and completes the structural work the earlier versions left unfinished. [pause] It's spent enough time locked in my basement. [pause] Cover art by Tom McCreery. [pause] Amphetamine is set in the past.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:38:55.516314+00:00",
+      "file": "ACK-G-t06.wav",
+      "sha256": "56b95553afa084e19fa39aba85fd5f461a42c259aa8a2d337d886ffc8fcd7df7",
+      "input_bytes": 746,
+      "cost_usd_estimated": 0.00746,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.03594",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "run": "2026-12-05-acks-a",
+  "tool": "pipeline/acks.py",
+  "tool_sha256": "c6c0814481b7e663963eb295d2e117c2986ba22d7d9c8efc200f5b87b3080121",
+  "args": {
+    "man": "takes/2026-12-05-ack-m/ACK-M-t02.wav",
+    "ghost": "takes/2026-12-05-ack-g/ACK-G-t01.wav",
+    "voice_db": -19.0,
+    "ghost_db": -19.0,
+    "para_gap": 0.9,
+    "speaker_gap": 1.6,
+    "lead": 2.5,
+    "tail": 4.0,
+    "wind_db": 4.0,
+    "wind_under_db": -4.0,
+    "wind_offset": 4.0,
+    "label": "acks-a"
+  },
+  "inputs": {
+    "takes/2026-12-05-ack-m/ACK-M-t02.wav": "86261cadc3062a5d4e0102280b02b209a0b05640c80626f87bf08fa44dba5d11",
+    "takes/2026-12-05-ack-g/ACK-G-t01.wav": "7a0d4f74e598d4a5bcd4dc012beffa1145f5a483b849aa7affabf9767f5502ff",
+    "direction/acknowledgements.json": "8491a9a564135b22494ece9e7b2974c78f94d9274da047d740bcec57c5ab9f34"
+  },
+  "paragraphs_s": {
+    "M": [
+      [
+        0.0,
+        1.04
+      ],
+      [
+        2.16,
+        3.36
+      ],
+      [
+        4.24,
+        12.24
+      ],
+      [
+        13.36,
+        30.24
+      ],
+      [
+        30.8,
+        47.04
+      ],
+      [
+        48.24,
+        70.0
+      ],
+      [
+        70.88,
+        82.72
+      ],
+      [
+        83.52,
+        99.52
+      ],
+      [
+        100.08,
+        114.16
+      ]
+    ],
+    "G": [
+      [
+        0.0,
+        17.04
+      ],
+      [
+        17.52,
+        35.76
+      ],
+      [
+        36.24,
+        38.56
+      ],
+      [
+        39.68,
+        40.88
+      ],
+      [
+        42.56,
+        44.96
+      ]
+    ]
+  },
+  "placed": [
+    {
+      "voice": "M",
+      "at_s": 2.5,
+      "len_s": 1.34
+    },
+    {
+      "voice": "M",
+      "at_s": 4.74,
+      "len_s": 1.65
+    },
+    {
+      "voice": "M",
+      "at_s": 7.29,
+      "len_s": 8.45
+    },
+    {
+      "voice": "M",
+      "at_s": 16.64,
+      "len_s": 17.33
+    },
+    {
+      "voice": "M",
+      "at_s": 34.87,
+      "len_s": 16.69
+    },
+    {
+      "voice": "M",
+      "at_s": 52.46,
+      "len_s": 22.21
+    },
+    {
+      "voice": "M",
+      "at_s": 75.57,
+      "len_s": 12.29
+    },
+    {
+      "voice": "M",
+      "at_s": 88.76,
+      "len_s": 16.45
+    },
+    {
+      "voice": "M",
+      "at_s": 106.11,
+      "len_s": 14.82
+    },
+    {
+      "voice": "G",
+      "at_s": 122.53,
+      "len_s": 17.34
+    },
+    {
+      "voice": "G",
+      "at_s": 140.77,
+      "len_s": 18.69
+    },
+    {
+      "voice": "G",
+      "at_s": 160.36,
+      "len_s": 2.77
+    },
+    {
+      "voice": "G",
+      "at_s": 164.03,
+      "len_s": 1.65
+    },
+    {
+      "voice": "G",
+      "at_s": 166.58,
+      "len_s": 3.24
+    }
+  ],
+  "gain": 1,
+  "length_s": 173.82
+}

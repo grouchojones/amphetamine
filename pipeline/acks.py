@@ -1,0 +1,95 @@
+"""Acknowledgements: the Man, then the Ghost, out of the play: dry, close, centred, no room, over the night wind carried on
+from the play's coda. Each speaker's part is one continuous take (direction/acknowledgements.json), cut at its paragraphs.
+
+    python pipeline/acks.py --man takes/2026-12-05-ack-m/ACK-M-t02.wav --ghost takes/2026-12-05-ack-g/ACK-G-t01.wav --label acks-a
+
+Paragraph times come from Fish ASR word times (asr.json beside each take), aligned to the text.
+"""
+import argparse, datetime, difflib, hashlib, json, re
+from pathlib import Path
+import numpy as np, soundfile as sf
+from scipy.signal import butter, sosfilt
+
+ROOT = Path(__file__).resolve().parent.parent; sr = 44100
+ap = argparse.ArgumentParser(); ap.add_argument("--man", required=True); ap.add_argument("--ghost", required=True)
+ap.add_argument("--voice-db", type=float, default=-19.0, help="active RMS of each part, dBFS (the play's voices sit about here)")
+ap.add_argument("--ghost-db", type=float, default=-19.0)
+ap.add_argument("--para-gap", type=float, default=0.9); ap.add_argument("--speaker-gap", type=float, default=1.6)
+ap.add_argument("--lead", type=float, default=2.5); ap.add_argument("--tail", type=float, default=4.0)
+ap.add_argument("--wind-db", type=float, default=4.0, help="the wind at the start, as the coda left it (dB on the stem)")
+ap.add_argument("--wind-under-db", type=float, default=-4.0, help="the wind under the voices")
+ap.add_argument("--wind-offset", type=float, default=4.0); ap.add_argument("--label", required=True); a = ap.parse_args()
+S = json.loads((ROOT / "direction/acknowledgements.json").read_text(encoding="utf-8"))
+H = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
+norm = lambda s: re.sub(r"[^a-z0-9' ]", " ", re.sub(r"\[[^\]]*\]", "", s.lower().replace("’", "'").replace("'cause", "cos")
+                                                    .replace("civilisation", "civilization").replace("acknowledgments", "acknowledgements"))).split()
+
+
+def act(y):
+    e = np.sqrt((y[:len(y) // 441 * 441].reshape(-1, 441) ** 2).mean(1)); e = e[e > .2 * np.percentile(e, 95)]; return np.sqrt((e ** 2).mean())
+
+
+def paragraphs(take, lines):
+    """[start, end] of each paragraph in the take, from its ASR word times aligned to the text."""
+    p = ROOT / take; A = json.loads((p.parent / "asr.json").read_text(encoding="utf-8"))["results"][p.name]
+    T = [s for s in A["segments"] if norm(s["text"]) for _ in norm(s["text"])]; Hw = [w for s in A["segments"] for w in norm(s["text"])]
+    R, own = [], []
+    for j, l in enumerate(lines):
+        for w in norm(l): R.append(w); own.append(j)
+    mp = {}
+    for x, y, m in difflib.SequenceMatcher(None, R, Hw, autojunk=False).get_matching_blocks(): mp.update({x + q: y + q for q in range(m)})
+    out = []
+    for j in range(len(lines)):
+        idx = [mp[i] for i in range(len(R)) if own[i] == j and i in mp]; out.append([T[min(idx)]["start"], T[max(idx)]["end"]])
+    return out
+
+
+def part(take, lines, db):
+    x, s = sf.read(ROOT / take); assert s == sr; x = x if x.ndim == 1 else x.mean(1)
+    x = sosfilt(butter(1, 90, "high", fs=sr, output="sos"), x); x = x * 10 ** (db / 20) / act(x)   # one gain for the part: its own dynamics kept
+    P = paragraphs(take, lines); segs = []
+    # cut each boundary in the longest silence near it, not at the ASR word times: on acks-b they ended "1985" 0.7 s early
+    # and the cut split the word (director: "there is a break in 1985")
+    h = int(.01 * sr); e = 20 * np.log10(np.sqrt((x[:len(x) // h * h].reshape(-1, h) ** 2).mean(1)) + 1e-9); quiet = e < e.max() - 45
+    cuts = []
+    for j in range(len(P) - 1):
+        lo, hi = int((P[j][1] - .1) * 100), int((P[j + 1][0] + 1.5) * 100); best = (0, lo, lo)
+        k = lo
+        while k < hi:
+            if quiet[k]:
+                m = k
+                while m < hi and quiet[m]: m += 1
+                if m - k > best[0]: best = (m - k, k, m)
+                k = m
+            else: k += 1
+        assert best[0] >= 15, f"no pause between paragraphs {j} and {j + 1}"
+        cuts.append(((best[1] + best[2]) / 2) / 100)
+    B = [0.0] + cuts + [len(x) / sr]
+    for j in range(len(P)):
+        y = x[int(B[j] * sr):int(B[j + 1] * sr)].copy()
+        q = np.flatnonzero(~quiet[int(B[j] * 100):int(B[j + 1] * 100)])   # trim to the voice, keeping 0.12 s / 0.3 s of air
+        y = y[max(0, int((q[0] / 100 - .12) * sr)):int((q[-1] / 100 + .3) * sr)].copy(); r = int(.01 * sr)
+        y[:r] *= np.linspace(0, 1, r); y[-r:] *= np.linspace(1, 0, r); segs.append(y)
+    return segs, P
+
+
+man, Pm = part(a.man, S["M_lines"], a.voice_db); gho, Pg = part(a.ghost, S["G_lines"], a.ghost_db)
+t, placed = a.lead, []
+for k, segs in (("M", man), ("G", gho)):
+    if k == "G": t += a.speaker_gap - a.para_gap
+    for y in segs: placed.append((k, t, y)); t += len(y) / sr + a.para_gap
+t_end = t - a.para_gap; n = int((t_end + a.tail) * sr); tt = np.arange(n) / sr
+voice = np.zeros(n)
+for _, at, y in placed: i = int(at * sr); voice[i:i + len(y)] += y[:n - i]
+o = int(a.wind_offset * sr); W = sf.read(ROOT / "takes/2026-11-30-ambience-c/stem-wind.wav")[0][o:o + n]
+assert len(W) == n, "wind too short"
+g_db = np.interp(tt, [0, a.lead - .5, a.lead + .5, t_end, t_end + 1.0, n / sr - 2.5, n / sr], [a.wind_db, a.wind_db, a.wind_under_db, a.wind_under_db, a.wind_db, a.wind_db, a.wind_db])
+W = W * (10 ** (g_db / 20) * np.clip((n / sr - tt) / 2.5, 0, 1))[:, None]
+mix = np.stack([voice, voice], 1) + W * .79      # the wind at the play's final gain, so it continues from the coda's level
+pk = float(np.abs(mix).max()); g = min(1, .97 / pk); mix *= g
+out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False); sf.write(out / "acks.wav", mix, sr, subtype="PCM_16")
+(out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/acks.py", "tool_sha256": H("pipeline/acks.py"), "args": vars(a),
+    "inputs": {p: H(p) for p in (a.man, a.ghost, "direction/acknowledgements.json")}, "paragraphs_s": {"M": Pm, "G": Pg},
+    "placed": [{"voice": k, "at_s": round(at, 2), "len_s": round(len(y) / sr, 2)} for k, at, y in placed], "gain": round(g, 4), "length_s": round(n / sr, 2)},
+    indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+print(out.name, "length", round(n / sr, 1), "gain", round(g, 3), [(k, round(at, 1)) for k, at, _ in placed])

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-ack-m-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "40.79106",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "ACK-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] Acknowledgements. [pause] Cos I'm good like that, innit? [pause] All that we are is the result of what we've thought. What we think we become. Is widely attributed to the Gautama Buddha. [pause] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. Is from The Shepherd's Brow, Fronting Forked Lightning, Owns, by Gerard Manley Hopkins. He called it that. Not me. [pause] For a long time now our whole civilization, and the passage that follows, and I foresee something terrible, and what follows it, are from Henry Bayman's essay, The Station of No Station. [pause] The world is everything that is the case. And: Whereof one cannot speak, thereof one must be silent. And: Death is not an event in life, and the rest of that one, are from Wittgenstein's Tractatus Logico-Philosophicus, in the Ogden translation. [pause] God is dead, signed Nietzsche. Nietzsche's dead, signed God. Is from a Sydney University urinal wall, circa 1985. [pause] Agent Smith, Neo and the spoon are from The Matrix, by the Wachowskis. Released March 1999. This play is set in the summer of 1998. Make of that what you will. [pause] To see a world in a grain of sand, and heaven in a wild flower, hold infinity in the palm of your hand, and eternity in an hour. Is from Auguries of Innocence, by William Blake.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:43:48.527257+00:00",
+      "file": "ACK-M-t01.wav",
+      "sha256": "5108c273a9e18501640a9be75974b6a940a995911a32d7b03fe86c76cbf73d7b",
+      "input_bytes": 1429,
+      "cost_usd_estimated": 0.01429,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "ACK-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] Acknowledgements. [pause] Cos I'm good like that, innit? [pause] All that we are is the result of what we've thought. What we think we become. Is widely attributed to the Gautama Buddha. [pause] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. Is from The Shepherd's Brow, Fronting Forked Lightning, Owns, by Gerard Manley Hopkins. He called it that. Not me. [pause] For a long time now our whole civilization, and the passage that follows, and I foresee something terrible, and what follows it, are from Henry Bayman's essay, The Station of No Station. [pause] The world is everything that is the case. And: Whereof one cannot speak, thereof one must be silent. And: Death is not an event in life, and the rest of that one, are from Wittgenstein's Tractatus Logico-Philosophicus, in the Ogden translation. [pause] God is dead, signed Nietzsche. Nietzsche's dead, signed God. Is from a Sydney University urinal wall, circa 1985. [pause] Agent Smith, Neo and the spoon are from The Matrix, by the Wachowskis. Released March 1999. This play is set in the summer of 1998. Make of that what you will. [pause] To see a world in a grain of sand, and heaven in a wild flower, hold infinity in the palm of your hand, and eternity in an hour. Is from Auguries of Innocence, by William Blake.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:44:02.746159+00:00",
+      "file": "ACK-M-t02.wav",
+      "sha256": "de074dc3adce3ef43a53e9fc92a88466227c7a5bbf77829b8569e9b097f5223f",
+      "input_bytes": 1429,
+      "cost_usd_estimated": 0.01429,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "ACK-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] Acknowledgements. [pause] Cos I'm good like that, innit? [pause] All that we are is the result of what we've thought. What we think we become. Is widely attributed to the Gautama Buddha. [pause] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. Is from The Shepherd's Brow, Fronting Forked Lightning, Owns, by Gerard Manley Hopkins. He called it that. Not me. [pause] For a long time now our whole civilization, and the passage that follows, and I foresee something terrible, and what follows it, are from Henry Bayman's essay, The Station of No Station. [pause] The world is everything that is the case. And: Whereof one cannot speak, thereof one must be silent. And: Death is not an event in life, and the rest of that one, are from Wittgenstein's Tractatus Logico-Philosophicus, in the Ogden translation. [pause] God is dead, signed Nietzsche. Nietzsche's dead, signed God. Is from a Sydney University urinal wall, circa 1985. [pause] Agent Smith, Neo and the spoon are from The Matrix, by the Wachowskis. Released March 1999. This play is set in the summer of 1998. Make of that what you will. [pause] To see a world in a grain of sand, and heaven in a wild flower, hold infinity in the palm of your hand, and eternity in an hour. Is from Auguries of Innocence, by William Blake.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:44:16.931795+00:00",
+      "file": "ACK-M-t03.wav",
+      "sha256": "e2fd1bed59c7bada0fb93e51c851b66bffa81a0266cee0d1188383698b0ce0de",
+      "input_bytes": 1429,
+      "cost_usd_estimated": 0.01429,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "ACK-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] Acknowledgements. [pause] Cos I'm good like that, innit? [pause] All that we are is the result of what we've thought. What we think we become. Is widely attributed to the Gautama Buddha. [pause] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. Is from The Shepherd's Brow, Fronting Forked Lightning, Owns, by Gerard Manley Hopkins. He called it that. Not me. [pause] For a long time now our whole civilization, and the passage that follows, and I foresee something terrible, and what follows it, are from Henry Bayman's essay, The Station of No Station. [pause] The world is everything that is the case. And: Whereof one cannot speak, thereof one must be silent. And: Death is not an event in life, and the rest of that one, are from Wittgenstein's Tractatus Logico-Philosophicus, in the Ogden translation. [pause] God is dead, signed Nietzsche. Nietzsche's dead, signed God. Is from a Sydney University urinal wall, circa 1985. [pause] Agent Smith, Neo and the spoon are from The Matrix, by the Wachowskis. Released March 1999. This play is set in the summer of 1998. Make of that what you will. [pause] To see a world in a grain of sand, and heaven in a wild flower, hold infinity in the palm of your hand, and eternity in an hour. Is from Auguries of Innocence, by William Blake.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:44:31.932254+00:00",
+      "file": "ACK-M-t04.wav",
+      "sha256": "ec9ceadd9122631dcc47de026e4b94ca26db2c1c3f479e7b8ea93804c51b578a",
+      "input_bytes": 1429,
+      "cost_usd_estimated": 0.01429,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "ACK-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] Acknowledgements. [pause] Cos I'm good like that, innit? [pause] All that we are is the result of what we've thought. What we think we become. Is widely attributed to the Gautama Buddha. [pause] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. Is from The Shepherd's Brow, Fronting Forked Lightning, Owns, by Gerard Manley Hopkins. He called it that. Not me. [pause] For a long time now our whole civilization, and the passage that follows, and I foresee something terrible, and what follows it, are from Henry Bayman's essay, The Station of No Station. [pause] The world is everything that is the case. And: Whereof one cannot speak, thereof one must be silent. And: Death is not an event in life, and the rest of that one, are from Wittgenstein's Tractatus Logico-Philosophicus, in the Ogden translation. [pause] God is dead, signed Nietzsche. Nietzsche's dead, signed God. Is from a Sydney University urinal wall, circa 1985. [pause] Agent Smith, Neo and the spoon are from The Matrix, by the Wachowskis. Released March 1999. This play is set in the summer of 1998. Make of that what you will. [pause] To see a world in a grain of sand, and heaven in a wild flower, hold infinity in the palm of your hand, and eternity in an hour. Is from Auguries of Innocence, by William Blake.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:44:47.973344+00:00",
+      "file": "ACK-M-t05.wav",
+      "sha256": "e1d637c2ca655259aac75e910c5255b45005af018ef9682c54cac54edab7a557",
+      "input_bytes": 1429,
+      "cost_usd_estimated": 0.01429,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "ACK-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] Acknowledgements. [pause] Cos I'm good like that, innit? [pause] All that we are is the result of what we've thought. What we think we become. Is widely attributed to the Gautama Buddha. [pause] The shepherd's brow, fronting forked lightning, owns the horror and the havoc and the glory. Is from The Shepherd's Brow, Fronting Forked Lightning, Owns, by Gerard Manley Hopkins. He called it that. Not me. [pause] For a long time now our whole civilization, and the passage that follows, and I foresee something terrible, and what follows it, are from Henry Bayman's essay, The Station of No Station. [pause] The world is everything that is the case. And: Whereof one cannot speak, thereof one must be silent. And: Death is not an event in life, and the rest of that one, are from Wittgenstein's Tractatus Logico-Philosophicus, in the Ogden translation. [pause] God is dead, signed Nietzsche. Nietzsche's dead, signed God. Is from a Sydney University urinal wall, circa 1985. [pause] Agent Smith, Neo and the spoon are from The Matrix, by the Wachowskis. Released March 1999. This play is set in the summer of 1998. Make of that what you will. [pause] To see a world in a grain of sand, and heaven in a wild flower, hold infinity in the palm of your hand, and eternity in an hour. Is from Auguries of Innocence, by William Blake.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:45:03.455026+00:00",
+      "file": "ACK-M-t06.wav",
+      "sha256": "8e3fa18791310629b465764f510bce83a16fbaa0dc5257648d8e25a7b62d2b75",
+      "input_bytes": 1429,
+      "cost_usd_estimated": 0.01429,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "40.73390",
+    "package_balance": 250000
+  }
+}
