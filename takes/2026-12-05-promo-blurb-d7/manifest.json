@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-promo-blurb-d7",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.62633",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "PD7",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, a salesman proud of a fine product, but lower, hushed, a touch sepulchral, a voice from the grave, still a twinkle] New episodes every few days, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T02:47:44.728609+00:00",
+      "file": "PD7-t01.wav",
+      "sha256": "3553ba472b2a50179598af685ac3e646daef33249d13acc69311bb8e63bd1c67",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.0018,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "PD7",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, a salesman proud of a fine product, but lower, hushed, a touch sepulchral, a voice from the grave, still a twinkle] New episodes every few days, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T02:47:46.170333+00:00",
+      "file": "PD7-t02.wav",
+      "sha256": "e7690b4726611901d72271b4d4c743fb2727d28dcbf1850de0770ff91eeca229",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.0018,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "PD7",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, a salesman proud of a fine product, but lower, hushed, a touch sepulchral, a voice from the grave, still a twinkle] New episodes every few days, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T02:47:46.953492+00:00",
+      "file": "PD7-t03.wav",
+      "sha256": "e75199f24389c42b394e435c739a3841167c96aab5f99a7299ea308a20756783",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.0018,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "PD7",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, a salesman proud of a fine product, but lower, hushed, a touch sepulchral, a voice from the grave, still a twinkle] New episodes every few days, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T02:47:47.759644+00:00",
+      "file": "PD7-t04.wav",
+      "sha256": "5b19299e954dfcfd1e64a3be7b5443652bb18970a4dae257665ac7fc1446b2ea",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.0018,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "PD7",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, a salesman proud of a fine product, but lower, hushed, a touch sepulchral, a voice from the grave, still a twinkle] New episodes every few days, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T02:47:49.467472+00:00",
+      "file": "PD7-t05.wav",
+      "sha256": "91e9ef87c758ffab0ccc314f3fd3c55c836c41a8b650302fe4ee77a985443861",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.0018,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "PD7",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[warm, smooth, a salesman proud of a fine product, but lower, hushed, a touch sepulchral, a voice from the grave, still a twinkle] New episodes every few days, wherever you listen.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T02:47:50.366339+00:00",
+      "file": "PD7-t06.wav",
+      "sha256": "758aee8ac13abf32a1216627f520f551f60705c65870149c897518b7c24ed220",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.0018,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.62633",
+    "package_balance": 250000
+  }
+}

@@ -1,11 +1,19 @@
 {
-  "status": "keeper, director 2026-12-05: 'perfect - i'll keep that'. A sketch for the director and Tom, not for release.",
-  "run": "takes/2026-12-05-promo-i",
-  "audio_sha256": "aedaecb54f8ae022cefd527febe0752a2910eb27215a42cce1bc744d3faabc84",
+  "status": "keeper, director 2026-12-05: promo-i ('perfect - i'll keep that') + fade to black at the end (promo-j) + 'every few days' (promo-k). Transcript for Transistor beside it.",
+  "run": "takes/2026-12-05-promo-k",
+  "audio_sha256": "7b3a54ac3125dac7a2697891715a1a6557b669124b8021bde453801833454573",
   "tool": "pipeline/promo.py",
-  "tool_sha256": "fe4ab0b024cb20366626c3f0e8446f9ad5b1d9149a7e553f1a3152f50a28cc07",
+  "tool_sha256": "5d0a1de1534dced51fe637035efe2d18cd5bd1a4b894f4819f1641a4052cab12",
   "source": "takes/2026-12-03-stitch-l/continuous.wav",
-  "blurb": "takes/2026-12-05-promo-blurb-e/blurb.wav",
-  "blurb_sha256": "9c30984baa069a2f79a0abe06482762dcb1d29002e4d0cb76fcc019fef8f2794",
-  "length_s": 107.7
+  "blurb": "takes/2026-12-05-promo-blurb-f/blurb.wav",
+  "blurb_sha256": "76c8f4de286a2423fce62db6ed5d54890d1525e2604c32bd5644e4a6273f4634",
+  "transcript": [
+    "takes/2026-12-05-promo-k/transcript.txt",
+    "takes/2026-12-05-promo-k/transcript.srt"
+  ],
+  "length_s": 108.4,
+  "superseded": [
+    "takes/2026-12-05-promo-i",
+    "takes/2026-12-05-promo-j"
+  ]
 }

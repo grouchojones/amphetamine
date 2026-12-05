@@ -96,9 +96,12 @@ out[-int(.005 * sr):] *= np.linspace(1, 0, int(.005 * sr))[:, None]   # 5 ms: a 
 # director: "finish with doof doof". The music and siren stop dead on a kick; the play's beat from below carries on alone
 # for two bars, the last thud left to die, then silence.
 DOOF_BEATS = 8
-doof = sfx.doof(sr, a.doof_db, seconds=DOOF_BEATS * door.BEAT + .45, settle_db=0.0, hold=(0.0, 99.0, 100.0))
-doof[int(DOOF_BEATS * door.BEAT * sr) + int(.02 * sr):] = 0                   # nothing after the last thud but its own decay
-r = np.arange(len(doof)) / sr; doof *= np.clip((DOOF_BEATS * door.BEAT + .45 - r) / .4, 0, 1)[:, None] if doof.ndim > 1 else 1
+doof = sfx.doof(sr, a.doof_db, seconds=DOOF_BEATS * door.BEAT + 1.2, settle_db=0.0, hold=(0.0, 99.0, 100.0))
+# director on promo i: "it cuts out with a crack. can it fade to black?" (the last thud was truncated 20 ms in, and the fade
+# never applied to the mono doof). Now: four beats at full, then a slow cosine fade to nothing over the rest and the last decay.
+r = np.arange(len(doof)) / sr; f0, f1 = 4 * door.BEAT, len(doof) / sr
+env = np.where(r < f0, 1.0, .5 + .5 * np.cos(np.pi * np.clip((r - f0) / (f1 - f0), 0, 1)))
+doof = doof * (env[:, None] if doof.ndim > 1 else env)
 doof = doof if doof.ndim > 1 else np.stack([doof, doof], 1)
 out = np.concatenate([out, doof, np.zeros((int(2.0 * sr), 2))])       # then silence
 peak = np.abs(out).max(); g = min(1.0, .89 / peak); out *= g
