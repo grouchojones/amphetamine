@@ -1,0 +1,425 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MSP-t01.wav": {
+      "duration": 4.45825,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0547f787-5f9b-4e91-a316-38481514e223",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "gives"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "anyone"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "the"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "right"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "to"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "tell"
+        },
+        {
+          "end": 2.72,
+          "start": 2.32,
+          "text": "anyone"
+        },
+        {
+          "end": 3.04,
+          "start": 2.72,
+          "text": "else"
+        },
+        {
+          "end": 3.36,
+          "start": 3.04,
+          "text": "what"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "to"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "do"
+        }
+      ],
+      "text": "[angry] [shouting] What gives [emphasis] anyone the right to tell [emphasis] anyone else what to do?"
+    },
+    "MSP-t02.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4bd19d9c-a1cb-42f7-8169-8f1dc894141b",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "gives"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "anyone"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "the"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "right"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "to"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "tell"
+        },
+        {
+          "end": 2.4,
+          "start": 2.0,
+          "text": "anyone"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "else"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "what"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "to"
+        },
+        {
+          "end": 3.6,
+          "start": 3.12,
+          "text": "do"
+        }
+      ],
+      "text": "[angry] What gives [emphasis] anyone the right to tell [emphasis] anyone else what to do?"
+    },
+    "MSP-t03.wav": {
+      "duration": 3.9474375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "25900220-fb31-4507-90a6-18f542ed7a26",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "gives"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "anyone"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "the"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "right"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "to"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "tell"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "anyone"
+        },
+        {
+          "end": 2.64,
+          "start": 2.4,
+          "text": "else"
+        },
+        {
+          "end": 2.96,
+          "start": 2.64,
+          "text": "what"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "to"
+        },
+        {
+          "end": 3.6,
+          "start": 3.12,
+          "text": "do"
+        }
+      ],
+      "text": "[angry] [shouting] What gives anyone the right to tell anyone else what to do?"
+    },
+    "MSP-t04.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f49c1652-0986-4eda-9cb8-89e108163495",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "gives"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "anyone"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "the"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "right"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "to"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "tell"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "anyone"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "else"
+        },
+        {
+          "end": 3.2,
+          "start": 2.88,
+          "text": "what"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "to"
+        },
+        {
+          "end": 3.92,
+          "start": 3.36,
+          "text": "do"
+        }
+      ],
+      "text": "[angry] [loud] What gives anyone the right to tell anyone else what to do?"
+    },
+    "MSP-t05.wav": {
+      "duration": 4.736875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dae2679a-8e52-4bcf-a97e-a178e57931c7",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "gives"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "anyone"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "the"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "right"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "to"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "tell"
+        },
+        {
+          "end": 2.88,
+          "start": 2.4,
+          "text": "anyone"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "else"
+        },
+        {
+          "end": 3.68,
+          "start": 3.28,
+          "text": "what"
+        },
+        {
+          "end": 3.84,
+          "start": 3.76,
+          "text": "to"
+        },
+        {
+          "end": 4.32,
+          "start": 3.84,
+          "text": "do"
+        }
+      ],
+      "text": "What gives anyone the right to tell [emphasis] anyone else what to do?"
+    },
+    "MSP-t06.wav": {
+      "duration": 4.5046875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "00af5727-d154-470b-a195-86ea160785d7",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "gives"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "anyone"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "the"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "right"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "to"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "tell"
+        },
+        {
+          "end": 2.64,
+          "start": 2.16,
+          "text": "anyone"
+        },
+        {
+          "end": 2.96,
+          "start": 2.64,
+          "text": "else"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "what"
+        },
+        {
+          "end": 3.44,
+          "start": 3.44,
+          "text": "to"
+        },
+        {
+          "end": 4.0,
+          "start": 3.44,
+          "text": "do"
+        }
+      ],
+      "text": "What gives anyone the right to tell anyone else what to do?"
+    }
+  }
+}

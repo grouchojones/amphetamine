@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-05-s2n-w09",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W09",
+      "text": "What the fuck is happening there?",
+      "direction": "frightened, disbelieving, low, staring out",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, disbelieving, low, staring out] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:19.570770+00:00",
+      "file": "S2N-W09-t01.wav",
+      "sha256": "9b3d543ecc65ecc5871832600636569cf44e628377c3dbcdc834fb0439b23f93",
+      "input_bytes": 78,
+      "cost_usd_estimated": 0.00078,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W09",
+      "text": "What the fuck is happening there?",
+      "direction": "frightened, disbelieving, low, staring out",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, disbelieving, low, staring out] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:21.004437+00:00",
+      "file": "S2N-W09-t02.wav",
+      "sha256": "efa924023cb79721564afe07a3def83ec7752148b5fbc489dae4c927d5a5d3fc",
+      "input_bytes": 78,
+      "cost_usd_estimated": 0.00078,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W09",
+      "text": "What the fuck is happening there?",
+      "direction": "frightened, disbelieving, low, staring out",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, disbelieving, low, staring out] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:22.162257+00:00",
+      "file": "S2N-W09-t03.wav",
+      "sha256": "834fdebed0c2f13dae043576b0e58264dec2fd9235111915966f1b5503ffe122",
+      "input_bytes": 78,
+      "cost_usd_estimated": 0.00078,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W09",
+      "text": "What the fuck is happening there?",
+      "direction": "frightened, disbelieving, low, staring out",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, disbelieving, low, staring out] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:23.799436+00:00",
+      "file": "S2N-W09-t04.wav",
+      "sha256": "f259d4249a09441a037c2c15940355afd17fb5b7d4d5700581a9df093ac56beb",
+      "input_bytes": 78,
+      "cost_usd_estimated": 0.00078,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W09",
+      "text": "What the fuck is happening there?",
+      "direction": "frightened, disbelieving, low, staring out",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, disbelieving, low, staring out] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:24.632898+00:00",
+      "file": "S2N-W09-t05.wav",
+      "sha256": "59ab280776096b737802ae1acc8062bebc09e111008754d3c1a8b5b860ecfbff",
+      "input_bytes": 78,
+      "cost_usd_estimated": 0.00078,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  }
+}

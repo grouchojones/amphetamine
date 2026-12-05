@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-05-s2n-w01",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.97187",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W01",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever] He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:03.339504+00:00",
+      "file": "S2N-W01-t01.wav",
+      "sha256": "30fd3a269c4990e0c0572190190b01111a8fae32622521ed38c5a2f736d48a9c",
+      "input_bytes": 260,
+      "cost_usd_estimated": 0.0026,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W01",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever] He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:05.650167+00:00",
+      "file": "S2N-W01-t02.wav",
+      "sha256": "e9cd72e19d261204804470a17fc88e56c0b9454f6cc60190c593886a20c31691",
+      "input_bytes": 260,
+      "cost_usd_estimated": 0.0026,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W01",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever] He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:08.218654+00:00",
+      "file": "S2N-W01-t03.wav",
+      "sha256": "734d0df19af74331caf9f97758cd0dbe6d4be098020b5b8def6a1a6f60fc756b",
+      "input_bytes": 260,
+      "cost_usd_estimated": 0.0026,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W01",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever] He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:10.718568+00:00",
+      "file": "S2N-W01-t04.wav",
+      "sha256": "518b326265d497bacfa78ea1e502e6238bd48e3674723cd7fc6386bd87c65a05",
+      "input_bytes": 260,
+      "cost_usd_estimated": 0.0026,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W01",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever] He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:13.544109+00:00",
+      "file": "S2N-W01-t05.wav",
+      "sha256": "c1f5c080cc8c36863204e26bbb977fc11913bf484b38ef138a2751bc887a39b3",
+      "input_bytes": 260,
+      "cost_usd_estimated": 0.0026,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  }
+}

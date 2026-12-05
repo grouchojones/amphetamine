@@ -1,0 +1,156 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-W08-t01.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "02cbb873-7ad5-425f-ac51-08cc21badb27",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "should"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "do"
+        }
+      ],
+      "text": "What should we do?"
+    },
+    "S2N-W08-t02.wav": {
+      "duration": 1.39325,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fb3cf364-9d08-4191-8356-6b47cbea9242",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "should"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "do"
+        }
+      ],
+      "text": "What should we do?"
+    },
+    "S2N-W08-t03.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "976ce27e-561f-477d-9a52-0ce27b8a0fec",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "should"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "do"
+        }
+      ],
+      "text": "What should we do?"
+    },
+    "S2N-W08-t04.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bf08ba9a-8f56-4248-afda-26dd6f7f38db",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "should"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "do"
+        }
+      ],
+      "text": "[whisper] What should we do?"
+    },
+    "S2N-W08-t05.wav": {
+      "duration": 1.3468125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b62cfcd9-0ca5-441e-a039-771ce3b30a26",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "should"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "we"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "do"
+        }
+      ],
+      "text": "What should we do?"
+    }
+  }
+}

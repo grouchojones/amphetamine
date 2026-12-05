@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-w11b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.77546",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W11",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:12:44.052801+00:00",
+      "file": "S2N-W11-t01.wav",
+      "sha256": "eab8e6de1ff27f6b9163216ac093521edca4af700918c0fbd29a73d62e1bb9ae",
+      "input_bytes": 301,
+      "cost_usd_estimated": 0.00301,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W11",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:12:46.279430+00:00",
+      "file": "S2N-W11-t02.wav",
+      "sha256": "d4fd168a48a662a1e1c8891f11dd956958b70aa70fd3c986da8a033bebd4f8a6",
+      "input_bytes": 301,
+      "cost_usd_estimated": 0.00301,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W11",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:12:49.448255+00:00",
+      "file": "S2N-W11-t03.wav",
+      "sha256": "b8aa8101f1d82a314e962dcda932c887c5f7766bf5c3c262c9a03accef78481e",
+      "input_bytes": 301,
+      "cost_usd_estimated": 0.00301,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W11",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:12:51.674875+00:00",
+      "file": "S2N-W11-t04.wav",
+      "sha256": "95337d752a218e20c2c2018c8316df9d07b5483c7a08f7f7093879850d1e15e7",
+      "input_bytes": 301,
+      "cost_usd_estimated": 0.00301,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W11",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:12:53.955856+00:00",
+      "file": "S2N-W11-t05.wav",
+      "sha256": "6ac91df3af60ae7b64e00b17cf67a9f386a1e60f9d1b5d15b77386f4474d68b2",
+      "input_bytes": 301,
+      "cost_usd_estimated": 0.00301,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-W11",
+      "text": "He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there is nothing?",
+      "direction": "downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, quiet but fully voiced, not whispered, her final assessment of him, close to the Ghost] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:12:56.855221+00:00",
+      "file": "S2N-W11-t06.wav",
+      "sha256": "e3269683d69bfd9c76b75daf60c812103758e619ba39bc64145f56671e4fbf85",
+      "input_bytes": 301,
+      "cost_usd_estimated": 0.00301,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.76826",
+    "package_balance": 250000
+  }
+}

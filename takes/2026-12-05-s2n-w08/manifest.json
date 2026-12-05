@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-05-s2n-w08",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W08",
+      "text": "What should we do?",
+      "direction": "frightened, quiet, quick, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, quiet, quick, a real question] What should we do?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:19.447486+00:00",
+      "file": "S2N-W08-t01.wav",
+      "sha256": "d9e38e2a9f8da842bb40a912d8db498916070159af5fee2b9ba50bda898503e5",
+      "input_bytes": 62,
+      "cost_usd_estimated": 0.00062,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W08",
+      "text": "What should we do?",
+      "direction": "frightened, quiet, quick, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, quiet, quick, a real question] What should we do?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:20.155024+00:00",
+      "file": "S2N-W08-t02.wav",
+      "sha256": "51d5e079f0b0b6fd73defed2d8a2037c814d8dc369637db34b47554fefd46b25",
+      "input_bytes": 62,
+      "cost_usd_estimated": 0.00062,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W08",
+      "text": "What should we do?",
+      "direction": "frightened, quiet, quick, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, quiet, quick, a real question] What should we do?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:20.919885+00:00",
+      "file": "S2N-W08-t03.wav",
+      "sha256": "641a4c5a789dc91cfc0036d7c2b3c77b4e30848879f47c6da4f2799404176f29",
+      "input_bytes": 62,
+      "cost_usd_estimated": 0.00062,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W08",
+      "text": "What should we do?",
+      "direction": "frightened, quiet, quick, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, quiet, quick, a real question] What should we do?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:21.705594+00:00",
+      "file": "S2N-W08-t04.wav",
+      "sha256": "52db408d1f7dec7b8a7e8e858b65198eced4462ea6a0589c1ce785cd12434c54",
+      "input_bytes": 62,
+      "cost_usd_estimated": 0.00062,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W08",
+      "text": "What should we do?",
+      "direction": "frightened, quiet, quick, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[frightened, quiet, quick, a real question] What should we do?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:22.423420+00:00",
+      "file": "S2N-W08-t05.wav",
+      "sha256": "4f9936ce613de591560c3b27e5b62181c32293fa204c992699f268f40e5c441b",
+      "input_bytes": 62,
+      "cost_usd_estimated": 0.00062,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  }
+}

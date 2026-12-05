@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-m-money",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.10282",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:19.159913+00:00",
+      "file": "MFT-t01.wav",
+      "sha256": "e9428816749137a5923016e6e013139b8cc90fa99a1e51f2e18fa382a5ee3e94",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:19.931035+00:00",
+      "file": "MFT-t02.wav",
+      "sha256": "15231ff311cab52e9712593c4a263cf2ee0218d7b9af9db098dfcbf25ddc69f0",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:20.795976+00:00",
+      "file": "MFT-t03.wav",
+      "sha256": "470c5216e21eb9cbb8e0aa26188acefcbe3b767188894bceb388788a98175599",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:21.612014+00:00",
+      "file": "MFT-t04.wav",
+      "sha256": "0350c77472d392b7086a788c2ffab4a3a5fbff7655d0252744efe2b2a85cf57a",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:22.544715+00:00",
+      "file": "MFT-t05.wav",
+      "sha256": "d0c1a4a41499b36949deb4fc52f05505a543e33cb38d888df84d64d62ddc8c17",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:23.522200+00:00",
+      "file": "MFT-t06.wav",
+      "sha256": "eb8ce47e0b229e119cec62160c6b5522eece130c94a99d029239cfd26878e333",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:24.327905+00:00",
+      "file": "MFT-t07.wav",
+      "sha256": "51fc706c7c6b1b4c8ce9ff354271101e12d8581bd1516f7a4a7e68906fcd12fd",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MFT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy, knowing, quiet] Some money changes hands from time to time.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:17:25.236157+00:00",
+      "file": "MFT-t08.wav",
+      "sha256": "d05df24bd4c78aa4ea18d2da6e5f82eb4650a4c8e230be594423774be7e7a2ba",
+      "input_bytes": 71,
+      "cost_usd_estimated": 0.00071,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.10282",
+    "package_balance": 250000
+  }
+}

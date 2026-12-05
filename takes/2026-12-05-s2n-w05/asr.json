@@ -1,0 +1,156 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-W05-t01.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "92a6aecf-e2e0-4651-ae00-3c5f096634b3",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "look"
+        },
+        {
+          "end": 1.44,
+          "start": 0.64,
+          "text": "organized"
+        }
+      ],
+      "text": "Do I look organized?"
+    },
+    "S2N-W05-t02.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b8a96fd9-a79a-455d-8149-33edc6c897e7",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "look"
+        },
+        {
+          "end": 1.6,
+          "start": 0.8,
+          "text": "organized"
+        }
+      ],
+      "text": "[laughing tone] Do I look organized?"
+    },
+    "S2N-W05-t03.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c706f473-4341-40fa-8075-fe735f1e05ea",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "look"
+        },
+        {
+          "end": 1.28,
+          "start": 0.48,
+          "text": "organized"
+        }
+      ],
+      "text": "Do I look organized?"
+    },
+    "S2N-W05-t04.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a39c8fbb-40ef-456e-8527-08134118eebd",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "I"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "look"
+        },
+        {
+          "end": 1.36,
+          "start": 0.56,
+          "text": "organized"
+        }
+      ],
+      "text": "Do I look organized?"
+    },
+    "S2N-W05-t05.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3b366c4f-bc7f-4262-8f31-125f42082b7f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "I"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "look"
+        },
+        {
+          "end": 1.52,
+          "start": 0.64,
+          "text": "organized"
+        }
+      ],
+      "text": "Do I look organized?"
+    }
+  }
+}

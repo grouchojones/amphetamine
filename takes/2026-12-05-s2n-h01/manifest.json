@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-h01",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.66167",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-01",
+      "text": "So you're organised crime now?",
+      "direction": "a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath] <soft>So you're organised crime now?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:39.398732+00:00",
+      "file": "S2N-01-t01.wav",
+      "sha256": "442966afbd613849ef4c2084ff37f6f9b32c83a52214336196019bc408c15a2b",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-01",
+      "text": "So you're organised crime now?",
+      "direction": "a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath] <soft>So you're organised crime now?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:40.224317+00:00",
+      "file": "S2N-01-t02.wav",
+      "sha256": "23b46044409fbff07b39d8ddc778abdae73e59f91f31c9248ec71e119b48bd9f",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-01",
+      "text": "So you're organised crime now?",
+      "direction": "a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath] <soft>So you're organised crime now?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:41.206305+00:00",
+      "file": "S2N-01-t03.wav",
+      "sha256": "840cc63775398f5bb8dda82eb99af3bab2550d0322fce728af9ef0c01aa77f96",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-01",
+      "text": "So you're organised crime now?",
+      "direction": "a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath] <soft>So you're organised crime now?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:41.957772+00:00",
+      "file": "S2N-01-t04.wav",
+      "sha256": "2eb7a2d72445801c3a8e542da94eae578f6fc708205646a114398c05b4f4dca6",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-01",
+      "text": "So you're organised crime now?",
+      "direction": "a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath] <soft>So you're organised crime now?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:42.622940+00:00",
+      "file": "S2N-01-t05.wav",
+      "sha256": "45ee2a987caa94af766a1cd554f20d131da33ca69eb969cee44a8c1d3221fec0",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-01",
+      "text": "So you're organised crime now?",
+      "direction": "a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, gently amused, dry, a real question, half voice and half breath] <soft>So you're organised crime now?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:43.475468+00:00",
+      "file": "S2N-01-t06.wav",
+      "sha256": "f1e97c7fd385c2ec279928190d2804ea5b23124012521fb9795079c25eb0b144",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.66167",
+    "package_balance": 250000
+  }
+}

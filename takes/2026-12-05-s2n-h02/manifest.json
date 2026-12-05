@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-h02",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.66167",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-02",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?",
+      "direction": "a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:39.398927+00:00",
+      "file": "S2N-02-t01.wav",
+      "sha256": "784791580294256e8fd313ac8cf5fa95d17dd08ba87d855e8a1965897e146fec",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-02",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?",
+      "direction": "a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:42.215520+00:00",
+      "file": "S2N-02-t02.wav",
+      "sha256": "af18d91252e2d46200a817218b7de6b3fddc9a906554686208ad44728ccffa66",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-02",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?",
+      "direction": "a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:43.795078+00:00",
+      "file": "S2N-02-t03.wav",
+      "sha256": "d4094f3eda57672d57cccd4b6cf52eafd7a39ab0b12559f4d46db40374576141",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-02",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?",
+      "direction": "a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:45.524939+00:00",
+      "file": "S2N-02-t04.wav",
+      "sha256": "71fc6ca45aa75c5ceaa975abff006c98173be838325dcf02762bb46e36e5674b",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-02",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?",
+      "direction": "a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:47.144852+00:00",
+      "file": "S2N-02-t05.wav",
+      "sha256": "0ecd882b8743ce124464479620d3c6bd32ac9452cd3a9dae207d53f555e5f4aa",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-02",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?",
+      "direction": "a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, polite, dry, wry, unhurried, curious, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:48.759300+00:00",
+      "file": "S2N-02-t06.wav",
+      "sha256": "d624c1df3023d001c8f6593e2680591dede247fccecec6d7378e92b8cc4bccf5",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.00217,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.66167",
+    "package_balance": 250000
+  }
+}

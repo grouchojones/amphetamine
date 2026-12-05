@@ -1,0 +1,483 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "SIDE-M-DREAD-t01.wav": {
+      "duration": 5.0155625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "35340a77-b95d-4df0-a47a-ebab5983ec02",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "changes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "hands"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "Oh"
+        },
+        {
+          "end": 3.28,
+          "start": 2.72,
+          "text": "shit"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "oh"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "shit"
+        },
+        {
+          "end": 4.0,
+          "start": 3.92,
+          "text": "oh"
+        },
+        {
+          "end": 4.64,
+          "start": 4.0,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [low voice] Oh shit, oh shit, oh shit."
+    },
+    "SIDE-M-DREAD-t02.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "63bcdc6e-4a7f-4a81-af9b-d3c60005a4ef",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "money"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "changes"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "hands"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "Oh"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "shit"
+        },
+        {
+          "end": 2.8,
+          "start": 2.72,
+          "text": "oh"
+        },
+        {
+          "end": 3.2,
+          "start": 2.8,
+          "text": "shit"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "oh"
+        },
+        {
+          "end": 3.76,
+          "start": 3.28,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [worried] Oh shit, oh shit, oh shit."
+    },
+    "SIDE-M-DREAD-t03.wav": {
+      "duration": 4.87625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "05ece403-7271-4570-8319-37d5b508aa9f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "hands"
+        },
+        {
+          "end": 2.56,
+          "start": 2.32,
+          "text": "Oh"
+        },
+        {
+          "end": 3.04,
+          "start": 2.56,
+          "text": "shit"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "oh"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "shit"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "oh"
+        },
+        {
+          "end": 4.48,
+          "start": 3.76,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [shocked] Oh, shit, oh, shit, oh, shit!"
+    },
+    "SIDE-M-DREAD-t04.wav": {
+      "duration": 5.2941875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c1fc4f01-e256-4fd9-a012-026db99d6b3c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "money"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "hands"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "Oh"
+        },
+        {
+          "end": 3.6,
+          "start": 2.96,
+          "text": "shit"
+        },
+        {
+          "end": 3.68,
+          "start": 3.6,
+          "text": "oh"
+        },
+        {
+          "end": 4.16,
+          "start": 3.68,
+          "text": "shit"
+        },
+        {
+          "end": 4.32,
+          "start": 4.16,
+          "text": "oh"
+        },
+        {
+          "end": 4.96,
+          "start": 4.32,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [shocked] Oh shit, oh shit, oh shit."
+    },
+    "SIDE-M-DREAD-t05.wav": {
+      "duration": 4.45825,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ce359b81-b356-498b-928f-8481b8eba522",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "money"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "changes"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "hands"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "Oh"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "shit"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "oh"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "shit"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "oh"
+        },
+        {
+          "end": 4.08,
+          "start": 3.52,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [whisper] Oh shit, oh shit, oh shit."
+    },
+    "SIDE-M-DREAD-t06.wav": {
+      "duration": 4.8298125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "184decd5-66f6-47c3-ba34-7c041aa3e17d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "hands"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "Oh"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "shit"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "Oh"
+        },
+        {
+          "end": 3.44,
+          "start": 2.88,
+          "text": "shit"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "Oh"
+        },
+        {
+          "end": 4.4,
+          "start": 3.68,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [low voice] Oh, shit. Oh, shit. Oh, shit."
+    },
+    "SIDE-M-DREAD-t07.wav": {
+      "duration": 4.87625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5a001530-79d8-4c82-b1bd-22acf7e1f10e",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "changes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "hands"
+        },
+        {
+          "end": 2.64,
+          "start": 2.4,
+          "text": "Oh"
+        },
+        {
+          "end": 3.12,
+          "start": 2.64,
+          "text": "shit"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "oh"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "shit"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "oh"
+        },
+        {
+          "end": 4.4,
+          "start": 3.76,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [shocked] Oh shit, oh shit, oh shit! [swoosh sound]"
+    },
+    "SIDE-M-DREAD-t08.wav": {
+      "duration": 4.6904375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2932c86b-cc73-4a71-b652-833d74191e88",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "hands"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "Oh"
+        },
+        {
+          "end": 3.04,
+          "start": 2.56,
+          "text": "shit"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "oh"
+        },
+        {
+          "end": 3.6,
+          "start": 3.2,
+          "text": "shit"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "oh"
+        },
+        {
+          "end": 4.32,
+          "start": 3.76,
+          "text": "shit"
+        }
+      ],
+      "text": "Some money changes hands. [shocked] Oh shit, oh shit, oh shit."
+    }
+  }
+}

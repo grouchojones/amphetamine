@@ -1,0 +1,210 @@
+{
+  "run": "2026-12-05-s2n-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2n-exchange.json",
+  "passages_sha256": "fb3c5ad66021437d6f8cec24132dc438eb7ca16bfa3f2cc9c42b39144d8ba89f",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "f412ab7cc7f01bcaf9ce18beeffa65aec827b33bedb2d5048161b48f656fba3d",
+  "unit": "X",
+  "turns": [
+    [
+      "W",
+      "[tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever] He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?"
+    ],
+    [
+      "W",
+      "[very quiet, tender, close, a real question, wistful, almost to herself] How can we have enlightenment without suffering?"
+    ],
+    [
+      "W",
+      "[from the window, uneasy, quiet, puzzled, a little afraid] I thought we had an arrangement?"
+    ],
+    [
+      "W",
+      "[quiet, uneasy, a real question] With the police?"
+    ],
+    [
+      "M",
+      "[wired, edgy, quick, bitter, contemptuous, watching the street] There's arrangements and there's arrangements. That lot are organised crime. The filth. Look, there's Agent Smith."
+    ],
+    [
+      "W",
+      "[laughing, dry, fond, despite herself] Do we look organised?"
+    ],
+    [
+      "M",
+      "[laughs, a short burst of laughter] Ha!"
+    ],
+    [
+      "W",
+      "[matter of fact, dry, quick, a little proud] Because raves are the least of their worries. We keep a few villains off the street. We're <emphasis>predictable</emphasis>."
+    ],
+    [
+      "M",
+      "[wry, knowing, easy, quick] Some money changes hands from time to time."
+    ],
+    [
+      "M",
+      "[sudden alarm, rising panic, fast, under his breath] Oh shit oh shit oh shit."
+    ],
+    [
+      "W",
+      "[uneasy, trying to stay calm, a hesitation in the middle] They raid us... occasionally."
+    ],
+    [
+      "M",
+      "[tense, quick, low, staring out] But not like this. Look, they've closed off the street."
+    ],
+    [
+      "W",
+      "[frightened, quiet, quick, a real question] What should we do?"
+    ],
+    [
+      "W",
+      "[frightened, disbelieving, low, staring out] What the fuck is happening there?"
+    ],
+    [
+      "M",
+      "[laughing, wired, wild, gallows humour] I recommend panic."
+    ],
+    [
+      "M",
+      "[laughing, then spitting, contemptuous and knowing, low and intense, wired] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?"
+    ],
+    [
+      "M",
+      "[contemptuous, knowing, low, intense, to the Ghost] Banquo, we talked about God. God is the law, he fucks with our heads."
+    ],
+    [
+      "M",
+      "[grim, low, flat, final] Nietzsche's fucking dead. You better fucking believe it."
+    ],
+    [
+      "M",
+      "[leaning out of the window, low, calm now, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case."
+    ],
+    [
+      "M",
+      "[quiet, plain, close, in the dark, calm, final] We don't exist."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:1|>[tender, wistful, quiet, close, to the Ghost, faraway, sad, a step further than ever] He blasts his way into the spiritual world, armed with some half-baked ideas, hoping to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing?<|speaker:1|>[very quiet, tender, close, a real question, wistful, almost to herself] How can we have enlightenment without suffering?<|speaker:1|>[from the window, uneasy, quiet, puzzled, a little afraid] I thought we had an arrangement?<|speaker:1|>[quiet, uneasy, a real question] With the police?<|speaker:0|>[wired, edgy, quick, bitter, contemptuous, watching the street] There's arrangements and there's arrangements. That lot are organised crime. The filth. Look, there's Agent Smith.<|speaker:1|>[laughing, dry, fond, despite herself] Do we look organised?<|speaker:0|>[laughs, a short burst of laughter] Ha!<|speaker:1|>[matter of fact, dry, quick, a little proud] Because raves are the least of their worries. We keep a few villains off the street. We're <emphasis>predictable</emphasis>.<|speaker:0|>[wry, knowing, easy, quick] Some money changes hands from time to time.<|speaker:0|>[sudden alarm, rising panic, fast, under his breath] Oh shit oh shit oh shit.<|speaker:1|>[uneasy, trying to stay calm, a hesitation in the middle] They raid us... occasionally.<|speaker:0|>[tense, quick, low, staring out] But not like this. Look, they've closed off the street.<|speaker:1|>[frightened, quiet, quick, a real question] What should we do?<|speaker:1|>[frightened, disbelieving, low, staring out] What the fuck is happening there?<|speaker:0|>[laughing, wired, wild, gallows humour] I recommend panic.<|speaker:0|>[laughing, then spitting, contemptuous and knowing, low and intense, wired] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?<|speaker:0|>[contemptuous, knowing, low, intense, to the Ghost] Banquo, we talked about God. God is the law, he fucks with our heads.<|speaker:0|>[grim, low, flat, final] Nietzsche's fucking dead. You better fucking believe it.<|speaker:0|>[leaning out of the window, low, calm now, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case.<|speaker:0|>[quiet, plain, close, in the dark, calm, final] We don't exist.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.66167",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-05T06:33:39.398904+00:00",
+      "file": "X-t01.wav",
+      "sha256": "2bffb0d40a3962b50582cd017b32f9a62811ce8f38e5f5d71109fa3ea00b9ea2",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-05T06:33:53.825797+00:00",
+      "file": "X-t02.wav",
+      "sha256": "3f4ddb676944ef2f6b82bafeecd70d35deb7dfdd1818d215bc395fb0d72d484c",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-05T06:34:06.992283+00:00",
+      "file": "X-t03.wav",
+      "sha256": "45a137df961f00937cdc9f9c1f946a84494ed57c3cc5143db28f5750fae606dc",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-05T06:34:19.237092+00:00",
+      "file": "X-t04.wav",
+      "sha256": "b65ab42bfbf8495a0e76f0938c4c21d518e54a32b01c8f8ecd2dc519be6d4b1f",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-05T06:34:32.131318+00:00",
+      "file": "X-t05.wav",
+      "sha256": "60c55283a3b9ac08f653952ec6a2582ff100ab777d25ad07ca56b22c7f080d63",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-05T06:34:43.762224+00:00",
+      "file": "X-t06.wav",
+      "sha256": "2c6ee4f803baec0dd9789397c00ac67d57c44b536a9d30095a59a5c01614c93f",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-05T06:34:56.332763+00:00",
+      "file": "X-t07.wav",
+      "sha256": "3ee30bb798120fb9dd76569f449d2f6a35bebcac54038e824b4cbbfcf8d21ac9",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-05T06:35:09.430817+00:00",
+      "file": "X-t08.wav",
+      "sha256": "331b481a374295f4f8fc12ae7c4a14580b2ca634ace6290af082b2e9a105661a",
+      "input_bytes": 2465,
+      "cost_usd_estimated": 0.02465,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.50944",
+    "package_balance": 250000
+  }
+}

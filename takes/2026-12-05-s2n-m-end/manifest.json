@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-m-end",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.07984",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:12.335894+00:00",
+      "file": "SIDE-M-END-t01.wav",
+      "sha256": "541b17a53a3a9bc93e40fbf214904fbba67aebf35359473a5097e1c387d5017f",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:14.384585+00:00",
+      "file": "SIDE-M-END-t02.wav",
+      "sha256": "791bb95ce96a9e542e15741f822da9c6cf002de071bc1cb47016560b2f552823",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:17.075266+00:00",
+      "file": "SIDE-M-END-t03.wav",
+      "sha256": "9a6c1ef9c1016cd5d03d44240449b71e5a824196687125b518639e118dff52d3",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:19.480016+00:00",
+      "file": "SIDE-M-END-t04.wav",
+      "sha256": "d6e22bc12943efff5108c400f54f2ed15ace8fd26df685da8fe12afc9bcabc85",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:21.381804+00:00",
+      "file": "SIDE-M-END-t05.wav",
+      "sha256": "7690ff61e9178224c8a9fab46de160293771e4ed4a32425ebf3b16f189a76a30",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:23.469858+00:00",
+      "file": "SIDE-M-END-t06.wav",
+      "sha256": "de6a4271fbb9d7becf774d6e0dcf0dc1caa2b448bb1c87ac16302eae596d5ba5",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:25.334273+00:00",
+      "file": "SIDE-M-END-t07.wav",
+      "sha256": "9af7f1d8e3d9b95a27586d3def492ff012208873b821ee5e8eec9bdc8633e780",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-M-END",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[much softer, conspiratorial, low, close, confiding, a plan whispered between friends, voiced] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:25:28.141357+00:00",
+      "file": "SIDE-M-END-t08.wav",
+      "sha256": "daf35132c788f09479cac6ca5968550777535a760300ab0484ceb820bf9c81f4",
+      "input_bytes": 255,
+      "cost_usd_estimated": 0.00255,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.07984",
+    "package_balance": 250000
+  }
+}

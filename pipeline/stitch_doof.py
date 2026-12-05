@@ -17,7 +17,7 @@ A, _ = sf.read(ROOT / a.base)
 import thunder
 KW = lambda c: c[4] if len(c) > 4 else {}
 KEEP = {"siren_pass": lambda c: sfx.siren_pass(sr, c[3], **KW(c)), "buzz": lambda c: sfx.buzz(sr, c[3]),
-        "roll": lambda c: thunder.roll(sr, c[3], **KW(c)), "boom": lambda c: thunder.boom(sr, c[3], **KW(c))}   # other sfx a section may carry, re-made exactly
+        "roll": lambda c: thunder.roll(sr, c[3], **KW(c)), "boom": lambda c: thunder.boom(sr, c[3], **KW(c)), "click": lambda c: sfx.click(sr, c[3]), "door_slam": lambda c: sfx.door_slam(sr, c[3]), "heaven_door": lambda c: sfx.heaven_door(sr, c[3]), "sirens_arrive": lambda c: sfx.sirens_arrive(sr, c[3], **KW(c)), "car_doors": lambda c: sfx.car_doors(sr, c[3], **KW(c))}   # other sfx a section may carry, re-made exactly
 def nodoof(d):
     m = J(d); cs = [s["cue"] for s in m["sfx"]]; assert cs[0] in ("doof", "doof_under") and cs.count("doof") + cs.count("doof_under") == 1 and all(c in KEEP for c in cs[1:]), "stem-sfx: the doof plus only sfx in KEEP"
     x, _ = sf.read(ROOT / d / "scene.wav"); s, _ = sf.read(ROOT / d / "stem-sfx.wav"); y = x - s
@@ -32,7 +32,10 @@ pos = []; at = len(A)
 for x, _ in S: at -= int(round(a.overlap * sr)); pos.append(at); at += len(x)
 n = at; y = np.zeros((n, 2)); y[:len(A)] += A
 for (x, _), p in zip(S, pos): y[p:p + len(x)] += x
-pb = pos[0]; d0 = pb + int(mb["sfx"][0]["at_s"] * sr); D = sfx.doof(sr, -25, seconds=(n - d0) / sr) * mb["final_gain"]; y[d0:d0 + len(D)] += D[:n - d0]
+pb = pos[0]; d0 = pb + int(mb["sfx"][0]["at_s"] * sr); D = sfx.doof(sr, -25, seconds=(n - d0) / sr) * mb["final_gain"]; ml = S[-1][1]; dc = [c for c in ml["cues"]["cues"] if c[0] == "sfx" and c[1] == "doof_under"][0]
+if len(dc) > 4 and "cut" in dc[4]:   # 2n, the raid: the one continuous beat stops dead where the last section's did
+    D = D.copy(); i = pos[-1] + int((ml["sfx"][0]["at_s"] + dc[4]["cut"]) * sr) - d0; r = int(.003 * sr); D[i:i + r] *= np.linspace(1, 0, r)[:, None]; D[i + r:] = 0
+y[d0:d0 + len(D)] += D[:n - d0]
 pk = float(np.abs(y).max()); g = min(1, .97 / pk); y *= g
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False); sf.write(out / "continuous.wav", y, sr, subtype="PCM_16")
 ins = [a.base] + [f"{d}/{k}" for d in a.sections for k in ("scene.wav", "stem-sfx.wav")]

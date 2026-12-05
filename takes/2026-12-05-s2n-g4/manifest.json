@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-g4",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-G4",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do?",
+      "direction": "a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:02.255182+00:00",
+      "file": "S2N-G4-t01.wav",
+      "sha256": "fe1bedaa2eb9280f719ac53b3f7ec13ad8b9e5e3a86f05564a346708823f16d6",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-G4",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do?",
+      "direction": "a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:05.027117+00:00",
+      "file": "S2N-G4-t02.wav",
+      "sha256": "0ae7e4901403d9e5f765db198ef278b3af41f9abec659d075f6bf0a6283ca7d4",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-G4",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do?",
+      "direction": "a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:06.786178+00:00",
+      "file": "S2N-G4-t03.wav",
+      "sha256": "efd06cb2a1ecd6c521c1225e09e0f97a987889674226cc0cd2cf8e8a7ff60c44",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-G4",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do?",
+      "direction": "a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:08.420449+00:00",
+      "file": "S2N-G4-t04.wav",
+      "sha256": "1b62092b0aadee978260453952cc78692c9664b3a05db4728491b32dd359c279",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-G4",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do?",
+      "direction": "a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:10.156538+00:00",
+      "file": "S2N-G4-t05.wav",
+      "sha256": "0081d05fd539a6fe07b7c725b01e7a9607ed722fe7bd656fbda78bd0605564eb",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-G4",
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do?",
+      "direction": "a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, downbeat, quiet, tired, unhurried, half voice and half breath] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:12.008294+00:00",
+      "file": "S2N-G4-t06.wav",
+      "sha256": "3e755abc35147644a809a3fd45ab60c01857ba3d2d75af3b32c184b567213288",
+      "input_bytes": 176,
+      "cost_usd_estimated": 0.00176,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MFT-t01.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bca6d121-1595-4272-8c44-3cfe1e6c023c",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "hands"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "from"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "time"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "to"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    },
+    "MFT-t02.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "77cd06e4-091b-4284-bb12-e09d43252b83",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "changes"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "hands"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "from"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "time"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "to"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    },
+    "MFT-t03.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ba30e25c-d26a-4d31-9757-9269dab19730",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "changes"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "hands"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "from"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "time"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "to"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    },
+    "MFT-t04.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0354ca3f-71a4-47d3-967a-42af9ee78cd6",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "hands"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "from"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "time"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "to"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    },
+    "MFT-t05.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7a05a4e7-14f4-47ee-8560-565bf8d38cfe",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "changes"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "hands"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "from"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "time"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "to"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    },
+    "MFT-t06.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "69a4a09c-e68b-41ef-b80a-ed3a72e37670",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "hands"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "from"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "time"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "to"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    },
+    "MFT-t07.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cf159f86-9cd0-4716-8773-17fc9e3684c8",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "changes"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "hands"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "from"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "time"
+        },
+        {
+          "end": 1.84,
+          "start": 1.84,
+          "text": "to"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    },
+    "MFT-t08.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "763b03a8-3ecb-4025-b3c6-0e4ac68e2808",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Some"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "money"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "changes"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "hands"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "from"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "time"
+        },
+        {
+          "end": 1.76,
+          "start": 1.76,
+          "text": "to"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "time"
+        }
+      ],
+      "text": "Some money changes hands from time to time."
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-man-spat",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.76826",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MSP",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[spat out, contemptuous and knowing, intense, louder, bitter] What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:13:10.740858+00:00",
+      "file": "MSP-t01.wav",
+      "sha256": "385b79124c44f11465972bfe5266bf93dfdee5c7544e0cbe7c55e4439714575e",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MSP",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[spat out, contemptuous and knowing, intense, louder, bitter] What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:13:12.073666+00:00",
+      "file": "MSP-t02.wav",
+      "sha256": "5144141c36c80be6f0ba2e030a44340db7f8574297813af01048643b2a443925",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MSP",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[spat out, contemptuous and knowing, intense, louder, bitter] What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:13:14.114200+00:00",
+      "file": "MSP-t03.wav",
+      "sha256": "80618fe2b9b5f0ce73e52e3005ab89a79fceea657ff6be6bccdd9cdf3dc96c91",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MSP",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[spat out, contemptuous and knowing, intense, louder, bitter] What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:13:15.422351+00:00",
+      "file": "MSP-t04.wav",
+      "sha256": "bd6097020c5ce678bcea7577f730550b243841776dcef3974a16b6e6e4a7c4b7",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MSP",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[spat out, contemptuous and knowing, intense, louder, bitter] What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:13:16.564041+00:00",
+      "file": "MSP-t05.wav",
+      "sha256": "d609785d92400d9defb7aac4b2f3a879050fdb29d073b5b5bbb3407c5e7f8ec5",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MSP",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[spat out, contemptuous and knowing, intense, louder, bitter] What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:13:18.056342+00:00",
+      "file": "MSP-t06.wav",
+      "sha256": "48cabd8f8c1cacca9fe52d12be452f8c39d3e2a06a2c8df665b991c6e7268cf7",
+      "input_bytes": 121,
+      "cost_usd_estimated": 0.00121,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.76826",
+    "package_balance": 250000
+  }
+}

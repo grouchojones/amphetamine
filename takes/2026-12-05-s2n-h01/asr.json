@@ -1,0 +1,215 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-01-t01.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dea0f1bb-e54b-49da-a801-ee0c8d28f4ed",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "you're"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "organized"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "crime"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "now"
+        }
+      ],
+      "text": "So you're organized crime now?"
+    },
+    "S2N-01-t02.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e33ae9dd-27ee-4ea3-b21a-cc70c6b52721",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "you're"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "organized"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "crime"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "now"
+        }
+      ],
+      "text": "So you're organized crime now."
+    },
+    "S2N-01-t03.wav": {
+      "duration": 2.4149375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4e637b32-9305-4260-afbc-e66b094e55c5",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "you're"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "organized"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "crime"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "now"
+        }
+      ],
+      "text": "So you're organized crime now?"
+    },
+    "S2N-01-t04.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d09b3c03-658a-40b9-a03b-6876bfb6d08a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "you're"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "organized"
+        },
+        {
+          "end": 1.52,
+          "start": 1.12,
+          "text": "crime"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "now"
+        }
+      ],
+      "text": "So you're organized crime now?"
+    },
+    "S2N-01-t05.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2bfb9dec-5887-4eca-a21a-f696f55e20a6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "you're"
+        },
+        {
+          "end": 1.12,
+          "start": 0.4,
+          "text": "organized"
+        },
+        {
+          "end": 1.52,
+          "start": 1.12,
+          "text": "crime"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "now"
+        }
+      ],
+      "text": "So you're organized crime now?"
+    },
+    "S2N-01-t06.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a72fc06b-8158-458f-9b61-35fc860ac49f",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "So"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "you're"
+        },
+        {
+          "end": 1.2,
+          "start": 0.56,
+          "text": "organized"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "crime"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "now"
+        }
+      ],
+      "text": "So you're organized crime now?"
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-side-m",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.71954",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:21:02.229929+00:00",
+      "file": "SIDE-M-t01.wav",
+      "sha256": "950eec1c41cb1ac145826d93eabf2081e173e8656859addc53b33f8b278fb499",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:21:12.229596+00:00",
+      "file": "SIDE-M-t02.wav",
+      "sha256": "37782fee48a8021c7507e05ab13386dc5dabda803b23782815743f1788a31e71",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:21:24.055155+00:00",
+      "file": "SIDE-M-t03.wav",
+      "sha256": "7f90b52aa77911c04e44c648771fe27679132bc4c4dc75eccbb5c4207fe87d86",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:21:35.067839+00:00",
+      "file": "SIDE-M-t04.wav",
+      "sha256": "066cf57abaddfc51faaf89015fd71abbd2ffa921ed2f0f18dc4addc33bcf934c",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:21:46.437176+00:00",
+      "file": "SIDE-M-t05.wav",
+      "sha256": "8006dc6906a2a563bd09182438d8e9428f3b2aac5be1b6f4f27596cde88c71cd",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:21:58.174158+00:00",
+      "file": "SIDE-M-t06.wav",
+      "sha256": "7de79196890862b02ae9c284195d9c7c490e3a9430eb899131be5a1b0fa90d61",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:22:09.757490+00:00",
+      "file": "SIDE-M-t07.wav",
+      "sha256": "1140c8c6e7572057fd4240cbf3c861fbf736e5095f63a5229a0d6559160e5872",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-M",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith. [pause] [wry, easy] Some money changes hands. [sudden alarm, rising panic] Oh shit oh shit oh shit. [pause] [tense, low] But not like this. Look, they've closed off the street. [pause] [flat, completely deadpan] I recommend panic. [pause] [pensive, at his most serious, quiet, then building] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. [spat, contemptuous and knowing] What gives anyone the right to tell anyone else what to do? [pause] [full force, contemptuous] Banquo, we talked about God. God is the law, he fucks with our heads. [pause] [grim, low, final] Nietzsche's fucking dead. You better fucking believe it. [pause] [calmer, decided, thinking aloud] Alright, they've gone downstairs. I've thought it through. This room is hard to find. But just in case. [long pause] [his quietest, in the dark] We don't exist.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:22:21.160163+00:00",
+      "file": "SIDE-M-t08.wav",
+      "sha256": "6f551f54146eaef6c507bd4fd9a4634e2bbedca02a5710ffb42ce0fe95762a2e",
+      "input_bytes": 1058,
+      "cost_usd_estimated": 0.01058,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.56270",
+    "package_balance": 250000
+  }
+}

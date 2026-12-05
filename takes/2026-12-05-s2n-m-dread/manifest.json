@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-m-dread",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.13246",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:10:59.622475+00:00",
+      "file": "SIDE-M-DREAD-t01.wav",
+      "sha256": "f49b19344480ad8e408685e4cbc58143482251d45ca15c34bbdbf787ca95a324",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:11:01.112295+00:00",
+      "file": "SIDE-M-DREAD-t02.wav",
+      "sha256": "eb3f4a89441a0deab43f36ce795e1ce26beaf18bf449cebd15d591e6d7b8f58e",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:11:02.147134+00:00",
+      "file": "SIDE-M-DREAD-t03.wav",
+      "sha256": "6a1b15413eed91a7409eadac340668ae2eefe3f7702088d874262c26d6ea6b8e",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:11:03.421796+00:00",
+      "file": "SIDE-M-DREAD-t04.wav",
+      "sha256": "5685e88b5860822dbf079ec71a25b986e891eac57daac0b19dc55cc62b050740",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:11:04.981821+00:00",
+      "file": "SIDE-M-DREAD-t05.wav",
+      "sha256": "be8af894584c5bcf737d05fd1dc84a016ea6e2ec3f19c5c31103f5cd7b3a7c7e",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:11:06.217295+00:00",
+      "file": "SIDE-M-DREAD-t06.wav",
+      "sha256": "a1b61a1db626a04651b91e524edbdf5daed0a9aba0f4aea4ba47481ad281cc42",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:11:07.658600+00:00",
+      "file": "SIDE-M-DREAD-t07.wav",
+      "sha256": "eaceac5142a242d85f0255eba26f9ac6d1200f95e7bbd102429eb9814016e5e5",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-M-DREAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wry, easy] Some money changes hands. [pause] [quiet dread, low, slow, sinking, under his breath, not panic] Oh shit oh shit oh shit.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:11:09.025635+00:00",
+      "file": "SIDE-M-DREAD-t08.wav",
+      "sha256": "30f38ce7819dcb357a9bd696049f7bae650d3fcb270dcd135f0d04cc39ac550d",
+      "input_bytes": 133,
+      "cost_usd_estimated": 0.00133,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.13246",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-h03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.66167",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-03",
+      "text": "God's dead.",
+      "direction": "a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:39.398732+00:00",
+      "file": "S2N-03-t01.wav",
+      "sha256": "9b5863b15b2a4ff810617a44c6f23899e8172d9c25ce5d1ff687888b5489cf54",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00115,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-03",
+      "text": "God's dead.",
+      "direction": "a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:40.162789+00:00",
+      "file": "S2N-03-t02.wav",
+      "sha256": "85833aae22a3206535688011d9d03cb0bf6f17f815aac895cb1be7a4508a39d9",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00115,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-03",
+      "text": "God's dead.",
+      "direction": "a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:40.667001+00:00",
+      "file": "S2N-03-t03.wav",
+      "sha256": "9c506ad01898f7f1c7ef038971fc890ba3926f186729b86f1151475370a17eb4",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00115,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-03",
+      "text": "God's dead.",
+      "direction": "a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:41.172133+00:00",
+      "file": "S2N-03-t04.wav",
+      "sha256": "e86605543bc671442109c66d6c46b07f0e0a3ae5c193b894662914967791949e",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00115,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-03",
+      "text": "God's dead.",
+      "direction": "a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:42.590625+00:00",
+      "file": "S2N-03-t05.wav",
+      "sha256": "d8c136b07326992c7b0ebf8dbee8df071ddfb4237a931c6eb3f2f08601f68d16",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00115,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-03",
+      "text": "God's dead.",
+      "direction": "a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, pensive, quiet, plain, half to himself, half voice and half breath] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:33:43.065644+00:00",
+      "file": "S2N-03-t06.wav",
+      "sha256": "43674dffec9a31d62f24230c07532967e3cc8a0ae77303c2fcdda959ee70ad28",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00115,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.66167",
+    "package_balance": 250000
+  }
+}

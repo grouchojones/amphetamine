@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-w13",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W13",
+      "text": "I thought we had an arrangement?",
+      "direction": "uneasy, puzzled, quiet, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, puzzled, quiet, a real question, rising at the end] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:02.255561+00:00",
+      "file": "S2N-W13-t01.wav",
+      "sha256": "27adabf2a9cd860b9977d1c88c3fe7101ea5a7c090ab741d05bed356acc13ce6",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W13",
+      "text": "I thought we had an arrangement?",
+      "direction": "uneasy, puzzled, quiet, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, puzzled, quiet, a real question, rising at the end] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:03.472425+00:00",
+      "file": "S2N-W13-t02.wav",
+      "sha256": "9b6e0f108567b87de27580770ef40a7ef1f023a4b6d0fa86f434dd74533301fd",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W13",
+      "text": "I thought we had an arrangement?",
+      "direction": "uneasy, puzzled, quiet, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, puzzled, quiet, a real question, rising at the end] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:05.162314+00:00",
+      "file": "S2N-W13-t03.wav",
+      "sha256": "af4726e03feb0001bb04f1cd9eb78e0c06be4e0dcf54e0256d7f7feee03df383",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W13",
+      "text": "I thought we had an arrangement?",
+      "direction": "uneasy, puzzled, quiet, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, puzzled, quiet, a real question, rising at the end] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:06.098839+00:00",
+      "file": "S2N-W13-t04.wav",
+      "sha256": "553fa1078b93c5aec705c812f4e3bc5ac2641d1f8e5cc06f4e5c986ee351a949",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W13",
+      "text": "I thought we had an arrangement?",
+      "direction": "uneasy, puzzled, quiet, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, puzzled, quiet, a real question, rising at the end] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:06.974231+00:00",
+      "file": "S2N-W13-t05.wav",
+      "sha256": "fc6c8780aac143e5f0926b2e7c58a8826f9657963f1686f116f564fb05206ebc",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-W13",
+      "text": "I thought we had an arrangement?",
+      "direction": "uneasy, puzzled, quiet, a real question, rising at the end",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, puzzled, quiet, a real question, rising at the end] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:07.950795+00:00",
+      "file": "S2N-W13-t06.wav",
+      "sha256": "b3e299e857606d85b42b1e0e0f39757b930a34c58888fcb1c63c3a8c35e89c76",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  }
+}

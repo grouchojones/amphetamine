@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-05-s2n-w03",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.97187",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W03",
+      "text": "I thought we had an arrangement?",
+      "direction": "from the window, uneasy, quiet, puzzled, a little afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[from the window, uneasy, quiet, puzzled, a little afraid] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:03.761857+00:00",
+      "file": "S2N-W03-t01.wav",
+      "sha256": "16dff3bf1c1992ce1e33f4b373729ed706d89023b58608022b5d61eeedda03ed",
+      "input_bytes": 91,
+      "cost_usd_estimated": 0.00091,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W03",
+      "text": "I thought we had an arrangement?",
+      "direction": "from the window, uneasy, quiet, puzzled, a little afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[from the window, uneasy, quiet, puzzled, a little afraid] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:04.552721+00:00",
+      "file": "S2N-W03-t02.wav",
+      "sha256": "236a1597a47274e1037c67b1538d5d922d939676fbded2146b405fd856ccd975",
+      "input_bytes": 91,
+      "cost_usd_estimated": 0.00091,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W03",
+      "text": "I thought we had an arrangement?",
+      "direction": "from the window, uneasy, quiet, puzzled, a little afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[from the window, uneasy, quiet, puzzled, a little afraid] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:05.146785+00:00",
+      "file": "S2N-W03-t03.wav",
+      "sha256": "861417c1ade1853494f36214b9be3d6c613a48a26e7c74ea1a1f8087b1e3fa07",
+      "input_bytes": 91,
+      "cost_usd_estimated": 0.00091,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W03",
+      "text": "I thought we had an arrangement?",
+      "direction": "from the window, uneasy, quiet, puzzled, a little afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[from the window, uneasy, quiet, puzzled, a little afraid] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:06.024243+00:00",
+      "file": "S2N-W03-t04.wav",
+      "sha256": "b39179f0fd18e3ea4c87701c7bdc814ae7df73df0aa78c9c1f3c3c0ab4dc7167",
+      "input_bytes": 91,
+      "cost_usd_estimated": 0.00091,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W03",
+      "text": "I thought we had an arrangement?",
+      "direction": "from the window, uneasy, quiet, puzzled, a little afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[from the window, uneasy, quiet, puzzled, a little afraid] I thought we had an arrangement?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:06.631982+00:00",
+      "file": "S2N-W03-t05.wav",
+      "sha256": "5818510b07c7e813bbdd9fde281079e51b124af5bc32aa6ab6205e67e424f24f",
+      "input_bytes": 91,
+      "cost_usd_estimated": 0.00091,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.97187",
+    "package_balance": 250000
+  }
+}

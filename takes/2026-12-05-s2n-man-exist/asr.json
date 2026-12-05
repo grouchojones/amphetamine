@@ -1,0 +1,149 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MWE-t01.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "624b6d87-7e2e-4477-9e17-392cc925aa6f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MWE-t02.wav": {
+      "duration": 1.5325625,
+      "language_code": "en",
+      "request_id": "91096a3a-2d85-43ef-9c74-c5cbc37df8bc",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MWE-t03.wav": {
+      "duration": 1.6254375,
+      "language_code": "en",
+      "request_id": "d6bbe444-b65d-4e7a-bf08-d60c0d314584",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 1.28,
+          "start": 0.56,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MWE-t04.wav": {
+      "duration": 2.322,
+      "language_code": "en",
+      "request_id": "573a527c-775d-4483-a168-c2a5d31be9f0",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.64,
+          "start": 0.24,
+          "text": "don't"
+        },
+        {
+          "end": 1.52,
+          "start": 0.72,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MWE-t05.wav": {
+      "duration": 1.9969375,
+      "language_code": "en",
+      "request_id": "83a9d21c-65c8-45fe-b040-c68b1853662f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "don't"
+        },
+        {
+          "end": 1.68,
+          "start": 0.72,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    },
+    "MWE-t06.wav": {
+      "duration": 1.671875,
+      "language_code": "en",
+      "request_id": "e5a4504a-20cc-42dd-b1a3-35ef6200e115",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "We"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "don't"
+        },
+        {
+          "end": 1.36,
+          "start": 0.56,
+          "text": "exist"
+        }
+      ],
+      "text": "We don't exist."
+    }
+  }
+}

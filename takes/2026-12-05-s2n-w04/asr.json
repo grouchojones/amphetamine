@@ -1,0 +1,131 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-W04-t01.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "33f57f02-edd3-491c-9be2-36cfd315f1cd",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "With"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.32,
+          "text": "police"
+        }
+      ],
+      "text": "With the police."
+    },
+    "S2N-W04-t02.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b9813088-738f-49d4-8d6c-6dc589fad063",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "With"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "police"
+        }
+      ],
+      "text": "With the police?"
+    },
+    "S2N-W04-t03.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b6dd7c44-9718-4702-b045-d44bec760a85",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "With"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "police"
+        }
+      ],
+      "text": "With the police?"
+    },
+    "S2N-W04-t04.wav": {
+      "duration": 1.300375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "69c8cc48-9147-4c9b-8864-6240224cee91",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "With"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "police"
+        }
+      ],
+      "text": "With the police."
+    },
+    "S2N-W04-t05.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a119f0f9-5564-4618-8010-ddedf1bcafe3",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "With"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 0.96,
+          "start": 0.32,
+          "text": "police"
+        }
+      ],
+      "text": "With the police?"
+    }
+  }
+}

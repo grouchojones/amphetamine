@@ -73,7 +73,7 @@ def flicker(sr, db, seed=7003, seconds=1.4):
     return _lvl(np.stack([x * .9, x], 1), db)
 
 
-def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.5, 8.0)):
+def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.5, 8.0), cut=None):
     """The beat from below: a kick felt through the floor, low and dull, with an industrial hum under it.
     Rises to full by hold[0], stays to hold[1], settles by settle_db at hold[2] under the talk. db = level at full."""
     rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr; beat = 60 / bpm
@@ -89,7 +89,10 @@ def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.
     env = np.interp(t, [0, hold[0], hold[1], hold[2], seconds - 3, seconds], [0, 1, 1, 10 ** (settle_db / 20), 10 ** (settle_db / 20), 0])
     x = np.stack([y, y * .97], 1) * env[:, None]
     full = x[int(hold[0] * sr):int(hold[1] * sr)]
-    return x * 10 ** (db / 20) / np.sqrt((full ** 2).mean())
+    x = x * 10 ** (db / 20) / np.sqrt((full ** 2).mean())
+    if cut is not None:   # 2n, the raid: the beat stops dead (mid-beat), 3 ms ramp so it is a cut, not a click
+        i = int(cut * sr); r = int(.003 * sr); x[i:i + r] *= np.linspace(1, 0, r)[:len(x[i:i + r]), None]; x[i + r:] = 0
+    return x
 
 
 def buzz(sr, db, seed=7007, seconds=1.4):
@@ -117,3 +120,77 @@ def pour(sr, db, seed=7008, seconds=2.6):
         y[i:i + m] += rng.uniform(.25, .6) * np.sin(2 * np.pi * f0 * (1 + 1.5 * s) * s) * np.exp(-s * 70)
     x = _far(y, sr, rng, 7000, sec=.6, decay=9, wet=.25)
     return _lvl(x * np.array([1.25, .8]), db)
+
+
+def click(sr, db, seed=7012):
+    """2n: the light switch by the unseen door, offstage: a dry plastic snap, two transients 6 ms apart, a touch of room."""
+    rng = np.random.default_rng(seed); n = int(.25 * sr); y = np.zeros(n)
+    for d, a in ((0.0, 1.0), (.006, .55)):
+        i = int(d * sr); k = np.arange(int(.012 * sr)); y[i:i + len(k)] += a * rng.standard_normal(len(k)) * np.exp(-k / (.0015 * sr))
+    y = sosfilt(butter(2, (900, 6000), "band", fs=sr, output="sos"), y)
+    L = int(.2 * sr); ir = rng.standard_normal(L) * np.exp(-np.arange(L) / sr * 30); y = y + .25 * fftconvolve(y, ir / np.sqrt((ir ** 2).sum()))[:n]
+    y = y / np.abs(y).max() * 10 ** (db / 20); return np.stack([y * .8, y], 1)
+
+
+def sirens_arrive(sr, db, seed=7013, seconds=16.0, n_cars=3, stop_at=None, off_at=None, duck=None):
+    """2n: police cars arriving in the street below, one after another, each a two-tone that comes in along the street and
+    stops under the window (decelerating, so the Doppler eases off) and keeps wailing, no two in step. stop_at: when each
+    car pulls up (s). The wail holds to the end; fades in over each car's approach."""
+    rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr; out = np.zeros((n, 2))
+    stop_at = stop_at or [3.0 + 2.2 * i for i in range(n_cars)]
+    for i, ts in enumerate(stop_at):
+        c = 343.0; D = 16.0 + 6 * i; v0 = 14.0 + 2 * rng.uniform(); side = -1 if i % 2 else 1
+        tau = np.arange(-3.0, seconds, 1 / sr)
+        x_ = np.where(tau < ts, side * (-v0 * (ts - tau) ** 2 / 2 / 1.6 - 0), 0.0)        # brakes to a stop at x=0 by ts
+        x_ = np.where(tau < ts - 1.6, side * (-v0 * (ts - 1.6 - tau) - v0 * .8), x_)
+        r = np.sqrt(x_ ** 2 + D ** 2); te = np.interp(t, tau + r / c, tau); rr = np.interp(te, tau, r)
+        hi, lo = 940.0 * (1 + .02 * i), 705.0 * (1 + .02 * i); half = .52 + .04 * i
+        fe = np.where(((tau + rng.uniform(0, 1)) // half) % 2 == 0, hi, lo); k = int(.02 * sr); fe = np.convolve(fe, np.ones(k) / k, "same")
+        ph = np.interp(te, tau, 2 * np.pi * np.cumsum(fe) / sr)
+        y = sum(np.sin(h * ph) / h ** 1.2 for h in (1, 2, 3, 4, 5)) * (D / rr) * np.clip((te + 3.0) / 2.0, 0, 1)
+        y = sosfilt(butter(2, 2600, fs=sr, output="sos"), y)
+        if off_at:   # 2n: each siren switched off at off_at[i] s (80 ms), before the street's echo so its tail dies naturally
+            y = y * np.clip((off_at[i] - t) / .08, 0, 1)
+        w = _far(y, sr, rng, 2000, decay=1.8, wet=1.0) / 3; xr = np.interp(te, tau, x_); pan = .5 + .4 * xr / rr
+        out += np.stack([y * np.sqrt(2 * (1 - pan)), y * np.sqrt(2 * pan)], 1) * .4 + w * .45
+    out *= (np.clip(t / .5, 0, 1) * np.clip((seconds - t) / 1.5, 0, 1))[:, None]
+    out = _lvl(out, db)
+    if duck:   # 2n: (t0, t1, dB): faded down from t0 to t1 s after its start, and held there (after the level is set)
+        out *= (10 ** (np.interp(t, [duck[0], duck[1]], [0, duck[2]]) / 20))[:, None]
+    return out
+
+
+def car_doors(sr, db, seed=7014, times=(0.0, 0.35, 0.9, 1.6)):
+    """2n: car doors slamming in the street below: a heavy low thump with a short metallic latch, through the street's echo."""
+    rng = np.random.default_rng(seed); n = int((max(times) + 2.0) * sr); y = np.zeros(n)
+    for j, tm in enumerate(times):
+        i = int(tm * sr); k = np.arange(int(.25 * sr)) / sr; a = .7 + .3 * rng.uniform()
+        thump = np.sin(2 * np.pi * (70 + 30 * rng.uniform()) * k) * np.exp(-k * 28) + .5 * rng.standard_normal(len(k)) * np.exp(-k * 60)
+        latch = np.zeros(len(k)); m = int(.004 * sr); latch[m:m + int(.03 * sr)] = rng.standard_normal(int(.03 * sr)) * np.exp(-np.arange(int(.03 * sr)) / (.004 * sr)) * .4
+        y[i:i + len(k)] += a * (thump + sosfilt(butter(2, (1500, 4000), "band", fs=sr, output="sos"), latch))
+    x = _far(y, sr, rng, 2400, sec=1.2, decay=3.0, wet=.55); return _lvl(x, db)
+
+
+def door_slam(sr, db, seed=2024):
+    """2n: the Man shuts the unseen door: the same party door that slammed behind him at his entrance (door.slam), heard
+    from the room, offstage left. db = peak level."""
+    import door
+    y = door.slam(sr, np.random.default_rng(seed)); y = y if y.ndim > 1 else np.stack([y, y], 1)
+    return y / np.abs(y).max() * 10 ** (db / 20)
+
+
+def heaven_door(sr, db, seed=2026, slow=0.55, tail=7.0):
+    """2n, the director: 'the door is the door of the anteroom to heaven, closing'. The party door's slam (door.slam), slowed
+    and so deepened (slow x speed), closing into a vast dark space: a long tail (tail s), nothing above 3 kHz, the close sound
+    heavy and near. db = peak level."""
+    import door
+    rng = np.random.default_rng(seed); y = door.slam(sr, rng, sec=1.6).mean(1)
+    n = int(len(y) / slow); y = np.interp(np.arange(n) * slow, np.arange(len(y)), y)            # slower, lower
+    y = sosfilt(butter(2, 3000, fs=sr, output="sos"), y)
+    L = int(tail * sr); t = np.arange(L) / sr
+    ir = rng.standard_normal((L, 2)) * (np.exp(-t * 6.9 / tail) * np.clip(t / .08, 0, 1))[:, None]  # -60 dB over the tail, a soft onset
+    ir = sosfilt(butter(2, 1800, fs=sr, output="sos"), ir, axis=0); ir /= np.sqrt((ir ** 2).sum(0))
+    m = len(y) + L; out = np.zeros((m, 2)); out[:len(y)] += np.stack([y, y], 1) * .8
+    w = np.stack([fftconvolve(y, ir[:, c]) for c in (0, 1)], 1)[:m]; out[:len(w)] += w * 2.2
+    out *= np.clip((m / sr - np.arange(m) / sr) / 1.5, 0, 1)[:, None]
+    return out / np.abs(out).max() * 10 ** (db / 20)

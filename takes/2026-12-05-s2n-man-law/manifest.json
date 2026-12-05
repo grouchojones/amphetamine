@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-man-law",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:16.321986+00:00",
+      "file": "MLW-t01.wav",
+      "sha256": "b064d89f38f0041d810b8ac384f654cedeae5eccac91a308413a7e55891104c6",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:20.699343+00:00",
+      "file": "MLW-t02.wav",
+      "sha256": "2ca62aa443607cf567222c8181a556cabb813e29d74f515e912f3675f3f4f876",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:24.208615+00:00",
+      "file": "MLW-t03.wav",
+      "sha256": "946a54fdb3c22fae2c9dedabdd9cd5a7e1715503b20dfc3924d6509ce645f7ef",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:27.301756+00:00",
+      "file": "MLW-t04.wav",
+      "sha256": "e68411f25294102bea7690ed8336271874e16035e5c68e7a9cd099aa95b99f0c",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:30.070769+00:00",
+      "file": "MLW-t05.wav",
+      "sha256": "5ae097b93d54f7f37dc9e4d441fe878548ab4560cb5eccebd1f2018570dd7f1d",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:33.203721+00:00",
+      "file": "MLW-t06.wav",
+      "sha256": "ef6cd27369c230bb8c1db03e1ef6a8b143273615a3ad3015ffd2c9fb6cf09996",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:36.097108+00:00",
+      "file": "MLW-t07.wav",
+      "sha256": "d7081cb2885a6106a3b1eecc7d225ee2a466e9d7a3dbaba48a5e69654a8650a0",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "MLW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[pensive, at his most serious, quiet and low to begin, then building sentence by sentence, until the last question is spat out, contemptuous and knowing] I hate the fucking law, you know? I hate the very idea of it. Not the filth, they're alright, corrupt as fuck, but hey. It's the laws themselves. What gives anyone the right to tell anyone else what to do?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:39.862023+00:00",
+      "file": "MLW-t08.wav",
+      "sha256": "ca280f8683edcc06b569f768e40b3ce662fe0e13242abe374406fb89a8dc6de0",
+      "input_bytes": 359,
+      "cost_usd_estimated": 0.00359,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  }
+}

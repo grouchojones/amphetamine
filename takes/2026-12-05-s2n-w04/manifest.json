@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-05-s2n-w04",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.97187",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W04",
+      "text": "With the police?",
+      "direction": "quiet, uneasy, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, uneasy, a real question] With the police?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:03.829156+00:00",
+      "file": "S2N-W04-t01.wav",
+      "sha256": "0cfade83a0bf3c6c52a9ed52f880e9271ddbf80e28a7628e3fbafa67cf35ea64",
+      "input_bytes": 49,
+      "cost_usd_estimated": 0.00049,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W04",
+      "text": "With the police?",
+      "direction": "quiet, uneasy, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, uneasy, a real question] With the police?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:04.434335+00:00",
+      "file": "S2N-W04-t02.wav",
+      "sha256": "9bbcc72f19cc61b798b8bdb518e1d8a0e100886e89b89f896b32d651b589556c",
+      "input_bytes": 49,
+      "cost_usd_estimated": 0.00049,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W04",
+      "text": "With the police?",
+      "direction": "quiet, uneasy, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, uneasy, a real question] With the police?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:05.069283+00:00",
+      "file": "S2N-W04-t03.wav",
+      "sha256": "d8691b391b82dae70bcd7a96b93c1c29b3cef7792cad6ddbe3656556713c3e14",
+      "input_bytes": 49,
+      "cost_usd_estimated": 0.00049,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W04",
+      "text": "With the police?",
+      "direction": "quiet, uneasy, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, uneasy, a real question] With the police?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:05.723482+00:00",
+      "file": "S2N-W04-t04.wav",
+      "sha256": "cd1c92195960ae8768b73e297d5e089051606043f3c6c6c4fb7959753a7e7c35",
+      "input_bytes": 49,
+      "cost_usd_estimated": 0.00049,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W04",
+      "text": "With the police?",
+      "direction": "quiet, uneasy, a real question",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, uneasy, a real question] With the police?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:06.434371+00:00",
+      "file": "S2N-W04-t05.wav",
+      "sha256": "8f9b3c54b60d726a8e1108f92f70153c868166a8199210355c432fe5dcc1898f",
+      "input_bytes": 49,
+      "cost_usd_estimated": 0.00049,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.97187",
+    "package_balance": 250000
+  }
+}

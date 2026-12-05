@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-w12",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W12",
+      "text": "How can we have enlightenment without suffering?",
+      "direction": "to herself, almost a whisper, breathy, very quiet, faraway",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[to herself, almost a whisper, breathy, very quiet, faraway] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:02.358747+00:00",
+      "file": "S2N-W12-t01.wav",
+      "sha256": "4152cb01fe0498e75fca976286848fcd3fe2aa8db7e3443662fe76dfc2ec56f7",
+      "input_bytes": 122,
+      "cost_usd_estimated": 0.00122,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W12",
+      "text": "How can we have enlightenment without suffering?",
+      "direction": "to herself, almost a whisper, breathy, very quiet, faraway",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[to herself, almost a whisper, breathy, very quiet, faraway] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:04.515024+00:00",
+      "file": "S2N-W12-t02.wav",
+      "sha256": "c1acff9ba8588d028c5030b3a00df2e8ddd9e57919b37fb4134fe64e3d3732ca",
+      "input_bytes": 122,
+      "cost_usd_estimated": 0.00122,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W12",
+      "text": "How can we have enlightenment without suffering?",
+      "direction": "to herself, almost a whisper, breathy, very quiet, faraway",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[to herself, almost a whisper, breathy, very quiet, faraway] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:06.112457+00:00",
+      "file": "S2N-W12-t03.wav",
+      "sha256": "6d810ddbb5875c1d7db92261a5c0104a7a5ff2849d391f0ea66a5d640c5076eb",
+      "input_bytes": 122,
+      "cost_usd_estimated": 0.00122,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W12",
+      "text": "How can we have enlightenment without suffering?",
+      "direction": "to herself, almost a whisper, breathy, very quiet, faraway",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[to herself, almost a whisper, breathy, very quiet, faraway] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:07.503672+00:00",
+      "file": "S2N-W12-t04.wav",
+      "sha256": "f1dafc5c39e807a8edb79cbedd4c89a9e7b7d8842e670e730d8308aec814a994",
+      "input_bytes": 122,
+      "cost_usd_estimated": 0.00122,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W12",
+      "text": "How can we have enlightenment without suffering?",
+      "direction": "to herself, almost a whisper, breathy, very quiet, faraway",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[to herself, almost a whisper, breathy, very quiet, faraway] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:08.749370+00:00",
+      "file": "S2N-W12-t05.wav",
+      "sha256": "b24256907a410b887245ccdc4dd2eadea223318136159e0ccd3c9232360ecf68",
+      "input_bytes": 122,
+      "cost_usd_estimated": 0.00122,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-W12",
+      "text": "How can we have enlightenment without suffering?",
+      "direction": "to herself, almost a whisper, breathy, very quiet, faraway",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[to herself, almost a whisper, breathy, very quiet, faraway] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:10.109409+00:00",
+      "file": "S2N-W12-t06.wav",
+      "sha256": "cb799e77a78f374d164ff763e43c54a9ab6e88080d24433e24b083cab61095bf",
+      "input_bytes": 122,
+      "cost_usd_estimated": 0.00122,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  }
+}

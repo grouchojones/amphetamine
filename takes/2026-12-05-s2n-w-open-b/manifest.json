@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-w-open-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.20990",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:23.302939+00:00",
+      "file": "SIDE-W-OPEN-t01.wav",
+      "sha256": "bed88784457fea31d85628c17bc6b63b1a9c7b536444e1b38090dde4b12661bf",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:26.935100+00:00",
+      "file": "SIDE-W-OPEN-t02.wav",
+      "sha256": "930a3eecec5cb1d9dc69226934132a25de57f41a2dff46faa72d6aeab555d545",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:30.405374+00:00",
+      "file": "SIDE-W-OPEN-t03.wav",
+      "sha256": "c01948be0fb68ff4f41c641b5a51d0f61f6bd51c841f31885aba02bb058870ae",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:33.183697+00:00",
+      "file": "SIDE-W-OPEN-t04.wav",
+      "sha256": "296151375a23c3efe27536f1ef5ed02fd4169daca30f846133f86d80dbf4a598",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:36.966425+00:00",
+      "file": "SIDE-W-OPEN-t05.wav",
+      "sha256": "618bc5ce93619bd04325bb756561f7032e9bf07d6eb9d6b297ddfd981cc2a3c7",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:40.627423+00:00",
+      "file": "SIDE-W-OPEN-t06.wav",
+      "sha256": "3c31549e08fef33536557296b5491cac226703257c7ab4e95bb1d79c4feb1676",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:44.751610+00:00",
+      "file": "SIDE-W-OPEN-t07.wav",
+      "sha256": "08fe6c3e5c769d5a6cfcbe491e89a2179be771ae85062f0f14a682e25b886e7a",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-W-OPEN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[contemplative, resigned, downbeat, low, slow, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. [pause] [the same low, flat, resigned tone, no lift, a heavy low stress on is] Maybe there is nothing? [pause] [the same low resigned tone, to herself] How can we have enlightenment without suffering?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T08:01:48.278848+00:00",
+      "file": "SIDE-W-OPEN-t08.wav",
+      "sha256": "2948a5e20412377a4ba73aed0f7d499fa89774f485e88703448be152903123e6",
+      "input_bytes": 423,
+      "cost_usd_estimated": 0.00423,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.19520",
+    "package_balance": 250000
+  }
+}

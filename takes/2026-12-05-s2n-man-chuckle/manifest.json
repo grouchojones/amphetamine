@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-man-chuckle",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MCH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy, watching the street] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:16.242519+00:00",
+      "file": "MCH-t01.wav",
+      "sha256": "ed933908df1d43c4e4abc70afae40a23eafbe62b9faf37dfbb7ad434fa1bd2ed",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.00156,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "MCH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy, watching the street] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:18.309123+00:00",
+      "file": "MCH-t02.wav",
+      "sha256": "74ad8d608274daea3e51fcc1fd16a8df2930ed6fa8f08649d42089970ef9e8b1",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.00156,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "MCH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy, watching the street] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:20.610389+00:00",
+      "file": "MCH-t03.wav",
+      "sha256": "b480614f8461eaf8c4f652a1acc3b5a189f87658ef674c88059e4e4a6d18d9a5",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.00156,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "MCH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy, watching the street] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:22.489541+00:00",
+      "file": "MCH-t04.wav",
+      "sha256": "645a3614d13b60b3df53278dd62d3b2ca9b577aa1228afeaa6b015aac407e09c",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.00156,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "MCH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy, watching the street] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:24.788354+00:00",
+      "file": "MCH-t05.wav",
+      "sha256": "477b23e3ba4c94a9f41cb827fdece1ba3ff4c0c29e08811afc28d8d1a34562c8",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.00156,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "MCH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chuckles, wry, knowing, edgy, watching the street] There's arrangements and there's arrangements. That lot are the Flying Squad. Look, there's Agent Smith.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:26.752419+00:00",
+      "file": "MCH-t06.wav",
+      "sha256": "e8d2231fa4320ae1517291b994cd18bb7aa018e8757ddc4f32f245e15bfe4289",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.00156,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-W15-t01.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "66c4effd-7ee0-4f8e-91f0-3336e20e7ae1",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "look"
+        },
+        {
+          "end": 1.6,
+          "start": 0.72,
+          "text": "organized"
+        }
+      ],
+      "text": "Do we look organized?"
+    },
+    "S2N-W15-t02.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ecf31ffc-35d2-4cab-b7df-449da11f2313",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "Do"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "we"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "look"
+        },
+        {
+          "end": 2.08,
+          "start": 1.36,
+          "text": "organized"
+        }
+      ],
+      "text": "[chuckle] Do we look organized?"
+    },
+    "S2N-W15-t03.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "32257345-579c-485d-bca2-22f41d7d5865",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "Do"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "we"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "look"
+        },
+        {
+          "end": 2.24,
+          "start": 1.52,
+          "text": "organized"
+        }
+      ],
+      "text": "[laughing] Do we look organized?"
+    },
+    "S2N-W15-t04.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ea1adf4d-e097-4587-9c44-155ac2af0785",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "we"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "look"
+        },
+        {
+          "end": 1.36,
+          "start": 0.56,
+          "text": "organized"
+        }
+      ],
+      "text": "[laughing tone] Do we look organized?"
+    },
+    "S2N-W15-t05.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b00cbbd6-eb3d-4372-a5c6-fa6c43c5daf2",
+      "segments": [
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "Do"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "we"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "look"
+        },
+        {
+          "end": 2.32,
+          "start": 1.52,
+          "text": "organized"
+        }
+      ],
+      "text": "[laughing] Do we look organized?"
+    },
+    "S2N-W15-t06.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3c792ee7-ed55-4bce-8d3e-93f0b8ed44c3",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "Do"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "we"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "look"
+        },
+        {
+          "end": 2.48,
+          "start": 1.6,
+          "text": "organized"
+        }
+      ],
+      "text": "[laughing] Do we look organized?"
+    }
+  }
+}

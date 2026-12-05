@@ -1,0 +1,181 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-W07-t01.wav": {
+      "duration": 2.8793125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "685aee46-44cf-4c2c-9948-d3eec12d6468",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "They"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "do"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "raid"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "us"
+        },
+        {
+          "end": 2.56,
+          "start": 1.68,
+          "text": "occasionally"
+        }
+      ],
+      "text": "They do raid us [pause] occasionally."
+    },
+    "S2N-W07-t02.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a2abbd68-8f11-4ba5-a1e3-c76bebf573a0",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "They"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "do"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "raid"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "us"
+        },
+        {
+          "end": 2.64,
+          "start": 1.68,
+          "text": "occasionally"
+        }
+      ],
+      "text": "They do raid us [pause] occasionally."
+    },
+    "S2N-W07-t03.wav": {
+      "duration": 2.74,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a3176a55-83e8-47ab-b2ba-c997e901777d",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "They"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "do"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "raid"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "us"
+        },
+        {
+          "end": 2.4,
+          "start": 1.6,
+          "text": "occasionally"
+        }
+      ],
+      "text": "They do raid us [pause] occasionally."
+    },
+    "S2N-W07-t04.wav": {
+      "duration": 2.6935625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b2cdbbbc-cd71-496c-b7bc-f4a437a59872",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "They"
+        },
+        {
+          "end": 0.56,
+          "start": 0.16,
+          "text": "do"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "raid"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "us"
+        },
+        {
+          "end": 2.32,
+          "start": 1.52,
+          "text": "occasionally"
+        }
+      ],
+      "text": "They do raid us occasionally."
+    },
+    "S2N-W07-t05.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "23cd935b-7cdb-4246-8f86-408c76c5fff2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "They"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "do"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "raid"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "us"
+        },
+        {
+          "end": 2.24,
+          "start": 1.44,
+          "text": "occasionally"
+        }
+      ],
+      "text": "They do raid us occasionally."
+    }
+  }
+}

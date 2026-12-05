@@ -22,8 +22,13 @@ def act(y):
 def trim(x, db=45):
     n = sr // 100; e = 20 * np.log10(np.sqrt((x[:len(x)//n*n].reshape(-1, n) ** 2).mean(1)) + 1e-9); k = np.where(e > np.percentile(e, 95) - db)[0]
     y = x[max(0, k[0] - 2) * n:min(len(x), (k[-1] + 6) * n)].copy(); r = np.linspace(0, 1, sr // 200); y[:len(r)] *= r; y[-len(r):] *= r[::-1]; return y
-def place(y, v, level=None, gain=None):
+SPACE = {"intimate": (-3.0, .25, None), "close": (1.0, .45, None), "window": (-2.5, 1.5, 4500), "dry": (1.5, .25, None)}   # 2n: (dB, wet x, lowpass Hz): her caress close to the Ghost, then the window; the hiding hush; the dark
+def place(y, v, level=None, gain=None, space=None):
     l, r, wet, filt = PLACE[v]; y = y * gain if gain is not None else y * 10 ** ((LEVEL[v] if level is None else level) / 20) / act(y)
+    if space:
+        sd, sw, lp = SPACE[space]; y = y * 10 ** (sd / 20); wet *= sw
+        if lp: y = sosfilt(butter(2, lp, fs=sr, output="sos"), y)
+        if space in ("close", "intimate") and v == "W": l, r = .82, .80   # leaning across to the Ghost's chair
     if v == "G" and C.get("ghost_away"): y = sosfilt(butter(2, 3200, fs=sr, output="sos"), y); wet *= 1.4   # over his shoulder: duller direct sound, more room
     if filt: y = sosfilt(butter(1, 7500, fs=sr, output="sos"), sosfilt(butter(1, 110, "high", fs=sr, output="sos"), y))
     z = np.zeros((len(y) + L, 2)); z[:len(y)] += np.stack([y * l, y * r], 1); w = np.stack([fftconvolve(y, ir[:, c])[:len(y) + L] for c in (0, 1)], 1); z[:len(w)] += w * wet; return z
@@ -44,14 +49,17 @@ for c in C["cues"]:
             g = gx
             if "match" in o:   # a turn from another take: its level set against the turn it replaces, plus an offset
                 m0, m1 = o["match"]; g = gx * act(x[int(m0 * sr):int(m1 * sr)]) / act(y) * 10 ** (o.get("offset_db", 0) / 20)
+            g *= 10 ** (o.get("gain_db", 0) / 20)   # 2n: a whole side as one take; per-voice trim, its dynamics kept
             at += o.get("gap_before", 0)
-            voice.append((at, place(y, v, gain=g))); rows.append({"voice": v, "file": src, "sha256": H(src), "span_s": [t0, t1], "at_s": round(at, 2), **{k: v_ for k, v_ in o.items() if k != "file"}})
+            voice.append((at, place(y, v, gain=g, space=o.get("space")))); rows.append({"voice": v, "file": src, "sha256": H(src), "span_s": [t0, t1], "at_s": round(at, 2), **{k: v_ for k, v_ in o.items() if k != "file"}})
             at += len(y) / sr
         t = at + c[3]
     else:
-        y = trim(rd(c[1])); voice.append((t, place(y, c[0], c[3] if len(c) > 3 else None))); rows.append({"voice": c[0], "file": c[1], "sha256": H(c[1]), "at_s": round(t, 2)}); t += len(y) / sr + c[2]
+        oc = c[4] if len(c) > 4 else {}; y = trim(rd(c[1])); voice.append((t, place(y, c[0], c[3] if len(c) > 3 else None, space=oc.get("space")))); rows.append({"voice": c[0], "file": c[1], "sha256": H(c[1]), "at_s": round(t, 2)}); t += len(y) / sr + c[2]
 for p in pend: fx.append((t + (p[2] if p[0] == "sfx" else p[1]), p))
-n = int((t + C["tail"]) * sr); tt = np.arange(n) / sr; mix = np.zeros((n, 2))
+BO = C.get("blackout")   # 2n: {"after": s after the last line, "hold": s}: everything cut dead, then true silence
+t_bo = (t + BO["after"]) if BO else None   # t: the end of the last line plus its gap_after (set that to 0)
+n = int(((t_bo + BO["hold"]) if BO else (t + C["tail"])) * sr); tt = np.arange(n) / sr; mix = np.zeros((n, 2))
 for at, z in voice: i = int(at * sr); k = min(len(z), n - i); mix[i:i + k] += z[:k]
 o = int(C["bed_offset"] * sr); st = {k: sf.read(ROOT / C["ambience"] / f"stem-{k}.wav")[0][o:o + n] for k in ("wind", "traffic", "horns", "music", "bass")}
 assert all(len(v) == n for v in st.values()), "ambience too short"
@@ -66,7 +74,7 @@ for at, p in fx:
         "thud": lambda: thunder.strike(sr, db, rolls=thunder.THUD, body_lev=.5, crack_db=-6, seconds=12.0),
         "roll": lambda: thunder.roll(sr, db, **(p[4] if len(p) > 4 else {})),
         "boom": lambda: thunder.boom(sr, db, **(p[4] if len(p) > 4 else {})),
-         "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at), "doof_under": lambda: sfx.doof(sr, db, seconds=n / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0))}.get(name)
+         "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at), "doof_under": lambda: sfx.doof(sr, db, seconds=n / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0), **(p[4] if len(p) > 4 else {})), "click": lambda: sfx.click(sr, db), "door_slam": lambda: sfx.door_slam(sr, db), "heaven_door": lambda: sfx.heaven_door(sr, db), "sirens_arrive": lambda: sfx.sirens_arrive(sr, db, **(p[4] if len(p) > 4 else {})), "car_doors": lambda: sfx.car_doors(sr, db, **(p[4] if len(p) > 4 else {}))}.get(name)
     if x is None:   # a file: far-off voices
         y = rd(name); y = sosfilt(butter(2, (180, 1700), "band", fs=sr, output="sos"), y); y = y * 10 ** (db / 20) / act(y)
         Lr = int(1.6 * sr); irr = np.random.default_rng(7005).standard_normal((Lr, 2)) * np.exp(-np.arange(Lr) / sr * 2.6)[:, None]; irr /= np.sqrt((irr ** 2).sum(0))
@@ -77,7 +85,18 @@ for at, p in fx:
     put(x, at)
 for k_ in C.get("mute_bed", []): st[k_] = st[k_] * 0   # e.g. the doof-doof stands in for the distant music
 bed = sum(st.values()) * np.clip(np.minimum((tt - C.get("bed_delay", 0.0)) / C.get("bed_fade_in", .5), (n / sr - tt) / 2), 0, 1)[:, None]   # bed_delay: silent until the previous piece's bed starts fading out   # linear: the same bed under the last piece sums to one
-mix = (mix + S + bed) * C["gain"]; pk = float(np.abs(mix).max()); g = min(1, .97 / pk); mix *= g
+mix = (mix + S + bed) * C["gain"]
+if BO:   # a cut, not a fade: 5 ms so it does not click
+    i = int(t_bo * sr); r = int(.005 * sr); w = np.ones(n); w[i:i + r] = np.linspace(1, 0, r)[:len(w[i:i + r])]; w[i + r:] = 0; mix *= w[:, None]; S *= w[:, None]
+CO = C.get("coda")   # 2n, director: after the blackout's silence the doof comes back and fades into the keening wind,
+if CO:               # the transition to the acknowledgments. In scene.wav only (not stem-sfx), so the stitcher keeps it.
+    nd, nx, nw = (int(CO[k] * sr) for k in ("doof_s", "xfade", "wind_s")); Lc = nd + nx + nw
+    D = sfx.doof(sr, CO["doof_db"], seconds=(nd + nx) / sr, settle_db=0.0, hold=(CO.get("doof_rise", 1.0), 1.5, 2.0))   # its own 3 s fade at the end: the crossfade
+    wo = int(CO["wind_offset"] * sr); Wd = sf.read(ROOT / C["ambience"] / "stem-wind.wav")[0][wo:wo + nx + nw] * 10 ** (CO["wind_gain_db"] / 20)
+    tw = np.arange(nx + nw) / sr; Wd = Wd * (np.clip(tw / (nx / sr), 0, 1) * np.clip(((nx + nw) / sr - tw) / CO["wind_fade"], 0, 1))[:, None]
+    co = np.zeros((Lc, 2)); co[:len(D)] += D; co[nd:nd + len(Wd)] += Wd
+    mix = np.concatenate([mix, co * C["gain"]]); S = np.concatenate([S, np.zeros((Lc, 2))])
+pk = float(np.abs(mix).max()); g = min(1, .97 / pk); mix *= g
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 sf.write(out / "scene.wav", mix, sr, subtype="PCM_16"); sf.write(out / "stem-sfx.wav", S * C["gain"] * g, sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/scene2a.py", "tool_sha256": H("pipeline/scene2a.py"), "sfx_sha256": H("pipeline/sfx.py"),

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-side-wb",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.44104",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:00.893411+00:00",
+      "file": "SIDE-W-t01.wav",
+      "sha256": "4ac122c6520f9788d16fafaead64825c7b098986662301b2f86dd7da641233ac",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:05.839636+00:00",
+      "file": "SIDE-W-t02.wav",
+      "sha256": "f80abd01b8a3f64bf34e030c5ee383700c6d5302ea17b6e725b9e04e0c144809",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:11.121513+00:00",
+      "file": "SIDE-W-t03.wav",
+      "sha256": "64acf2c708051cc28c95775dfe81111ea704dcae6b2b0b32e6b72f864f892597",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:15.963408+00:00",
+      "file": "SIDE-W-t04.wav",
+      "sha256": "553d042c586b7be16b2c03427b05012980c4af8e76e62070795933eec13b7a70",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:20.305215+00:00",
+      "file": "SIDE-W-t05.wav",
+      "sha256": "16c8ba881f308c8222e555ccb2e44f6a570671bc50ca4ca051cbc1322527c6b7",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:25.116687+00:00",
+      "file": "SIDE-W-t06.wav",
+      "sha256": "1093999da0d0191b1fa32b30769f38dd90b76c3d73a6cbddd7529dfbf8972caa",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:30.400559+00:00",
+      "file": "SIDE-W-t07.wav",
+      "sha256": "978e3587fe5f6177e9c216c494bc0962dee62e24bbf0120bdbcc004ab8d4b13e",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-W",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, downcast, resigned, low, fully voiced, her final assessment of him] He blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing. Maybe there <emphasis>is</emphasis> nothing? [the same flat, downcast, resigned tone, no lift, to herself] How can we have enlightenment without suffering? [pause] [uneasy, a real question] I thought we had an arrangement? [pause] [wry, dry, understated, a little smile in it, not emphatic] Do we look organised? [pause] [matter of fact, dry, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>. [pause] [uneasy, trying to stay calm] They do raid us... occasionally. [pause] [low, shocked, frightened] What the fuck is happening there?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:35.556725+00:00",
+      "file": "SIDE-W-t08.wav",
+      "sha256": "049528ca30b3132cac631fbb26225d52bb8b26ae3a7c2b048b4d1df14db2a1bc",
+      "input_bytes": 847,
+      "cost_usd_estimated": 0.00847,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.44104",
+    "package_balance": 250000
+  }
+}

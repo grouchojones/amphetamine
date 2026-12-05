@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-05-s2n-w07",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W07",
+      "text": "They do raid us... occasionally.",
+      "direction": "uneasy, trying to stay calm, a hesitation in the middle",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, trying to stay calm, a hesitation in the middle] They do raid us... occasionally.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:19.571216+00:00",
+      "file": "S2N-W07-t01.wav",
+      "sha256": "7dd9290db798ac81e2a50b4ee1c12919bb8f0c7d4a70bae8fe3a0edeaac664a1",
+      "input_bytes": 90,
+      "cost_usd_estimated": 0.0009,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W07",
+      "text": "They do raid us... occasionally.",
+      "direction": "uneasy, trying to stay calm, a hesitation in the middle",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, trying to stay calm, a hesitation in the middle] They do raid us... occasionally.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:20.454921+00:00",
+      "file": "S2N-W07-t02.wav",
+      "sha256": "53839c90e16c0eef9af01c0aa110ec07832cdf7f609f4293de2da3617b3f5113",
+      "input_bytes": 90,
+      "cost_usd_estimated": 0.0009,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W07",
+      "text": "They do raid us... occasionally.",
+      "direction": "uneasy, trying to stay calm, a hesitation in the middle",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, trying to stay calm, a hesitation in the middle] They do raid us... occasionally.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:21.658906+00:00",
+      "file": "S2N-W07-t03.wav",
+      "sha256": "6c001dcb1b22c352a3ef90b6754c325202eb8750fae729dd27c1ac076c5c044e",
+      "input_bytes": 90,
+      "cost_usd_estimated": 0.0009,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W07",
+      "text": "They do raid us... occasionally.",
+      "direction": "uneasy, trying to stay calm, a hesitation in the middle",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, trying to stay calm, a hesitation in the middle] They do raid us... occasionally.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:22.816110+00:00",
+      "file": "S2N-W07-t04.wav",
+      "sha256": "2f231550956fda11a598d8c0637845ed2d892b842c39514f5e60aa7b15e473d3",
+      "input_bytes": 90,
+      "cost_usd_estimated": 0.0009,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W07",
+      "text": "They do raid us... occasionally.",
+      "direction": "uneasy, trying to stay calm, a hesitation in the middle",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[uneasy, trying to stay calm, a hesitation in the middle] They do raid us... occasionally.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:24.677508+00:00",
+      "file": "S2N-W07-t05.wav",
+      "sha256": "efe90055cd57241b3aefebbe45bb9eef807f6c36ac37df00f5e99708104483a2",
+      "input_bytes": 90,
+      "cost_usd_estimated": 0.0009,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  }
+}

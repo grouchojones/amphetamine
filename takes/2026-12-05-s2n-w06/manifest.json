@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-05-s2n-w06",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W06",
+      "text": "Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.",
+      "direction": "matter of fact, dry, quick, a little proud",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[matter of fact, dry, quick, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:19.194232+00:00",
+      "file": "S2N-W06-t01.wav",
+      "sha256": "7ec2602d68c19fb981ec734972fe15ecd42fc9990d2ca1aae27ec2ac9093faac",
+      "input_bytes": 181,
+      "cost_usd_estimated": 0.00181,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W06",
+      "text": "Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.",
+      "direction": "matter of fact, dry, quick, a little proud",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[matter of fact, dry, quick, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:21.659365+00:00",
+      "file": "S2N-W06-t02.wav",
+      "sha256": "cffd4b6c6fed3ea9b1830b41d246e2ad4de1dc7c452a1ed30f0766887b57505b",
+      "input_bytes": 181,
+      "cost_usd_estimated": 0.00181,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W06",
+      "text": "Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.",
+      "direction": "matter of fact, dry, quick, a little proud",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[matter of fact, dry, quick, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:23.230272+00:00",
+      "file": "S2N-W06-t03.wav",
+      "sha256": "9b90a3bd0c1394451a37c3d0199e7dcfc0f36b84c8193dcd227029d65a6b5c56",
+      "input_bytes": 181,
+      "cost_usd_estimated": 0.00181,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W06",
+      "text": "Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.",
+      "direction": "matter of fact, dry, quick, a little proud",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[matter of fact, dry, quick, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:24.935683+00:00",
+      "file": "S2N-W06-t04.wav",
+      "sha256": "30dea9d76fa12a746ff76e9d23734dd9a4a7c01862e710cfba7023ac721c05c6",
+      "input_bytes": 181,
+      "cost_usd_estimated": 0.00181,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W06",
+      "text": "Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.",
+      "direction": "matter of fact, dry, quick, a little proud",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[matter of fact, dry, quick, a little proud] Because raves are the least of their worries. We keep a few villains off the street for a while. We're <emphasis>predictable</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:42:26.420037+00:00",
+      "file": "S2N-W06-t05.wav",
+      "sha256": "b660dc9d2b58a60adbf8992b9e0b339a93b7229692217cb9ba88dfa68fedd604",
+      "input_bytes": 181,
+      "cost_usd_estimated": 0.00181,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.96297",
+    "package_balance": 250000
+  }
+}

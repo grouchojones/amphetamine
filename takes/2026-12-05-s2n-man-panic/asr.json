@@ -1,0 +1,155 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MPN-t01.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8a9b1a08-f770-4a65-a51a-6879c2d77f55",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "recommend"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "panic"
+        }
+      ],
+      "text": "I recommend panic."
+    },
+    "MPN-t02.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "545db664-3728-4a5f-a28c-56a80f16c1ee",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "recommend"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "panic"
+        }
+      ],
+      "text": "I recommend panic."
+    },
+    "MPN-t03.wav": {
+      "duration": 1.76475,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "22ae5578-fa2f-4839-8dfa-febf31019741",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "recommend"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "panic"
+        }
+      ],
+      "text": "I recommend panic."
+    },
+    "MPN-t04.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9660528e-a7ca-4303-ab92-1084bf3efcbb",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "recommend"
+        },
+        {
+          "end": 1.52,
+          "start": 0.88,
+          "text": "panic"
+        }
+      ],
+      "text": "I recommend panic."
+    },
+    "MPN-t05.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d9063889-1f81-4381-bb1b-e33e968e1be8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "recommend"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "panic"
+        }
+      ],
+      "text": "I recommend panic."
+    },
+    "MPN-t06.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "34e05897-ddb7-4a57-a76e-58508e9ab9ba",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "recommend"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "panic"
+        }
+      ],
+      "text": "I recommend panic."
+    }
+  }
+}

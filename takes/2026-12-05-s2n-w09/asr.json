@@ -1,0 +1,206 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-W09-t01.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "386e55bc-61a7-42b4-9ecb-784aaeaad5ea",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "the"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "fuck"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "is"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "happening"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "there"
+        }
+      ],
+      "text": "[low voice] What the fuck is happening there?"
+    },
+    "S2N-W09-t02.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6beb1072-5d23-43ac-a637-6d03b616efd4",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "the"
+        },
+        {
+          "end": 1.28,
+          "start": 0.48,
+          "text": "fuck"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "is"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "happening"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "there"
+        }
+      ],
+      "text": "What the fuck is happening there?"
+    },
+    "S2N-W09-t03.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fea13872-16a6-475e-b9c8-6daf4f4facbe",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "is"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "happening"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "there"
+        }
+      ],
+      "text": "What the fuck is happening there?"
+    },
+    "S2N-W09-t04.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2a696ac5-0bb4-4b75-9c10-8b517478c18a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "the"
+        },
+        {
+          "end": 1.2,
+          "start": 0.4,
+          "text": "fuck"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "is"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "happening"
+        },
+        {
+          "end": 2.4,
+          "start": 2.0,
+          "text": "there"
+        }
+      ],
+      "text": "[shocked] What the fuck is happening there?"
+    },
+    "S2N-W09-t05.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4f684df2-ceea-4159-b5da-a59554450e46",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "the"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "fuck"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "is"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "happening"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "there"
+        }
+      ],
+      "text": "What the fuck is happening there?"
+    }
+  }
+}

@@ -1,0 +1,725 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-02-t01.wav": {
+      "duration": 8.0805625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e95e3f13-2acd-4cd2-aa61-4079978938b3",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "if"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "it's"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "not"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "a"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "bad"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "time"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "to"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "ask"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "why"
+        },
+        {
+          "end": 3.76,
+          "start": 3.6,
+          "text": "you're"
+        },
+        {
+          "end": 4.16,
+          "start": 3.76,
+          "text": "allowed"
+        },
+        {
+          "end": 4.24,
+          "start": 4.16,
+          "text": "to"
+        },
+        {
+          "end": 4.48,
+          "start": 4.24,
+          "text": "do"
+        },
+        {
+          "end": 4.72,
+          "start": 4.48,
+          "text": "what"
+        },
+        {
+          "end": 4.8,
+          "start": 4.72,
+          "text": "you"
+        },
+        {
+          "end": 5.36,
+          "start": 4.8,
+          "text": "do"
+        },
+        {
+          "end": 6.48,
+          "start": 6.16,
+          "text": "Why"
+        },
+        {
+          "end": 6.56,
+          "start": 6.48,
+          "text": "are"
+        },
+        {
+          "end": 6.72,
+          "start": 6.56,
+          "text": "you"
+        },
+        {
+          "end": 7.36,
+          "start": 6.72,
+          "text": "here"
+        }
+      ],
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?"
+    },
+    "S2N-02-t02.wav": {
+      "duration": 8.0805625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6304ea24-2d93-4c9f-8e77-6d24bf4e09b6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "if"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "it's"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "not"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "a"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "bad"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "time"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "to"
+        },
+        {
+          "end": 2.88,
+          "start": 2.32,
+          "text": "ask"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "why"
+        },
+        {
+          "end": 3.92,
+          "start": 3.68,
+          "text": "you're"
+        },
+        {
+          "end": 4.24,
+          "start": 3.92,
+          "text": "allowed"
+        },
+        {
+          "end": 4.32,
+          "start": 4.32,
+          "text": "to"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "do"
+        },
+        {
+          "end": 4.8,
+          "start": 4.56,
+          "text": "what"
+        },
+        {
+          "end": 4.88,
+          "start": 4.8,
+          "text": "you"
+        },
+        {
+          "end": 5.36,
+          "start": 4.88,
+          "text": "do"
+        },
+        {
+          "end": 6.48,
+          "start": 6.24,
+          "text": "Why"
+        },
+        {
+          "end": 6.56,
+          "start": 6.48,
+          "text": "are"
+        },
+        {
+          "end": 6.72,
+          "start": 6.56,
+          "text": "you"
+        },
+        {
+          "end": 7.2,
+          "start": 6.72,
+          "text": "here"
+        }
+      ],
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?"
+    },
+    "S2N-02-t03.wav": {
+      "duration": 7.9876875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1e6905c8-9b26-44d6-94f4-2555d9ea173e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "if"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "it's"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "not"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "a"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "bad"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "time"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "to"
+        },
+        {
+          "end": 2.88,
+          "start": 2.4,
+          "text": "ask"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "why"
+        },
+        {
+          "end": 3.92,
+          "start": 3.68,
+          "text": "you're"
+        },
+        {
+          "end": 4.24,
+          "start": 3.92,
+          "text": "allowed"
+        },
+        {
+          "end": 4.32,
+          "start": 4.32,
+          "text": "to"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "do"
+        },
+        {
+          "end": 4.72,
+          "start": 4.56,
+          "text": "what"
+        },
+        {
+          "end": 4.88,
+          "start": 4.72,
+          "text": "you"
+        },
+        {
+          "end": 5.28,
+          "start": 4.88,
+          "text": "do"
+        },
+        {
+          "end": 6.56,
+          "start": 6.24,
+          "text": "Why"
+        },
+        {
+          "end": 6.56,
+          "start": 6.56,
+          "text": "are"
+        },
+        {
+          "end": 6.8,
+          "start": 6.56,
+          "text": "you"
+        },
+        {
+          "end": 7.28,
+          "start": 6.8,
+          "text": "here"
+        }
+      ],
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?"
+    },
+    "S2N-02-t04.wav": {
+      "duration": 7.8948125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "13a21ece-43fc-406e-b206-ec2b8f03edd6",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "Tell"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "if"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "it's"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "not"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "a"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "bad"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "time"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "to"
+        },
+        {
+          "end": 2.56,
+          "start": 2.16,
+          "text": "ask"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "why"
+        },
+        {
+          "end": 3.76,
+          "start": 3.52,
+          "text": "you're"
+        },
+        {
+          "end": 4.08,
+          "start": 3.76,
+          "text": "allowed"
+        },
+        {
+          "end": 4.16,
+          "start": 4.16,
+          "text": "to"
+        },
+        {
+          "end": 4.4,
+          "start": 4.16,
+          "text": "do"
+        },
+        {
+          "end": 4.64,
+          "start": 4.4,
+          "text": "what"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "you"
+        },
+        {
+          "end": 5.2,
+          "start": 4.72,
+          "text": "do"
+        },
+        {
+          "end": 6.4,
+          "start": 6.08,
+          "text": "Why"
+        },
+        {
+          "end": 6.48,
+          "start": 6.4,
+          "text": "are"
+        },
+        {
+          "end": 6.64,
+          "start": 6.48,
+          "text": "you"
+        },
+        {
+          "end": 7.2,
+          "start": 6.64,
+          "text": "here"
+        }
+      ],
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?"
+    },
+    "S2N-02-t05.wav": {
+      "duration": 7.0124375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "05088079-889f-4d72-9ff3-caf421532650",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 0.96,
+          "start": 0.88,
+          "text": "if"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "it's"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "not"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "a"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "bad"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "time"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "to"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "ask"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "why"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "you're"
+        },
+        {
+          "end": 3.84,
+          "start": 3.52,
+          "text": "allowed"
+        },
+        {
+          "end": 3.92,
+          "start": 3.84,
+          "text": "to"
+        },
+        {
+          "end": 4.16,
+          "start": 3.92,
+          "text": "do"
+        },
+        {
+          "end": 4.32,
+          "start": 4.16,
+          "text": "what"
+        },
+        {
+          "end": 4.4,
+          "start": 4.32,
+          "text": "you"
+        },
+        {
+          "end": 4.88,
+          "start": 4.4,
+          "text": "do"
+        },
+        {
+          "end": 5.92,
+          "start": 5.68,
+          "text": "Why"
+        },
+        {
+          "end": 6.0,
+          "start": 5.92,
+          "text": "are"
+        },
+        {
+          "end": 6.16,
+          "start": 6.0,
+          "text": "you"
+        },
+        {
+          "end": 6.72,
+          "start": 6.16,
+          "text": "here"
+        }
+      ],
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?"
+    },
+    "S2N-02-t06.wav": {
+      "duration": 7.8019375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1fc83fb7-e5dc-4946-be6f-ffd035d62fd1",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Tell"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "me"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "if"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "it's"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "not"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "a"
+        },
+        {
+          "end": 1.76,
+          "start": 1.44,
+          "text": "bad"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "time"
+        },
+        {
+          "end": 2.16,
+          "start": 2.08,
+          "text": "to"
+        },
+        {
+          "end": 2.64,
+          "start": 2.16,
+          "text": "ask"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "why"
+        },
+        {
+          "end": 3.76,
+          "start": 3.52,
+          "text": "you're"
+        },
+        {
+          "end": 4.08,
+          "start": 3.76,
+          "text": "allowed"
+        },
+        {
+          "end": 4.16,
+          "start": 4.16,
+          "text": "to"
+        },
+        {
+          "end": 4.4,
+          "start": 4.16,
+          "text": "do"
+        },
+        {
+          "end": 4.64,
+          "start": 4.4,
+          "text": "what"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "you"
+        },
+        {
+          "end": 5.28,
+          "start": 4.72,
+          "text": "do"
+        },
+        {
+          "end": 6.24,
+          "start": 5.92,
+          "text": "Why"
+        },
+        {
+          "end": 6.24,
+          "start": 6.24,
+          "text": "are"
+        },
+        {
+          "end": 6.48,
+          "start": 6.24,
+          "text": "you"
+        },
+        {
+          "end": 6.96,
+          "start": 6.48,
+          "text": "here"
+        }
+      ],
+      "text": "Tell me, if it's not a bad time to ask, why you're allowed to do what you do? Why are you here?"
+    }
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "MCH-t01.wav": {
+      "duration": 8.127,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "04afb477-29de-4937-aa77-b53dc6366b10",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "There's"
+        },
+        {
+          "end": 2.24,
+          "start": 1.44,
+          "text": "arrangements"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "and"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "there's"
+        },
+        {
+          "end": 3.6,
+          "start": 2.72,
+          "text": "arrangements"
+        },
+        {
+          "end": 4.24,
+          "start": 3.92,
+          "text": "That"
+        },
+        {
+          "end": 4.48,
+          "start": 4.24,
+          "text": "lot"
+        },
+        {
+          "end": 4.56,
+          "start": 4.48,
+          "text": "are"
+        },
+        {
+          "end": 4.72,
+          "start": 4.56,
+          "text": "the"
+        },
+        {
+          "end": 5.28,
+          "start": 4.72,
+          "text": "flying"
+        },
+        {
+          "end": 5.76,
+          "start": 5.28,
+          "text": "squad"
+        },
+        {
+          "end": 6.4,
+          "start": 6.0,
+          "text": "Look"
+        },
+        {
+          "end": 6.88,
+          "start": 6.56,
+          "text": "there's"
+        },
+        {
+          "end": 7.2,
+          "start": 6.88,
+          "text": "Agent"
+        },
+        {
+          "end": 7.76,
+          "start": 7.2,
+          "text": "Smith"
+        }
+      ],
+      "text": "[laughing] There's arrangements and there's arrangements. That lot are the flying squad. Look, there's Agent Smith."
+    },
+    "MCH-t02.wav": {
+      "duration": 8.823625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a81c6af0-82df-442e-ab06-5bd4897d91ef",
+      "segments": [
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "There's"
+        },
+        {
+          "end": 2.48,
+          "start": 1.6,
+          "text": "arrangements"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "and"
+        },
+        {
+          "end": 3.04,
+          "start": 2.72,
+          "text": "there's"
+        },
+        {
+          "end": 4.0,
+          "start": 3.04,
+          "text": "arrangements"
+        },
+        {
+          "end": 4.72,
+          "start": 4.4,
+          "text": "That"
+        },
+        {
+          "end": 5.04,
+          "start": 4.72,
+          "text": "lot"
+        },
+        {
+          "end": 5.2,
+          "start": 5.12,
+          "text": "are"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "the"
+        },
+        {
+          "end": 5.92,
+          "start": 5.28,
+          "text": "flying"
+        },
+        {
+          "end": 6.4,
+          "start": 5.92,
+          "text": "squad"
+        },
+        {
+          "end": 7.12,
+          "start": 6.64,
+          "text": "Look"
+        },
+        {
+          "end": 7.52,
+          "start": 7.28,
+          "text": "there's"
+        },
+        {
+          "end": 7.92,
+          "start": 7.6,
+          "text": "Agent"
+        },
+        {
+          "end": 8.48,
+          "start": 7.92,
+          "text": "Smith"
+        }
+      ],
+      "text": "[laughing] There's arrangements and there's arrangements. That lot are the flying squad. Look, there's Agent Smith."
+    },
+    "MCH-t03.wav": {
+      "duration": 8.4985625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d5550761-bd52-4ef4-a1cb-b636081008f3",
+      "segments": [
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "There's"
+        },
+        {
+          "end": 2.48,
+          "start": 1.6,
+          "text": "arrangements"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "and"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "there's"
+        },
+        {
+          "end": 3.84,
+          "start": 2.96,
+          "text": "arrangements"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "That"
+        },
+        {
+          "end": 4.8,
+          "start": 4.48,
+          "text": "lot"
+        },
+        {
+          "end": 4.96,
+          "start": 4.8,
+          "text": "are"
+        },
+        {
+          "end": 5.04,
+          "start": 4.96,
+          "text": "the"
+        },
+        {
+          "end": 5.6,
+          "start": 5.04,
+          "text": "flying"
+        },
+        {
+          "end": 6.08,
+          "start": 5.6,
+          "text": "squad"
+        },
+        {
+          "end": 6.88,
+          "start": 6.4,
+          "text": "Look"
+        },
+        {
+          "end": 7.2,
+          "start": 6.96,
+          "text": "there's"
+        },
+        {
+          "end": 7.6,
+          "start": 7.2,
+          "text": "Agent"
+        },
+        {
+          "end": 8.16,
+          "start": 7.6,
+          "text": "Smith"
+        }
+      ],
+      "text": "[laughing] There's arrangements and there's arrangements. That lot are the flying squad. Look, there's Agent Smith."
+    },
+    "MCH-t04.wav": {
+      "duration": 7.662625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ad3c524b-ac6e-4ef7-bdb6-a923882222bb",
+      "segments": [
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "There's"
+        },
+        {
+          "end": 2.0,
+          "start": 1.28,
+          "text": "arrangements"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "and"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "there's"
+        },
+        {
+          "end": 3.2,
+          "start": 2.4,
+          "text": "arrangements"
+        },
+        {
+          "end": 3.84,
+          "start": 3.52,
+          "text": "That"
+        },
+        {
+          "end": 4.08,
+          "start": 3.84,
+          "text": "lot"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "are"
+        },
+        {
+          "end": 4.24,
+          "start": 4.16,
+          "text": "the"
+        },
+        {
+          "end": 4.8,
+          "start": 4.24,
+          "text": "flying"
+        },
+        {
+          "end": 5.28,
+          "start": 4.8,
+          "text": "squad"
+        },
+        {
+          "end": 5.92,
+          "start": 5.6,
+          "text": "Look"
+        },
+        {
+          "end": 6.16,
+          "start": 5.92,
+          "text": "there's"
+        },
+        {
+          "end": 6.56,
+          "start": 6.16,
+          "text": "Agent"
+        },
+        {
+          "end": 7.04,
+          "start": 6.56,
+          "text": "Smith"
+        }
+      ],
+      "text": "[laughing] There's arrangements and there's arrangements. That lot are the flying squad. Look, there's Agent Smith."
+    },
+    "MCH-t05.wav": {
+      "duration": 9.1486875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b027fe12-ab0f-48be-a228-eabed858b38b",
+      "segments": [
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "There's"
+        },
+        {
+          "end": 2.48,
+          "start": 1.52,
+          "text": "arrangements"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "and"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "there's"
+        },
+        {
+          "end": 4.08,
+          "start": 3.04,
+          "text": "arrangements"
+        },
+        {
+          "end": 4.8,
+          "start": 4.48,
+          "text": "That"
+        },
+        {
+          "end": 5.12,
+          "start": 4.8,
+          "text": "lot"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "are"
+        },
+        {
+          "end": 5.36,
+          "start": 5.28,
+          "text": "the"
+        },
+        {
+          "end": 5.92,
+          "start": 5.36,
+          "text": "flying"
+        },
+        {
+          "end": 6.48,
+          "start": 5.92,
+          "text": "squad"
+        },
+        {
+          "end": 7.28,
+          "start": 6.88,
+          "text": "Look"
+        },
+        {
+          "end": 7.68,
+          "start": 7.44,
+          "text": "there's"
+        },
+        {
+          "end": 8.08,
+          "start": 7.68,
+          "text": "Agent"
+        },
+        {
+          "end": 8.72,
+          "start": 8.08,
+          "text": "Smith"
+        }
+      ],
+      "text": "[laughing] There's arrangements and there's arrangements. That lot are the flying squad. Look, there's Agent Smith."
+    },
+    "MCH-t06.wav": {
+      "duration": 8.219875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6427829b-30a2-47fa-9a08-d463ff0f21c4",
+      "segments": [
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "There's"
+        },
+        {
+          "end": 2.4,
+          "start": 1.6,
+          "text": "arrangements"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "and"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "there's"
+        },
+        {
+          "end": 3.76,
+          "start": 2.88,
+          "text": "arrangements"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "That"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "lot"
+        },
+        {
+          "end": 4.72,
+          "start": 4.64,
+          "text": "are"
+        },
+        {
+          "end": 4.8,
+          "start": 4.72,
+          "text": "the"
+        },
+        {
+          "end": 5.36,
+          "start": 4.8,
+          "text": "flying"
+        },
+        {
+          "end": 5.84,
+          "start": 5.36,
+          "text": "squad"
+        },
+        {
+          "end": 6.48,
+          "start": 6.08,
+          "text": "Look"
+        },
+        {
+          "end": 6.88,
+          "start": 6.56,
+          "text": "there's"
+        },
+        {
+          "end": 7.28,
+          "start": 6.88,
+          "text": "Agent"
+        },
+        {
+          "end": 7.84,
+          "start": 7.28,
+          "text": "Smith"
+        }
+      ],
+      "text": "[laughing] There's arrangements and there's arrangements. That lot are the flying squad. Look, there's Agent Smith."
+    }
+  }
+}

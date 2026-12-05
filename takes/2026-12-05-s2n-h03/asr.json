@@ -1,0 +1,119 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-03-t01.wav": {
+      "duration": 1.76475,
+      "language_code": "en",
+      "request_id": "22c024d7-d072-4647-9234-a2dce584a330",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "God's"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "dead"
+        }
+      ],
+      "text": "God's dead."
+    },
+    "S2N-03-t02.wav": {
+      "duration": 1.2075,
+      "language_code": "en",
+      "request_id": "1c0580fb-dde2-47df-8c1d-1c3caf7134ef",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "God's"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "dead"
+        }
+      ],
+      "text": "God's dead."
+    },
+    "S2N-03-t03.wav": {
+      "duration": 1.2075,
+      "language_code": "en",
+      "request_id": "338e472f-1ebe-4488-a181-81d1b33fedf6",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "God's"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "dead"
+        }
+      ],
+      "text": "God's dead."
+    },
+    "S2N-03-t04.wav": {
+      "duration": 1.39325,
+      "language_code": "en",
+      "request_id": "8afc4df8-a44d-4a58-a5e4-61fa632a1160",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "God's"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "dead"
+        }
+      ],
+      "text": "God's dead."
+    },
+    "S2N-03-t05.wav": {
+      "duration": 1.2539375,
+      "language_code": "en",
+      "request_id": "cf1c9804-3b64-49e2-b834-21afdbaf1f6a",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "God's"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "dead"
+        }
+      ],
+      "text": "God's dead."
+    },
+    "S2N-03-t06.wav": {
+      "duration": 1.2539375,
+      "language_code": "en",
+      "request_id": "27e4ce2e-522b-46a1-a05f-29bb9bd49ace",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "God's"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "dead"
+        }
+      ],
+      "text": "God's dead."
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2n-side-gb",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.44104",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:00.424452+00:00",
+      "file": "SIDE-G-t01.wav",
+      "sha256": "54fed6f5662360b695a6403d3c4a832a0cfb3e854f0ba8c6c6540a48d4333fcd",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:02.576231+00:00",
+      "file": "SIDE-G-t02.wav",
+      "sha256": "0e0d47098fcafa432b1e0d3987c0178359a93df7861f7e0cd9721c4aa4d2f0b3",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:04.660940+00:00",
+      "file": "SIDE-G-t03.wav",
+      "sha256": "2fc5b801506472922dd27e4aaa5639b166c813855624464a6b7d0e7eeb8cf422",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:06.972168+00:00",
+      "file": "SIDE-G-t04.wav",
+      "sha256": "ede031997034519f42a3f452c848fb53bc979f8dfb52d91941acd554be1d0976",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:08.813899+00:00",
+      "file": "SIDE-G-t05.wav",
+      "sha256": "6ef47d5d4c6d15913bcf2a8d95495cc8844820cf78a59d21b6866c9bb49b3e6f",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:11.765803+00:00",
+      "file": "SIDE-G-t06.wav",
+      "sha256": "ee09b3fe2e1c8325e2097e4b4edcf3b926c43745740ad521a0605bea795a45b9",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:13.483250+00:00",
+      "file": "SIDE-G-t07.wav",
+      "sha256": "b567c597b2be7ad713262fa8fff2b519fcbde4efbab850339054558c57a5ee77",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-G",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure] <soft>So you're organised crime?</soft> [pause] [downbeat, tired, unhurried] <soft>Tell me, if it's not a bad time to ask, why you're allowed to do what you do?</soft> [pause] [pensive, half to himself] <soft>God's dead.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:47:15.519884+00:00",
+      "file": "SIDE-G-t08.wav",
+      "sha256": "9c85aa5a681bec91c9b1ca19630fdfb1c06c996557d7eaccfefccdc344ef69f9",
+      "input_bytes": 317,
+      "cost_usd_estimated": 0.00317,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.44104",
+    "package_balance": 250000
+  }
+}

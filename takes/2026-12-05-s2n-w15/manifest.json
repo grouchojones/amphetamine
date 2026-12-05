@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2n-w15",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W15",
+      "text": "Do we look organised?",
+      "direction": "laughing, dry, fond, despite herself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[laughing, dry, fond, despite herself] Do we look organised?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:02.256452+00:00",
+      "file": "S2N-W15-t01.wav",
+      "sha256": "96b8b5197c5aaf5b6582b93172ff2cc8461be34f34339e2928d48fd9b511a9e5",
+      "input_bytes": 60,
+      "cost_usd_estimated": 0.0006,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W15",
+      "text": "Do we look organised?",
+      "direction": "laughing, dry, fond, despite herself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[laughing, dry, fond, despite herself] Do we look organised?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:03.389521+00:00",
+      "file": "S2N-W15-t02.wav",
+      "sha256": "f501507bc1409188ea0fe933403841dd05c4c65f61702c48a2cdcb7c7ec23c01",
+      "input_bytes": 60,
+      "cost_usd_estimated": 0.0006,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W15",
+      "text": "Do we look organised?",
+      "direction": "laughing, dry, fond, despite herself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[laughing, dry, fond, despite herself] Do we look organised?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:05.189582+00:00",
+      "file": "S2N-W15-t03.wav",
+      "sha256": "4677d8d89e8507362499b5fdbf1ecb14e78b01e27efdab32f3b377edd8ae9899",
+      "input_bytes": 60,
+      "cost_usd_estimated": 0.0006,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W15",
+      "text": "Do we look organised?",
+      "direction": "laughing, dry, fond, despite herself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[laughing, dry, fond, despite herself] Do we look organised?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:06.169702+00:00",
+      "file": "S2N-W15-t04.wav",
+      "sha256": "1142883ff60c5ef5c8b9701f30dfc7a0115433c10aa8f818d980b9e0c83a3010",
+      "input_bytes": 60,
+      "cost_usd_estimated": 0.0006,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W15",
+      "text": "Do we look organised?",
+      "direction": "laughing, dry, fond, despite herself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[laughing, dry, fond, despite herself] Do we look organised?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:07.864353+00:00",
+      "file": "S2N-W15-t05.wav",
+      "sha256": "8f59b8218ff06eb3b9606dc4f01f9f82b8d623726b2c5d7aa18e2882b2b3945f",
+      "input_bytes": 60,
+      "cost_usd_estimated": 0.0006,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-W15",
+      "text": "Do we look organised?",
+      "direction": "laughing, dry, fond, despite herself",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[laughing, dry, fond, despite herself] Do we look organised?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T07:10:10.109176+00:00",
+      "file": "S2N-W15-t06.wav",
+      "sha256": "f4810b75aa19decc24a4321bd8f874c579a064da073f330e64eeae972acbed63",
+      "input_bytes": 60,
+      "cost_usd_estimated": 0.0006,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "41.88232",
+    "package_balance": 250000
+  }
+}
