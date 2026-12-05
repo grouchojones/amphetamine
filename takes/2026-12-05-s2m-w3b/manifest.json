@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-05-s2m-w3b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.70193",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:18.492343+00:00",
+      "file": "S2M-W3b-t01.wav",
+      "sha256": "4e871f87c15750f9cd689bc7a372e490705b6f66a90a016cc21c0e739b016f33",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:20.014313+00:00",
+      "file": "S2M-W3b-t02.wav",
+      "sha256": "17557bace1f788450cc567370280bcec336e3c3f546e3f83cb7019bd1660b8f7",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:20.900604+00:00",
+      "file": "S2M-W3b-t03.wav",
+      "sha256": "1ac0569f7ef7bdee68f31dba44272d37323853788706d8978a480ff2292df3bc",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:22.165357+00:00",
+      "file": "S2M-W3b-t04.wav",
+      "sha256": "7f6adf6a924e3ceb3bb7c5fa9960a0050f846ca119b7fb207e8346d193a4d09e",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:22.825756+00:00",
+      "file": "S2M-W3b-t05.wav",
+      "sha256": "29f525bdb5cde281b1b06f77109b51f519b86082d872dc1846b8635ab7c4397f",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:23.763460+00:00",
+      "file": "S2M-W3b-t06.wav",
+      "sha256": "f7d27abc93a448711f5a563585f690277bdb42b114a6a61175aec45054c04373",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:25.103160+00:00",
+      "file": "S2M-W3b-t07.wav",
+      "sha256": "ad7a8e5b61ef25c49a77d251867e521d00775530ef8b4eb36238bda0717f9ade",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2M-W3b",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, tired, flat, low, quiet; 'oh' thrown away, under the breath; the weight falls on swoops, drawn out a little, dry and fond] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:19:25.882844+00:00",
+      "file": "S2M-W3b-t08.wav",
+      "sha256": "fcf843b9c54ce839027aa5245a4d17d36d666484e0c7102d667258ae03bfc02e",
+      "input_bytes": 177,
+      "cost_usd_estimated": 0.00177,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.70193",
+    "package_balance": 250000
+  }
+}

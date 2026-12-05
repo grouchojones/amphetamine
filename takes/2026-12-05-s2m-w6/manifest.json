@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w6",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W6",
+      "text": "But it isn't all good.",
+      "direction": "softer, quiet, an admission from deep inside, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer, quiet, an admission from deep inside, low, slow] <soft>But it isn't all good.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:55.650158+00:00",
+      "file": "S2M-W6-t01.wav",
+      "sha256": "6368c7e8aaee719d2e272e9d3032de3f4b0ef6d3200d115ee862fe8e1d81aa3a",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W6",
+      "text": "But it isn't all good.",
+      "direction": "softer, quiet, an admission from deep inside, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer, quiet, an admission from deep inside, low, slow] <soft>But it isn't all good.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:56.366270+00:00",
+      "file": "S2M-W6-t02.wav",
+      "sha256": "918fb9acfd5d23d25a24143225fda94222a3169d3edaec1c21f19701c9e43a30",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W6",
+      "text": "But it isn't all good.",
+      "direction": "softer, quiet, an admission from deep inside, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer, quiet, an admission from deep inside, low, slow] <soft>But it isn't all good.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:57.131240+00:00",
+      "file": "S2M-W6-t03.wav",
+      "sha256": "650cf16a2ad9d5d6b70d158f6362c2a2c96b9f898a1492f09f244aed92850c49",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W6",
+      "text": "But it isn't all good.",
+      "direction": "softer, quiet, an admission from deep inside, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer, quiet, an admission from deep inside, low, slow] <soft>But it isn't all good.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:57.998919+00:00",
+      "file": "S2M-W6-t04.wav",
+      "sha256": "a7d66640afc9a337d3c91e79a2144c95dd78a2d356b4e8a8d2eb9c1bfd31eeb4",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W6",
+      "text": "But it isn't all good.",
+      "direction": "softer, quiet, an admission from deep inside, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer, quiet, an admission from deep inside, low, slow] <soft>But it isn't all good.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:58.800003+00:00",
+      "file": "S2M-W6-t05.wav",
+      "sha256": "f66b2d6cf26829604cb6d54bd594ca5ebca3c27c805abd2da0329476ee8541af",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W6",
+      "text": "But it isn't all good.",
+      "direction": "softer, quiet, an admission from deep inside, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer, quiet, an admission from deep inside, low, slow] <soft>But it isn't all good.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:59.610373+00:00",
+      "file": "S2M-W6-t06.wav",
+      "sha256": "57753d2f87215a24d784f1226700aa93004fa237b8a9f5abfcafc16e17019a0b",
+      "input_bytes": 93,
+      "cost_usd_estimated": 0.00093,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

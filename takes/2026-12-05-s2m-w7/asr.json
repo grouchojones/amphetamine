@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-W7-t01.wav": {
+      "duration": 3.5294375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3a78323d-f7cd-40ed-b427-f1aab02c6aca",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.08,
+          "text": "Sometimes"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "I'm"
+        },
+        {
+          "end": 2.64,
+          "start": 2.0,
+          "text": "frightened"
+        },
+        {
+          "end": 3.04,
+          "start": 2.64,
+          "text": "too"
+        }
+      ],
+      "text": "Sometimes, I'm frightened too."
+    },
+    "S2M-W7-t02.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "98312107-9643-4919-b43f-932a60b989d1",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sometimes"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "I'm"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "frightened"
+        },
+        {
+          "end": 2.64,
+          "start": 2.24,
+          "text": "too"
+        }
+      ],
+      "text": "Sometimes, I'm frightened too."
+    },
+    "S2M-W7-t03.wav": {
+      "duration": 3.622375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e34c0158-3d8e-4cac-b4cd-863500016343",
+      "segments": [
+        {
+          "end": 1.12,
+          "start": 0.0,
+          "text": "Sometimes"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "I'm"
+        },
+        {
+          "end": 2.72,
+          "start": 2.08,
+          "text": "frightened"
+        },
+        {
+          "end": 3.2,
+          "start": 2.8,
+          "text": "too"
+        }
+      ],
+      "text": "Sometimes, I'm frightened too."
+    },
+    "S2M-W7-t04.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "73dc30fc-dafe-405b-a621-ab61cd3048f8",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sometimes"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "I'm"
+        },
+        {
+          "end": 2.56,
+          "start": 2.0,
+          "text": "frightened"
+        },
+        {
+          "end": 2.96,
+          "start": 2.56,
+          "text": "too"
+        }
+      ],
+      "text": "Sometimes, I'm frightened too."
+    },
+    "S2M-W7-t05.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "df71b0c2-0761-4337-a4e9-153fa69df309",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sometimes"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "I'm"
+        },
+        {
+          "end": 2.8,
+          "start": 2.16,
+          "text": "frightened"
+        },
+        {
+          "end": 3.2,
+          "start": 2.8,
+          "text": "too"
+        }
+      ],
+      "text": "Sometimes, I'm frightened too."
+    },
+    "S2M-W7-t06.wav": {
+      "duration": 3.0650625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e346666e-5c48-40ba-bbff-d1821a7c80db",
+      "segments": [
+        {
+          "end": 0.96,
+          "start": 0.0,
+          "text": "Sometimes"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "I'm"
+        },
+        {
+          "end": 2.32,
+          "start": 1.76,
+          "text": "frightened"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "too"
+        }
+      ],
+      "text": "Sometimes, I'm frightened too."
+    }
+  }
+}

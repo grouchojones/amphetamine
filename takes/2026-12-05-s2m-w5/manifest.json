@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w5",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W5",
+      "text": "He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+      "direction": "dry, fond, quiet, a little sad, matter of fact, one flowing thought",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, quiet, a little sad, matter of fact, one flowing thought] He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:55.705363+00:00",
+      "file": "S2M-W5-t01.wav",
+      "sha256": "2bef69b3e4df176a46f52941af869ee06c67e261e9ca543c9f141cfd499b28ea",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W5",
+      "text": "He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+      "direction": "dry, fond, quiet, a little sad, matter of fact, one flowing thought",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, quiet, a little sad, matter of fact, one flowing thought] He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:57.084256+00:00",
+      "file": "S2M-W5-t02.wav",
+      "sha256": "38110faa2d42b5c6b04da37830d9da409940278764c4f0d29ea37044448f74fb",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W5",
+      "text": "He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+      "direction": "dry, fond, quiet, a little sad, matter of fact, one flowing thought",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, quiet, a little sad, matter of fact, one flowing thought] He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:58.291509+00:00",
+      "file": "S2M-W5-t03.wav",
+      "sha256": "b564e7c8ffdbdf8e6f37d67d2fa5c8a00f97297d13d4cd09cdcde0a3b2a62a30",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W5",
+      "text": "He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+      "direction": "dry, fond, quiet, a little sad, matter of fact, one flowing thought",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, quiet, a little sad, matter of fact, one flowing thought] He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:59.801265+00:00",
+      "file": "S2M-W5-t04.wav",
+      "sha256": "327c3ea815fac14607491eae4769b38ffcc3a723582c9b3a46a10beef45d1662",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W5",
+      "text": "He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+      "direction": "dry, fond, quiet, a little sad, matter of fact, one flowing thought",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, quiet, a little sad, matter of fact, one flowing thought] He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:17:01.086851+00:00",
+      "file": "S2M-W5-t05.wav",
+      "sha256": "e9744fd7be4e0f016d065f2c8fe3efe69ed40b8616ede2c04de0e67425abfc6a",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W5",
+      "text": "He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+      "direction": "dry, fond, quiet, a little sad, matter of fact, one flowing thought",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, quiet, a little sad, matter of fact, one flowing thought] He's constructed an alternative reality from the script of the Matrix and he lives there now.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:17:02.296479+00:00",
+      "file": "S2M-W5-t06.wav",
+      "sha256": "40953dddc9bdac889d3ee72df0e71d4ed902639d5a3a8f70aa8a209c6052eb50",
+      "input_bytes": 163,
+      "cost_usd_estimated": 0.00163,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

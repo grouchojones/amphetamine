@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-W3-t01.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e348536f-6855-43b3-a97d-c734b9982b50",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "the"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "magpie"
+        },
+        {
+          "end": 2.48,
+          "start": 1.28,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W3-t02.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "263810f3-37ed-4b98-ab48-be9b3374df4a",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "the"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "magpie"
+        },
+        {
+          "end": 2.48,
+          "start": 1.44,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W3-t03.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "51cf48f2-072e-4767-96e0-7e692db23d9c",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "the"
+        },
+        {
+          "end": 1.36,
+          "start": 0.64,
+          "text": "magpie"
+        },
+        {
+          "end": 2.56,
+          "start": 1.36,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W3-t04.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fdda4f28-68b3-4312-8684-c87dce1cc013",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "the"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "magpie"
+        },
+        {
+          "end": 2.48,
+          "start": 1.44,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W3-t05.wav": {
+      "duration": 2.9721875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "00572f50-dd49-4ca0-a571-0bcac344c6dc",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "the"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "magpie"
+        },
+        {
+          "end": 2.48,
+          "start": 1.44,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W3-t06.wav": {
+      "duration": 3.483,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d9c86d28-ecc4-4058-a00f-5c80a2180040",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "the"
+        },
+        {
+          "end": 1.6,
+          "start": 0.88,
+          "text": "magpie"
+        },
+        {
+          "end": 2.72,
+          "start": 1.6,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    }
+  }
+}

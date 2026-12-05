@@ -1,0 +1,198 @@
+{
+  "run": "2026-12-05-s2m-x",
+  "tool": "pipeline/dialogue.py",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "passages": "direction/scene2m-exchange.json",
+  "passages_sha256": "16891611712f94a0b04ea020d2db2ca1a389c2f6dbdc42a814ae50a2b65ff090",
+  "script": "script/Amphetamine v4.txt",
+  "script_sha256": "36fdda17b57ec2187e689e087bcb399541baf70b72518ef675585b8eadbd14e5",
+  "unit": "X",
+  "turns": [
+    [
+      "M",
+      "[easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor it is."
+    ],
+    [
+      "M",
+      "[incredulous, wired, a burst, delighted, chiding] A mess? Mate, what's going on down there is life!"
+    ],
+    [
+      "W",
+      "[wistful, quiet, soft, looking out, half to herself] It can be beautiful too."
+    ],
+    [
+      "M",
+      "[smiling, warm, remembering, softer, the mask slipping] A club queue at dawn, snow falling on your face."
+    ],
+    [
+      "W",
+      "[wistful, quiet, faraway, remembering] A thousand strangers, moving as one."
+    ],
+    [
+      "M",
+      "[wired, proud, defiant, quick, then laughing at himself] We <emphasis>chose</emphasis> this. No one makes us do it. It's strange as fuck, but fuck me, it's an experience."
+    ],
+    [
+      "W",
+      "[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open at night."
+    ],
+    [
+      "M",
+      "[reciting, beautifully: the rough voice softened, quiet, slow, moved, every line given its weight] To see a world in a grain of sand, and heaven in a wild flower. Hold infinity in the palm of your hand, and eternity in an hour."
+    ],
+    [
+      "W",
+      "[sarcastic, affectionate, dry, fond, quiet] Oh, the magpie swoops."
+    ],
+    [
+      "W",
+      "[confiding, to a stranger, quiet, wistful, slow] It's a strange old girl, London. It's in the fog. It's been here for a million years."
+    ],
+    [
+      "W",
+      "[quiet, dark, faraway, a story told in the dark] I sometimes think of Boudicca, out there in the dark, all woad and death and blood."
+    ],
+    [
+      "W",
+      "[contemplative, very quiet, plain, a confession] It terrifies me sometimes."
+    ],
+    [
+      "W",
+      "[looking over at him, tender, quiet, wistful, a small smile] And he's strange too. But beautiful as well."
+    ],
+    [
+      "W",
+      "[quiet, wistful, half-serious, considering it] Maybe it's true."
+    ],
+    [
+      "W",
+      "[dry, fond, quiet, a little sad, matter of fact] He's constructed an alternative reality from the script of the Matrix. He lives there now."
+    ],
+    [
+      "W",
+      "[quiet, serious, the wistfulness turning to worry, low] But it isn't all good. Sometimes I'm frightened too."
+    ],
+    [
+      "W",
+      "[low, intent, holding his gaze, quiet, dry, fond and worried at once] Sometimes, he's like some kind of fucking space cadet."
+    ]
+  ],
+  "cast": {
+    "M": {
+      "id": "<fish-voice:man-t4>",
+      "title": "man-t4"
+    },
+    "W": {
+      "id": "<fish-voice:woman-w2>",
+      "title": "woman-w2"
+    }
+  },
+  "model": "drama-3",
+  "request_headers": {
+    "model": "drama-3"
+  },
+  "request_body": {
+    "text": "<|speaker:0|>[easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor it is.<|speaker:0|>[incredulous, wired, a burst, delighted, chiding] A mess? Mate, what's going on down there is life!<|speaker:1|>[wistful, quiet, soft, looking out, half to herself] It can be beautiful too.<|speaker:0|>[smiling, warm, remembering, softer, the mask slipping] A club queue at dawn, snow falling on your face.<|speaker:1|>[wistful, quiet, faraway, remembering] A thousand strangers, moving as one.<|speaker:0|>[wired, proud, defiant, quick, then laughing at himself] We <emphasis>chose</emphasis> this. No one makes us do it. It's strange as fuck, but fuck me, it's an experience.<|speaker:1|>[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open at night.<|speaker:0|>[reciting, beautifully: the rough voice softened, quiet, slow, moved, every line given its weight] To see a world in a grain of sand, and heaven in a wild flower. Hold infinity in the palm of your hand, and eternity in an hour.<|speaker:1|>[sarcastic, affectionate, dry, fond, quiet] Oh, the magpie swoops.<|speaker:1|>[confiding, to a stranger, quiet, wistful, slow] It's a strange old girl, London. It's in the fog. It's been here for a million years.<|speaker:1|>[quiet, dark, faraway, a story told in the dark] I sometimes think of Boudicca, out there in the dark, all woad and death and blood.<|speaker:1|>[contemplative, very quiet, plain, a confession] It terrifies me sometimes.<|speaker:1|>[looking over at him, tender, quiet, wistful, a small smile] And he's strange too. But beautiful as well.<|speaker:1|>[quiet, wistful, half-serious, considering it] Maybe it's true.<|speaker:1|>[dry, fond, quiet, a little sad, matter of fact] He's constructed an alternative reality from the script of the Matrix. He lives there now.<|speaker:1|>[quiet, serious, the wistfulness turning to worry, low] But it isn't all good. Sometimes I'm frightened too.<|speaker:1|>[low, intent, holding his gaze, quiet, dry, fond and worried at once] Sometimes, he's like some kind of fucking space cadet.",
+    "reference_id": [
+      "<fish-voice:man-t4>",
+      "<fish-voice:woman-w2>"
+    ],
+    "temperature": 0.7,
+    "top_p": 0.7,
+    "repetition_penalty": 1.2,
+    "chunk_length": 300,
+    "condition_on_previous_chunks": true,
+    "normalize": true,
+    "latency": "normal",
+    "format": "wav",
+    "sample_rate": 44100,
+    "prosody": {
+      "speed": 1.0,
+      "volume": 0,
+      "normalize_loudness": false
+    }
+  },
+  "note": "No seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.15109",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "generated_at": "2026-12-05T04:16:06.457617+00:00",
+      "file": "X-t01.wav",
+      "sha256": "c440dfeb6fb7e26dd9aaaa9d31f11693a636be85bc395cc08de9de915dcef34a",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "generated_at": "2026-12-05T04:16:16.908445+00:00",
+      "file": "X-t02.wav",
+      "sha256": "588aac2c2febd1c7e03a7e4e33f8e24b4260256076e704e669778a547542d621",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "generated_at": "2026-12-05T04:16:27.450821+00:00",
+      "file": "X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "generated_at": "2026-12-05T04:16:37.515761+00:00",
+      "file": "X-t04.wav",
+      "sha256": "9fb1b38f018588317afbcd37467e64d49ea0425539d52c5d0b785431f6c443f0",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "generated_at": "2026-12-05T04:16:48.551059+00:00",
+      "file": "X-t05.wav",
+      "sha256": "b750f384657b74bbf8bddef00086750de46af2397c53e1d9bfb329977bfc4812",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "generated_at": "2026-12-05T04:16:59.603578+00:00",
+      "file": "X-t06.wav",
+      "sha256": "8c6c1e02e2ab77ee20edf9921e63d5c4c0f6e7ed67403425ff82012d53037475",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "generated_at": "2026-12-05T04:17:08.883292+00:00",
+      "file": "X-t07.wav",
+      "sha256": "35d75766a42f6e74b624b37013d6ca45a03d436e995b0f2cf3dfd29e3a8c062c",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "generated_at": "2026-12-05T04:17:19.749387+00:00",
+      "file": "X-t08.wav",
+      "sha256": "47821394cb5a8c9879e40482f82f06e068583677ac277ab7b97a3eb71dabb8f6",
+      "input_bytes": 2158,
+      "cost_usd_estimated": 0.02158,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.98893",
+    "package_balance": 250000
+  }
+}

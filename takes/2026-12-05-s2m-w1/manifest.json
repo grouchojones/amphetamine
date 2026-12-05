@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w1",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W1",
+      "text": "A thousand strangers, moving as one.",
+      "direction": "soft, wondrous, hushed, faraway, remembering, awed",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft, wondrous, hushed, faraway, remembering, awed] <soft>A thousand strangers, moving as one.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:39.887014+00:00",
+      "file": "S2M-W1-t01.wav",
+      "sha256": "b65f242dd54511490d8ced2056e90d40126dc024ac3638c8388b98973e93d0ca",
+      "input_bytes": 102,
+      "cost_usd_estimated": 0.00102,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W1",
+      "text": "A thousand strangers, moving as one.",
+      "direction": "soft, wondrous, hushed, faraway, remembering, awed",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft, wondrous, hushed, faraway, remembering, awed] <soft>A thousand strangers, moving as one.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:42.431481+00:00",
+      "file": "S2M-W1-t02.wav",
+      "sha256": "466b4a04298ae19faacd90a56b0aae84299908623ca157e1f6f50758336f2df8",
+      "input_bytes": 102,
+      "cost_usd_estimated": 0.00102,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W1",
+      "text": "A thousand strangers, moving as one.",
+      "direction": "soft, wondrous, hushed, faraway, remembering, awed",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft, wondrous, hushed, faraway, remembering, awed] <soft>A thousand strangers, moving as one.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:43.665346+00:00",
+      "file": "S2M-W1-t03.wav",
+      "sha256": "22b6d96d9bc48db8d2ce0bba68472d697f05195f496c2cf3a8fd3458e3f7c77f",
+      "input_bytes": 102,
+      "cost_usd_estimated": 0.00102,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W1",
+      "text": "A thousand strangers, moving as one.",
+      "direction": "soft, wondrous, hushed, faraway, remembering, awed",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft, wondrous, hushed, faraway, remembering, awed] <soft>A thousand strangers, moving as one.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:44.509096+00:00",
+      "file": "S2M-W1-t04.wav",
+      "sha256": "a4201a5c02f093f63a06d18125fdb3c8368ae60af11d71b6c9374ebd6f417e24",
+      "input_bytes": 102,
+      "cost_usd_estimated": 0.00102,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W1",
+      "text": "A thousand strangers, moving as one.",
+      "direction": "soft, wondrous, hushed, faraway, remembering, awed",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft, wondrous, hushed, faraway, remembering, awed] <soft>A thousand strangers, moving as one.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:45.574145+00:00",
+      "file": "S2M-W1-t05.wav",
+      "sha256": "9383026d00d66587bf9bcc5bad6e92c0a015ad30ad5b1bdb2729f2b7bf807f52",
+      "input_bytes": 102,
+      "cost_usd_estimated": 0.00102,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W1",
+      "text": "A thousand strangers, moving as one.",
+      "direction": "soft, wondrous, hushed, faraway, remembering, awed",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[soft, wondrous, hushed, faraway, remembering, awed] <soft>A thousand strangers, moving as one.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:46.974933+00:00",
+      "file": "S2M-W1-t06.wav",
+      "sha256": "915e12f91b33cd669105c926390e8a909dabe81cd8bcb10a45b0cc5dd187ca97",
+      "input_bytes": 102,
+      "cost_usd_estimated": 0.00102,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

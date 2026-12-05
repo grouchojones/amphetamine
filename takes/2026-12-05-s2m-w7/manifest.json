@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w7",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W7",
+      "text": "Sometimes I'm frightened too.",
+      "direction": "softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow] <soft>Sometimes <emphasis>I'm</emphasis> frightened too.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:55.398110+00:00",
+      "file": "S2M-W7-t01.wav",
+      "sha256": "5a330939a7704c00e34a87ef348fa0a18f34b303894353c7a6aaaee967635447",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W7",
+      "text": "Sometimes I'm frightened too.",
+      "direction": "softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow] <soft>Sometimes <emphasis>I'm</emphasis> frightened too.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:56.546714+00:00",
+      "file": "S2M-W7-t02.wav",
+      "sha256": "d76e53350740a3e2b215e6f9cb8df7fe162237cd3599b57d4bbfa5d4211651c7",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W7",
+      "text": "Sometimes I'm frightened too.",
+      "direction": "softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow] <soft>Sometimes <emphasis>I'm</emphasis> frightened too.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:57.555138+00:00",
+      "file": "S2M-W7-t03.wav",
+      "sha256": "478a0acb0eed9c0631585523020d99c539b1e3570032748f673243b378092df8",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W7",
+      "text": "Sometimes I'm frightened too.",
+      "direction": "softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow] <soft>Sometimes <emphasis>I'm</emphasis> frightened too.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:58.921301+00:00",
+      "file": "S2M-W7-t04.wav",
+      "sha256": "7948ce7b350adbdac16942500c20739511fbc60355f3ab22cfc8cd2dbaab6f0a",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W7",
+      "text": "Sometimes I'm frightened too.",
+      "direction": "softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow] <soft>Sometimes <emphasis>I'm</emphasis> frightened too.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:59.847903+00:00",
+      "file": "S2M-W7-t05.wav",
+      "sha256": "31deec9d2a6fa06c8ea2dfff3c376f660996977eeb89be5e8693015d7dafb5c8",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W7",
+      "text": "Sometimes I'm frightened too.",
+      "direction": "softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[softer still, very quiet, an admission from deep inside, the weight on I'm, low, slow] <soft>Sometimes <emphasis>I'm</emphasis> frightened too.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:17:01.963392+00:00",
+      "file": "S2M-W7-t06.wav",
+      "sha256": "a702d4e55667e63b41750122f0aa7579c580cb8090a321758edaf31e41d4e6d7",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

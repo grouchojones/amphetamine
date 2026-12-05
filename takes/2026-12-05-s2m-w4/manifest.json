@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w4",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W4",
+      "text": "And he's strange too. But beautiful as well.",
+      "direction": "opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender] And <emphasis>he's</emphasis> strange too. But beautiful as well.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:39.648763+00:00",
+      "file": "S2M-W4-t01.wav",
+      "sha256": "6d4a6cd2d13b4b7e5d6d524ecd913850bbff9854bcf44ed2b4164f27d9c9aebe",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W4",
+      "text": "And he's strange too. But beautiful as well.",
+      "direction": "opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender] And <emphasis>he's</emphasis> strange too. But beautiful as well.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:41.951833+00:00",
+      "file": "S2M-W4-t02.wav",
+      "sha256": "f726265e470f53da9d21e45b58ac0ebb62917795b13e3daf5a1a797a1f04916d",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W4",
+      "text": "And he's strange too. But beautiful as well.",
+      "direction": "opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender] And <emphasis>he's</emphasis> strange too. But beautiful as well.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:43.118022+00:00",
+      "file": "S2M-W4-t03.wav",
+      "sha256": "ef96cb4f9b9da46e8cd6fd8738eb777394863200827bec218b3710fdf8812b99",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W4",
+      "text": "And he's strange too. But beautiful as well.",
+      "direction": "opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender] And <emphasis>he's</emphasis> strange too. But beautiful as well.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:44.129563+00:00",
+      "file": "S2M-W4-t04.wav",
+      "sha256": "52cf3124ec35e276d12cf60f1fdfb2c2b23a105584958872f8f31e5d80c98913",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W4",
+      "text": "And he's strange too. But beautiful as well.",
+      "direction": "opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender] And <emphasis>he's</emphasis> strange too. But beautiful as well.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:45.249560+00:00",
+      "file": "S2M-W4-t05.wav",
+      "sha256": "190393cf188e55b603e08dd52002366af705961b3c1b9165254932c3fd0b03a4",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W4",
+      "text": "And he's strange too. But beautiful as well.",
+      "direction": "opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[opening up, quiet, intense, looking at him, a real dramatic weight on he's, then tender] And <emphasis>he's</emphasis> strange too. But beautiful as well.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:46.658619+00:00",
+      "file": "S2M-W4-t06.wav",
+      "sha256": "974d7297b2420dbe8317aae0e77ef53f0cac1e5d22a9c3b2e13e034fcf288d98",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-W6-t01.wav": {
+      "duration": 1.486125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0b4bb886-15c3-459d-806a-873c4245efb2",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "But"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "isn't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "all"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "good"
+        }
+      ],
+      "text": "But it isn't all good."
+    },
+    "S2M-W6-t02.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "13a8a14e-fa7e-415f-a341-a468b36ca2d4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "But"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "isn't"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "all"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "good"
+        }
+      ],
+      "text": "But it isn't all good."
+    },
+    "S2M-W6-t03.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3971da7b-aca1-4dc7-9b05-534e4780619b",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "But"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "it"
+        },
+        {
+          "end": 0.64,
+          "start": 0.4,
+          "text": "isn't"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "all"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "good"
+        }
+      ],
+      "text": "But it isn't all good."
+    },
+    "S2M-W6-t04.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0cd4d135-3f64-4e4d-9efc-9701fedbc620",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "But"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "isn't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "all"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "good"
+        }
+      ],
+      "text": "But it isn't all good."
+    },
+    "S2M-W6-t05.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f7a71af7-a184-4191-9d91-17e42528e420",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "But"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "isn't"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "all"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "good"
+        }
+      ],
+      "text": "But it isn't all good."
+    },
+    "S2M-W6-t06.wav": {
+      "duration": 1.857625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7154866a-f002-4e51-97ff-fdff2d72ecd9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "But"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "it"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "isn't"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "all"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "good"
+        }
+      ],
+      "text": "But it isn't all good."
+    }
+  }
+}

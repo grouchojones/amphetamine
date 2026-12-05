@@ -1,0 +1,444 @@
+{
+  "run": "2026-12-05-s2m-mix-a",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "0015b5ececeb4c94e18ffc935129ac73af5f3468293ab7acf5bdb5bcc9b29eb8",
+  "sfx_sha256": "bf75152711d393051fccd551e406dbe1ff3ccef0f0aaa6e32111644bd2201603",
+  "cues_file": "direction/scene2m-cues.json",
+  "cues": {
+    "_source": "Scene 2m (London at night / Boudicca), mix a. Exchange s2m-x t03: the only take word-perfect with every line in the right voice (6 of 8 had 'A thousand strangers' in the Man's voice; t07 three of hers). Ghost: 'I've no idea...' S2M-01 t03 (softest, a statement), 'Perhaps he's a prophet.' S2M-02 t02 (softest, a gentle suggestion). Beats (engineer's): 0.9 into the Blake; 1.6 after it, the Ghost looking at him quizzically; 0.8 then she turns to the Ghost; 1.0 before 'It terrifies me sometimes' (contemplatively); 1.0 before 'And he's strange too' (she looks over at him); 1.8 before 'space cadet', the Man turning his head and her looking back.",
+    "lead": 2.0,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 40.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            0,
+            3.94
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2m-h01/S2M-01-t03.wav",
+        0.7,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            4.52,
+            8.9
+          ]
+        ],
+        0.6
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            9.24,
+            10.98
+          ]
+        ],
+        0.7
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            11.64,
+            15.78
+          ]
+        ],
+        0.6
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            16.28,
+            19.46
+          ]
+        ],
+        0.6
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            19.8,
+            28.5
+          ]
+        ],
+        0.7
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            28.68,
+            33.78
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            34.12,
+            46.42
+          ]
+        ],
+        1.6
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            46.76,
+            49.14
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            49.96,
+            56.18
+          ]
+        ],
+        0.7
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            56.36,
+            62.5
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            63.24,
+            65.3
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            65.64,
+            69.3
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2m-h02/S2M-02-t02.wav",
+        0.8,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            69.72,
+            70.98
+          ]
+        ],
+        0.6
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            71.32,
+            77.22
+          ]
+        ],
+        0.7
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            77.8,
+            81.78
+          ]
+        ],
+        1.8
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            81.96,
+            85.62
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {}
+  },
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        0,
+        3.94
+      ],
+      "at_s": 2.0
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2m-h01/S2M-01-t03.wav",
+      "sha256": "16e9c7df96040a916591bd168c60829361d88412e15553b050f3e7cf2977b527",
+      "at_s": 6.64
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        4.52,
+        8.9
+      ],
+      "at_s": 12.01
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        9.24,
+        10.98
+      ],
+      "at_s": 16.99
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        11.64,
+        15.78
+      ],
+      "at_s": 19.43
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        16.28,
+        19.46
+      ],
+      "at_s": 24.17
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        19.8,
+        28.5
+      ],
+      "at_s": 27.95
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        28.68,
+        33.78
+      ],
+      "at_s": 37.35
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        34.12,
+        46.42
+      ],
+      "at_s": 43.35
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        46.76,
+        49.14
+      ],
+      "at_s": 57.25
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        49.96,
+        56.18
+      ],
+      "at_s": 60.43
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        56.36,
+        62.5
+      ],
+      "at_s": 67.35
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        63.24,
+        65.3
+      ],
+      "at_s": 74.49
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        65.64,
+        69.3
+      ],
+      "at_s": 77.55
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2m-h02/S2M-02-t02.wav",
+      "sha256": "f83c5f58f9593f428bd3ac72cc3a90de31456fb9150531a58407274bf237293c",
+      "at_s": 81.91
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        69.72,
+        70.98
+      ],
+      "at_s": 83.98
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        71.32,
+        77.22
+      ],
+      "at_s": 85.84
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        77.8,
+        81.78
+      ],
+      "at_s": 92.44
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        81.96,
+        85.62
+      ],
+      "at_s": 98.22
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

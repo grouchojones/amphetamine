@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W2",
+      "text": "It's like we're in another world. Sometimes we're the last place open.",
+      "direction": "wistful, faraway, quiet, tired, a little sad",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:40.181461+00:00",
+      "file": "S2M-W2-t01.wav",
+      "sha256": "b896d6e3b4b689665430b7828471e34e73d85aa8a2a04dfaf62af09953d0f6fa",
+      "input_bytes": 117,
+      "cost_usd_estimated": 0.00117,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W2",
+      "text": "It's like we're in another world. Sometimes we're the last place open.",
+      "direction": "wistful, faraway, quiet, tired, a little sad",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:42.426188+00:00",
+      "file": "S2M-W2-t02.wav",
+      "sha256": "de6ccd9e1e1b4a1a0e1dd51b19a80e0ab02327555eb33edc45de52421334c061",
+      "input_bytes": 117,
+      "cost_usd_estimated": 0.00117,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W2",
+      "text": "It's like we're in another world. Sometimes we're the last place open.",
+      "direction": "wistful, faraway, quiet, tired, a little sad",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:43.963332+00:00",
+      "file": "S2M-W2-t03.wav",
+      "sha256": "42ff0e44d07d830795130bd5099c5a232665a4bb633bd2ff427f17a560f03e0f",
+      "input_bytes": 117,
+      "cost_usd_estimated": 0.00117,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W2",
+      "text": "It's like we're in another world. Sometimes we're the last place open.",
+      "direction": "wistful, faraway, quiet, tired, a little sad",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:45.076969+00:00",
+      "file": "S2M-W2-t04.wav",
+      "sha256": "6118c0ac124b730345e4c96479ca3fa1987bfe8581004397cebe9541aa8a98d9",
+      "input_bytes": 117,
+      "cost_usd_estimated": 0.00117,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W2",
+      "text": "It's like we're in another world. Sometimes we're the last place open.",
+      "direction": "wistful, faraway, quiet, tired, a little sad",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:46.717257+00:00",
+      "file": "S2M-W2-t05.wav",
+      "sha256": "b2bd53d4af780d0f1b7216401280f7adbbe53dd84d5cca9cd705ad6213aceeb2",
+      "input_bytes": 117,
+      "cost_usd_estimated": 0.00117,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W2",
+      "text": "It's like we're in another world. Sometimes we're the last place open.",
+      "direction": "wistful, faraway, quiet, tired, a little sad",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, tired, a little sad] It's like we're in another world. Sometimes we're the last place open.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:48.006553+00:00",
+      "file": "S2M-W2-t06.wav",
+      "sha256": "ab4302143d2711fa93a3bb7dd0e8559590e889f76c8faca4899118caa76471d3",
+      "input_bytes": 117,
+      "cost_usd_estimated": 0.00117,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

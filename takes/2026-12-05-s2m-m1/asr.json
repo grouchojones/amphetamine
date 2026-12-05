@@ -1,0 +1,395 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-M1-t01.wav": {
+      "duration": 3.8545625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ff713e7d-32b9-43f0-8b13-76920aa4368f",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "London"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "at"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "night"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "What"
+        },
+        {
+          "end": 1.52,
+          "start": 1.52,
+          "text": "a"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "funny"
+        },
+        {
+          "end": 2.32,
+          "start": 2.0,
+          "text": "old"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "dance"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "floor"
+        },
+        {
+          "end": 3.12,
+          "start": 2.88,
+          "text": "this"
+        },
+        {
+          "end": 3.52,
+          "start": 3.12,
+          "text": "is"
+        }
+      ],
+      "text": "London at night. What a funny old dance floor this is."
+    },
+    "S2M-M1-t02.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6ce90b1b-b974-4301-b8be-daa722c60bb9",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "London"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "at"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "night"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "What"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "a"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "funny"
+        },
+        {
+          "end": 2.08,
+          "start": 1.84,
+          "text": "old"
+        },
+        {
+          "end": 2.4,
+          "start": 2.08,
+          "text": "dance"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "floor"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "this"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "is"
+        }
+      ],
+      "text": "London at night. What a funny old dance floor this is."
+    },
+    "S2M-M1-t03.wav": {
+      "duration": 4.4118125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b0cca93c-bb19-4900-a192-d37e84456093",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "London"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "at"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "night"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "What"
+        },
+        {
+          "end": 1.76,
+          "start": 1.76,
+          "text": "a"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "funny"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "old"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "dance"
+        },
+        {
+          "end": 3.12,
+          "start": 2.88,
+          "text": "floor"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "this"
+        },
+        {
+          "end": 3.76,
+          "start": 3.36,
+          "text": "is"
+        }
+      ],
+      "text": "London at night. What a funny old dance floor this is."
+    },
+    "S2M-M1-t04.wav": {
+      "duration": 4.3189375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1e7cef77-be22-49ed-add3-942372bad5ae",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "London"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "at"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "night"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "What"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "a"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "funny"
+        },
+        {
+          "end": 2.72,
+          "start": 2.4,
+          "text": "old"
+        },
+        {
+          "end": 3.04,
+          "start": 2.72,
+          "text": "dance"
+        },
+        {
+          "end": 3.36,
+          "start": 3.04,
+          "text": "floor"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "this"
+        },
+        {
+          "end": 4.0,
+          "start": 3.6,
+          "text": "is"
+        }
+      ],
+      "text": "London at night. What a funny old dance floor this is."
+    },
+    "S2M-M1-t05.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "679f6ad1-4014-4b0a-a593-dc0e18f6c586",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "London"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "at"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "night"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "What"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "a"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "funny"
+        },
+        {
+          "end": 2.48,
+          "start": 2.16,
+          "text": "old"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "dance"
+        },
+        {
+          "end": 3.04,
+          "start": 2.8,
+          "text": "floor"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "this"
+        },
+        {
+          "end": 3.68,
+          "start": 3.28,
+          "text": "is"
+        }
+      ],
+      "text": "London at night. What a funny old dance floor this is."
+    },
+    "S2M-M1-t06.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "02514cb0-a1d2-4482-af3a-62279948a630",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "London"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "at"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "night"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "What"
+        },
+        {
+          "end": 1.52,
+          "start": 1.52,
+          "text": "a"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "funny"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "old"
+        },
+        {
+          "end": 2.64,
+          "start": 2.32,
+          "text": "dance"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "floor"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "this"
+        },
+        {
+          "end": 3.44,
+          "start": 3.04,
+          "text": "is"
+        }
+      ],
+      "text": "London at night. What a funny old dance floor this is."
+    }
+  }
+}

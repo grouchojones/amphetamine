@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w8",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W8",
+      "text": "Sometimes, he's like some kind of fucking space cadet.",
+      "direction": "almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid] <soft>Sometimes, he's like some kind of fucking space cadet.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:55.536339+00:00",
+      "file": "S2M-W8-t01.wav",
+      "sha256": "8a45ddd6dfbbf1ffa9f25c910b3fe38b96318410b1b80894876dec84025e8cdf",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W8",
+      "text": "Sometimes, he's like some kind of fucking space cadet.",
+      "direction": "almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid] <soft>Sometimes, he's like some kind of fucking space cadet.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:56.770213+00:00",
+      "file": "S2M-W8-t02.wav",
+      "sha256": "6061eeaef32df13069d4d59a1fb274dc6c6fffa76aa6e968bc8b64b19039ab03",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W8",
+      "text": "Sometimes, he's like some kind of fucking space cadet.",
+      "direction": "almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid] <soft>Sometimes, he's like some kind of fucking space cadet.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:58.088656+00:00",
+      "file": "S2M-W8-t03.wav",
+      "sha256": "e2e618da95fa69af79a2d616fdab0e3468bf34080279e9b31447b107892a92d5",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W8",
+      "text": "Sometimes, he's like some kind of fucking space cadet.",
+      "direction": "almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid] <soft>Sometimes, he's like some kind of fucking space cadet.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:59.212093+00:00",
+      "file": "S2M-W8-t04.wav",
+      "sha256": "9868b0fb9cb4757c9871b029de83ed496ac5a74a70d1efc871aafbc1e1b4d91b",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W8",
+      "text": "Sometimes, he's like some kind of fucking space cadet.",
+      "direction": "almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid] <soft>Sometimes, he's like some kind of fucking space cadet.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:17:01.013137+00:00",
+      "file": "S2M-W8-t05.wav",
+      "sha256": "98c69898d333afd3f96c7195784f52aef7879031c0ea528745288335ef59068e",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W8",
+      "text": "Sometimes, he's like some kind of fucking space cadet.",
+      "direction": "almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, an admission from deep inside, intimate, fond and afraid] <soft>Sometimes, he's like some kind of fucking space cadet.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:17:02.106570+00:00",
+      "file": "S2M-W8-t06.wav",
+      "sha256": "1df7250b04a9f261a15ef290876af53afed249dcd291a94aa13646983e26d513",
+      "input_bytes": 165,
+      "cost_usd_estimated": 0.00165,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

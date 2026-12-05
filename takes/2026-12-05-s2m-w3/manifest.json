@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-w3",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W3",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:39.668962+00:00",
+      "file": "S2M-W3-t01.wav",
+      "sha256": "0100650aa97d03ee4bf0a51eff0ae25ac593fe5d4adc231458d15a8e6046b382",
+      "input_bytes": 113,
+      "cost_usd_estimated": 0.00113,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W3",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:41.706487+00:00",
+      "file": "S2M-W3-t02.wav",
+      "sha256": "0063a84dab2066a2e9721548b78caa3a47ff57724b079a6bdab2f8521f1e7f39",
+      "input_bytes": 113,
+      "cost_usd_estimated": 0.00113,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W3",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:42.874953+00:00",
+      "file": "S2M-W3-t03.wav",
+      "sha256": "aca7bdc8eafc0efb4c1934447d85e45b31fd2d461fcb7bf663ef3698a605789b",
+      "input_bytes": 113,
+      "cost_usd_estimated": 0.00113,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W3",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:43.877986+00:00",
+      "file": "S2M-W3-t04.wav",
+      "sha256": "2a61e073a4bc8f8b8f1f1f733165d8a5736f390f73d32c6933420e105d0f3d84",
+      "input_bytes": 113,
+      "cost_usd_estimated": 0.00113,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W3",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:44.923817+00:00",
+      "file": "S2M-W3-t05.wav",
+      "sha256": "f45fd84e70204d5c1297f98404260f5bb85edb27c548958c241d13946179e9c9",
+      "input_bytes": 113,
+      "cost_usd_estimated": 0.00113,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W3",
+      "text": "Oh, the magpie swoops.",
+      "direction": "downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[downbeat, dry, tired, fond, flat, quiet, sarcastic and affectionate] Oh, the magpie <emphasis>swoops</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T06:16:45.810837+00:00",
+      "file": "S2M-W3-t06.wav",
+      "sha256": "d46c854f431ab7d8a48fd35118541e3b3d708701b411e96da8f21ef89d299453",
+      "input_bytes": 113,
+      "cost_usd_estimated": 0.00113,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "42.79597",
+    "package_balance": 250000
+  }
+}

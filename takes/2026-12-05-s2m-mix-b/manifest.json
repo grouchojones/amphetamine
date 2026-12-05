@@ -1,0 +1,575 @@
+{
+  "run": "2026-12-05-s2m-mix-b",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "0015b5ececeb4c94e18ffc935129ac73af5f3468293ab7acf5bdb5bcc9b29eb8",
+  "sfx_sha256": "bf75152711d393051fccd551e406dbe1ff3ccef0f0aaa6e32111644bd2201603",
+  "cues_file": "direction/scene2m-cues.json",
+  "cues": {
+    "_source": "Scene 2m (London at night / Boudicca), mix a. Exchange s2m-x t03: the only take word-perfect with every line in the right voice (6 of 8 had 'A thousand strangers' in the Man's voice; t07 three of hers). Ghost: 'I've no idea...' S2M-01 t03 (softest, a statement), 'Perhaps he's a prophet.' S2M-02 t02 (softest, a gentle suggestion). Beats (engineer's): 0.9 into the Blake; 1.6 after it, the Ghost looking at him quizzically; 0.8 then she turns to the Ghost; 1.0 before 'It terrifies me sometimes' (contemplatively); 1.0 before 'And he's strange too' (she looks over at him); 1.8 before 'space cadet', the Man turning his head and her looking back. Mix b, the director's notes 2026-12-05: 'what a funny old dancefloor this is' (M1 t05); beats shortened before 'A mess', 'It can be beautiful', 'A club queue', 'A thousand strangers', 'It's like we're', 'Oh, the magpie'; 'A thousand strangers' softer, wondrous (W1 t06, -2 dB); 'at night' cut ('the last place open', W2 t06); magpie more downbeat, weight on swoops (W3b t01: 'oh' thrown away, 'swoops' drawn out ~1 s; the lowest pitch, -1 dB); 'It's a strange old girl, London.' cut from the take; 'And HE's strange too' (W4 t06, he's +9.7 dB over the other words); the Matrix line as one thought (W5 t04); then a diminuendo of admissions: beat, 'But it isn't all good.' softer (W6 t02, -2 dB), beat, 'Sometimes I'm frightened too.' softer, weight on I'm (W7 t05, I'm +4.2 dB; -4.5 dB), beat, 'space cadet' almost a whisper (W8 t01, the least voiced of six; -9 dB). Levels re-measured in the mix: the diminuendo steps set to about -1, -3, -5 dB under the Matrix line (I'm -6, space cadet -12 against the turns they replace); space cadet still ~11 dB over the bed.",
+    "lead": 2.0,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 40.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            0,
+            3.78,
+            {
+              "file": "takes/2026-12-05-s2m-m1/S2M-M1-t05.wav",
+              "match": [
+                0,
+                3.94
+              ]
+            }
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2m-h01/S2M-01-t03.wav",
+        0.35,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            4.52,
+            8.9
+          ]
+        ],
+        0.3
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            9.24,
+            10.98
+          ]
+        ],
+        0.35
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            11.64,
+            15.78
+          ]
+        ],
+        0.3
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0,
+            3.3,
+            {
+              "file": "takes/2026-12-05-s2m-w1/S2M-W1-t06.wav",
+              "match": [
+                16.28,
+                19.46
+              ],
+              "offset_db": -2
+            }
+          ]
+        ],
+        0.6
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            19.8,
+            28.5
+          ]
+        ],
+        0.35
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0.01,
+            4.72,
+            {
+              "file": "takes/2026-12-05-s2m-w2/S2M-W2-t06.wav",
+              "match": [
+                28.68,
+                33.78
+              ]
+            }
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "M",
+            34.12,
+            46.42
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0,
+            2.78,
+            {
+              "file": "takes/2026-12-05-s2m-w3b/S2M-W3b-t01.wav",
+              "match": [
+                46.76,
+                49.14
+              ],
+              "offset_db": -1
+            }
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            52.4,
+            56.18
+          ]
+        ],
+        0.7
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            56.36,
+            62.5
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            63.24,
+            65.3
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0,
+            3.57,
+            {
+              "file": "takes/2026-12-05-s2m-w4/S2M-W4-t06.wav",
+              "match": [
+                65.64,
+                69.3
+              ]
+            }
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-05-s2m-h02/S2M-02-t02.wav",
+        0.8,
+        -21.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            69.72,
+            70.98
+          ]
+        ],
+        0.6
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0,
+            5.52,
+            {
+              "file": "takes/2026-12-05-s2m-w5/S2M-W5-t04.wav",
+              "match": [
+                71.32,
+                77.22
+              ]
+            }
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0,
+            1.26,
+            {
+              "file": "takes/2026-12-05-s2m-w6/S2M-W6-t02.wav",
+              "match": [
+                77.8,
+                81.78
+              ],
+              "offset_db": -2
+            }
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0,
+            3.32,
+            {
+              "file": "takes/2026-12-05-s2m-w7/S2M-W7-t05.wav",
+              "match": [
+                77.8,
+                81.78
+              ],
+              "offset_db": -6.0
+            }
+          ]
+        ],
+        1.2
+      ],
+      [
+        "X",
+        "takes/2026-12-05-s2m-x/X-t03.wav",
+        [
+          [
+            "W",
+            0,
+            4.33,
+            {
+              "file": "takes/2026-12-05-s2m-w8/S2M-W8-t01.wav",
+              "match": [
+                81.96,
+                85.62
+              ],
+              "offset_db": -12.0
+            }
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {}
+  },
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-m1/S2M-M1-t05.wav",
+      "sha256": "68ae452edab310e2d634ca3a6b17970fac5e72d68b15f8c2a610e9a7b237ebac",
+      "span_s": [
+        0,
+        3.78
+      ],
+      "at_s": 2.0,
+      "match": [
+        0,
+        3.94
+      ]
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2m-h01/S2M-01-t03.wav",
+      "sha256": "16e9c7df96040a916591bd168c60829361d88412e15553b050f3e7cf2977b527",
+      "at_s": 6.48
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        4.52,
+        8.9
+      ],
+      "at_s": 11.5
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        9.24,
+        10.98
+      ],
+      "at_s": 16.18
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        11.64,
+        15.78
+      ],
+      "at_s": 18.27
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w1/S2M-W1-t06.wav",
+      "sha256": "915e12f91b33cd669105c926390e8a909dabe81cd8bcb10a45b0cc5dd187ca97",
+      "span_s": [
+        0,
+        3.3
+      ],
+      "at_s": 22.71,
+      "match": [
+        16.28,
+        19.46
+      ],
+      "offset_db": -2
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        19.8,
+        28.5
+      ],
+      "at_s": 26.61
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w2/S2M-W2-t06.wav",
+      "sha256": "ab4302143d2711fa93a3bb7dd0e8559590e889f76c8faca4899118caa76471d3",
+      "span_s": [
+        0.01,
+        4.72
+      ],
+      "at_s": 35.66,
+      "match": [
+        28.68,
+        33.78
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        34.12,
+        46.42
+      ],
+      "at_s": 41.27
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w3b/S2M-W3b-t01.wav",
+      "sha256": "4e871f87c15750f9cd689bc7a372e490705b6f66a90a016cc21c0e739b016f33",
+      "span_s": [
+        0,
+        2.78
+      ],
+      "at_s": 54.47,
+      "match": [
+        46.76,
+        49.14
+      ],
+      "offset_db": -1
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        52.4,
+        56.18
+      ],
+      "at_s": 58.05
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        56.36,
+        62.5
+      ],
+      "at_s": 62.53
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        63.24,
+        65.3
+      ],
+      "at_s": 69.67
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w4/S2M-W4-t06.wav",
+      "sha256": "974d7297b2420dbe8317aae0e77ef53f0cac1e5d22a9c3b2e13e034fcf288d98",
+      "span_s": [
+        0,
+        3.57
+      ],
+      "at_s": 72.73,
+      "match": [
+        65.64,
+        69.3
+      ]
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-05-s2m-h02/S2M-02-t02.wav",
+      "sha256": "f83c5f58f9593f428bd3ac72cc3a90de31456fb9150531a58407274bf237293c",
+      "at_s": 77.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-x/X-t03.wav",
+      "sha256": "c2dad5111f99ac1f0077fbab87bf0e56433d0a90e4ba5d805733e735d1210685",
+      "span_s": [
+        69.72,
+        70.98
+      ],
+      "at_s": 79.07
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w5/S2M-W5-t04.wav",
+      "sha256": "327c3ea815fac14607491eae4769b38ffcc3a723582c9b3a46a10beef45d1662",
+      "span_s": [
+        0,
+        5.52
+      ],
+      "at_s": 80.93,
+      "match": [
+        71.32,
+        77.22
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w6/S2M-W6-t02.wav",
+      "sha256": "918fb9acfd5d23d25a24143225fda94222a3169d3edaec1c21f19701c9e43a30",
+      "span_s": [
+        0,
+        1.26
+      ],
+      "at_s": 87.45,
+      "match": [
+        77.8,
+        81.78
+      ],
+      "offset_db": -2
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w7/S2M-W7-t05.wav",
+      "sha256": "31deec9d2a6fa06c8ea2dfff3c376f660996977eeb89be5e8693015d7dafb5c8",
+      "span_s": [
+        0,
+        3.32
+      ],
+      "at_s": 89.71,
+      "match": [
+        77.8,
+        81.78
+      ],
+      "offset_db": -6.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-05-s2m-w8/S2M-W8-t01.wav",
+      "sha256": "8a45ddd6dfbbf1ffa9f25c910b3fe38b96318410b1b80894876dec84025e8cdf",
+      "span_s": [
+        0,
+        4.33
+      ],
+      "at_s": 94.23,
+      "match": [
+        81.96,
+        85.62
+      ],
+      "offset_db": -12.0
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-h01",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.15109",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-01",
+      "text": "I've no idea what's going on down there. It just looks like a mess to me.",
+      "direction": "a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain] <soft>I've no idea what's going on down there. It just looks like a mess to me.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:06.504923+00:00",
+      "file": "S2M-01-t01.wav",
+      "sha256": "7f5fcbf041275a9d5a66a6b5ea200016384544da0f68b27b83863b76643b526d",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-01",
+      "text": "I've no idea what's going on down there. It just looks like a mess to me.",
+      "direction": "a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain] <soft>I've no idea what's going on down there. It just looks like a mess to me.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:09.132478+00:00",
+      "file": "S2M-01-t02.wav",
+      "sha256": "986cee484a724209ab19eb5596a818bb527be4fdf3a5296f38decc5c4ca81dd0",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-01",
+      "text": "I've no idea what's going on down there. It just looks like a mess to me.",
+      "direction": "a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain] <soft>I've no idea what's going on down there. It just looks like a mess to me.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:10.332279+00:00",
+      "file": "S2M-01-t03.wav",
+      "sha256": "16e9c7df96040a916591bd168c60829361d88412e15553b050f3e7cf2977b527",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-01",
+      "text": "I've no idea what's going on down there. It just looks like a mess to me.",
+      "direction": "a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain] <soft>I've no idea what's going on down there. It just looks like a mess to me.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:11.563284+00:00",
+      "file": "S2M-01-t04.wav",
+      "sha256": "c01888bcc2110c163a329e194fa6cf89441463f6afb4a77f3610bf43e6cf2c7b",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-01",
+      "text": "I've no idea what's going on down there. It just looks like a mess to me.",
+      "direction": "a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain] <soft>I've no idea what's going on down there. It just looks like a mess to me.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:12.679566+00:00",
+      "file": "S2M-01-t05.wav",
+      "sha256": "ec383ce1cc2b11ddebe3b8dd2c0a71a547ccbd8da39be83121fd7980b66b7ddf",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-01",
+      "text": "I've no idea what's going on down there. It just looks like a mess to me.",
+      "direction": "a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, puzzled, looking down at the street, half voice and half breath, plain] <soft>I've no idea what's going on down there. It just looks like a mess to me.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:13.867788+00:00",
+      "file": "S2M-01-t06.wav",
+      "sha256": "d82139d2def1dd96c5769315d85ece7330d33fe0c3c1b50a3182f87f59c27c8e",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.13989",
+    "package_balance": 250000
+  }
+}

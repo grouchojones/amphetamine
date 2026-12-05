@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-05-s2m-h02",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "43.15109",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-02",
+      "text": "Perhaps he's a prophet.",
+      "direction": "a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath] <soft>Perhaps he's a prophet.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:06.234830+00:00",
+      "file": "S2M-02-t01.wav",
+      "sha256": "7667a50d19b8a05e86e5d8878bdd2abec7d55364c4c883a0f73171d0954be7e4",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-02",
+      "text": "Perhaps he's a prophet.",
+      "direction": "a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath] <soft>Perhaps he's a prophet.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:08.137673+00:00",
+      "file": "S2M-02-t02.wav",
+      "sha256": "f83c5f58f9593f428bd3ac72cc3a90de31456fb9150531a58407274bf237293c",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-02",
+      "text": "Perhaps he's a prophet.",
+      "direction": "a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath] <soft>Perhaps he's a prophet.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:08.822544+00:00",
+      "file": "S2M-02-t03.wav",
+      "sha256": "99c43c7e6e56960a50f845d7fb7406f97f1bcffc666fe7f6ab48728abebb7c73",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-02",
+      "text": "Perhaps he's a prophet.",
+      "direction": "a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath] <soft>Perhaps he's a prophet.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:09.469255+00:00",
+      "file": "S2M-02-t04.wav",
+      "sha256": "6db29829de80aad62e573cb3064917b7b9803ff6029785415d4db12f7707485a",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-02",
+      "text": "Perhaps he's a prophet.",
+      "direction": "a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath] <soft>Perhaps he's a prophet.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:10.136658+00:00",
+      "file": "S2M-02-t05.wav",
+      "sha256": "f88df96e27fb52f323d86907fe71343208347e41c9132df6da9cab29e3ce388c",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-02",
+      "text": "Perhaps he's a prophet.",
+      "direction": "a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, quietly curious, a gentle suggestion, half voice and half breath] <soft>Perhaps he's a prophet.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T04:16:10.907830+00:00",
+      "file": "S2M-02-t06.wav",
+      "sha256": "8c4999569ba4ce2033bae0ad0d150c5b608552ae9ac463639768aedbfe7323e3",
+      "input_bytes": 151,
+      "cost_usd_estimated": 0.00151,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "43.13989",
+    "package_balance": 250000
+  }
+}

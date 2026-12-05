@@ -1,0 +1,185 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-02-t01.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6c48eaa4-453a-4a68-9ccf-22f753e56e93",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Perhaps"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "a"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "prophet"
+        }
+      ],
+      "text": "Perhaps he's a prophet."
+    },
+    "S2M-02-t02.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3678cecc-f439-4ce0-83bb-a05d360aa250",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Perhaps"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "a"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "prophet"
+        }
+      ],
+      "text": "Perhaps he's a prophet."
+    },
+    "S2M-02-t03.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dd10bc71-734f-4f10-97a2-47f0498d2b1b",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Perhaps"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "he's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "a"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "prophet"
+        }
+      ],
+      "text": "Perhaps he's a prophet."
+    },
+    "S2M-02-t04.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "66bbe912-a8bb-4749-bd82-5137622012a1",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Perhaps"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "a"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "prophet"
+        }
+      ],
+      "text": "Perhaps he's a prophet."
+    },
+    "S2M-02-t05.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8654dea4-6936-42aa-9a81-d4cd3708b7bc",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Perhaps"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "a"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "prophet"
+        }
+      ],
+      "text": "Perhaps he's a prophet."
+    },
+    "S2M-02-t06.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c9cc6a9b-26a2-4ebe-92fc-3bb603913b27",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Perhaps"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "he's"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "a"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "prophet"
+        }
+      ],
+      "text": "Perhaps he's a prophet."
+    }
+  }
+}
