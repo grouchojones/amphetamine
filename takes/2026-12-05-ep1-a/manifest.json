@@ -1,0 +1,29 @@
+{
+  "run": "2026-12-05-ep1-a",
+  "tool": "pipeline/episode.py",
+  "tool_sha256": "da772b65021d295483095538d4c056de5329a8c4c8e6794fd685eb3f89288f4b",
+  "args": {
+    "source": "takes/2026-12-05-stitch-r/continuous.wav",
+    "n": 1,
+    "start": 0.0,
+    "end": 238.4,
+    "fade_in": 0.0,
+    "fade": 4.0,
+    "silence": 1.0,
+    "lufs": -16.0,
+    "tp": -2.0,
+    "title": "Episode 1",
+    "label": "ep1-a",
+    "kbps": 192
+  },
+  "source_sha256": "cc7c32c87bc37653b914d12e3181f69b7f5dc6f9dcab90ddde5bb76a30f8428f",
+  "loudness_in_lufs": -14.65,
+  "loudness_out_lufs": -16.0,
+  "true_peak_dbtp": -2.17,
+  "limiter_max_reduction_db": 0.57,
+  "length_s": 239.4,
+  "files": {
+    "amphetamine-ep1.wav": "f1b8d04f55e6bfb84517427e8b5605c095a7600776a39952b0e3c951e34c7585",
+    "amphetamine-ep1.mp3": "587bc7c06cf90b6c814a0e0e030e77c7a2fee5a41753923e9bfbd4cb9b53c030"
+  }
+}
