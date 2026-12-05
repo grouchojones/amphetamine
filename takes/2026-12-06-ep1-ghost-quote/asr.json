@@ -1,0 +1,603 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S1-45-t01.wav": {
+      "duration": 5.712125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ba420410-00cd-450d-84e0-509860dca096",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "we"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "we"
+        },
+        {
+          "end": 1.52,
+          "start": 0.8,
+          "text": "become"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "The"
+        },
+        {
+          "end": 3.2,
+          "start": 2.72,
+          "text": "world"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "is"
+        },
+        {
+          "end": 3.92,
+          "start": 3.36,
+          "text": "everything"
+        },
+        {
+          "end": 4.0,
+          "start": 3.92,
+          "text": "that"
+        },
+        {
+          "end": 4.24,
+          "start": 4.0,
+          "text": "is"
+        },
+        {
+          "end": 4.32,
+          "start": 4.24,
+          "text": "the"
+        },
+        {
+          "end": 4.88,
+          "start": 4.32,
+          "text": "case"
+        }
+      ],
+      "text": "What we think we become. The world is everything that is the case."
+    },
+    "S1-45-t02.wav": {
+      "duration": 5.340625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b83c471f-fd93-460f-ad4e-8c7f71a70242",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "think"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "we"
+        },
+        {
+          "end": 1.68,
+          "start": 1.04,
+          "text": "become"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "The"
+        },
+        {
+          "end": 3.04,
+          "start": 2.64,
+          "text": "world"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "is"
+        },
+        {
+          "end": 3.76,
+          "start": 3.28,
+          "text": "everything"
+        },
+        {
+          "end": 3.92,
+          "start": 3.84,
+          "text": "that"
+        },
+        {
+          "end": 4.08,
+          "start": 3.92,
+          "text": "is"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "the"
+        },
+        {
+          "end": 4.8,
+          "start": 4.16,
+          "text": "case"
+        }
+      ],
+      "text": "What we think, we become. The world is everything that is the case."
+    },
+    "S1-45-t03.wav": {
+      "duration": 5.1084375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d73204b7-654b-43f9-b5de-a925aa1ab45c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "we"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "we"
+        },
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "become"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "The"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "world"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "is"
+        },
+        {
+          "end": 3.52,
+          "start": 2.96,
+          "text": "everything"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "that"
+        },
+        {
+          "end": 3.76,
+          "start": 3.6,
+          "text": "is"
+        },
+        {
+          "end": 3.84,
+          "start": 3.76,
+          "text": "the"
+        },
+        {
+          "end": 4.48,
+          "start": 3.84,
+          "text": "case"
+        }
+      ],
+      "text": "What we think we become. The world is everything that is the case."
+    },
+    "S1-45-t04.wav": {
+      "duration": 5.712125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8c930ae4-cb44-4a5f-a700-4445ef4a1e10",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "we"
+        },
+        {
+          "end": 1.52,
+          "start": 0.88,
+          "text": "become"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "The"
+        },
+        {
+          "end": 3.04,
+          "start": 2.64,
+          "text": "world"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "is"
+        },
+        {
+          "end": 3.92,
+          "start": 3.28,
+          "text": "everything"
+        },
+        {
+          "end": 4.08,
+          "start": 4.0,
+          "text": "that"
+        },
+        {
+          "end": 4.24,
+          "start": 4.08,
+          "text": "is"
+        },
+        {
+          "end": 4.32,
+          "start": 4.24,
+          "text": "the"
+        },
+        {
+          "end": 4.96,
+          "start": 4.32,
+          "text": "case"
+        }
+      ],
+      "text": "What we think we become. The world is everything that is the case."
+    },
+    "S1-45-t05.wav": {
+      "duration": 5.4799375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8df62687-fb41-411f-92d7-29830e350d1d",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "we"
+        },
+        {
+          "end": 1.52,
+          "start": 0.88,
+          "text": "become"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "The"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "world"
+        },
+        {
+          "end": 3.44,
+          "start": 3.28,
+          "text": "is"
+        },
+        {
+          "end": 4.0,
+          "start": 3.44,
+          "text": "everything"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "that"
+        },
+        {
+          "end": 4.32,
+          "start": 4.16,
+          "text": "is"
+        },
+        {
+          "end": 4.4,
+          "start": 4.32,
+          "text": "the"
+        },
+        {
+          "end": 5.04,
+          "start": 4.4,
+          "text": "case"
+        }
+      ],
+      "text": "What we think we become. The world is everything that is the case."
+    },
+    "S1-45-t06.wav": {
+      "duration": 4.969125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4c8451f1-a8c0-4a68-bf3c-6a7a4a2f4645",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "we"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "think"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "we"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "become"
+        },
+        {
+          "end": 2.24,
+          "start": 2.24,
+          "text": "The"
+        },
+        {
+          "end": 2.64,
+          "start": 2.24,
+          "text": "world"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "is"
+        },
+        {
+          "end": 3.28,
+          "start": 2.72,
+          "text": "everything"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "that"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "is"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "the"
+        },
+        {
+          "end": 4.24,
+          "start": 3.6,
+          "text": "case"
+        }
+      ],
+      "text": "What we think we become. The world is everything that is the case."
+    },
+    "S1-45-t07.wav": {
+      "duration": 5.1084375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5d2c5122-aa13-46ba-95c0-74d58f34a7bd",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "we"
+        },
+        {
+          "end": 1.44,
+          "start": 0.8,
+          "text": "become"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "The"
+        },
+        {
+          "end": 2.64,
+          "start": 2.24,
+          "text": "world"
+        },
+        {
+          "end": 2.8,
+          "start": 2.64,
+          "text": "is"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "everything"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "that"
+        },
+        {
+          "end": 3.68,
+          "start": 3.44,
+          "text": "is"
+        },
+        {
+          "end": 3.68,
+          "start": 3.68,
+          "text": "the"
+        },
+        {
+          "end": 4.4,
+          "start": 3.68,
+          "text": "case"
+        }
+      ],
+      "text": "What we think we become. The world is everything that is the case."
+    },
+    "S1-45-t08.wav": {
+      "duration": 6.0836875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ee1faba5-0250-4ffb-a04d-3064341cb5a5",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.24,
+          "text": "we"
+        },
+        {
+          "end": 0.88,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "we"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "become"
+        },
+        {
+          "end": 3.04,
+          "start": 3.04,
+          "text": "The"
+        },
+        {
+          "end": 3.52,
+          "start": 3.04,
+          "text": "world"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "is"
+        },
+        {
+          "end": 4.4,
+          "start": 3.76,
+          "text": "everything"
+        },
+        {
+          "end": 4.56,
+          "start": 4.48,
+          "text": "that"
+        },
+        {
+          "end": 4.8,
+          "start": 4.56,
+          "text": "is"
+        },
+        {
+          "end": 4.8,
+          "start": 4.8,
+          "text": "the"
+        },
+        {
+          "end": 5.44,
+          "start": 4.8,
+          "text": "case"
+        }
+      ],
+      "text": "What we think, we become. The world is everything that is the case."
+    }
+  }
+}

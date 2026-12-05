@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-06-ep1-woman-you",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "40.57042",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W2E",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[distracted, tired, half to herself, looking away, low and flat, drifting, a gentle stress on you] Do <emphasis>you</emphasis> feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T17:40:51.027633+00:00",
+      "file": "W2E-t01.wav",
+      "sha256": "e201fd5d0d9b2f35d1b2b570802fd2929e6acfcd8481ed5945764c8a86fb0ad0",
+      "input_bytes": 139,
+      "cost_usd_estimated": 0.00139,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "W2E",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[distracted, tired, half to herself, looking away, low and flat, drifting, a gentle stress on you] Do <emphasis>you</emphasis> feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T17:40:52.316825+00:00",
+      "file": "W2E-t02.wav",
+      "sha256": "7d5ee8a37859aeeedf58324f1048990ef015d14f398e7c2d29130f85c33e8bf0",
+      "input_bytes": 139,
+      "cost_usd_estimated": 0.00139,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "W2E",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[distracted, tired, half to herself, looking away, low and flat, drifting, a gentle stress on you] Do <emphasis>you</emphasis> feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T17:40:52.884558+00:00",
+      "file": "W2E-t03.wav",
+      "sha256": "e935d330159ea9c7486e8a81f33bc6203bd009ecea058cbaadb7f86872ca81ae",
+      "input_bytes": 139,
+      "cost_usd_estimated": 0.00139,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "W2E",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[distracted, tired, half to herself, looking away, low and flat, drifting, a gentle stress on you] Do <emphasis>you</emphasis> feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T17:40:53.433860+00:00",
+      "file": "W2E-t04.wav",
+      "sha256": "8541a931a3a8485ee41a2aa2abbcaf9349b957557aa6badf8a52b37fd30615ce",
+      "input_bytes": 139,
+      "cost_usd_estimated": 0.00139,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "W2E",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[distracted, tired, half to herself, looking away, low and flat, drifting, a gentle stress on you] Do <emphasis>you</emphasis> feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T17:40:54.073304+00:00",
+      "file": "W2E-t05.wav",
+      "sha256": "5dd9a205f94a2cd28aabb872c0948ec90cbbcffaaee5b5b27bae471ff6ef1ebd",
+      "input_bytes": 139,
+      "cost_usd_estimated": 0.00139,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "W2E",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[distracted, tired, half to herself, looking away, low and flat, drifting, a gentle stress on you] Do <emphasis>you</emphasis> feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-05T17:40:54.645313+00:00",
+      "file": "W2E-t06.wav",
+      "sha256": "8c8627d471009d9cc2ba845f98004f6460293209951d97cd9780981c7a0a1c94",
+      "input_bytes": 139,
+      "cost_usd_estimated": 0.00139,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "40.57042",
+    "package_balance": 250000
+  }
+}

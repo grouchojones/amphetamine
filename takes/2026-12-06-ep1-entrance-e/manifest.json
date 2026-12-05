@@ -1,0 +1,66 @@
+{
+  "run": "2026-12-06-ep1-entrance-e",
+  "tool": "pipeline/place_exchange.py",
+  "tool_sha256": "94858a76818dfd8bfb6c359ba8b1a49005e4aa2550c306bd70334712940d928e",
+  "door_sha256": "7e8f6cbec94e99d960d37bc5cf755dba194d5221447464c94f857b69dd0f1441",
+  "args": {
+    "run": "takes\\2026-12-01-exchange-b",
+    "entrance": "takes/2026-12-01-entrance-b",
+    "final_gain": 0.79,
+    "woman_level": -20.6,
+    "label": "ep1-entrance-e",
+    "drop": "21.05",
+    "drop_beats": 3,
+    "insert": [
+      "2=0.35",
+      "6=0.9"
+    ],
+    "slam": 0.08,
+    "slam_turn": 2,
+    "slam_peak": 0.9
+  },
+  "from_exchange_sha256": "179b30af31d2c79e789689bfa895f0735f8d0d7bb481fa2a6603cc4ad41ad052",
+  "swell_from": "takes/2026-12-01-entrance-b",
+  "swell_s": {
+    "full_from": 5.0,
+    "hold_to": 7.24,
+    "gone": 8.84,
+    "her_first_word": 7.81
+  },
+  "measured": {
+    "woman_db": -20.6,
+    "man_db": -18.6,
+    "man_as_approved_db": -18.6,
+    "woman_LR": [
+      -25.7,
+      -29.6
+    ],
+    "man_LR": [
+      -21.9,
+      -19.7
+    ],
+    "turn_cuts_s": [
+      0.0,
+      1.294,
+      2.522,
+      4.12,
+      6.781,
+      9.652,
+      19.552,
+      21.212,
+      25.492
+    ],
+    "turn_starts_s": [
+      5.0,
+      6.29,
+      7.87,
+      9.47,
+      12.13,
+      15.0,
+      25.8,
+      27.46
+    ],
+    "slam_s": 7.32,
+    "peak": 0.8
+  }
+}

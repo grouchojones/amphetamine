@@ -10,6 +10,7 @@ import door
 ROOT = door.ROOT; sr = 44100
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--entrance", default="takes/2026-12-01-entrance-b"); ap.add_argument("--final-gain", type=float, default=.79)
 ap.add_argument("--woman-level", type=float, required=True, help="active RMS after --final-gain, dBFS, per channel mean"); ap.add_argument("--label", required=True)
+ap.add_argument("--drop", help="A: cut the exchange from A seconds for a whole number of beats (--drop-beats), so the bed keeps its beat; later turns move up"); ap.add_argument("--drop-beats", type=int, default=3)
 ap.add_argument("--insert", nargs="*", default=[], help="TURN=SECONDS: silence before that turn (0-based)")
 ap.add_argument("--slam", type=float, help="seconds after the end of the turn before --slam-turn: the door slams, cutting the swell"); ap.add_argument("--slam-turn", type=int, default=2); ap.add_argument("--slam-peak", type=float, default=.9)
 a = ap.parse_args()
@@ -18,6 +19,12 @@ x, _ = sf.read(a.run / "exchange.wav"); E = json.loads((ROOT / a.entrance / "man
 assert E["take_sha256"] == hashlib.sha256((a.run / "exchange.wav").read_bytes()).hexdigest()
 rows = json.loads((a.run / "who-voice.json").read_text(encoding="utf-8"))["exchange.wav"]
 assert all((r["score"] > 0) == (r["want"] == "M") for r in rows)
+if a.drop:   # 2026-12-06, director on episode 1: cut "when it's happening there" from "So why are you here, when it's happening there?"
+    d0 = float(a.drop); dl = a.drop_beats * door.BEAT; i0, i1 = int(d0 * sr), int((d0 + dl) * sr)
+    assert np.abs(x[i0:i0 + 441]).max() < .01 and np.abs(x[i1 - 441:i1]).max() < .01, "drop must start and end in silence"
+    x = np.concatenate([x[:i0], x[i1:]])
+    for r in rows:
+        r["t"] = [min(q, d0) if q <= d0 + dl else q - dl for q in r["t"]]
 def cut(p, q):  # quietest 10 ms between two turns
     i = np.arange(int(max(0, p - .15) * sr), int(min(len(x) / sr, q + .05) * sr) - 441, 110); return int(i[np.argmin([(x[k:k+441] ** 2).mean() for k in i])] + 220)
 C = [0] + [cut(u["t"][1], v["t"][0]) for u, v in zip(rows, rows[1:])] + [len(x)]

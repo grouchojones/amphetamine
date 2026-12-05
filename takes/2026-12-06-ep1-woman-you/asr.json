@@ -1,0 +1,215 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "W2E-t01.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0c2ddf10-c255-4500-b2a3-aa6e9c0b93d9",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "feel"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "it"
+        },
+        {
+          "end": 1.28,
+          "start": 0.88,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2E-t02.wav": {
+      "duration": 1.671875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ed291ff0-e18a-47bb-a495-9b25a37f4730",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "feel"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "it"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2E-t03.wav": {
+      "duration": 1.7183125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "561990ad-7c42-4da0-afd0-e567642c942e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "feel"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "it"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2E-t04.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a6b93fd5-0bf2-4b02-9b56-62d0f726d97b",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "feel"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "it"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2E-t05.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "28e7cd88-882d-4ed9-97bd-13e90c07a1a4",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "feel"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "it"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2E-t06.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "850f42f6-8601-426a-804b-708345f0fd14",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "feel"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "it"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    }
+  }
+}

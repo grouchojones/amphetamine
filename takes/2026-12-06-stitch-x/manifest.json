@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-06-stitch-x",
+  "tool": "pipeline/append_acks.py",
+  "tool_sha256": "ae3af1fce0922c7b09340cee4b545a93ca3c536d1f93e296cf49f754bfec44ea",
+  "args": {
+    "play": "takes/2026-12-06-stitch-w/continuous.wav",
+    "acks": "takes/2026-12-05-acks-c/acks.wav",
+    "overlap": 3.0,
+    "label": "stitch-x"
+  },
+  "inputs": {
+    "takes/2026-12-06-stitch-w/continuous.wav": "d4a30a4d4eff0c79e183df7fad5b0fcf8414e612a74bac806e69d5852093be72",
+    "takes/2026-12-05-acks-c/acks.wav": "f4b06495eb39f0cf44036c6ac9c80d60da651a001128a0fd8ae9c9c7e7465425"
+  },
+  "acks_start_s": 1124.18,
+  "gain": 1.0,
+  "length_s": 1290.46
+}
