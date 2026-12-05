@@ -43,6 +43,9 @@ def unit(uid):
 
 
 def call(method, path, key, body=None, headers=None):
+    if body and "reference_id" in body:          # voice names -> ids only here, at send time (pipeline/voices.py)
+        from voices import resolve
+        r = body["reference_id"]; body = {**body, "reference_id": [resolve(x) for x in r] if isinstance(r, list) else resolve(r)}
     req = urllib.request.Request(
         API + path, method=method,
         data=None if body is None else json.dumps(body, ensure_ascii=False).encode("utf-8"),
@@ -66,7 +69,7 @@ def intro_text(text, a):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("unit")
-    ap.add_argument("--voice", required=True)
+    ap.add_argument("--voice", required=True, help="a voice name from casting/voices.local.json (or its <fish-voice:name> token)")
     ap.add_argument("--voice-name", default=None)
     ap.add_argument("--label", required=True)
     ap.add_argument("--tags", action="store_true", help="use direction/tagged-units.json")
@@ -77,6 +80,8 @@ def main():
     ap.add_argument("--cue", help="send this text verbatim: a sound cue, not script text")
     ap.add_argument("--takes", type=int, default=1)
     a = ap.parse_args()
+    from voices import token
+    a.voice = token(a.voice)                       # recorded as <fish-voice:name>; resolved to the id in call()
 
     key = api_key()
     if a.units:

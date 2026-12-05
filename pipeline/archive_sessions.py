@@ -20,8 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = Path.home() / ".claude" / "projects" / "C--Dev-amphetamine"
 DST = ROOT / "sessions"
 
-NAMES = {"<fish-voice:woman-w2>": "woman-w2", "<fish-voice:man-t4>": "man-t4",
-         "<fish-voice:ghost-ref-a>": "ghost-ref-a"}
+sys.path.insert(0, str(Path(__file__).parent))
+from voices import ids  # noqa: E402  (the cast's ids live in casting/voices.local.json, gitignored)
+NAMES = {i: n for n, i in ids().items()}
 HEX32 = re.compile(r"(?<![0-9a-fA-F])[0-9a-f]{32}(?![0-9a-fA-F])")
 PATTERNS = [
     (re.compile(r"\b(ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}"), "<github-token>"),
