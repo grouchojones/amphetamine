@@ -1,0 +1,38 @@
+{
+  "run": "2026-12-10-ep1-master-theme-b",
+  "what": "Episode 1, final: the theme's statement (demo E) and ending C3. Director 2026-12-10: 'that's a keeper. can u mix episode 1 now?'",
+  "spec": "specs/theme_music_spec.md (Episode 1 cue sheet)",
+  "supersedes": "takes/2026-12-10-ep1-master-theme (ending A, which clipped 'too')",
+  "commands": {
+    "body": "ffmpeg: takes/2026-12-10-v5-ep1-g up to 260.0 s, then takes/2026-12-10-v5-stitch-g6 from 260.0 s x0.914 (the same mastering gain; identical before 271 s, residual -118 dB) so scene 2a's own ending plays out and 'too' rings",
+    "theme_statement": "takes/2026-12-10-ep1-master-theme/ep1-theme-bed-stem.wav (BED: enters 76.4 s, +3.1 dB, 1.5 s qsin in, 6 s qsin fade to 105.7 s); see takes/2026-12-10-ep1-master-theme/manifest.json",
+    "beat": "takes/2026-12-10-ep1-endings/coda-soft-beat-only.wav (pipeline/ep_coda.py --wind-s 0.5 --no-wind --rise 1.5 --gain 0.7205) at 275.0 s",
+    "curtain": "CURTAIN at 281.0 s: 4.5 s esin fade-in; -8 dB under the credits (from curtain 3.0-4.0 s; back up 23.5-25.5 s); plays to its composed end",
+    "credits": "takes/2026-12-10-ep1-master-theme/ep1-credits.wav at 284.5 s",
+    "master": "amix normalize=0, trimmed at 327.635 s; volume -0.6 dB (static); 44.1 kHz 16-bit; MP3 libmp3lame 192k"
+  },
+  "inputs": {
+    "takes/2026-12-10-v5-ep1-g/amphetamine-ep1.wav": "096dcbd952cd831a6a472f49d31c9fbc578d2071bb08ab98776d2882d8fa18d8",
+    "takes/2026-12-10-v5-stitch-g6/continuous.wav": "15cc2d0c8cc361a01f75d6300c7c0dc2ebaaed7bc1067faf60ff46a19809a994",
+    "takes/2026-12-10-ep1-master-theme/ep1-theme-bed-stem.wav": "358a731848436494fe38225298bad89024ea1c69d21a39d7920de73428b201e9",
+    "takes/2026-12-10-ep1-endings/coda-soft-beat-only.wav": "229058455b0807987c80e5d4cdfa46cd193f4943c108439764bfcd2613266b69",
+    "takes/2026-12-10-theme-regions/CURTAIN.wav": "d3dab1fe0e24ed3a06d35393248731fce0da672141ed7a25eea182c2880a5f55",
+    "takes/2026-12-10-ep1-master-theme/ep1-credits.wav": "253d2cb7ae4b6d33f3855e0a158bf6851852607088578a7fc3da9fefc3880487",
+    "takes/2026-12-10-theme-regions/BED.wav": "f3adb6c25ce0989d10064163910190e55d6e99814af50e7fac9f4d973155f3c4",
+    "takes/2026-12-10-ep1-credits-w/CREDITS-W-t02.wav": "1dbd65c37a51f4799e46305371fb9f84dab79ee4052fc43807bd6305bba664f7"
+  },
+  "outputs": {
+    "amphetamine-ep1-master.wav": "87dbd60dcbbf4513b8b47fdadc92cc204f64633a0eaa035af12cbcacb727b1e3",
+    "amphetamine-ep1.mp3": "49bcf2fd1f3e2794a94ebec88a9c6fc4995d5dda9d2a3036277d2fdd85edcae0",
+    "transcript.srt": "b6d3bd260fb10b4cb7ebee79d4f7b4e32fd974095cfd8e2a973cb3dd27523f70",
+    "transcript.txt": "c7cc4d904a01c1d8814c93659e51491513d79137b6b110a8b40f8ac179853b5a"
+  },
+  "verification": {
+    "1_integrated_lufs": "-16.0 (target -16)",
+    "1_true_peak": "-1.9 dBTP (target <= -1.0)",
+    "2_theme_stem_10s_around_They_say": "-91 dBFS max (silent from 105.7 s)",
+    "3_final_second": "-91 dBFS max (target <= -60; tail untouched)",
+    "4_previews": "takes/2026-12-10-theme-previews, takes/2026-12-10-ep1-demos-for-adrian, takes/2026-12-10-ep1-endings"
+  },
+  "length_s": 327.635
+}

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-09-v5-ghost-raid-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "40.33454",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:00.135707+00:00",
+      "file": "S2N-NEW-B-t01.wav",
+      "sha256": "beefdf63062a65bfff0b66b82a8e32021220279ff005157624875456f228cb81",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:02.066132+00:00",
+      "file": "S2N-NEW-B-t02.wav",
+      "sha256": "c8d2bc92a706bfd260753ecde0ec0cb806e221d3046c8cac87f7769a015bb650",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:04.160372+00:00",
+      "file": "S2N-NEW-B-t03.wav",
+      "sha256": "1645157d3a00b6b5d804cc326b748b1d76d8eae5187fb20d083256660fab1da2",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:06.773582+00:00",
+      "file": "S2N-NEW-B-t04.wav",
+      "sha256": "e1fac5572c272a4803db7dc6ccad01ce9c8a32d1bc61fa6e02b6c6419c0460c4",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:09.609012+00:00",
+      "file": "S2N-NEW-B-t05.wav",
+      "sha256": "cea7254274ac5e4edd42692a073cc29305c4073605267548b113cf6b3049938b",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:11.467277+00:00",
+      "file": "S2N-NEW-B-t06.wav",
+      "sha256": "99c940b70ed829448e7fa80f3c4cfb33962b5295e42782d51e008e42cf3ffeca",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:13.505505+00:00",
+      "file": "S2N-NEW-B-t07.wav",
+      "sha256": "a34b1763caf07fd619e0d0af2410bc07be70e05cf4e21519186a1cba7f12d926",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2N-NEW-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T15:53:16.435522+00:00",
+      "file": "S2N-NEW-B-t08.wav",
+      "sha256": "9d145329b123a9471ca7149c677968c6198bce70a1bf2c6774b583d156aa3117",
+      "input_bytes": 307,
+      "cost_usd_estimated": 0.00307,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "40.33454",
+    "package_balance": 250000
+  }
+}

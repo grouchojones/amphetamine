@@ -8,7 +8,7 @@ import argparse, datetime, hashlib, json
 from pathlib import Path
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
-import sfx, thunder, traffic
+import sfx, thunder, traffic, birds
 ROOT = Path(__file__).resolve().parent.parent; sr = 44100
 ap = argparse.ArgumentParser(); ap.add_argument("cues", type=Path); ap.add_argument("--label", required=True); a = ap.parse_args()
 C = json.loads(a.cues.read_text(encoding="utf-8")); H = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
@@ -74,7 +74,7 @@ for at, p in fx:
         "thud": lambda: thunder.strike(sr, db, rolls=thunder.THUD, body_lev=.5, crack_db=-6, seconds=12.0),
         "roll": lambda: thunder.roll(sr, db, **(p[4] if len(p) > 4 else {})),
         "boom": lambda: thunder.boom(sr, db, **(p[4] if len(p) > 4 else {})),
-         "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at), "doof_under": lambda: sfx.doof(sr, db, seconds=n / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0), **(p[4] if len(p) > 4 else {})), "click": lambda: sfx.click(sr, db), "door_slam": lambda: sfx.door_slam(sr, db), "heaven_door": lambda: sfx.heaven_door(sr, db), "sirens_arrive": lambda: sfx.sirens_arrive(sr, db, **(p[4] if len(p) > 4 else {})), "car_doors": lambda: sfx.car_doors(sr, db, **(p[4] if len(p) > 4 else {}))}.get(name)
+         "bird": lambda: birds.single(sr, db, **(p[4] if len(p) > 4 else {})), "chorus": lambda: birds.chorus(sr, db=db, **(p[4] if len(p) > 4 else {})), "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at), "doof_under": lambda: sfx.doof(sr, db, seconds=n / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0), **(p[4] if len(p) > 4 else {})), "click": lambda: sfx.click(sr, db), "door_slam": lambda: sfx.door_slam(sr, db), "heaven_door": lambda: sfx.heaven_door(sr, db), "sirens_arrive": lambda: sfx.sirens_arrive(sr, db, **(p[4] if len(p) > 4 else {})), "car_doors": lambda: sfx.car_doors(sr, db, **(p[4] if len(p) > 4 else {}))}.get(name)
     if x is None:   # a file: far-off voices
         y = rd(name); y = sosfilt(butter(2, (180, 1700), "band", fs=sr, output="sos"), y); y = y * 10 ** (db / 20) / act(y)
         Lr = int(1.6 * sr); irr = np.random.default_rng(7005).standard_normal((Lr, 2)) * np.exp(-np.arange(Lr) / sr * 2.6)[:, None]; irr /= np.sqrt((irr ** 2).sum(0))
@@ -95,6 +95,11 @@ if CO:               # the transition to the acknowledgments. In scene.wav only 
     wo = int(CO["wind_offset"] * sr); Wd = sf.read(ROOT / C["ambience"] / "stem-wind.wav")[0][wo:wo + nx + nw] * 10 ** (CO["wind_gain_db"] / 20)
     tw = np.arange(nx + nw) / sr; Wd = Wd * (np.clip(tw / (nx / sr), 0, 1) * np.clip(((nx + nw) / sr - tw) / CO["wind_fade"], 0, 1))[:, None]
     co = np.zeros((Lc, 2)); co[:len(D)] += D; co[nd:nd + len(Wd)] += Wd
+    BD = CO.get("bird")   # v5: silence after the blackout, then a single bird, close, held; then (doof: true) the doof and wind, or straight on
+    if BD:
+        bz = birds.single(sr, BD["db"], dist=BD.get("dist", .15), seed=BD.get("seed", 13), species="robin", phrases=BD.get("phrases", 2), pan=BD.get("pan", .3))
+        bz = np.concatenate([np.zeros((int(BD["silence"] * sr), 2)), bz, np.zeros((int(BD["hold"] * sr), 2))])
+        co = np.concatenate([bz, co]) if CO.get("doof", True) else bz; Lc = len(co)
     mix = np.concatenate([mix, co * C["gain"]]); S = np.concatenate([S, np.zeros((Lc, 2))])
 pk = float(np.abs(mix).max()); g = min(1, .97 / pk); mix *= g
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)

@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-08-v5-woman-spices",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "40.42924",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "WCS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the spices. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:42.603158+00:00",
+      "file": "WCS-t01.wav",
+      "sha256": "d75d7aeda3e96ad537a52afaaa0439860bdd347f89ed99712f084b7ac28da01d",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "WCS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the spices. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:44.669081+00:00",
+      "file": "WCS-t02.wav",
+      "sha256": "93f214e1b7e642abd1962281897d3507f1bf12ff665b227d6c9d0aa7d512e225",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "WCS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the spices. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:46.069647+00:00",
+      "file": "WCS-t03.wav",
+      "sha256": "38cc8d4af1a7e7cb64f2f19eb09f2cc71a225305871c9b23f4eed94112cc1b15",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "WCS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the spices. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:48.136563+00:00",
+      "file": "WCS-t04.wav",
+      "sha256": "3967bb59542579423f709ebccb7925ec0df484abb27a7bfaba71b603aba736ae",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "WCS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the spices. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:50.327050+00:00",
+      "file": "WCS-t05.wav",
+      "sha256": "d3d6d080d6bc47dbb328a64fd56139dcfb1e83e00a3518ee7c21ef5972ee99e9",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "WCS",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[playing at ordering on the phone, a little posh performance, amused, light] Chicken karma please. Light on the spices. How long will that be? A half-life?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:52.106323+00:00",
+      "file": "WCS-t06.wav",
+      "sha256": "ca3cfb9ae3f823bc1adc1ba9d7c374cfdd41b9b93568e8b5cd3440da40fd85e8",
+      "input_bytes": 155,
+      "cost_usd_estimated": 0.00155,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "40.42924",
+    "package_balance": 250000
+  }
+}

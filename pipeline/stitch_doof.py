@@ -14,16 +14,31 @@ ap = argparse.ArgumentParser(); ap.add_argument("base"); ap.add_argument("sectio
 ap.add_argument("--overlap", type=float, default=2.0, help="bed overlap at every join"); ap.add_argument("--label", required=True); a = ap.parse_args()
 J = lambda p: json.loads((ROOT / p / "manifest.json").read_text(encoding="utf-8")); H = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
 A, _ = sf.read(ROOT / a.base)
-import thunder
+import thunder, birds
 KW = lambda c: c[4] if len(c) > 4 else {}
 KEEP = {"siren_pass": lambda c: sfx.siren_pass(sr, c[3], **KW(c)), "buzz": lambda c: sfx.buzz(sr, c[3]),
-        "roll": lambda c: thunder.roll(sr, c[3], **KW(c)), "boom": lambda c: thunder.boom(sr, c[3], **KW(c)), "click": lambda c: sfx.click(sr, c[3]), "door_slam": lambda c: sfx.door_slam(sr, c[3]), "heaven_door": lambda c: sfx.heaven_door(sr, c[3]), "sirens_arrive": lambda c: sfx.sirens_arrive(sr, c[3], **KW(c)), "car_doors": lambda c: sfx.car_doors(sr, c[3], **KW(c))}   # other sfx a section may carry, re-made exactly
+        "roll": lambda c: thunder.roll(sr, c[3], **KW(c)), "boom": lambda c: thunder.boom(sr, c[3], **KW(c)), "click": lambda c: sfx.click(sr, c[3]), "door_slam": lambda c: sfx.door_slam(sr, c[3]), "heaven_door": lambda c: sfx.heaven_door(sr, c[3]), "sirens_arrive": lambda c: sfx.sirens_arrive(sr, c[3], **KW(c)), "car_doors": lambda c: sfx.car_doors(sr, c[3], **KW(c)),
+        "bird": lambda c: birds.single(sr, c[3], **KW(c)), "chorus": lambda c: birds.chorus(sr, db=c[3], **KW(c))}   # other sfx a section may carry, re-made exactly
+def snap(z, s, i0, w=int(.006 * sr)):   # at_s is rounded to 10 ms: find the effect's exact sample in the stem (i may be < 0: it began before the scene)
+    zz = z.mean(1) if z.ndim > 1 else z; ss = s.mean(1) if s.ndim > 1 else s; L = int(4 * sr); best, bi = None, i0
+    for i in range(i0 - w, i0 + w + 1):
+        j0 = max(0, -i); p = max(0, i); k = min(L, len(zz) - j0, len(ss) - p)
+        if k <= 0: continue
+        e = float(((ss[p:p + k] - zz[j0:j0 + k]) ** 2).sum())
+        if best is None or e < best: best, bi = e, i
+    return bi
 def nodoof(d):
     m = J(d); cs = [s["cue"] for s in m["sfx"]]; assert cs[0] in ("doof", "doof_under") and cs.count("doof") + cs.count("doof_under") == 1 and all(c in KEEP for c in cs[1:]), "stem-sfx: the doof plus only sfx in KEEP"
-    x, _ = sf.read(ROOT / d / "scene.wav"); s, _ = sf.read(ROOT / d / "stem-sfx.wav"); y = x - s
+    x, _ = sf.read(ROOT / d / "scene.wav"); s, _ = sf.read(ROOT / d / "stem-sfx.wav")
     cue = {c[1]: c for c in m["cues"]["cues"] if c[0] == "sfx"}
+    if cs[0] == "doof_under":   # v5: take out only the doof (re-made, snapped to the sample), so every other effect stays exactly as mixed
+        c = cue["doof_under"]; at = m["sfx"][0]["at_s"]; D = sfx.doof(sr, c[3], seconds=len(x) / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0), **KW(c)) * m["final_gain"]
+        i = snap(D, s, int(at * sr), w=500); j0 = max(0, -i); i = max(0, i); k = min(len(D) - j0, len(x) - i); y = x.copy(); y[i:i + k] -= D[j0:j0 + k]
+        r = s.copy(); r[i:i + k] -= D[j0:j0 + k]; q = slice(i, i + min(k, int(4 * sr)))
+        if ((r[q] ** 2).sum() / ((s[q] ** 2).sum() + 1e-20)) < 1e-4: return y, m   # else (another effect in the first 4 s): the older way below
+    y = x - s
     for p in m["sfx"][1:]:   # the stem held these too: put them back (synthesised, so identical to the mix's: residual -95 dB on 2j)
-        z = KEEP[p["cue"]](cue[p["cue"]]) * m["final_gain"]; i = int(p["at_s"] * sr); j0 = max(0, -i); i = max(i, 0); k = max(0, min(len(z) - j0, len(y) - i)); y[i:i + k] += z[j0:j0 + k]
+        z = KEEP[p["cue"]](cue[p["cue"]]) * m["final_gain"]; i = snap(z, s, int(p["at_s"] * sr)); j0 = max(0, -i); i = max(i, 0); k = max(0, min(len(z) - j0, len(y) - i)); y[i:i + k] += z[j0:j0 + k]
     return y, m
 S = [nodoof(d) for d in a.sections]; mb = S[0][1]
 assert mb["sfx"][0]["cue"] == "doof" and mb["cues"]["cues"][0][3] == -25 and all(m["cues"]["cues"][0][3] == -32 for _, m in S[1:])   # first: -25 at full, settles 7 dB; the rest: the settled level

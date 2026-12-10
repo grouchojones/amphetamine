@@ -1,181 +1,189 @@
 {
-  "status": "locked by the director, 2026-12-03: 'i'll keep that'; 'You know it.' after the lock, 'perfect improvement'",
-  "run": "takes/2026-12-03-s2f-mix-f",
-  "audio_sha256": "e6c5da8b8f7c435cdb0655aabe29919b75912cc37930664aa2a6d89e220b469d",
+  "run": "takes/2026-12-09-v5-s2f-mix-g",
+  "audio_sha256": "2ce77b748c2d97e81e39ab6a50a8d955874f7c49a11cf2b366fe9ad7fa8cc529",
   "cues": "direction/scene2f-cues.json",
-  "cues_sha256": "3011d0b1bf61786871b20e8bc4a2f8dfda1ceea03e0ce1ce3b19772a0eb267cf",
-  "built_by": "pipeline/build_s2b.py (the s2f command in its docstring, --units \"\": no Ghost lines), then the engineer's and director's changes by hand (see the cue file's _source)",
-  "lines": [
-    {
-      "voice": "M",
-      "file": "takes/2026-12-03-s2f-man-sherlock/MSH-t04.wav",
-      "sha256": "4e2aa5949e868b741d4a87db7725985a294c5a8a01b5637de1af4c3aba15ce7b",
-      "span_s": [
-        0.0,
-        1.08
-      ],
-      "at_s": 1.0,
-      "match": [
-        0,
-        2.5
-      ],
-      "offset_db": -1.19
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-03-s2f-man-sherlock/MSH-t04.wav",
-      "sha256": "4e2aa5949e868b741d4a87db7725985a294c5a8a01b5637de1af4c3aba15ce7b",
-      "span_s": [
-        1.08,
-        2.95
-      ],
-      "at_s": 2.98,
-      "match": [
-        0,
-        2.5
-      ],
-      "gap_before": 0.9
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        3.24,
-        5.54
-      ],
-      "at_s": 5.5
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        6.12,
-        15.22
-      ],
-      "at_s": 8.45
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        15.8,
-        17.86
-      ],
-      "at_s": 20.25
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        18.28,
-        19.22
-      ],
-      "at_s": 22.96
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        19.56,
-        21.3
-      ],
-      "at_s": 24.6
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-03-s2f-woman-deeper/WDM-t03.wav",
-      "sha256": "28860f8befa095ac8c2b963eb3a0eb09e71209e7f065a9a3c7cfb64ee1847a90",
-      "span_s": [
-        0.0,
-        3.85
-      ],
-      "at_s": 26.99,
-      "match": [
-        21.88,
-        26.1
-      ],
-      "offset_db": -1.5
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-03-s2f-man-care-b/MCA3-t02.wav",
-      "sha256": "913b48d42bd9f2b2257877ec5c2296d6b6fe9a36e06171003822df4832e50b8e",
-      "span_s": [
-        0.0,
-        7.19
-      ],
-      "at_s": 31.49,
-      "match": [
-        26.6,
-        32.1
-      ]
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        32.2,
-        37.62
-      ],
-      "at_s": 39.33
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        38.12,
-        39.38
-      ],
-      "at_s": 45.4
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-03-s2e-woman-hmph-b/WHM-t04.wav",
-      "sha256": "0c880df56992ae9a077ec275d8ac78e0a2742f5faa265d31fc7963f8baab1260",
-      "span_s": [
-        0.03,
-        0.36
-      ],
-      "at_s": 47.31,
-      "match": [
-        39.8,
-        40.98
-      ],
-      "offset_db": -2.0
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-03-s2f-x/X-t04.wav",
-      "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
-      "span_s": [
-        39.8,
-        40.98
-      ],
-      "at_s": 48.09,
-      "gap_before": 0.45
-    }
-  ],
-  "sfx": [
-    {
-      "cue": "doof_under",
-      "at_s": -5.5,
-      "db": -32
-    }
-  ],
-  "script": "script/Amphetamine v4.txt, [TAKE] 'So Sherlock, why's he not a ghost?' through 'Occam's razor.' and the Pause",
-  "superseded": [
-    "takes/2026-12-03-s2f-mix-a (pour clink read as a gong)",
-    "takes/2026-12-03-s2f-mix-b (director: beat before 'why's', sarcastic, pour incongruous, 'deeper meaning', hmph)",
-    "takes/2026-12-03-s2f-mix-c (director: added 'He might not be the first.')",
-    "takes/2026-12-03-s2f-mix-d (director: beat before 'Why did you say he was robbed?' slightly shorter)",
-    "takes/2026-12-03-s2f-mix-e (director after the lock: 'You know it.' for 'You know what I mean?')"
-  ],
-  "note": "sfx.pour stays in pipeline/sfx.py, unused: the director found it incongruous here."
+  "cues_sha256": "3ef55df5d7f3ec6acc8c9698cfbc52e09bfecbbb92e20123a9d76823b6830f1c",
+  "script": "script/Amphetamine_v5_audio.md",
+  "status": "locked v5, director 2026-12-10: 'perfect. a long haul but worth it.'",
+  "previous": {
+    "status": "locked by the director, 2026-12-03: 'i'll keep that'; 'You know it.' after the lock, 'perfect improvement'",
+    "run": "takes/2026-12-03-s2f-mix-f",
+    "audio_sha256": "e6c5da8b8f7c435cdb0655aabe29919b75912cc37930664aa2a6d89e220b469d",
+    "cues": "direction/scene2f-cues.json",
+    "cues_sha256": "3011d0b1bf61786871b20e8bc4a2f8dfda1ceea03e0ce1ce3b19772a0eb267cf",
+    "built_by": "pipeline/build_s2b.py (the s2f command in its docstring, --units \"\": no Ghost lines), then the engineer's and director's changes by hand (see the cue file's _source)",
+    "lines": [
+      {
+        "voice": "M",
+        "file": "takes/2026-12-03-s2f-man-sherlock/MSH-t04.wav",
+        "sha256": "4e2aa5949e868b741d4a87db7725985a294c5a8a01b5637de1af4c3aba15ce7b",
+        "span_s": [
+          0.0,
+          1.08
+        ],
+        "at_s": 1.0,
+        "match": [
+          0,
+          2.5
+        ],
+        "offset_db": -1.19
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-03-s2f-man-sherlock/MSH-t04.wav",
+        "sha256": "4e2aa5949e868b741d4a87db7725985a294c5a8a01b5637de1af4c3aba15ce7b",
+        "span_s": [
+          1.08,
+          2.95
+        ],
+        "at_s": 2.98,
+        "match": [
+          0,
+          2.5
+        ],
+        "gap_before": 0.9
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          3.24,
+          5.54
+        ],
+        "at_s": 5.5
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          6.12,
+          15.22
+        ],
+        "at_s": 8.45
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          15.8,
+          17.86
+        ],
+        "at_s": 20.25
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          18.28,
+          19.22
+        ],
+        "at_s": 22.96
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          19.56,
+          21.3
+        ],
+        "at_s": 24.6
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-03-s2f-woman-deeper/WDM-t03.wav",
+        "sha256": "28860f8befa095ac8c2b963eb3a0eb09e71209e7f065a9a3c7cfb64ee1847a90",
+        "span_s": [
+          0.0,
+          3.85
+        ],
+        "at_s": 26.99,
+        "match": [
+          21.88,
+          26.1
+        ],
+        "offset_db": -1.5
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-03-s2f-man-care-b/MCA3-t02.wav",
+        "sha256": "913b48d42bd9f2b2257877ec5c2296d6b6fe9a36e06171003822df4832e50b8e",
+        "span_s": [
+          0.0,
+          7.19
+        ],
+        "at_s": 31.49,
+        "match": [
+          26.6,
+          32.1
+        ]
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          32.2,
+          37.62
+        ],
+        "at_s": 39.33
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          38.12,
+          39.38
+        ],
+        "at_s": 45.4
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-03-s2e-woman-hmph-b/WHM-t04.wav",
+        "sha256": "0c880df56992ae9a077ec275d8ac78e0a2742f5faa265d31fc7963f8baab1260",
+        "span_s": [
+          0.03,
+          0.36
+        ],
+        "at_s": 47.31,
+        "match": [
+          39.8,
+          40.98
+        ],
+        "offset_db": -2.0
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-03-s2f-x/X-t04.wav",
+        "sha256": "be6ca2606c9ce8af03e8d6d4c5bd79d8eda8c62b1c37b05801bb2e7237aa657b",
+        "span_s": [
+          39.8,
+          40.98
+        ],
+        "at_s": 48.09,
+        "gap_before": 0.45
+      }
+    ],
+    "sfx": [
+      {
+        "cue": "doof_under",
+        "at_s": -5.5,
+        "db": -32
+      }
+    ],
+    "script": "script/Amphetamine v4.txt, [TAKE] 'So Sherlock, why's he not a ghost?' through 'Occam's razor.' and the Pause",
+    "superseded": [
+      "takes/2026-12-03-s2f-mix-a (pour clink read as a gong)",
+      "takes/2026-12-03-s2f-mix-b (director: beat before 'why's', sarcastic, pour incongruous, 'deeper meaning', hmph)",
+      "takes/2026-12-03-s2f-mix-c (director: added 'He might not be the first.')",
+      "takes/2026-12-03-s2f-mix-d (director: beat before 'Why did you say he was robbed?' slightly shorter)",
+      "takes/2026-12-03-s2f-mix-e (director after the lock: 'You know it.' for 'You know what I mean?')"
+    ],
+    "note": "sfx.pour stays in pipeline/sfx.py, unused: the director found it incongruous here."
+  }
 }

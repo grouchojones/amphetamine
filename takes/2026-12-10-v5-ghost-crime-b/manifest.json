@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-10-v5-ghost-crime-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "39.84712",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:40.010841+00:00",
+      "file": "S2N-CRIME-B-t01.wav",
+      "sha256": "54aac2851560f26abc2ade0b5748f01a9d090bd50c6063d3db686e70169ddd76",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:41.361522+00:00",
+      "file": "S2N-CRIME-B-t02.wav",
+      "sha256": "6d96d1938c08bb2e24c05201b910f602cef98bd45220eaea9bee5fb3b8df42b4",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:42.285731+00:00",
+      "file": "S2N-CRIME-B-t03.wav",
+      "sha256": "fd28212ddc6e00a5fc4635fffdf1118174a498356ea3d0f6f86d990a9fa3d388",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:43.396982+00:00",
+      "file": "S2N-CRIME-B-t04.wav",
+      "sha256": "acf1bdd6d16a3c7f74aba8ce668ce7d2b5efe0257b8a46f2ce963fd50b056fce",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:44.219452+00:00",
+      "file": "S2N-CRIME-B-t05.wav",
+      "sha256": "79336ab405ced93fbe9df6e9fb48b241c4e969bea95ccf582de56a603f731bb2",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:44.988593+00:00",
+      "file": "S2N-CRIME-B-t06.wav",
+      "sha256": "fbf32550a04ef420fd15321c138b627953e57891ccbee54eeab41c57ba632ebc",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:45.755383+00:00",
+      "file": "S2N-CRIME-B-t07.wav",
+      "sha256": "9ac551b72b4c215269bacf092d3cc36bfdc33726fde3220311d1e9646a531a9b",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2N-CRIME-B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [downbeat, unsure, a flat statement, the voice falling at the end, no question lift] <soft>So,</soft> [short pause] <soft>you're organised crime.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:19:46.441394+00:00",
+      "file": "S2N-CRIME-B-t08.wav",
+      "sha256": "fe1e5b19f24c92f2e533846f194c8b70287fbf7002dca25d15850d745878f41b",
+      "input_bytes": 223,
+      "cost_usd_estimated": 0.00223,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "39.84712",
+    "package_balance": 250000
+  }
+}

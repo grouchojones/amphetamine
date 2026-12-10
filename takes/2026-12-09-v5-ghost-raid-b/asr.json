@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-NEW-B-t01.wav": {
+      "duration": 8.034125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bdecca16-9aa1-44bb-95c7-0719cf708e73",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "light"
+        },
+        {
+          "end": 2.96,
+          "start": 2.48,
+          "text": "One"
+        },
+        {
+          "end": 4.0,
+          "start": 3.52,
+          "text": "one"
+        },
+        {
+          "end": 4.96,
+          "start": 4.4,
+          "text": "two"
+        },
+        {
+          "end": 6.0,
+          "start": 5.44,
+          "text": "three"
+        },
+        {
+          "end": 7.2,
+          "start": 6.48,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    },
+    "S2N-NEW-B-t02.wav": {
+      "duration": 7.8948125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "27f59c19-8d97-44cc-8494-292b9eb46e1e",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "light"
+        },
+        {
+          "end": 2.64,
+          "start": 2.16,
+          "text": "One"
+        },
+        {
+          "end": 3.76,
+          "start": 3.2,
+          "text": "one"
+        },
+        {
+          "end": 4.8,
+          "start": 4.32,
+          "text": "two"
+        },
+        {
+          "end": 5.92,
+          "start": 5.28,
+          "text": "three"
+        },
+        {
+          "end": 7.12,
+          "start": 6.4,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    },
+    "S2N-NEW-B-t03.wav": {
+      "duration": 7.4304375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5b895deb-4bd2-4d4b-9450-4a04b5a440ff",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "light"
+        },
+        {
+          "end": 2.8,
+          "start": 2.08,
+          "text": "One"
+        },
+        {
+          "end": 3.52,
+          "start": 2.88,
+          "text": "one"
+        },
+        {
+          "end": 4.56,
+          "start": 4.0,
+          "text": "two"
+        },
+        {
+          "end": 5.44,
+          "start": 4.72,
+          "text": "three"
+        },
+        {
+          "end": 6.4,
+          "start": 5.76,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    },
+    "S2N-NEW-B-t04.wav": {
+      "duration": 8.8700625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b24c925b-ea26-46ce-b63a-06863b04e0ef",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "light"
+        },
+        {
+          "end": 2.72,
+          "start": 2.24,
+          "text": "One"
+        },
+        {
+          "end": 4.0,
+          "start": 3.44,
+          "text": "one"
+        },
+        {
+          "end": 5.28,
+          "start": 4.72,
+          "text": "two"
+        },
+        {
+          "end": 6.56,
+          "start": 5.92,
+          "text": "three"
+        },
+        {
+          "end": 8.0,
+          "start": 7.36,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    },
+    "S2N-NEW-B-t05.wav": {
+      "duration": 7.8948125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ee69304a-e480-4578-b16a-77c29b7d1c65",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "light"
+        },
+        {
+          "end": 3.04,
+          "start": 2.48,
+          "text": "One"
+        },
+        {
+          "end": 4.08,
+          "start": 3.44,
+          "text": "one"
+        },
+        {
+          "end": 5.12,
+          "start": 4.56,
+          "text": "two"
+        },
+        {
+          "end": 6.16,
+          "start": 5.52,
+          "text": "three"
+        },
+        {
+          "end": 7.28,
+          "start": 6.56,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    },
+    "S2N-NEW-B-t06.wav": {
+      "duration": 9.9381875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8ee7d92c-5f5a-4dd3-945a-05edb9ed4763",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "light"
+        },
+        {
+          "end": 3.2,
+          "start": 2.64,
+          "text": "One"
+        },
+        {
+          "end": 4.64,
+          "start": 4.16,
+          "text": "one"
+        },
+        {
+          "end": 6.16,
+          "start": 5.6,
+          "text": "two"
+        },
+        {
+          "end": 7.68,
+          "start": 7.04,
+          "text": "three"
+        },
+        {
+          "end": 9.28,
+          "start": 8.56,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    },
+    "S2N-NEW-B-t07.wav": {
+      "duration": 8.73075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "57c8dd54-37d9-4f45-938b-ee392771f15a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "light"
+        },
+        {
+          "end": 2.72,
+          "start": 2.16,
+          "text": "One"
+        },
+        {
+          "end": 3.92,
+          "start": 3.36,
+          "text": "one"
+        },
+        {
+          "end": 5.36,
+          "start": 4.72,
+          "text": "two"
+        },
+        {
+          "end": 6.64,
+          "start": 5.92,
+          "text": "three"
+        },
+        {
+          "end": 8.0,
+          "start": 7.2,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    },
+    "S2N-NEW-B-t08.wav": {
+      "duration": 8.4985625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9d27e654-1b96-4fde-a6ce-72825fea2968",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "light"
+        },
+        {
+          "end": 2.64,
+          "start": 2.16,
+          "text": "One"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "one"
+        },
+        {
+          "end": 5.04,
+          "start": 4.48,
+          "text": "two"
+        },
+        {
+          "end": 6.24,
+          "start": 5.6,
+          "text": "three"
+        },
+        {
+          "end": 7.36,
+          "start": 6.72,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly light. One, one, two, three, five."
+    }
+  }
+}

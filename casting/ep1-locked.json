@@ -1,12 +1,34 @@
 {
   "episode": 1,
-  "run": "takes/2026-12-06-ep1-d",
-  "mp3_sha256": "55d7bad13643b13fcc54e00c34c24cc99130e0890d3e2f96e55781c2f3634165",
-  "source": "takes/2026-12-06-stitch-x",
-  "cut_s": [
-    0,
-    236.05
-  ],
-  "transcript": "takes/2026-12-06-ep1-d/transcript.srt (direction/ep1-transcript.json)",
-  "note": "director 2026-12-06: 'i'll keep that'. Replaces ep1-a."
+  "run": "takes/2026-12-10-ep1-master-theme-b",
+  "mp3_sha256": "49bcf2fd1f3e2794a94ebec88a9c6fc4995d5dda9d2a3036277d2fdd85edcae0",
+  "master_sha256": "87dbd60dcbbf4513b8b47fdadc92cc204f64633a0eaa035af12cbcacb727b1e3",
+  "source_play": "takes/2026-12-10-v5-stitch-x6",
+  "length_s": 327.635,
+  "transcript": "takes/2026-12-10-ep1-master-theme-b/transcript.srt (direction/ep1-transcript.json)",
+  "status": "locked, director 2026-12-10: demo E 'good, let's mix that in'; ending C3 'that's a keeper. can u mix episode 1 now?'",
+  "previous": {
+    "episode": 1,
+    "run": "takes/2026-12-10-v5-ep1",
+    "mp3_sha256": "46819c78f58cf4efd7be9c8298168d346be0cb539ba066f0e2673103c89dfebe",
+    "source": "takes/2026-12-10-v5-stitch-x",
+    "cut_s": [
+      0,
+      239.12
+    ],
+    "transcript": "takes/2026-12-10-v5-ep1/transcript.srt (direction/ep1-transcript.json)",
+    "status": "locked v5, director 2026-12-10: 'perfect. a long haul but worth it.'",
+    "previous": {
+      "episode": 1,
+      "run": "takes/2026-12-06-ep1-d",
+      "mp3_sha256": "55d7bad13643b13fcc54e00c34c24cc99130e0890d3e2f96e55781c2f3634165",
+      "source": "takes/2026-12-06-stitch-x",
+      "cut_s": [
+        0,
+        236.05
+      ],
+      "transcript": "takes/2026-12-06-ep1-d/transcript.srt (direction/ep1-transcript.json)",
+      "note": "director 2026-12-06: 'i'll keep that'. Replaces ep1-a."
+    }
+  }
 }

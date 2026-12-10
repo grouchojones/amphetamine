@@ -1,0 +1,1055 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "CREDITS-W-t01.wav": {
+      "duration": 17.693625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "69e74dae-d03a-4181-8531-31c059a60836",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "Words"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "by"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "Groucho"
+        },
+        {
+          "end": 3.12,
+          "start": 2.56,
+          "text": "Jones"
+        },
+        {
+          "end": 4.4,
+          "start": 3.92,
+          "text": "Original"
+        },
+        {
+          "end": 4.88,
+          "start": 4.4,
+          "text": "music"
+        },
+        {
+          "end": 5.04,
+          "start": 4.88,
+          "text": "by"
+        },
+        {
+          "end": 5.44,
+          "start": 5.04,
+          "text": "Liminal"
+        },
+        {
+          "end": 6.16,
+          "start": 5.44,
+          "text": "Distance"
+        },
+        {
+          "end": 7.44,
+          "start": 6.88,
+          "text": "Synthetic"
+        },
+        {
+          "end": 8.0,
+          "start": 7.44,
+          "text": "voices"
+        },
+        {
+          "end": 8.16,
+          "start": 8.0,
+          "text": "by"
+        },
+        {
+          "end": 8.56,
+          "start": 8.16,
+          "text": "Fish"
+        },
+        {
+          "end": 9.2,
+          "start": 8.64,
+          "text": "Audio"
+        },
+        {
+          "end": 10.08,
+          "start": 10.0,
+          "text": "The"
+        },
+        {
+          "end": 10.48,
+          "start": 10.08,
+          "text": "voice"
+        },
+        {
+          "end": 10.56,
+          "start": 10.48,
+          "text": "of"
+        },
+        {
+          "end": 10.64,
+          "start": 10.56,
+          "text": "the"
+        },
+        {
+          "end": 11.12,
+          "start": 10.64,
+          "text": "ghost"
+        },
+        {
+          "end": 11.28,
+          "start": 11.12,
+          "text": "is"
+        },
+        {
+          "end": 11.76,
+          "start": 11.28,
+          "text": "cloned"
+        },
+        {
+          "end": 11.92,
+          "start": 11.76,
+          "text": "from"
+        },
+        {
+          "end": 12.0,
+          "start": 11.92,
+          "text": "the"
+        },
+        {
+          "end": 12.64,
+          "start": 12.0,
+          "text": "author's"
+        },
+        {
+          "end": 13.84,
+          "start": 13.44,
+          "text": "Audio"
+        },
+        {
+          "end": 14.32,
+          "start": 13.84,
+          "text": "mixing"
+        },
+        {
+          "end": 14.48,
+          "start": 14.32,
+          "text": "by"
+        },
+        {
+          "end": 14.96,
+          "start": 14.48,
+          "text": "Claude"
+        },
+        {
+          "end": 15.44,
+          "start": 14.96,
+          "text": "Code"
+        },
+        {
+          "end": 16.48,
+          "start": 16.08,
+          "text": "Written"
+        },
+        {
+          "end": 16.64,
+          "start": 16.48,
+          "text": "in"
+        },
+        {
+          "end": 17.28,
+          "start": 16.64,
+          "text": "Python"
+        }
+      ],
+      "text": "Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Synthetic voices by Fish Audio. The voice of the ghost is cloned from the author's. Audio mixing by Claude Code. Written in Python."
+    },
+    "CREDITS-W-t02.wav": {
+      "duration": 17.415,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ca387412-b7af-4f98-8b71-db429db97e78",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "Words"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "by"
+        },
+        {
+          "end": 2.72,
+          "start": 2.16,
+          "text": "Groucho"
+        },
+        {
+          "end": 3.28,
+          "start": 2.72,
+          "text": "Jones"
+        },
+        {
+          "end": 4.4,
+          "start": 3.92,
+          "text": "Original"
+        },
+        {
+          "end": 4.88,
+          "start": 4.4,
+          "text": "music"
+        },
+        {
+          "end": 5.04,
+          "start": 4.96,
+          "text": "by"
+        },
+        {
+          "end": 5.52,
+          "start": 5.04,
+          "text": "Liminal"
+        },
+        {
+          "end": 6.16,
+          "start": 5.52,
+          "text": "Distance"
+        },
+        {
+          "end": 7.36,
+          "start": 6.72,
+          "text": "Synthetic"
+        },
+        {
+          "end": 7.92,
+          "start": 7.36,
+          "text": "voices"
+        },
+        {
+          "end": 8.08,
+          "start": 7.92,
+          "text": "by"
+        },
+        {
+          "end": 8.48,
+          "start": 8.08,
+          "text": "Fish"
+        },
+        {
+          "end": 9.12,
+          "start": 8.56,
+          "text": "Audio"
+        },
+        {
+          "end": 9.92,
+          "start": 9.84,
+          "text": "The"
+        },
+        {
+          "end": 10.24,
+          "start": 9.92,
+          "text": "voice"
+        },
+        {
+          "end": 10.4,
+          "start": 10.24,
+          "text": "of"
+        },
+        {
+          "end": 10.4,
+          "start": 10.4,
+          "text": "the"
+        },
+        {
+          "end": 10.88,
+          "start": 10.4,
+          "text": "ghost"
+        },
+        {
+          "end": 11.04,
+          "start": 10.96,
+          "text": "is"
+        },
+        {
+          "end": 11.6,
+          "start": 11.04,
+          "text": "cloned"
+        },
+        {
+          "end": 11.76,
+          "start": 11.6,
+          "text": "from"
+        },
+        {
+          "end": 11.84,
+          "start": 11.76,
+          "text": "the"
+        },
+        {
+          "end": 12.48,
+          "start": 11.84,
+          "text": "author's"
+        },
+        {
+          "end": 13.52,
+          "start": 13.12,
+          "text": "Audio"
+        },
+        {
+          "end": 14.0,
+          "start": 13.52,
+          "text": "mixing"
+        },
+        {
+          "end": 14.16,
+          "start": 14.0,
+          "text": "by"
+        },
+        {
+          "end": 14.64,
+          "start": 14.16,
+          "text": "Claude"
+        },
+        {
+          "end": 15.2,
+          "start": 14.64,
+          "text": "Code"
+        },
+        {
+          "end": 16.08,
+          "start": 15.6,
+          "text": "Written"
+        },
+        {
+          "end": 16.32,
+          "start": 16.16,
+          "text": "in"
+        },
+        {
+          "end": 16.96,
+          "start": 16.32,
+          "text": "Python"
+        }
+      ],
+      "text": "Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Synthetic voices by Fish Audio. The voice of the ghost is cloned from the author's. Audio mixing by Claude Code. Written in Python."
+    },
+    "CREDITS-W-t03.wav": {
+      "duration": 16.7648125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b3fd4ed8-39f1-4c88-ba8e-1022d4164c71",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "Words"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "by"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "Groucho"
+        },
+        {
+          "end": 3.28,
+          "start": 2.64,
+          "text": "Jones"
+        },
+        {
+          "end": 4.16,
+          "start": 3.68,
+          "text": "Original"
+        },
+        {
+          "end": 4.64,
+          "start": 4.16,
+          "text": "music"
+        },
+        {
+          "end": 4.8,
+          "start": 4.64,
+          "text": "by"
+        },
+        {
+          "end": 5.2,
+          "start": 4.8,
+          "text": "Liminal"
+        },
+        {
+          "end": 5.92,
+          "start": 5.2,
+          "text": "Distance"
+        },
+        {
+          "end": 6.96,
+          "start": 6.32,
+          "text": "Synthetic"
+        },
+        {
+          "end": 7.52,
+          "start": 6.96,
+          "text": "voices"
+        },
+        {
+          "end": 7.68,
+          "start": 7.52,
+          "text": "by"
+        },
+        {
+          "end": 8.08,
+          "start": 7.68,
+          "text": "Fish"
+        },
+        {
+          "end": 8.64,
+          "start": 8.08,
+          "text": "Audio"
+        },
+        {
+          "end": 9.28,
+          "start": 9.2,
+          "text": "The"
+        },
+        {
+          "end": 9.68,
+          "start": 9.28,
+          "text": "voice"
+        },
+        {
+          "end": 9.76,
+          "start": 9.68,
+          "text": "of"
+        },
+        {
+          "end": 9.84,
+          "start": 9.76,
+          "text": "the"
+        },
+        {
+          "end": 10.32,
+          "start": 9.84,
+          "text": "ghost"
+        },
+        {
+          "end": 10.48,
+          "start": 10.32,
+          "text": "is"
+        },
+        {
+          "end": 11.04,
+          "start": 10.48,
+          "text": "cloned"
+        },
+        {
+          "end": 11.2,
+          "start": 11.04,
+          "text": "from"
+        },
+        {
+          "end": 11.28,
+          "start": 11.2,
+          "text": "the"
+        },
+        {
+          "end": 11.92,
+          "start": 11.28,
+          "text": "author's"
+        },
+        {
+          "end": 12.96,
+          "start": 12.48,
+          "text": "Audio"
+        },
+        {
+          "end": 13.44,
+          "start": 12.96,
+          "text": "mixing"
+        },
+        {
+          "end": 13.6,
+          "start": 13.44,
+          "text": "by"
+        },
+        {
+          "end": 14.16,
+          "start": 13.6,
+          "text": "Claude"
+        },
+        {
+          "end": 14.64,
+          "start": 14.16,
+          "text": "Code"
+        },
+        {
+          "end": 15.52,
+          "start": 15.04,
+          "text": "Written"
+        },
+        {
+          "end": 15.76,
+          "start": 15.6,
+          "text": "in"
+        },
+        {
+          "end": 16.4,
+          "start": 15.76,
+          "text": "Python"
+        }
+      ],
+      "text": "Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Synthetic voices by Fish Audio. The voice of the ghost is cloned from the author's. Audio mixing by Claude Code. Written in Python."
+    },
+    "CREDITS-W-t04.wav": {
+      "duration": 18.065125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bc953996-fde1-43f5-a1f8-9d96f873b380",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 2.0,
+          "start": 1.6,
+          "text": "Words"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "by"
+        },
+        {
+          "end": 2.8,
+          "start": 2.24,
+          "text": "Groucho"
+        },
+        {
+          "end": 3.44,
+          "start": 2.8,
+          "text": "Jones"
+        },
+        {
+          "end": 4.48,
+          "start": 4.0,
+          "text": "Original"
+        },
+        {
+          "end": 4.96,
+          "start": 4.48,
+          "text": "music"
+        },
+        {
+          "end": 5.12,
+          "start": 4.96,
+          "text": "by"
+        },
+        {
+          "end": 5.6,
+          "start": 5.12,
+          "text": "Liminal"
+        },
+        {
+          "end": 6.4,
+          "start": 5.6,
+          "text": "Distance"
+        },
+        {
+          "end": 7.52,
+          "start": 6.88,
+          "text": "Synthetic"
+        },
+        {
+          "end": 8.16,
+          "start": 7.52,
+          "text": "voices"
+        },
+        {
+          "end": 8.32,
+          "start": 8.16,
+          "text": "by"
+        },
+        {
+          "end": 8.8,
+          "start": 8.32,
+          "text": "Fish"
+        },
+        {
+          "end": 9.44,
+          "start": 8.88,
+          "text": "Audio"
+        },
+        {
+          "end": 10.08,
+          "start": 10.0,
+          "text": "The"
+        },
+        {
+          "end": 10.48,
+          "start": 10.08,
+          "text": "voice"
+        },
+        {
+          "end": 10.64,
+          "start": 10.48,
+          "text": "of"
+        },
+        {
+          "end": 10.72,
+          "start": 10.64,
+          "text": "the"
+        },
+        {
+          "end": 11.2,
+          "start": 10.72,
+          "text": "ghost"
+        },
+        {
+          "end": 11.36,
+          "start": 11.2,
+          "text": "is"
+        },
+        {
+          "end": 12.0,
+          "start": 11.36,
+          "text": "cloned"
+        },
+        {
+          "end": 12.24,
+          "start": 12.0,
+          "text": "from"
+        },
+        {
+          "end": 12.32,
+          "start": 12.24,
+          "text": "the"
+        },
+        {
+          "end": 12.96,
+          "start": 12.32,
+          "text": "author's"
+        },
+        {
+          "end": 14.0,
+          "start": 13.6,
+          "text": "Audio"
+        },
+        {
+          "end": 14.56,
+          "start": 14.0,
+          "text": "mixing"
+        },
+        {
+          "end": 14.72,
+          "start": 14.56,
+          "text": "by"
+        },
+        {
+          "end": 15.28,
+          "start": 14.72,
+          "text": "Claude"
+        },
+        {
+          "end": 15.84,
+          "start": 15.28,
+          "text": "Code"
+        },
+        {
+          "end": 16.8,
+          "start": 16.24,
+          "text": "Written"
+        },
+        {
+          "end": 17.04,
+          "start": 16.88,
+          "text": "in"
+        },
+        {
+          "end": 17.68,
+          "start": 17.04,
+          "text": "Python"
+        }
+      ],
+      "text": "Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Synthetic voices by Fish Audio. The voice of the ghost is cloned from the author's. Audio mixing by Claude Code. Written in Python."
+    },
+    "CREDITS-W-t05.wav": {
+      "duration": 17.7400625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "09710cbb-1096-41a4-8b93-049cc29b0064",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "Words"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "by"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "Groucho"
+        },
+        {
+          "end": 3.12,
+          "start": 2.56,
+          "text": "Jones"
+        },
+        {
+          "end": 4.24,
+          "start": 3.84,
+          "text": "Original"
+        },
+        {
+          "end": 4.64,
+          "start": 4.24,
+          "text": "music"
+        },
+        {
+          "end": 4.8,
+          "start": 4.72,
+          "text": "by"
+        },
+        {
+          "end": 5.2,
+          "start": 4.8,
+          "text": "Liminal"
+        },
+        {
+          "end": 5.84,
+          "start": 5.2,
+          "text": "Distance"
+        },
+        {
+          "end": 7.2,
+          "start": 6.56,
+          "text": "Synthetic"
+        },
+        {
+          "end": 7.68,
+          "start": 7.2,
+          "text": "voices"
+        },
+        {
+          "end": 7.84,
+          "start": 7.68,
+          "text": "by"
+        },
+        {
+          "end": 8.24,
+          "start": 7.84,
+          "text": "Fish"
+        },
+        {
+          "end": 8.72,
+          "start": 8.24,
+          "text": "Audio"
+        },
+        {
+          "end": 9.76,
+          "start": 9.76,
+          "text": "The"
+        },
+        {
+          "end": 10.08,
+          "start": 9.76,
+          "text": "voice"
+        },
+        {
+          "end": 10.24,
+          "start": 10.08,
+          "text": "of"
+        },
+        {
+          "end": 10.24,
+          "start": 10.24,
+          "text": "the"
+        },
+        {
+          "end": 10.72,
+          "start": 10.24,
+          "text": "ghost"
+        },
+        {
+          "end": 10.88,
+          "start": 10.72,
+          "text": "is"
+        },
+        {
+          "end": 11.36,
+          "start": 10.88,
+          "text": "cloned"
+        },
+        {
+          "end": 11.52,
+          "start": 11.36,
+          "text": "from"
+        },
+        {
+          "end": 11.6,
+          "start": 11.52,
+          "text": "the"
+        },
+        {
+          "end": 12.16,
+          "start": 11.6,
+          "text": "author's"
+        },
+        {
+          "end": 13.52,
+          "start": 13.2,
+          "text": "Audio"
+        },
+        {
+          "end": 14.08,
+          "start": 13.6,
+          "text": "mixing"
+        },
+        {
+          "end": 14.24,
+          "start": 14.08,
+          "text": "by"
+        },
+        {
+          "end": 14.72,
+          "start": 14.24,
+          "text": "Claude"
+        },
+        {
+          "end": 15.12,
+          "start": 14.72,
+          "text": "Code"
+        },
+        {
+          "end": 16.24,
+          "start": 15.84,
+          "text": "Written"
+        },
+        {
+          "end": 16.4,
+          "start": 16.32,
+          "text": "in"
+        },
+        {
+          "end": 17.04,
+          "start": 16.4,
+          "text": "Python"
+        }
+      ],
+      "text": "Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Synthetic voices by Fish Audio. The voice of the ghost is cloned from the author's. Audio mixing by Claude Code. Written in Python."
+    },
+    "CREDITS-W-t06.wav": {
+      "duration": 18.3438125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "84068bfc-9454-4bc1-a528-cf6b88d4ec55",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 2.24,
+          "start": 1.84,
+          "text": "Words"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "by"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "Groucho"
+        },
+        {
+          "end": 3.6,
+          "start": 2.96,
+          "text": "Jones"
+        },
+        {
+          "end": 4.72,
+          "start": 4.24,
+          "text": "Original"
+        },
+        {
+          "end": 5.2,
+          "start": 4.72,
+          "text": "music"
+        },
+        {
+          "end": 5.44,
+          "start": 5.28,
+          "text": "by"
+        },
+        {
+          "end": 5.84,
+          "start": 5.44,
+          "text": "Liminal"
+        },
+        {
+          "end": 6.64,
+          "start": 5.84,
+          "text": "Distance"
+        },
+        {
+          "end": 7.84,
+          "start": 7.2,
+          "text": "Synthetic"
+        },
+        {
+          "end": 8.32,
+          "start": 7.84,
+          "text": "voices"
+        },
+        {
+          "end": 8.56,
+          "start": 8.32,
+          "text": "by"
+        },
+        {
+          "end": 8.96,
+          "start": 8.56,
+          "text": "Fish"
+        },
+        {
+          "end": 9.6,
+          "start": 9.04,
+          "text": "Audio"
+        },
+        {
+          "end": 10.32,
+          "start": 10.24,
+          "text": "The"
+        },
+        {
+          "end": 10.64,
+          "start": 10.32,
+          "text": "voice"
+        },
+        {
+          "end": 10.8,
+          "start": 10.64,
+          "text": "of"
+        },
+        {
+          "end": 10.88,
+          "start": 10.8,
+          "text": "the"
+        },
+        {
+          "end": 11.36,
+          "start": 10.88,
+          "text": "ghost"
+        },
+        {
+          "end": 11.52,
+          "start": 11.36,
+          "text": "is"
+        },
+        {
+          "end": 12.0,
+          "start": 11.52,
+          "text": "cloned"
+        },
+        {
+          "end": 12.16,
+          "start": 12.0,
+          "text": "from"
+        },
+        {
+          "end": 12.32,
+          "start": 12.16,
+          "text": "the"
+        },
+        {
+          "end": 12.96,
+          "start": 12.32,
+          "text": "author's"
+        },
+        {
+          "end": 14.16,
+          "start": 13.76,
+          "text": "Audio"
+        },
+        {
+          "end": 14.64,
+          "start": 14.16,
+          "text": "mixing"
+        },
+        {
+          "end": 14.88,
+          "start": 14.64,
+          "text": "by"
+        },
+        {
+          "end": 15.36,
+          "start": 14.88,
+          "text": "Claude"
+        },
+        {
+          "end": 15.92,
+          "start": 15.36,
+          "text": "Code"
+        },
+        {
+          "end": 17.04,
+          "start": 16.56,
+          "text": "Written"
+        },
+        {
+          "end": 17.28,
+          "start": 17.12,
+          "text": "in"
+        },
+        {
+          "end": 17.92,
+          "start": 17.28,
+          "text": "Python"
+        }
+      ],
+      "text": "Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Synthetic voices by Fish Audio. The voice of the ghost is cloned from the author's. Audio mixing by Claude Code. Written in Python."
+    }
+  }
+}

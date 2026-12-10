@@ -1,0 +1,34 @@
+{
+  "run": "2026-12-10-v5-stitch-d4",
+  "tool": "pipeline/stitch.py",
+  "tool_sha256": "47e768d8307f1f1cf808a735ef2fb4ce342b2433b76c29e731f29ae04cedbe2a",
+  "args": {
+    "label": "v5-stitch-d4",
+    "gap": 2.0,
+    "entrance": "takes/2026-12-02-entrance-d",
+    "entrance_beats": 3,
+    "scene1": "takes/2026-12-08-v5-scene1-ad",
+    "opening": "takes/2026-12-10-ep1-opening-e",
+    "rough": "takes/2026-12-10-ep1-rough-e",
+    "mix": "takes/2026-12-10-ep1-mix-e",
+    "entrance_gain": 0.79
+  },
+  "inputs": {
+    "takes/2026-12-10-ep1-opening-e/opening.wav": "026c1b909613281846338b989e7d4df03c938974d99798a3ec9843b70d437128",
+    "takes/2026-12-08-v5-scene1-ad/scene.wav": "dfc2d632822a9e232b33b22d2e2052412a9afe51f1aa0ab98f6ec77a65a58c39",
+    "takes/2026-12-02-entrance-d/entrance.wav": "a8cdb61438405e01452a79fed3eb23dd359a9157f9c91e1a35ecc1ba3e71ec76"
+  },
+  "gain": 1,
+  "continuous": {
+    "scene1_at_s": 135.0,
+    "entrance_at_s": 182.9,
+    "ghost_ends_s": 133.4,
+    "her_first_line_s": 142.0,
+    "her_last_word_ends_s": 182.28,
+    "sorted_s": 187.9
+  },
+  "separated": {
+    "scene1_at_s": 147.4,
+    "entrance_at_s": 202.76
+  }
+}

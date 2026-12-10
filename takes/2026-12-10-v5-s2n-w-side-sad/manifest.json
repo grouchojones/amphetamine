@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-10-v5-s2n-w-side-sad",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "39.91630",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:07.515267+00:00",
+      "file": "SIDE-W-SAD-t01.wav",
+      "sha256": "ca58f5e925c4b7c0c4d60a39c0b7ab9beaf6d6e835dd1f2f529678308ab3d46d",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:09.653124+00:00",
+      "file": "SIDE-W-SAD-t02.wav",
+      "sha256": "9a62bb5831feddb358084bd37b7ce52e6391c7c8c61d6a411b202af8a3b7a734",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:11.630125+00:00",
+      "file": "SIDE-W-SAD-t03.wav",
+      "sha256": "85e85e3071eb1b998e56058970a1f12cbc5166f550de36bcdb41c00542fec38a",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:13.594160+00:00",
+      "file": "SIDE-W-SAD-t04.wav",
+      "sha256": "73cac67e0734edf45f82c7ab0cfdec8743312f311ca881dc3542b1a4196a6ec9",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:15.576611+00:00",
+      "file": "SIDE-W-SAD-t05.wav",
+      "sha256": "9865adadd2b85999733e625ee6ed6ad1ff712885df592ce94afb3304949f335d",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:18.134957+00:00",
+      "file": "SIDE-W-SAD-t06.wav",
+      "sha256": "a7e6f3eba80c9bcac9701c2afb22f2ca2549a3df1d707337c70660f9293ec69e",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:20.503890+00:00",
+      "file": "SIDE-W-SAD-t07.wav",
+      "sha256": "a6ebe98e6af5c9ebeeb02a60744dfeb6a9c0375eb441433d6d2b83cf118febf8",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-W-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[tired and sad, quiet, uneasy, a real question, no anger] <soft>I thought we had an arrangement?</soft> [pause] [tired, wry, a small sad smile in it, understated] <soft>Do we look organised?</soft> [pause] [tired and sad, matter of fact, quiet, no anger] <soft>Because raves are the least of their worries. We keep a few villains off the street for a while. We're predictable.</soft> [pause] [tired, uneasy, quiet, trying to stay calm] <soft>They do raid us... occasionally.</soft> [pause] [low, quiet, frightened, sad, no anger] <soft>What the fuck is happening there?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:11:22.600691+00:00",
+      "file": "SIDE-W-SAD-t08.wav",
+      "sha256": "c8782819c01c6196b656e670705e811cf6ee6173a1cfb08c5af5d038d57ee053",
+      "input_bytes": 576,
+      "cost_usd_estimated": 0.00576,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "39.91630",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-10-v5-s2n-w-open-sad",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "39.97306",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:08:51.573715+00:00",
+      "file": "SIDE-W-OPEN-SAD-t01.wav",
+      "sha256": "eeb47d29683c58984e04b1a57dc05acc17fb67a972e854ae79fea53e0f13e3df",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:08:54.870980+00:00",
+      "file": "SIDE-W-OPEN-SAD-t02.wav",
+      "sha256": "9395bbf992c739c5138db6c688627b5a833262b0187d7c2aa084773f64972b08",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:08:57.607678+00:00",
+      "file": "SIDE-W-OPEN-SAD-t03.wav",
+      "sha256": "f8386ae5339379e4fae1673c9be526db9100352800249f164e99b9e8276ba515",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:09:00.333814+00:00",
+      "file": "SIDE-W-OPEN-SAD-t04.wav",
+      "sha256": "371542638bcfe59ee519353511426b85a2022d539a60d8a7e6c7efa05a452f53",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:09:03.375159+00:00",
+      "file": "SIDE-W-OPEN-SAD-t05.wav",
+      "sha256": "ebfccb51e9ed796be4090f4b2fa600a9eef8f2cca94e3087bedf7b053a20bbf5",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:09:06.259111+00:00",
+      "file": "SIDE-W-OPEN-SAD-t06.wav",
+      "sha256": "911a3c85ec6fab5616a9e92b31aa2980fd0297240d2c73f9e42a8403bdfd2f7d",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:09:08.953815+00:00",
+      "file": "SIDE-W-OPEN-SAD-t07.wav",
+      "sha256": "4884a0e0cbd4a9a6ced7430de6173800978ae68440075a5b30d7bcc3dd8907f9",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "SIDE-W-OPEN-SAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[defeated, sad, tired, quiet, gentle, sorrowful, no anger at all, a soft breath of a word] <soft>Oh,</soft> [defeated and sad, quiet, slow, gentle, the voice sinking, no anger] <soft>he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.</soft> [pause] [the same sad, quiet, defeated tone, no lift] <soft>Maybe there is nothing?</soft> [pause] [the same sad, quiet tone, to herself] <soft>How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T03:09:11.617392+00:00",
+      "file": "SIDE-W-OPEN-SAD-t08.wav",
+      "sha256": "2c472cbd20a8c0482f41d38248340ffbfcf15c9d8188c4e7d376e9d8a9dfaa29",
+      "input_bytes": 522,
+      "cost_usd_estimated": 0.00522,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "39.97306",
+    "package_balance": 250000
+  }
+}

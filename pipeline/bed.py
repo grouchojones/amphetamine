@@ -12,7 +12,7 @@ from traffic import cars as car_passes
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True)
 ap.add_argument("--wind-db", type=float, default=-35); ap.add_argument("--music-db", type=float, default=-21); ap.add_argument("--melody-db", type=float, default=-31); ap.add_argument("--bass-db", type=float, default=-25); ap.add_argument("--horn-db", type=float, default=-36); ap.add_argument("--engine-db", type=float, default=-33); ap.add_argument("--melody-at", type=float, default=None, help="time of the word house, s; default 4.18 s into B6"); ap.add_argument("--traffic-db", type=float, default=-27)
-ap.add_argument("--breath-len", type=float, default=.52, help="where B5's breath ends, s into B5; the music enters there"); ap.add_argument("--clean", action="store_true", help="band-limited stabs, full drum decays, no hats, steeper filters, dithered output")
+ap.add_argument("--breath-len", type=float, default=.52, help="where B5's breath ends, s into B5; the music enters there"); ap.add_argument("--dj-in", type=float, default=None, help="director 2026-12-10: the house comes in DJ-style out of the theme: its grid starts this many s after B5 ends, builds over --dj-beats, then the bass drops in (the swap)"); ap.add_argument("--dj-beats", type=int, default=8); ap.add_argument("--house-fade", type=float, default=None, help="with --dj-pre: no DJ mix; the theme has ended, and the house (kick, bass and all) simply fades in from below over this many s"); ap.add_argument("--dj-pre", type=float, default=None, help="director 2026-12-10 (b): the DJ mix happens before B5: the house grid starts this many s before B5, builds over --dj-beats, bass swap, then the house fades down under B5 and wells again in the B5-B6 gap"); ap.add_argument("--clean", action="store_true", help="band-limited stabs, full drum decays, no hats, steeper filters, dithered output")
 a = ap.parse_args(); SEED, PRE, TAIL = 1998, 5.0, 12.0
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
 man = json.loads((a.run / "manifest.json").read_text()); src = a.run / "soliloquy-dry.wav"
@@ -72,7 +72,7 @@ def stab(fs, d=.3):
     return sum(np.sign(np.sin(2 * np.pi * f * s)) for f in fs) * np.exp(-s * 9) * .10
 A, F = [110, 164.8, 220, 261.6], [87.3, 130.8, 174.6, 220]
 # the beat grid starts on the end of B5's breath: 0.54 s of breath cut in, less the assembly's 0.02 s trim
-m0 = at["B5"] + a.breath_len; a.melody_at = a.melody_at if a.melody_at is not None else b6 + 4.18
+m0 = at["B5"] - a.dj_pre if a.dj_pre is not None else (at["B5"] + a.breath_len if a.dj_in is None else b6 - gap["B5"] + a.dj_in); a.melody_at = a.melody_at if a.melody_at is not None else b6 + 4.18
 for k in range(int((n / sr - m0) / beat)):
     add(kick, m0 + k * beat)
     if not a.clean: add(hat, m0 + (k + .5) * beat)
@@ -85,6 +85,15 @@ M = rms(body, a.music_db)
 b5e = b6 - gap["B5"]
 env = np.interp(t, [m0, m0 + .6, b5e, b6 - .6, b6 + 1, b7 - .5, len(v) / sr, len(v) / sr + 3, len(v) / sr + 9, n / sr],
                 [0, .22, .35, 1, .6, .55, .7, 1.5, 1.2, 0])
+if a.dj_in is not None:   # out of the theme: in from nothing over dj_beats, full at the swap, then as before from B6
+    sw = m0 + a.dj_beats * beat
+    env = np.interp(t, [m0, sw - .05, sw, b6 - .6, b6 + 1, b7 - .5, len(v) / sr, len(v) / sr + 3, len(v) / sr + 9, n / sr],
+                    [0, .7, 1, 1, .6, .55, .7, 1.5, 1.2, 0]) * (t >= m0)
+if a.dj_pre is not None:   # theme -> house in the open space; full for a bar; then down under B5 as before, welling again in the B5-B6 gap
+    sw = m0 + a.dj_beats * beat; b5s = at["B5"]
+    if a.house_fade is not None: sw = m0 + a.house_fade
+    env = np.interp(t, [m0, sw - .05, sw, b5s - 1, b5s + 1, b5e, b6 - .6, b6 + 1, b7 - .5, len(v) / sr, len(v) / sr + 3, len(v) / sr + 9, n / sr],
+                    [0, (.98 if a.house_fade is not None else .7), 1, 1, .3, .35, 1, .6, .55, .7, 1.5, 1.2, 0]) * (t >= m0)
 if a.clean: M = sosfilt(butter(4, 900, fs=sr, output="sos"), M, axis=0); M = rms(M, a.music_db)
 M *= env[:, None]
 # top line: somber melodic-trance swell. A detuned pad on the backing's two chords, no attacks, opening slowly
@@ -139,7 +148,9 @@ for k in range(int((n / sr - m0) / beat)):
         s_ = np.arange(m) / sr; y = np.sin(2 * np.pi * f * s_) + .5 * np.sin(4 * np.pi * f * s_) + .2 * np.sin(6 * np.pi * f * s_)
         bs[i:i + m] += vol * y * np.minimum(1, s_ / .008) * np.clip((m / sr - s_) / .03, 0, 1)
 B = np.stack([lp(bs, 260)] * 2, 1); B = B / np.sqrt((B ** 2).mean()) * 10 ** (a.bass_db / 20)
-B *= np.interp(t, [b5e, b6 - .6, b6 + 1, b7, len(v) / sr, len(v) / sr + 3, n / sr - 2, n / sr], [0, 1, .65, .6, .75, 1.3, 1.1, 0])[:, None]
+if a.dj_pre is not None: B *= np.interp(t, [(m0 if a.house_fade is not None else sw - .01), sw + .03, b5s - 1, b5s + 1, b5e, b6 - .6, b6 + 1, b7, len(v) / sr, len(v) / sr + 3, n / sr - 2, n / sr], [0, 1, 1, 0, 0, 1, .65, .6, .75, 1.3, 1.1, 0])[:, None]   # swap in, out under B5, back in the gap
+elif a.dj_in is None: B *= np.interp(t, [b5e, b6 - .6, b6 + 1, b7, len(v) / sr, len(v) / sr + 3, n / sr - 2, n / sr], [0, 1, .65, .6, .75, 1.3, 1.1, 0])[:, None]
+else: B *= np.interp(t, [sw - .01, sw + .03, b6 + 1, b7, len(v) / sr, len(v) / sr + 3, n / sr - 2, n / sr], [0, 1, .65, .6, .75, 1.3, 1.1, 0])[:, None]   # the bass swap
 
 # city at dawn, opening only: far horns and a slow engine pass, on their own random source
 rng2 = np.random.default_rng(SEED + 1); ir2 = rng2.standard_normal((int(2.2 * sr), 2)) * np.exp(-np.arange(int(2.2 * sr)) / sr * 2.6)[:, None]
@@ -166,7 +177,7 @@ stems["ambience"] = W + T + M + B + H + E
 for name, x in stems.items(): sf.write(out / f"stem-{name}.wav", dith(x * g), sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/bed.py", "assembly": man["run"],
     "assembly_sha256": hashlib.sha256(src.read_bytes()).hexdigest(), "seed": SEED, "wind_db": a.wind_db, "music_db": a.music_db,
-    "clean": a.clean, "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(first, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
+    "clean": a.clean, "tail_s": TAIL, "pre_s": PRE, "traffic_db": a.traffic_db, "traffic_at_s": [round(float(c), 1) for c in centres], "gust_peaks_at_s": gusts, "music_at_s": round(m0, 2), "dj_in": a.dj_in, "dj_beats": a.dj_beats, "dj_pre": a.dj_pre, "house_fade": a.house_fade, "dj_swap_s": (round(float(sw), 3) if (a.dj_in is not None or a.dj_pre is not None) else None), "bass_db": a.bass_db, "horn_db": a.horn_db, "engine_db": a.engine_db, "horns_at_s": horn_at, "melody_db": a.melody_db, "melody_first_note_s": round(first, 2), "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "overall_gain_applied": round(float(g), 4), "voice_processing": "none"}, indent=2) + "\n")
 r = lambda x: round(float(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)), 1)
 s = lambda a_, b_: slice(int(a_ * sr), int(b_ * sr))
 print("gain", round(g, 3), "dur", round(n / sr, 1), "b6", b6, "b7", b7, "gusts", gusts, "traffic", [round(float(c), 1) for c in centres])

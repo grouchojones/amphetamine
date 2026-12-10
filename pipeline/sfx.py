@@ -132,23 +132,29 @@ def click(sr, db, seed=7012):
     y = y / np.abs(y).max() * 10 ** (db / 20); return np.stack([y * .8, y], 1)
 
 
-def sirens_arrive(sr, db, seed=7013, seconds=16.0, n_cars=3, stop_at=None, off_at=None, duck=None):
+def sirens_arrive(sr, db, seed=7013, seconds=16.0, n_cars=3, stop_at=None, off_at=None, duck=None, lead=3.0, v0=None, brake=1.6, dull=False):
     """2n: police cars arriving in the street below, one after another, each a two-tone that comes in along the street and
     stops under the window (decelerating, so the Doppler eases off) and keeps wailing, no two in step. stop_at: when each
-    car pulls up (s). The wail holds to the end; fades in over each car's approach."""
+    car pulls up (s). The wail holds to the end; fades in over each car's approach.
+    v5 (director: "can both sets doppler in, as if they are arriving?"): lead = s of approach before t=0 (far off at the start),
+    v0 = approach speed m/s, brake = s of braking (the Doppler lift eases off over it), dull = duller with distance. Defaults
+    reproduce the locked scenes."""
     rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr; out = np.zeros((n, 2))
     stop_at = stop_at or [3.0 + 2.2 * i for i in range(n_cars)]
     for i, ts in enumerate(stop_at):
-        c = 343.0; D = 16.0 + 6 * i; v0 = 14.0 + 2 * rng.uniform(); side = -1 if i % 2 else 1
-        tau = np.arange(-3.0, seconds, 1 / sr)
-        x_ = np.where(tau < ts, side * (-v0 * (ts - tau) ** 2 / 2 / 1.6 - 0), 0.0)        # brakes to a stop at x=0 by ts
-        x_ = np.where(tau < ts - 1.6, side * (-v0 * (ts - 1.6 - tau) - v0 * .8), x_)
+        c = 343.0; D = 16.0 + 6 * i; u = rng.uniform(); v = (14.0 + 2 * u) if v0 is None else v0 * (1 + .08 * u); side = -1 if i % 2 else 1
+        tau = np.arange(-lead, seconds, 1 / sr)
+        x_ = np.where(tau < ts, side * (-v * (ts - tau) ** 2 / 2 / brake - 0), 0.0)        # brakes to a stop at x=0 by ts
+        x_ = np.where(tau < ts - brake, side * (-v * (ts - brake - tau) - v * brake / 2), x_)
         r = np.sqrt(x_ ** 2 + D ** 2); te = np.interp(t, tau + r / c, tau); rr = np.interp(te, tau, r)
         hi, lo = 940.0 * (1 + .02 * i), 705.0 * (1 + .02 * i); half = .52 + .04 * i
         fe = np.where(((tau + rng.uniform(0, 1)) // half) % 2 == 0, hi, lo); k = int(.02 * sr); fe = np.convolve(fe, np.ones(k) / k, "same")
         ph = np.interp(te, tau, 2 * np.pi * np.cumsum(fe) / sr)
-        y = sum(np.sin(h * ph) / h ** 1.2 for h in (1, 2, 3, 4, 5)) * (D / rr) * np.clip((te + 3.0) / 2.0, 0, 1)
-        y = sosfilt(butter(2, 2600, fs=sr, output="sos"), y)
+        y = sum(np.sin(h * ph) / h ** 1.2 for h in (1, 2, 3, 4, 5)) * (D / rr) * np.clip((te + lead) / 2.0, 0, 1)
+        if dull:   # far off: only the low of the wail carries
+            near = np.clip(1 - (rr - D) / 120, 0, 1)[:len(y)]; y = sosfilt(butter(2, 2600, fs=sr, output="sos"), y) * near + sosfilt(butter(2, 1100, fs=sr, output="sos"), y) * (1 - near)
+        else:
+            y = sosfilt(butter(2, 2600, fs=sr, output="sos"), y)
         if off_at:   # 2n: each siren switched off at off_at[i] s (80 ms), before the street's echo so its tail dies naturally
             y = y * np.clip((off_at[i] - t) / .08, 0, 1)
         w = _far(y, sr, rng, 2000, decay=1.8, wet=1.0) / 3; xr = np.interp(te, tau, x_); pan = .5 + .4 * xr / rr

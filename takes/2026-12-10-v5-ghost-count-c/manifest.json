@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-10-v5-ghost-count-c",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "40.19118",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:45.294177+00:00",
+      "file": "S2N-NUM-C-t01.wav",
+      "sha256": "d4f3522a619f06c58102395a9468900aea381275273cb6bfac1cb06db389cf8e",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:46.394012+00:00",
+      "file": "S2N-NUM-C-t02.wav",
+      "sha256": "1a4eb791d6db5cba5bf93fe6be87bcb3f72fd69bf4b5ddf0615a2b3e4f7a0a22",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:47.375454+00:00",
+      "file": "S2N-NUM-C-t03.wav",
+      "sha256": "872a4ed8cfc4b911d1e1ac825f9114a9143477535918078586722bb458b52426",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:48.277197+00:00",
+      "file": "S2N-NUM-C-t04.wav",
+      "sha256": "8ec915c583dc51e9a91c0a2e2a4bcdc115cd23fe419edf643634251ec3c36872",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:49.259382+00:00",
+      "file": "S2N-NUM-C-t05.wav",
+      "sha256": "d14a3c2ed9a4c5221c74f104066c1cef26727d2195172264df3d184802715ea9",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:50.199486+00:00",
+      "file": "S2N-NUM-C-t06.wav",
+      "sha256": "fb047188b4a12dbe30ed98904309d2047c678b768bcf404102b185fee9e7cffe",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:51.238709+00:00",
+      "file": "S2N-NUM-C-t07.wav",
+      "sha256": "1699d1679588c665ad27a6d6e16d630305096b4636f93ee57a6608d4a7673d62",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2N-NUM-C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, flat, way downbeat, mumbled quickly under his breath, the numbers run together without stopping, trailing away to nothing] <soft>one one two three five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-09T16:58:52.133397+00:00",
+      "file": "S2N-NUM-C-t08.wav",
+      "sha256": "ad3425ef2cb555e83f79580dc93eba70967a5b95b951706e8ff591cee4eaf33e",
+      "input_bytes": 243,
+      "cost_usd_estimated": 0.00243,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "40.19118",
+    "package_balance": 250000
+  }
+}

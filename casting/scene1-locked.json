@@ -1,66 +1,73 @@
 {
-  "status": "locked by the director, 2026-11-30",
-  "render": "takes/2026-11-30-scene1-ab/scene.wav",
-  "render_sha256": "5853664264739b558b91a8c646221b43ee4f1a71d2423ea23a0eac06d594fde4",
-  "args": {
-    "units": "direction/scene1-r.json",
-    "takes": "casting/scene1-takes-aa.json",
-    "ambience": "takes/2026-11-30-ambience-c",
-    "label": "scene1-ab",
-    "lead": 7.0,
-    "room_db": -4.0,
-    "woman_tempo": 1.08,
-    "ghost_tempo": 1.0,
-    "tempo_unit": [
-      "S1-02=1.1",
-      "S1-03=1.1",
-      "S1-08=1.1",
-      "S1-09=1.0"
-    ],
-    "ghost_db": 0.0,
-    "ghost_level": -23.0,
-    "ghost_level_unit": [
-      "S1-07=-27"
-    ],
-    "gain": 0.79,
-    "bed_offset": 60.0,
-    "tail": 6.0
-  },
-  "takes": {
-    "S1-01": "takes/2026-11-30-scene1i-01/S1-01-t04.wav",
-    "S1-02": "takes/2026-11-30-scene1o-02/S1-02cue-t02.wav",
-    "S1-03": "takes/2026-11-30-scene1c-03/S1-03-t01.wav",
-    "S1-04": "takes/2026-11-30-scene1o-04/S1-04-t03.wav",
-    "S1-06": "takes/2026-11-30-scene1i-06/S1-06-t03.wav",
-    "S1-07": "takes/2026-11-30-thanks-b/S1-07cue-t02.wav",
-    "S1-08": "takes/2026-11-30-scene1f-08/S1-08-t02.wav",
-    "S1-09": "takes/2026-11-30-whoreyou-d/S1-09cue-t07.wav",
-    "S1-10": "takes/2026-11-30-scene1p-10/S1-10-t03.wav",
-    "S1-12": "takes/2026-11-30-scene1i-12/S1-12-t01.wav",
-    "S1-07c": "takes/2026-11-30-scene1-chuckle-a/S1-chuckle-t02.wav",
-    "S1-05": "takes/2026-11-30-scene1p-05/S1-05-t01.wav"
-  },
-  "silence_after_s": {
-    "S1-01": 1.3,
-    "S1-02": 0.35,
-    "S1-03": 1.5,
-    "S1-04": 0.6,
-    "S1-05": 0.4,
-    "S1-06": 1.5,
-    "S1-07": 0.5,
-    "S1-07c": 0.25,
-    "S1-08": 1.5,
-    "S1-09": 1.1,
-    "S1-10": 1.6,
-    "S1-12": 0
-  },
-  "differs_from_script": [
-    "'whore' -> 'tart'",
-    "'All that we are is the result of what we've thought.' cut",
-    "'An armchair philosopher, eh?' -> 'A philosopher, eh?'",
-    "'Thanks, yes I would.' -> 'Thanks.'",
-    "'Who are you?' -> 'Who're you?'",
-    "'So it begins.' cut",
-    "added: her chuckle before 'A philosopher, eh?'"
-  ]
+  "render": "takes/2026-12-08-v5-scene1-ad/scene.wav",
+  "render_sha256": "dfc2d632822a9e232b33b22d2e2052412a9afe51f1aa0ab98f6ec77a65a58c39",
+  "opening_stitch": "takes/2026-12-08-v5-stitch-d1",
+  "note": "v5: \"Thanks, yes I would.\" (v5-ghost-thanks); entrance +3 beats (--entrance-beats 3)",
+  "status": "locked v5, director 2026-12-10: 'perfect. a long haul but worth it.'",
+  "previous": {
+    "status": "locked by the director, 2026-11-30",
+    "render": "takes/2026-11-30-scene1-ab/scene.wav",
+    "render_sha256": "5853664264739b558b91a8c646221b43ee4f1a71d2423ea23a0eac06d594fde4",
+    "args": {
+      "units": "direction/scene1-r.json",
+      "takes": "casting/scene1-takes-aa.json",
+      "ambience": "takes/2026-11-30-ambience-c",
+      "label": "scene1-ab",
+      "lead": 7.0,
+      "room_db": -4.0,
+      "woman_tempo": 1.08,
+      "ghost_tempo": 1.0,
+      "tempo_unit": [
+        "S1-02=1.1",
+        "S1-03=1.1",
+        "S1-08=1.1",
+        "S1-09=1.0"
+      ],
+      "ghost_db": 0.0,
+      "ghost_level": -23.0,
+      "ghost_level_unit": [
+        "S1-07=-27"
+      ],
+      "gain": 0.79,
+      "bed_offset": 60.0,
+      "tail": 6.0
+    },
+    "takes": {
+      "S1-01": "takes/2026-11-30-scene1i-01/S1-01-t04.wav",
+      "S1-02": "takes/2026-11-30-scene1o-02/S1-02cue-t02.wav",
+      "S1-03": "takes/2026-11-30-scene1c-03/S1-03-t01.wav",
+      "S1-04": "takes/2026-11-30-scene1o-04/S1-04-t03.wav",
+      "S1-06": "takes/2026-11-30-scene1i-06/S1-06-t03.wav",
+      "S1-07": "takes/2026-11-30-thanks-b/S1-07cue-t02.wav",
+      "S1-08": "takes/2026-11-30-scene1f-08/S1-08-t02.wav",
+      "S1-09": "takes/2026-11-30-whoreyou-d/S1-09cue-t07.wav",
+      "S1-10": "takes/2026-11-30-scene1p-10/S1-10-t03.wav",
+      "S1-12": "takes/2026-11-30-scene1i-12/S1-12-t01.wav",
+      "S1-07c": "takes/2026-11-30-scene1-chuckle-a/S1-chuckle-t02.wav",
+      "S1-05": "takes/2026-11-30-scene1p-05/S1-05-t01.wav"
+    },
+    "silence_after_s": {
+      "S1-01": 1.3,
+      "S1-02": 0.35,
+      "S1-03": 1.5,
+      "S1-04": 0.6,
+      "S1-05": 0.4,
+      "S1-06": 1.5,
+      "S1-07": 0.5,
+      "S1-07c": 0.25,
+      "S1-08": 1.5,
+      "S1-09": 1.1,
+      "S1-10": 1.6,
+      "S1-12": 0
+    },
+    "differs_from_script": [
+      "'whore' -> 'tart'",
+      "'All that we are is the result of what we've thought.' cut",
+      "'An armchair philosopher, eh?' -> 'A philosopher, eh?'",
+      "'Thanks, yes I would.' -> 'Thanks.'",
+      "'Who are you?' -> 'Who're you?'",
+      "'So it begins.' cut",
+      "added: her chuckle before 'A philosopher, eh?'"
+    ]
+  }
 }

@@ -1,0 +1,40 @@
+{
+  "run": "ep1 master with theme",
+  "date": "2026-12-10",
+  "spec": "specs/theme_music_spec.md (v2, Episode 1 cue sheet as built)",
+  "source_play": "takes/2026-12-10-v5-stitch-x6",
+  "commands": {
+    "regions": [
+      "ffmpeg -i music/<theme>.wav -af atrim=start=2.0:end=35.4 BED.wav",
+      "atrim=start=208.0:end=223.0 FRAGMENT.wav",
+      "atrim=start=280.0 CURTAIN.wav"
+    ],
+    "theme_bed_stem": "ffmpeg -i takes/2026-12-10-theme-regions/BED.wav -filter_complex \"[0:a]atrim=end=29.3,volume=3.1dB,afade=t=in:st=0:d=1.5:curve=qsin,afade=t=out:st=23.3:d=6.0:curve=qsin,adelay=76400:all=1,apad,atrim=end=150\" ep1-theme-bed-stem.wav",
+    "credits": "ffmpeg -i takes/2026-12-10-ep1-credits-w/CREDITS-W-t02.wav: lines 0.00-0.82, 1.58-3.31, 3.90-6.24, 6.72-9.13, 9.78-12.50, 13.07-15.17, 15.59-17.05 s (10 ms in, 30 ms out), 1.0 s silence between, concat, stereo -> ep1-credits.wav",
+    "premaster": "amix normalize=0 of: episode (takes/2026-12-10-v5-ep1-g, cut at 274.0 with a 0.6 s fade, so 'Do you feel it too?' plays whole), theme bed stem, the coda (ep1-coda.wav, pipeline/ep_coda.py --wind-s 26.1 --gain 0.7205) at 273.400 s, credits at 282.400 s, CURTAIN with 3 s qsin fade-in at 303.500 s; trimmed at 350.135 s",
+    "master": "volume=-1.2dB (static), 44.1 kHz 16-bit",
+    "mp3": "libmp3lame 192k"
+  },
+  "inputs": {
+    "takes/2026-12-10-v5-ep1-g/amphetamine-ep1.wav": "096dcbd952cd831a6a472f49d31c9fbc578d2071bb08ab98776d2882d8fa18d8",
+    "takes/2026-12-10-theme-regions/BED.wav": "f3adb6c25ce0989d10064163910190e55d6e99814af50e7fac9f4d973155f3c4",
+    "takes/2026-12-10-theme-regions/CURTAIN.wav": "d3dab1fe0e24ed3a06d35393248731fce0da672141ed7a25eea182c2880a5f55",
+    "takes/2026-12-10-ep1-credits-w/CREDITS-W-t02.wav": "1dbd65c37a51f4799e46305371fb9f84dab79ee4052fc43807bd6305bba664f7",
+    "takes/2026-12-10-ep1-master-theme/ep1-theme-bed-stem.wav": "358a731848436494fe38225298bad89024ea1c69d21a39d7920de73428b201e9",
+    "takes/2026-12-10-ep1-master-theme/ep1-credits.wav": "253d2cb7ae4b6d33f3855e0a158bf6851852607088578a7fc3da9fefc3880487",
+    "takes/2026-12-10-ep1-master-theme/ep1-coda.wav": "98a3f4fb1238e2043f1c0d00587bb4d6ec373ac3b9fd38427b64eb50e0877159"
+  },
+  "outputs": {
+    "amphetamine-ep1-master.wav": "ce3542f0e17d20c6a04dd627825520b57c49a397792fcba7b1c13dccb6a6a1a2",
+    "amphetamine-ep1.mp3": "c3ba6d31839abdd676824d0e9297d0496a64336ef8b5faafc29f1d82fab0c13b",
+    "transcript.srt": "91656aada3a80dd80bbd95a6750a0ccc17c6bb86684efe005b297d77ce15817b",
+    "transcript.txt": "3d44d6dcfe52a38221c3a5dd3eb13d41403df4a8bc91258f5aad45760ab53bc6"
+  },
+  "verification": {
+    "1_integrated_lufs": -16.0,
+    "1_true_peak_dbtp": -1.8,
+    "2_theme_stem_max_dbfs_109.6-119.6s": -91.0,
+    "3_final_second_max_dbfs": -91.0,
+    "4_previews": "takes/2026-12-10-theme-previews/"
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "WCS3-t01.wav": {
+      "duration": 5.2941875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "66e0955b-5226-4a53-b548-7dbb4bf4ce2e",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "karma"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "please"
+        },
+        {
+          "end": 1.68,
+          "start": 1.28,
+          "text": "Light"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "on"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "the"
+        },
+        {
+          "end": 2.48,
+          "start": 1.84,
+          "text": "spices"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "How"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "long"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "will"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "that"
+        },
+        {
+          "end": 3.84,
+          "start": 3.52,
+          "text": "be"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "A"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "half"
+        },
+        {
+          "end": 4.88,
+          "start": 4.48,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken karma, please. Light on the spices. How long will that be? A half-life?"
+    },
+    "WCS3-t02.wav": {
+      "duration": 5.5728125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "80166392-724f-4e3d-b40f-d5fb61c0784b",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "korma"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "please"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "Light"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "on"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "the"
+        },
+        {
+          "end": 2.72,
+          "start": 2.08,
+          "text": "spices"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "How"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "long"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "will"
+        },
+        {
+          "end": 3.84,
+          "start": 3.6,
+          "text": "that"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "be"
+        },
+        {
+          "end": 4.48,
+          "start": 4.4,
+          "text": "A"
+        },
+        {
+          "end": 4.8,
+          "start": 4.48,
+          "text": "half"
+        },
+        {
+          "end": 5.2,
+          "start": 4.8,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken korma, please. Light on the spices. How long will that be? A half-life?"
+    },
+    "WCS3-t03.wav": {
+      "duration": 5.99075,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4ca259f8-3186-4766-9f00-c01b1e02e508",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "korma"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "please"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "Light"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "on"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.8,
+          "start": 2.0,
+          "text": "spices"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "How"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "long"
+        },
+        {
+          "end": 3.6,
+          "start": 3.52,
+          "text": "will"
+        },
+        {
+          "end": 3.84,
+          "start": 3.6,
+          "text": "that"
+        },
+        {
+          "end": 4.24,
+          "start": 3.84,
+          "text": "be"
+        },
+        {
+          "end": 4.48,
+          "start": 4.4,
+          "text": "A"
+        },
+        {
+          "end": 4.8,
+          "start": 4.48,
+          "text": "half"
+        },
+        {
+          "end": 5.36,
+          "start": 4.8,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken korma, please. Light on the spices. How long will that be? A half-life?"
+    },
+    "WCS3-t04.wav": {
+      "duration": 5.61925,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "38a045c5-87c0-4183-83ea-79b776b0d039",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Chicken"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "korma"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "please"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "Light"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "on"
+        },
+        {
+          "end": 1.84,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.56,
+          "start": 1.84,
+          "text": "spices"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "How"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "long"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "will"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "that"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "be"
+        },
+        {
+          "end": 4.32,
+          "start": 4.24,
+          "text": "A"
+        },
+        {
+          "end": 4.64,
+          "start": 4.32,
+          "text": "half"
+        },
+        {
+          "end": 5.12,
+          "start": 4.64,
+          "text": "life"
+        }
+      ],
+      "text": "Chicken korma, please. Light on the spices. How long will that be? A half-life?"
+    }
+  }
+}

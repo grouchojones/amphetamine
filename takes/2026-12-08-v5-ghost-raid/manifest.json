@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-08-v5-ghost-raid",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "40.42924",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:45.917727+00:00",
+      "file": "S2N-NEW-t01.wav",
+      "sha256": "6db27569271ddfc289e5374f8ec2d71305559fea10079f0a27270e40e3364607",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:48.008402+00:00",
+      "file": "S2N-NEW-t02.wav",
+      "sha256": "de85c03bdb97db739cb04382e4513aedb18aa90d6eeb82705f1e77df1c559c9e",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:51.297636+00:00",
+      "file": "S2N-NEW-t03.wav",
+      "sha256": "6991ab6693d159be59923765b597bab9452fc9d6f0752229cf9800a3e14262d5",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:54.156256+00:00",
+      "file": "S2N-NEW-t04.wav",
+      "sha256": "1a4f49adfea3e6b2cce3660ae0d9e028cccf191ae61efd26b7353c60733b0fdf",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:56.706329+00:00",
+      "file": "S2N-NEW-t05.wav",
+      "sha256": "8391056b2ab7e162d9892efb57871e4369e37a18071d8c5aa3ec1aa90fb44d68",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:59.224687+00:00",
+      "file": "S2N-NEW-t06.wav",
+      "sha256": "24762ae9985a3de8537332554c87489003b612dd912d96a5766943f4daf59a63",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:08:02.104460+00:00",
+      "file": "S2N-NEW-t07.wav",
+      "sha256": "1d46507208e50260bcc80d9fb9d21ee898a3b539c3eb15b0d0a8b82b843d8bc2",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2N-NEW",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [quiet, not looking at the street, half to himself] <soft>It's nearly light.</soft> [pause] [counting, almost to himself, slow] <soft>One. One. Two. Three. Five.</soft> [pause] <soft>There's safety in numbers.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:08:04.871611+00:00",
+      "file": "S2N-NEW-t08.wav",
+      "sha256": "61ed33b529e5c6b09504fd4ba8ac75424e0de9cc1034b451b3474188cd181014",
+      "input_bytes": 287,
+      "cost_usd_estimated": 0.00287,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "40.42924",
+    "package_balance": 250000
+  }
+}

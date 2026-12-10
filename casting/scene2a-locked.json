@@ -1,181 +1,189 @@
 {
-  "status": "locked by the director, 2026-12-02, polished in the continuous: 'love it... that's a keeper'",
-  "run": "takes/2026-12-02-s2a-mix-h",
-  "audio_sha256": "b3746666d37aa580c2aad5c397d1769f4dcc14f31fd53ae3c19c3725a125f0ba",
+  "run": "takes/2026-12-08-v5-s2a-mix-j",
+  "audio_sha256": "f201067b98f28026768a2aa2f0f49dd32af0d528dbe9da86569594760dc6614a",
   "cues": "direction/scene2a-cues.json",
-  "cues_sha256": "69496315193177a47bcbcf075825f3409133b49493ffc7f6d673358ba7050359",
-  "lines": [
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-d01/S2-01-t02.wav",
-      "sha256": "619c09bad326de083b723c04563fea5f60689c4bb5648ac272af2c9d104b3eab",
-      "at_s": 1.5
-    },
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-b02/S2-02-t01.wav",
-      "sha256": "b683622b9a5271de8c07ff89a03f7bc5dba55549cd298b0609758bd3e3fcdf9c",
-      "at_s": 3.82
-    },
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-b03/S2-03-t01.wav",
-      "sha256": "7869f5f9101b26395a805a18a60e2a3a36f13d1d45eedcb04aaf2731e46bbe4e",
-      "at_s": 7.42
-    },
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-d04/S2-04-t01.wav",
-      "sha256": "b35b426e679885ff99a6d42d7f5ebfe2683378f9776c2bb25ce48632d6105d88",
-      "at_s": 9.67
-    },
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-laugh/S2-05L-t03.wav",
-      "sha256": "c23418554cccd03e0d3df78bf92a3558820dde6bdf451160c76f05fb084b8898",
-      "at_s": 13.26
-    },
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-b05/S2-05-t01.wav",
-      "sha256": "5cabaa3328555531cc08d785f543fc09f8cd78936a4208f11b45f7cdf57078a1",
-      "at_s": 15.05
-    },
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
-      "sha256": "f6d42631cbf5d05c0bf3e3cfd0cdb9d766a7cc10372e83209cd9a531f6f6ea3c",
-      "at_s": 19.02
-    },
-    {
-      "voice": "G",
-      "file": "takes/2026-12-02-s2a-b07/S2-07-t01.wav",
-      "sha256": "bf20a5f7bec6b19a2e3a6295983b361584153c4b941b6377a6f9c676b6b3c837",
-      "at_s": 22.21
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-02-s2a-man-chuckle-amused/MCA-t02.wav",
-      "sha256": "cad00f488676719a13b8e6f631d6d9acaa6cf4c3d509cb8eb23a6dfae2e6f2ed",
-      "span_s": [
-        0.0,
-        1.49
-      ],
-      "at_s": 29.11,
-      "match": [
-        0.0,
-        7.8
-      ],
-      "offset_db": -9
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-02-s2a-xb/X-t03.wav",
-      "sha256": "877ec8feab168cabfe4c5a46ba89c2aab911acc68a84338ca48b0cf1168c1dbd",
-      "span_s": [
-        0.0,
-        6.9
-      ],
-      "at_s": 30.95,
-      "match": [
-        0.0,
-        7.8
-      ],
-      "offset_db": -0.5,
-      "gap_before": 0.35
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-02-s2a-x/X-t01.wav",
-      "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
-      "span_s": [
-        7.8,
-        10.04
-      ],
-      "at_s": 37.85
-    },
-    {
-      "voice": "M",
-      "file": "takes/2026-12-02-s2a-xc/X-t06.wav",
-      "sha256": "08520930ec5ed19ec8e8a57e68a089e57a42922fa6a9f505855b978df9f6780d",
-      "span_s": [
-        10.7,
-        13.55
-      ],
-      "at_s": 41.49,
-      "match": [
-        10.04,
-        13.16
-      ],
-      "offset_db": -2.5,
-      "gap_before": 1.4
-    },
-    {
-      "voice": "W",
-      "file": "takes/2026-12-02-s2a-woman-tired/W2T-t06.wav",
-      "sha256": "2a025552ef055febd5d00ae68a8b8bd0d2c09793be990b0c7b5d0bcd875d44eb",
-      "span_s": [
-        0.0,
-        1.21
-      ],
-      "at_s": 45.64,
-      "match": [
-        13.16,
-        15.04
-      ],
-      "offset_db": -1.5,
-      "gap_before": 1.3
-    }
-  ],
-  "sfx": [
-    {
-      "cue": "buzz",
-      "at_s": 0.3,
-      "db": -31
-    },
-    {
-      "cue": "thunder",
-      "at_s": 0.5,
-      "db": -33
-    },
-    {
-      "cue": "siren",
-      "at_s": 0.82,
-      "db": -35
-    },
-    {
-      "cue": "car",
-      "at_s": 3.62,
-      "db": -31
-    },
-    {
-      "cue": "takes/2026-12-02-walla-arg/ARG-t01.wav",
-      "sha256": "8293cd66451535fa43fc7ce432aa7c33c8388499e44487e5a97362a86b66d755",
-      "at_s": 6.47,
-      "db": -33
-    },
-    {
-      "cue": "bark",
-      "at_s": 8.07,
-      "db": -33
-    },
-    {
-      "cue": "wind_drop",
-      "at_s": 17.82,
-      "db": -10
-    },
-    {
-      "cue": "buzz",
-      "at_s": 27.31,
-      "db": -33
-    }
-  ],
-  "script": "script/Amphetamine v4.txt, the [TAKE] after 'Make love, not war.'",
-  "walla": "takes/2026-12-02-walla-arg/ARG-t01.wav (engineer's lines; heard in context by the director)",
-  "superseded": [
-    {
-      "run": "takes/2026-12-02-s2a-mix-g",
-      "audio_sha256": "2ad414965831be7a234672f895057878c2c38fa21cac468f938058fb22ad0ec0"
-    }
-  ]
+  "cues_sha256": "ba6d0e86764f97dcdf22e736d10f9b7fd4e209814cddf82dc77fb059b68979d4",
+  "script": "script/Amphetamine_v5_audio.md",
+  "status": "locked v5, director 2026-12-10: 'perfect. a long haul but worth it.'",
+  "previous": {
+    "status": "locked by the director, 2026-12-02, polished in the continuous: 'love it... that's a keeper'",
+    "run": "takes/2026-12-02-s2a-mix-h",
+    "audio_sha256": "b3746666d37aa580c2aad5c397d1769f4dcc14f31fd53ae3c19c3725a125f0ba",
+    "cues": "direction/scene2a-cues.json",
+    "cues_sha256": "69496315193177a47bcbcf075825f3409133b49493ffc7f6d673358ba7050359",
+    "lines": [
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-d01/S2-01-t02.wav",
+        "sha256": "619c09bad326de083b723c04563fea5f60689c4bb5648ac272af2c9d104b3eab",
+        "at_s": 1.5
+      },
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-b02/S2-02-t01.wav",
+        "sha256": "b683622b9a5271de8c07ff89a03f7bc5dba55549cd298b0609758bd3e3fcdf9c",
+        "at_s": 3.82
+      },
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-b03/S2-03-t01.wav",
+        "sha256": "7869f5f9101b26395a805a18a60e2a3a36f13d1d45eedcb04aaf2731e46bbe4e",
+        "at_s": 7.42
+      },
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-d04/S2-04-t01.wav",
+        "sha256": "b35b426e679885ff99a6d42d7f5ebfe2683378f9776c2bb25ce48632d6105d88",
+        "at_s": 9.67
+      },
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-laugh/S2-05L-t03.wav",
+        "sha256": "c23418554cccd03e0d3df78bf92a3558820dde6bdf451160c76f05fb084b8898",
+        "at_s": 13.26
+      },
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-b05/S2-05-t01.wav",
+        "sha256": "5cabaa3328555531cc08d785f543fc09f8cd78936a4208f11b45f7cdf57078a1",
+        "at_s": 15.05
+      },
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-c06/S2-06-t01.wav",
+        "sha256": "f6d42631cbf5d05c0bf3e3cfd0cdb9d766a7cc10372e83209cd9a531f6f6ea3c",
+        "at_s": 19.02
+      },
+      {
+        "voice": "G",
+        "file": "takes/2026-12-02-s2a-b07/S2-07-t01.wav",
+        "sha256": "bf20a5f7bec6b19a2e3a6295983b361584153c4b941b6377a6f9c676b6b3c837",
+        "at_s": 22.21
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-02-s2a-man-chuckle-amused/MCA-t02.wav",
+        "sha256": "cad00f488676719a13b8e6f631d6d9acaa6cf4c3d509cb8eb23a6dfae2e6f2ed",
+        "span_s": [
+          0.0,
+          1.49
+        ],
+        "at_s": 29.11,
+        "match": [
+          0.0,
+          7.8
+        ],
+        "offset_db": -9
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-02-s2a-xb/X-t03.wav",
+        "sha256": "877ec8feab168cabfe4c5a46ba89c2aab911acc68a84338ca48b0cf1168c1dbd",
+        "span_s": [
+          0.0,
+          6.9
+        ],
+        "at_s": 30.95,
+        "match": [
+          0.0,
+          7.8
+        ],
+        "offset_db": -0.5,
+        "gap_before": 0.35
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-02-s2a-x/X-t01.wav",
+        "sha256": "879fe0f5a24275c488fecd10950872a7dacc613b0f941d6ef7463bbbccd4847c",
+        "span_s": [
+          7.8,
+          10.04
+        ],
+        "at_s": 37.85
+      },
+      {
+        "voice": "M",
+        "file": "takes/2026-12-02-s2a-xc/X-t06.wav",
+        "sha256": "08520930ec5ed19ec8e8a57e68a089e57a42922fa6a9f505855b978df9f6780d",
+        "span_s": [
+          10.7,
+          13.55
+        ],
+        "at_s": 41.49,
+        "match": [
+          10.04,
+          13.16
+        ],
+        "offset_db": -2.5,
+        "gap_before": 1.4
+      },
+      {
+        "voice": "W",
+        "file": "takes/2026-12-02-s2a-woman-tired/W2T-t06.wav",
+        "sha256": "2a025552ef055febd5d00ae68a8b8bd0d2c09793be990b0c7b5d0bcd875d44eb",
+        "span_s": [
+          0.0,
+          1.21
+        ],
+        "at_s": 45.64,
+        "match": [
+          13.16,
+          15.04
+        ],
+        "offset_db": -1.5,
+        "gap_before": 1.3
+      }
+    ],
+    "sfx": [
+      {
+        "cue": "buzz",
+        "at_s": 0.3,
+        "db": -31
+      },
+      {
+        "cue": "thunder",
+        "at_s": 0.5,
+        "db": -33
+      },
+      {
+        "cue": "siren",
+        "at_s": 0.82,
+        "db": -35
+      },
+      {
+        "cue": "car",
+        "at_s": 3.62,
+        "db": -31
+      },
+      {
+        "cue": "takes/2026-12-02-walla-arg/ARG-t01.wav",
+        "sha256": "8293cd66451535fa43fc7ce432aa7c33c8388499e44487e5a97362a86b66d755",
+        "at_s": 6.47,
+        "db": -33
+      },
+      {
+        "cue": "bark",
+        "at_s": 8.07,
+        "db": -33
+      },
+      {
+        "cue": "wind_drop",
+        "at_s": 17.82,
+        "db": -10
+      },
+      {
+        "cue": "buzz",
+        "at_s": 27.31,
+        "db": -33
+      }
+    ],
+    "script": "script/Amphetamine v4.txt, the [TAKE] after 'Make love, not war.'",
+    "walla": "takes/2026-12-02-walla-arg/ARG-t01.wav (engineer's lines; heard in context by the director)",
+    "superseded": [
+      {
+        "run": "takes/2026-12-02-s2a-mix-g",
+        "audio_sha256": "2ad414965831be7a234672f895057878c2c38fa21cac468f938058fb22ad0ec0"
+      }
+    ]
+  }
 }

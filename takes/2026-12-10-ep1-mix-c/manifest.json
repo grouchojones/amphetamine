@@ -1,0 +1,50 @@
+{
+  "run": "2026-12-10-ep1-mix-c",
+  "tool": "pipeline/bed.py",
+  "assembly": "2026-12-10-ep1-rough-c",
+  "assembly_sha256": "a299485a15de521e6ddeadc8d94143c5d457a1e8c082402d90c7e3726136126a",
+  "seed": 1998,
+  "wind_db": -35,
+  "music_db": -21,
+  "clean": false,
+  "tail_s": 12.0,
+  "pre_s": 5.0,
+  "traffic_db": -27,
+  "traffic_at_s": [
+    2.6,
+    8.6,
+    31.8,
+    40.2,
+    56.9,
+    77.8
+  ],
+  "gust_peaks_at_s": [
+    1.7,
+    8.5,
+    17.7,
+    24.5,
+    35.2,
+    43.9,
+    51.2,
+    58.7,
+    66.0,
+    73.4,
+    83.4
+  ],
+  "music_at_s": 44.19,
+  "bass_db": -25,
+  "horn_db": -36,
+  "engine_db": -33,
+  "horns_at_s": [
+    0.7,
+    1.25,
+    3.1,
+    8.21,
+    13.86
+  ],
+  "melody_db": -31,
+  "melody_first_note_s": 61.39,
+  "tool_sha256": "6100bb2885e4dc951e83c19903d1d53cf425631b5280326aa0bc69c7b7fb3205",
+  "overall_gain_applied": 0.7675,
+  "voice_processing": "none"
+}

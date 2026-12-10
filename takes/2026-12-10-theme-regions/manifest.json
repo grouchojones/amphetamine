@@ -1,0 +1,26 @@
+{
+  "run": "2026-12-10-theme-regions",
+  "tool": "ffmpeg atrim (sample-exact; bit-identical to the source)",
+  "source": "music/Gas Stop, Prom Night [2316851213].wav",
+  "source_sha256": "8e743c6bcc4d94e215d92a1530a455e67901c245b3f2912b1283d366cf3ce2be",
+  "regions": {
+    "BED.wav": [
+      2.0,
+      35.4
+    ],
+    "FRAGMENT.wav": [
+      208.0,
+      223.0
+    ],
+    "CURTAIN.wav": [
+      280.0,
+      null
+    ]
+  },
+  "note": "BED out-point 0:35.4 (director): 0:33.0-0:35.4 only ever heard inside a fade. FRAGMENT provisional (spec Open items).",
+  "files": {
+    "BED.wav": "f3adb6c25ce0989d10064163910190e55d6e99814af50e7fac9f4d973155f3c4",
+    "CURTAIN.wav": "d3dab1fe0e24ed3a06d35393248731fce0da672141ed7a25eea182c2880a5f55",
+    "FRAGMENT.wav": "aac1e4336c53e03976e197d318a438c70b0b055904d429345e9cb62063aca8bb"
+  }
+}

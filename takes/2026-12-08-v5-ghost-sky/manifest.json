@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-08-v5-ghost-sky",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "40.42924",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:43.091589+00:00",
+      "file": "S2F-SKY-t01.wav",
+      "sha256": "8f7e7ee6ff56bf103db053485578d5ec79a059107632ecb933699cda10942fc3",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:44.188874+00:00",
+      "file": "S2F-SKY-t02.wav",
+      "sha256": "92f96310f70476fe699b4e90e05ec5b125d7285d8f920fd1e564c4dd322f86bc",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:45.366720+00:00",
+      "file": "S2F-SKY-t03.wav",
+      "sha256": "93c423ab1ad8c1c61fb925cb95fb42186a4603b61f7d1a1d2dbdb139d388fb69",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:46.453017+00:00",
+      "file": "S2F-SKY-t04.wav",
+      "sha256": "213f3c3db4bea36683c98b1f96f13ed13371755f3a95b8d8933e813bdd2769c3",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:48.744473+00:00",
+      "file": "S2F-SKY-t05.wav",
+      "sha256": "ce17fbb045e7f5dc9a6d8ebccd06375a04b43d0735c23577cccc80ec0768e5a9",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:50.844054+00:00",
+      "file": "S2F-SKY-t06.wav",
+      "sha256": "31615d6b948a6c69b76c2117224434d52d033d0b5f442467da1a042381e9bc55",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 7,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:52.103979+00:00",
+      "file": "S2F-SKY-t07.wav",
+      "sha256": "c1337d90d2b4e583f4c9b66048477e4d458e265e6ca35b0c967dd0772316ce6d",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 8,
+      "unit": "S2F-SKY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath, turned to the window, quiet, wistful, unhurried] <soft>The sky over the markets.</soft> [pause] <soft>So soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-08T05:07:53.326415+00:00",
+      "file": "S2F-SKY-t08.wav",
+      "sha256": "f52e65ebf7b221f4074eb780696e4d49b1d78c5edc23de7690b91f64c3bd4892",
+      "input_bytes": 207,
+      "cost_usd_estimated": 0.00207,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "40.42924",
+    "package_balance": 250000
+  }
+}

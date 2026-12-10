@@ -6,13 +6,13 @@ import argparse, datetime, hashlib, json
 from pathlib import Path
 import numpy as np, soundfile as sf
 ROOT = Path(__file__).resolve().parent.parent; sr = 44100; BAR = 16 * 60 / 124   # one Am/F cycle
-ap = argparse.ArgumentParser(); ap.add_argument("--label", required=True); ap.add_argument("--gap", type=float, default=2.0); ap.add_argument("--entrance", default="takes/2026-12-01-entrance-b"); ap.add_argument("--scene1", default="takes/2026-11-30-scene1-ab"); ap.add_argument("--opening", default="takes/2026-12-01-opening-no-sigh"); ap.add_argument("--rough", default="takes/2026-12-01-rough-no-sigh"); ap.add_argument("--mix", default="takes/2026-12-01-mix-no-sigh"); ap.add_argument("--entrance-gain", type=float, default=.79); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--label", required=True); ap.add_argument("--gap", type=float, default=2.0); ap.add_argument("--entrance", default="takes/2026-12-01-entrance-b"); ap.add_argument("--entrance-beats", type=int, default=0, help="the entrance this many beats after six bars of scene 1 (whole beats keep the music on its grid)"); ap.add_argument("--scene1", default="takes/2026-11-30-scene1-ab"); ap.add_argument("--opening", default="takes/2026-12-01-opening-no-sigh"); ap.add_argument("--rough", default="takes/2026-12-01-rough-no-sigh"); ap.add_argument("--mix", default="takes/2026-12-01-mix-no-sigh"); ap.add_argument("--entrance-gain", type=float, default=.79); a = ap.parse_args()
 P = [f"{a.opening}/opening.wav", f"{a.scene1}/scene.wav", f"{a.entrance}/entrance.wav"]
 O, S, E = (sf.read(ROOT / p)[0] for p in P); E = E * a.entrance_gain
 J = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8"))
 beat0 = J(f"{a.opening}/manifest.json")["soliloquy_starts_s"] + J(f"{a.mix}/manifest.json")["music_at_s"]
 last = J(f"{a.rough}/manifest.json")["parts"][-1]; ghost_end = J(f"{a.opening}/manifest.json")["soliloquy_starts_s"] + 5 + last["starts_at_s"] + last["trim_s"][1] - last["trim_s"][0]
-s0 = beat0 + BAR * np.ceil((ghost_end + 1 - beat0) / BAR); e0 = s0 + BAR * 6
+s0 = beat0 + BAR * np.ceil((ghost_end + 1 - beat0) / BAR); e0 = s0 + BAR * 6 + a.entrance_beats * BAR / 16
 d = S - sf.read(ROOT / f"{a.scene1}/stem-bed.wav")[0]; k = np.where(np.abs(d).max(1) > .01)[0]; her_end = s0 + k[-1] / sr
 assert her_end < e0 + .3, (her_end, e0)
 def cross(x, up0, up1, dn0, dn1):  # seconds within the piece; equal-power

@@ -1,0 +1,26 @@
+{
+  "tool": "pipeline/ep_coda.py",
+  "tool_sha256": "c6cde4fba1c4d4bcb641afa1add757ecddef98aa9d065dc49802939f184b3e53",
+  "sfx_sha256": "f7e1e8818e6787463c8b9225c9e6cf29bd34d1a9c6f96988cac8fa4c3bd4b926",
+  "args": {
+    "cues": "direction/scene2n-cues-v5.json",
+    "wind_s": 0.5,
+    "gain": 0.7205,
+    "no_wind": true,
+    "rise": 1.5,
+    "out": "takes/2026-12-10-ep1-endings/coda-soft-beat-only.wav"
+  },
+  "coda": {
+    "doof_db": -32,
+    "doof_rise": 1.5,
+    "doof_s": 4.0,
+    "xfade": 3.0,
+    "wind_s": 0.5,
+    "wind_fade": 3.0,
+    "wind_offset": 60.0,
+    "wind_gain_db": 4.0
+  },
+  "length_s": 7.5,
+  "wind_starts_s": 4.0,
+  "wind_alone_from_s": 7.0
+}

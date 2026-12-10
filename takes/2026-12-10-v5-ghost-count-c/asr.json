@@ -1,0 +1,283 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-NUM-C-t01.wav": {
+      "duration": 3.4365625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7599dcf1-128c-4c0f-b519-1b277c1e1551",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "One"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "one"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "two"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "three"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "five"
+        }
+      ],
+      "text": "One, one, two, three, five."
+    },
+    "S2N-NUM-C-t02.wav": {
+      "duration": 3.4365625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9b14424e-7dfb-4eb2-8070-3e2e118e6bb7",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "One"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "one"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "two"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "three"
+        },
+        {
+          "end": 3.12,
+          "start": 2.32,
+          "text": "five"
+        }
+      ],
+      "text": "[low voice] One, one, two, three, five."
+    },
+    "S2N-NUM-C-t03.wav": {
+      "duration": 3.483,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f4b13109-dd2b-413a-a8b6-1d1b33d43605",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "One"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "one"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "two"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "three"
+        },
+        {
+          "end": 2.64,
+          "start": 1.92,
+          "text": "five"
+        }
+      ],
+      "text": "One, one, two, three, five."
+    },
+    "S2N-NUM-C-t04.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "64dc35a5-ceee-4299-b9b9-548a90996bb6",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "One"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "one"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "two"
+        },
+        {
+          "end": 2.16,
+          "start": 1.52,
+          "text": "three"
+        },
+        {
+          "end": 2.96,
+          "start": 2.16,
+          "text": "five"
+        }
+      ],
+      "text": "One, one, two, three, five."
+    },
+    "S2N-NUM-C-t05.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "93156e90-5912-453f-a194-325d50527e53",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "One"
+        },
+        {
+          "end": 0.72,
+          "start": 0.32,
+          "text": "one"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "two"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "three"
+        },
+        {
+          "end": 2.4,
+          "start": 1.6,
+          "text": "five"
+        }
+      ],
+      "text": "[whisper] One, one, two, three, five."
+    },
+    "S2N-NUM-C-t06.wav": {
+      "duration": 3.5294375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ca722607-0d8a-4939-809b-0fa86868ed33",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "One"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "one"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "two"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "three"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "five"
+        }
+      ],
+      "text": "One, one, two, three, five."
+    },
+    "S2N-NUM-C-t07.wav": {
+      "duration": 2.832875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "63f2d68e-9498-4c13-8973-bc73a309de95",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "One"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "one"
+        },
+        {
+          "end": 1.2,
+          "start": 0.8,
+          "text": "two"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "three"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "five"
+        }
+      ],
+      "text": "One, one, two, three, five."
+    },
+    "S2N-NUM-C-t08.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "612ba15b-d22e-4ea9-bac9-02e5013ac15a",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "One"
+        },
+        {
+          "end": 1.2,
+          "start": 0.56,
+          "text": "one"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "two"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "three"
+        },
+        {
+          "end": 3.28,
+          "start": 2.56,
+          "text": "five"
+        }
+      ],
+      "text": "One, one, two, three, five."
+    }
+  }
+}
