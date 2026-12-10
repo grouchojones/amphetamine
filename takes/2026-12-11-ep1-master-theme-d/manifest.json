@@ -1,0 +1,38 @@
+{
+  "run": "2026-12-11-ep1-master-theme-d",
+  "what": "Episode 1 final: as ep1-master-theme-c with the revised credits (director 2026-12-11: 'Mixed by Vic20'; 'Sequencing by Claude Code').",
+  "spec": "specs/theme_music_spec.md (Episode 1 cue sheet)",
+  "supersedes": "takes/2026-12-10-ep1-master-theme-c",
+  "commands": {
+    "body": "ffmpeg: takes/2026-12-10-v5-ep1-g up to 260.0 s, then takes/2026-12-10-v5-stitch-g6 from 260.0 s x0.914 (the same mastering gain; identical before 271 s, residual -118 dB) so scene 2a's own ending plays out and 'too' rings; then ffmpeg: 2.0 s of air removed between the theme's end and the house fade-in: 0-107.7 s joined to 108.7 s on with a 1 s qsin acrossfade (wind and traffic only there); everything else sample-identical",
+    "theme_statement": "takes/2026-12-10-ep1-master-theme-c/ep1-theme-bed-stem-slow-fade.wav (BED: enters 76.4 s, +3.1 dB, 1.5 s qsin in; 10 s qsin fade 95.7-105.7 s, was 6 s from 99.7)",
+    "beat": "takes/2026-12-10-ep1-endings/coda-soft-beat-only.wav (pipeline/ep_coda.py --wind-s 0.5 --no-wind --rise 1.5 --gain 0.7205) at 273.0 s",
+    "curtain": "CURTAIN at 279.0 s: 4.5 s esin fade-in; -8 dB under the credits (from curtain 3.0-4.0 s; back up 26.5-28.5 s, i.e. 305.5-307.5, after 'Written in Python.'); plays to its composed end",
+    "credits": "takes/2026-12-11-ep1-credits-mix/ep1-credits.wav at 282.5 s (22.7 s; see its manifest)",
+    "master": "amix normalize=0, trimmed at 325.635 s; volume -0.6 dB (static); 44.1 kHz 16-bit; MP3 libmp3lame 192k"
+  },
+  "inputs": {
+    "takes/2026-12-10-v5-ep1-g/amphetamine-ep1.wav": "096dcbd952cd831a6a472f49d31c9fbc578d2071bb08ab98776d2882d8fa18d8",
+    "takes/2026-12-10-v5-stitch-g6/continuous.wav": "15cc2d0c8cc361a01f75d6300c7c0dc2ebaaed7bc1067faf60ff46a19809a994",
+    "takes/2026-12-10-ep1-master-theme/ep1-theme-bed-stem.wav": "358a731848436494fe38225298bad89024ea1c69d21a39d7920de73428b201e9",
+    "takes/2026-12-10-ep1-endings/coda-soft-beat-only.wav": "229058455b0807987c80e5d4cdfa46cd193f4943c108439764bfcd2613266b69",
+    "takes/2026-12-10-theme-regions/CURTAIN.wav": "d3dab1fe0e24ed3a06d35393248731fce0da672141ed7a25eea182c2880a5f55",
+    "takes/2026-12-10-theme-regions/BED.wav": "f3adb6c25ce0989d10064163910190e55d6e99814af50e7fac9f4d973155f3c4",
+    "takes/2026-12-10-ep1-credits-w/CREDITS-W-t02.wav": "1dbd65c37a51f4799e46305371fb9f84dab79ee4052fc43807bd6305bba664f7",
+    "takes/2026-12-10-ep1-master-theme-c/ep1-theme-bed-stem-slow-fade.wav": "e403245c874f4ac3023be764ec3a2cb44031e591c3a3025c39e87d63c8c6c0a4",
+    "takes/2026-12-11-ep1-credits-mix/ep1-credits.wav": "2304ab69c06aa6c09f7aa50cd33c05f7af909448754d8fe25a973a2a8476bbc2"
+  },
+  "outputs": {
+    "amphetamine-ep1-master.wav": "542a293f865384dac45ea8a3c06927ead00c39f5c1be8659bb13f2da19d34968",
+    "amphetamine-ep1.mp3": "549b52f21784dc3b93464a1caf6f8569a440d08eafc373f892eac60821660fc0",
+    "transcript.srt": "12bd6dd4c4b00744963539db222c2e002caf51da1a9c264987f4b807c14447c8",
+    "transcript.txt": "fcf7d894cea5b73afb4cde042cbc916da7661b6654a0aec8877bbff9c54e7d75"
+  },
+  "verification": {
+    "1_integrated_lufs": "-16.0",
+    "1_true_peak": "-1.3 dBTP (target <= -1.0)",
+    "3_final_second": "-91 dBFS",
+    "body": "0-273 s identical to ep1-master-theme-c"
+  },
+  "length_s": 325.635
+}

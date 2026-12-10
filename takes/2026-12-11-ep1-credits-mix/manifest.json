@@ -1,0 +1,58 @@
+{
+  "run": "2026-12-11-ep1-credits-mix",
+  "what": "Episode 1 credits, revised (director 2026-12-11: adds 'Mixed by Vic20'; 'Audio mixing by Claude Code' becomes 'Sequencing by Claude Code'). Text: script/ep1-credits.txt.",
+  "source": "takes/2026-12-11-ep1-credits-w2/CREDITS-W2-t01.wav",
+  "source_sha256": "557143030cee5ea07a5fc241bd1807013defb248855e3d389d7acfa1d5aa80ba",
+  "take_choice": "t01 of 6: closest to the approved credits take (takes/2026-12-10-ep1-credits-w t02) in pitch and tilt (d 1.1); all 6 takes contain all 8 lines",
+  "cuts_s": [
+    [
+      0.04,
+      0.91
+    ],
+    [
+      1.73,
+      3.59
+    ],
+    [
+      4.14,
+      6.54
+    ],
+    [
+      7.09,
+      8.7
+    ],
+    [
+      9.16,
+      11.75
+    ],
+    [
+      12.38,
+      15.28
+    ],
+    [
+      15.8,
+      17.9
+    ],
+    [
+      18.26,
+      19.63
+    ]
+  ],
+  "line_starts_s": [
+    0,
+    1.87,
+    4.73,
+    8.13,
+    10.74,
+    14.33,
+    18.23,
+    21.33
+  ],
+  "gap_s": 1.0,
+  "edge_fades_ms": 5,
+  "gain": 1.0169,
+  "loudness": "matched to the previous credits (takes/2026-12-10-ep1-master-theme/ep1-credits.wav)",
+  "length_s": 22.7,
+  "spoken_as": "'Vic20' was sent as 'Vic Twenty'",
+  "level": "loudness-matched to the previous credits, then -2.75 dB: this take is hotter throughout (some 30 peaks within 3 dB of full scale; the old cut peaked at -3.4 dBFS), and its peak on 'Vic Twenty' meets the theme; this keeps the episode's true peak under -1 dBTP with a static master gain. No limiting or compression on the voice."
+}

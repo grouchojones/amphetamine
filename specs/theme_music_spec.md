@@ -47,7 +47,7 @@ This file is a SoundCloud-derived WAV (lossy source). All edits are defined as t
 
 ## Episode 1 cue sheet
 
-As built and signed off 2026-12-10: `takes/2026-12-10-ep1-master-theme-b/` (the BED sequence from demo E, the ending from C3). Times are episode times.
+As built and signed off 2026-12-10: `takes/2026-12-11-ep1-master-theme-d/` (the BED sequence from demo E with a 10 s fade and 1 s of air; the ending from C3). Times are episode times.
 
 Episode 1 runs from the opening to "Do you feel it too?", then the credits, then the curtain. The space for the theme was made by re-timing the read (sanctioned): the dawn lines and everything after them come 36.12 s later than in the first published Episode 1.
 
@@ -56,9 +56,9 @@ Episode 1 runs from the opening to "Do you feel it too?", then the credits, then
 1. Episode opens as assembled: wind and distant house music at 0:00, poem 0:05–0:30, title at 0:35, thunder at 0:38. No theme.
 2. The trivia (0:44.6–1:15.4) is dry: no theme under it.
 3. 1:16.4, after 1 s of silence: BED enters (source 0:02.0), 1.5 s quarter-sine rise, and plays alone at its solo level (+3.1 dB on the source: its loudest moments 6 dB under the dialogue's loudest).
-4. BED plays out to source 0:31.3, ending at a natural breath (no new onsets 0:29.6–0:31.3): a 6 s quarter-sine fade over its last phrases, 1:39.7–1:45.7. The 0:31.3 phrase and the build (0:33) are never heard.
-5. 1:45.7–1:48.7: air, wind only, no music.
-6. 1:48.7: the diegetic house music fades in from below over 4 s and holds; it drops under "They say at dawn…" (1:54.6) as it always did, and wells again after "…trapped."
+4. BED plays out to source 0:31.3, ending at a natural breath (no new onsets 0:29.6–0:31.3): a slow 10 s quarter-sine fade over its last phrases, 1:35.7–1:45.7 (director: 6 s felt cut off). The 0:31.3 phrase and the build (0:33) are never heard.
+5. 1:45.7–1:46.7: a breath of air, wind only, no music.
+6. 1:46.7: the diegetic house music fades in from below over 4 s and holds; it drops under "They say at dawn…" (1:52.6) as it always did, and wells again after "…trapped."
 
 ### Placement 2 — FRAGMENT
 
@@ -66,11 +66,11 @@ Episode 1 has no fragment. The fragment belongs to Episode 4 (the Fibonacci coun
 
 ### Placement 3 — Credits and CURTAIN (ending C3, signed off)
 
-1. "Do you feel it too?" (4:31.7–4:33.0) plays out whole: scene 2a's own ending, the word's room tail and the dying beat, over about 2.5 s. It is seductive, not a query: never cut or fade into the word.
-2. 4:35.0: the beat from below swells back (1.5 s rise), plays briefly and falls away (`pipeline/ep_coda.py --no-wind --rise 1.5`).
-3. A beat or two of near-silence, then 4:41.0: CURTAIN enters on a 4.5 s S-curve (esin) fade-in, softly.
-4. 4:44.5: the credits, in the WOMAN's voice (relaxed, her own voice; `takes/2026-12-10-ep1-credits-w` take 2, lines 1 s apart; text in `script/ep1-credits.txt`), over the theme, which is 8 dB down beneath them.
-5. After "Written in Python." the theme rises over 2 s into its crescendo and plays to its composed end. Nothing follows it; the episode ends where the track ends (5:27.6).
+1. "Do you feel it too?" (4:29.7–4:31.0) plays out whole: scene 2a's own ending, the word's room tail and the dying beat, over about 2.5 s. It is seductive, not a query: never cut or fade into the word.
+2. 4:33.0: the beat from below swells back (1.5 s rise), plays briefly and falls away (`pipeline/ep_coda.py --no-wind --rise 1.5`).
+3. A beat or two of near-silence, then 4:39.0: CURTAIN enters on a 4.5 s S-curve (esin) fade-in, softly.
+4. 4:42.5: the credits, in the WOMAN's voice (relaxed, her own voice; `takes/2026-12-11-ep1-credits-w2` take 1, cut in `takes/2026-12-11-ep1-credits-mix`, lines 1 s apart; text in `script/ep1-credits.txt`), over the theme, which is 8 dB down beneath them.
+5. After "Written in Python." (ends 5:05.2) the theme rises over 2 s (5:05.5–5:07.5) into its crescendo and plays to its composed end. Nothing follows it; the episode ends where the track ends (5:25.6).
 
 ## Mastering targets
 

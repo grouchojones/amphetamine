@@ -1,0 +1,11 @@
+{
+  "run": "2026-12-10-v5-stitch-x6c",
+  "what": "the whole play: takes/2026-12-10-v5-stitch-x6 with a beat cut before the house music (director 2026-12-10: 'cut a beat before the doof')",
+  "how": "ffmpeg: 2.0 s of air removed between the theme's end and the house fade-in: 0-107.7 s joined to 108.7 s on with a 1 s qsin acrossfade (wind and traffic only there); everything else sample-identical",
+  "inputs": {
+    "takes/2026-12-10-v5-stitch-x6/continuous.wav": "859da9ab56f796465161f66133b5f22a9e38e5c9198f0961b77f7518488fb941"
+  },
+  "output_sha256": "4186bbf0935174133d996e41163a4fa742dfd46ad73b430b8e9a2a490998b31a",
+  "length_s": 1339.64,
+  "note": "Rebuilding the opening with 2 s less silence (takes/2026-12-10-ep1-rough-h, mix-h, opening-h, v5-stitch-d7/g7/w7/x7) was tried first and NOT used: bed.py normalises on its peak, and with the shift a wind gust lands on a loud moment of the house, so the opening came out 1.2 dB quieter than the approved balance."
+}

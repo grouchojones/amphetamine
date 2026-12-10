@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-10-ep1-for-tom",
+  "what": "Episode 1 for Tom (producer) to master with Adrian North's own master of the theme. Director 2026-12-10: 'can u give me a version with adrian's music removed? then tom will fill the gaps using the master adrian is giving me'.",
+  "how": {
+    "without theme": "UNLIMITED: v5-stitch-x6 to 260 s + v5-stitch-g6 from 260 s (both pre-episode.py, so no limiter), the 2 s air cut at 106.7 (1 s qsin acrossfade); coda (coda-soft-beat-only) at 273.0 and credits (takes/2026-12-11-ep1-credits-mix/ep1-credits.wav) at 282.5 each x1.0941 (=1/0.914, the episode gain, so the balance matches the approved mix); then -3 dB static trim; pcm_s24le",
+    "theme guide": "ep1-theme-bed-stem-slow-fade + CURTAIN at 279.0 (4.5 s esin in, -8 dB credits dip, back up 305.5-307.5), x1.0941, -3 dB; pcm_s24le",
+    "check": "(without + guide) x0.914 x(+3 dB) = the approved premaster's balance (correlation gain 0.914 at 200-250 s)",
+    "correction": "the first version (same day) was built from takes/2026-12-10-v5-ep1-g, which had been through episode.py's limiter (up to 2.3 dB); replaced"
+  },
+  "files": {
+    "Amphetamine ep1 - FOR MIXING - no theme (unmastered).wav": "09ea7781056a98ada8fc3896f07da6eb910b9b6006f0fefbdcc64179fa54523f",
+    "Amphetamine ep1 - transcript.txt": "fcf7d894cea5b73afb4cde042cbc916da7661b6654a0aec8877bbff9c54e7d75",
+    "CUE SHEET - read me.md": "d833432a814a1b2717bc7a1a5de6eb98be3a10b1873b3f37def8942833a20f1a",
+    "reference - contains Adrian's theme/Amphetamine ep1 - current mix (reference).mp3": "549b52f21784dc3b93464a1caf6f8569a440d08eafc373f892eac60821660fc0",
+    "reference - contains Adrian's theme/Amphetamine ep1 - theme guide (placement only).wav": "86f35177ea1317cde43471e780950bf1c73de6a9698e6db1ebd8423d95e75c0d"
+  },
+  "revised": "2026-12-11: new credits (Mixed by Vic20; Sequencing by Claude Code)",
+  "layout": "the file to mix is at the top level; the theme guide and the current mix (both contain the SoundCloud theme) are in 'reference - contains Adrian's theme/'"
+}

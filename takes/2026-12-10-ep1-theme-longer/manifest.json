@@ -1,0 +1,12 @@
+{
+  "run": "2026-12-10-ep1-theme-longer",
+  "what": "Previews only: the theme's statement after '...I'm smart.' played longer. Clips run from episode 1:02 to about 12 s after 'They say at dawn'.",
+  "why": "director: 'the first theme at 1:15 ends too suddenly, it feels cut off. i am just enjoying the music when it stops.'",
+  "theme-now": "as locked: source 0:02-0:31.3, 6 s fade, ends 1:45.7; the files are mp3 and wav",
+  "theme-A": "source 0:02-0:45.0: the build at 0:33 arrives; full until 0:40.0, 5 s qsin fade into the lull at 0:41.8-0:44.6 (no new notes there). +13.7 s.",
+  "theme-B": "source 0:02-1:34.3: the whole first arc, to the drop at 1:31.8; full until 1:29.0, 5.3 s qsin fade over the drop. +63.0 s.",
+  "how": "ffmpeg: theme from the source WAV (+3.1 dB, 1.5 s qsin in) over takes/2026-12-10-v5-ep1-g; the episode's wind-and-traffic gap lengthened at 100.0 s with material from 78-100 s (2 s equal-power seams, numpy), PREVIEW ONLY; a final version would re-time the read in a new rough as before. Mix -0.6 dB as the master.",
+  "gain": "+3.1 dB as locked until source 0:32.5, then 2.5 dB lower (+0.6 dB) for the build, whose own peaks reach -1.4 dBFS; B eases a further 1.5 dB over 1:00-1:02 for the louder second minute. No clipping (peaks -1.4 dBFS).",
+  "theme-A-short": "source 0:02-0:39.5: the build at 0:33.5 arrives and its first phrase ends in the breath at 0:38.2-0:39.5; 5 s qsin fade 0:34.5-0:39.5. +8.2 s. Director: A good, 'maybe even that is too long?'",
+  "theme-now-slow-fade": "as locked (source 0:02-0:31.3, ends 1:45.7) but a 10 s qsin fade from 1:35.7 instead of 6 s from 1:39.7. Director: 'theme-now is okay... can we have a slower fade?'"
+}

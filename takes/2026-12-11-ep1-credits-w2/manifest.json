@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-11-ep1-credits-w2",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "39.59912",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "CREDITS-W2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, her own voice, not playing a role any more, unhurried, easy, gentle] Amphetamine. [pause] Words by Groucho Jones. [pause] Original music by Liminal Distance. [pause] Mixed by Vic Twenty. [pause] Synthetic voices by Fish Audio. [pause] The voice of the Ghost is cloned from the author's. [pause] Sequencing by Claude Code. [pause] Written in Python.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T16:06:22.358613+00:00",
+      "file": "CREDITS-W2-t01.wav",
+      "sha256": "557143030cee5ea07a5fc241bd1807013defb248855e3d389d7acfa1d5aa80ba",
+      "input_bytes": 373,
+      "cost_usd_estimated": 0.00373,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 2,
+      "unit": "CREDITS-W2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, her own voice, not playing a role any more, unhurried, easy, gentle] Amphetamine. [pause] Words by Groucho Jones. [pause] Original music by Liminal Distance. [pause] Mixed by Vic Twenty. [pause] Synthetic voices by Fish Audio. [pause] The voice of the Ghost is cloned from the author's. [pause] Sequencing by Claude Code. [pause] Written in Python.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T16:06:26.417698+00:00",
+      "file": "CREDITS-W2-t02.wav",
+      "sha256": "8f482ec36afc575e84cc2a5203cecb5a8ada0f2409b9c9e27f7abfc2fb8fdfde",
+      "input_bytes": 373,
+      "cost_usd_estimated": 0.00373,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 3,
+      "unit": "CREDITS-W2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, her own voice, not playing a role any more, unhurried, easy, gentle] Amphetamine. [pause] Words by Groucho Jones. [pause] Original music by Liminal Distance. [pause] Mixed by Vic Twenty. [pause] Synthetic voices by Fish Audio. [pause] The voice of the Ghost is cloned from the author's. [pause] Sequencing by Claude Code. [pause] Written in Python.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T16:06:30.164293+00:00",
+      "file": "CREDITS-W2-t03.wav",
+      "sha256": "c2a9d12332479c716b0393b42ff94d84c4003f8fe05180cc981590a5cfc4e38c",
+      "input_bytes": 373,
+      "cost_usd_estimated": 0.00373,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 4,
+      "unit": "CREDITS-W2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, her own voice, not playing a role any more, unhurried, easy, gentle] Amphetamine. [pause] Words by Groucho Jones. [pause] Original music by Liminal Distance. [pause] Mixed by Vic Twenty. [pause] Synthetic voices by Fish Audio. [pause] The voice of the Ghost is cloned from the author's. [pause] Sequencing by Claude Code. [pause] Written in Python.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T16:06:34.011711+00:00",
+      "file": "CREDITS-W2-t04.wav",
+      "sha256": "bdf8cc0ff45137b160b0283fdf8521ebd2ee11a070df245551fbd8fe57459373",
+      "input_bytes": 373,
+      "cost_usd_estimated": 0.00373,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 5,
+      "unit": "CREDITS-W2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, her own voice, not playing a role any more, unhurried, easy, gentle] Amphetamine. [pause] Words by Groucho Jones. [pause] Original music by Liminal Distance. [pause] Mixed by Vic Twenty. [pause] Synthetic voices by Fish Audio. [pause] The voice of the Ghost is cloned from the author's. [pause] Sequencing by Claude Code. [pause] Written in Python.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T16:06:39.757419+00:00",
+      "file": "CREDITS-W2-t05.wav",
+      "sha256": "45c86f2a2c8c581ae1c4024792c78a6b9664a8a27dbe03e431babfaa23b173c0",
+      "input_bytes": 373,
+      "cost_usd_estimated": 0.00373,
+      "usd_per_million_bytes": 10.0
+    },
+    {
+      "take": 6,
+      "unit": "CREDITS-W2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, her own voice, not playing a role any more, unhurried, easy, gentle] Amphetamine. [pause] Words by Groucho Jones. [pause] Original music by Liminal Distance. [pause] Mixed by Vic Twenty. [pause] Synthetic voices by Fish Audio. [pause] The voice of the Ghost is cloned from the author's. [pause] Sequencing by Claude Code. [pause] Written in Python.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-10T16:06:43.520091+00:00",
+      "file": "CREDITS-W2-t06.wav",
+      "sha256": "deae6c01364f7c5ff8163e2ac7eddc4ea7ee3b8e7cf1cea54f55f68870f46e17",
+      "input_bytes": 373,
+      "cost_usd_estimated": 0.00373,
+      "usd_per_million_bytes": 10.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "39.59912",
+    "package_balance": 250000
+  }
+}
