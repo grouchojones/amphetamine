@@ -66,6 +66,8 @@ Episode 1 has no fragment. The fragment belongs to Episode 4 (the Fibonacci coun
 
 ### Placement 3 — Credits and CURTAIN (ending C3, signed off)
 
+**Superseded for Episode 1 on 2026-12-15** (director: "listen-end-A"; `takes/2026-12-15-ep1-end-title-music`). This is the end treatment from Escape From Samsara. The credits are unchanged. The music under them is now the theme's opening, from source 0:02.0: it enters 3 s before the credits at −8 dB (4.5 s esin), rises 0.3 s after "Written in Python." over 2 s, then fades over 10 s into the breath at source 0:44.6. The episode ends there, at 5:22.1. CURTAIN no longer plays. This ending breaks two rules below: it adds a fade on the tail, and it runs past 0:35.4. The director: "don't worry about bibles - we can always be creative." The same run removes the beep at source 0:10.31–0:10.47 from the opening statement (master 1:24.71–1:24.87), using the repaired copy of the music. Steps 1–3 below still stand.
+
 1. "Do you feel it too?" (4:29.7–4:31.0) plays out whole: scene 2a's own ending, the word's room tail and the dying beat, over about 2.5 s. It is seductive, not a query: never cut or fade into the word.
 2. 4:33.0: the beat from below swells back (1.5 s rise), plays briefly and falls away (`pipeline/ep_coda.py --no-wind --rise 1.5`).
 3. A beat or two of near-silence, then 4:39.0: CURTAIN enters on a 4.5 s S-curve (esin) fade-in, softly.
