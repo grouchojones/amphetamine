@@ -1,0 +1,119 @@
+{
+  "run": "2026-12-15-ep1-end-title-music",
+  "what": "Episode 1: the opening-theme beep removed; two endings over the theme's opening (Samsara's 15 Dec end treatment). Nothing recorded.",
+  "director": "that end treatment was successful i want to take it over to the amphetamine project \u2026 lets give it option. i can listen. don't worry about bibles - we can always be creative. we can use this to get rid of the beep in its intro too. / we are here and u have the context. let's do it. the opening credits are fine except for the beep",
+  "base": "takes/2026-12-11-ep1-master-theme-d/amphetamine-ep1-master.wav",
+  "base_sha256": "542a293f865384dac45ea8a3c06927ead00c39f5c1be8659bb13f2da19d34968",
+  "pack": "C:/Dev/samsara/takes/2026-12-15-amphetamine-end-pack",
+  "beep": {
+    "music_repair": "C:/Dev/samsara/takes/2026-12-15-amphetamine-end-pack/music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+    "music_repair_sha256": "f54918a72f832d74e0ecaf3b4f964ccacb8a24e61871edb885a8a147dbd079bf",
+    "source_span_s": [
+      10.31,
+      10.47
+    ],
+    "master_span_s": [
+      84.71,
+      84.87
+    ],
+    "gain_db": 2.5,
+    "identical_elsewhere": true,
+    "ab_clip_s": [
+      80.71,
+      86.71
+    ]
+  },
+  "curtain_removal": {
+    "envelope": "fitted per 20 ms against CURTAIN placed at 279.0",
+    "what_is_left_db": {
+      "279-283": -75.6,
+      "283-305": -86.4,
+      "305-308": -72.1,
+      "308-323": -100.7
+    }
+  },
+  "end_recipe": {
+    "music": "beep-repaired source from 2.0 s, entering 3.0 s before the credits at -8 dB (4.5 s esin), up 0.3 s after the last word over 2 s (quarter-sine), 10 s fade (quarter-sine) to the breath",
+    "music_level": "native, x -0.6 dB master gain, as CURTAIN was",
+    "credits": "unchanged, at 282.5 s",
+    "last_word_s": 305.12,
+    "options": {
+      "A": 44.6,
+      "C": 119.0
+    },
+    "dropped": {
+      "B 91.7": "a level drop with no breath in it (20 ms scan 91.0-92.3)"
+    }
+  },
+  "measures": {
+    "beep-fixed (current ending)": {
+      "file": "amphetamine-ep1-master-beep-fixed.wav",
+      "lufs": -16.09,
+      "true_peak_dbtp": -1.27,
+      "length_s": 325.635,
+      "final_second_peak_dbfs": -240.0
+    },
+    "A": {
+      "file": "amphetamine-ep1-master-end-A.wav",
+      "breath_source_s": 44.6,
+      "music_in_file_s": [
+        279.5,
+        322.1
+      ],
+      "rise_s": 305.42,
+      "fade_from_s": 312.1,
+      "tail_after_last_word_s": 16.98,
+      "voice_over_music_lu_per_line": [
+        12.9,
+        13.5,
+        12.9,
+        9.4,
+        9.3,
+        11.4,
+        9.1,
+        7.2
+      ],
+      "lufs": -16.19,
+      "true_peak_dbtp": -1.96,
+      "length_s": 322.1,
+      "final_second_peak_dbfs": -23.0
+    },
+    "C": {
+      "file": "amphetamine-ep1-master-end-C.wav",
+      "breath_source_s": 119.0,
+      "music_in_file_s": [
+        279.5,
+        396.5
+      ],
+      "rise_s": 305.42,
+      "fade_from_s": 386.5,
+      "tail_after_last_word_s": 91.38,
+      "voice_over_music_lu_per_line": [
+        12.9,
+        13.5,
+        12.9,
+        9.4,
+        9.3,
+        11.4,
+        9.1,
+        7.2
+      ],
+      "lufs": -15.38,
+      "true_peak_dbtp": -0.69,
+      "length_s": 396.5,
+      "final_second_peak_dbfs": -21.1
+    }
+  },
+  "locked": {
+    "option": "A",
+    "director": "listen-end-A",
+    "date": "2026-12-15",
+    "mp3": "amphetamine-ep1-end-A.mp3 (libmp3lame 192k)",
+    "mp3_sha256": "0e6e429d04edfc5c24cfa4e68a0f84abb7768a843e3a8d1ec9581a48b7ddaa87"
+  },
+  "music_copy": {
+    "file": "takes/2026-12-15-ep1-end-title-music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+    "sha256": "f54918a72f832d74e0ecaf3b4f964ccacb8a24e61871edb885a8a147dbd079bf",
+    "note": "copied in from the Samsara pack so this project stands alone"
+  }
+}
