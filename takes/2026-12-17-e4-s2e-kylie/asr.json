@@ -1,0 +1,155 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2E-KFM-t01.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4b33b234-7ebb-487c-8601-95ef2b7461b6",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Kylie"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "Minogue"
+        }
+      ],
+      "text": "Kylie fucking Minogue."
+    },
+    "S2E-KFM-t02.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8180da42-ae7d-402b-a962-0ccba7d3ba3f",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Kylie"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.6,
+          "start": 0.96,
+          "text": "Minogue"
+        }
+      ],
+      "text": "Kylie fucking Minogue!"
+    },
+    "S2E-KFM-t03.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7024189d-b064-4ac9-ba1b-b59846a05b78",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Kylie"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "fucking"
+        },
+        {
+          "end": 1.6,
+          "start": 0.96,
+          "text": "Minogue"
+        }
+      ],
+      "text": "Kylie fucking Minogue!"
+    },
+    "S2E-KFM-t04.wav": {
+      "duration": 1.8111875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8f3e9136-49d8-4ade-a2dd-cfcc85a16ef7",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Kylie"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "fucking"
+        },
+        {
+          "end": 1.52,
+          "start": 0.88,
+          "text": "Minogue"
+        }
+      ],
+      "text": "Kylie fucking Minogue?"
+    },
+    "S2E-KFM-t05.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "70d706e2-2699-4a4e-b1fc-47e80cda82d1",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Kylie"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "Minogue"
+        }
+      ],
+      "text": "Kylie fucking Minogue!"
+    },
+    "S2E-KFM-t06.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fa757ec4-112a-4559-b820-50dd0ee2db53",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Kylie"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.6,
+          "start": 0.96,
+          "text": "Minogue"
+        }
+      ],
+      "text": "Kylie fucking Minogue!"
+    }
+  }
+}

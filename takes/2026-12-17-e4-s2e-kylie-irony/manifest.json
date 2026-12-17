@@ -1,0 +1,366 @@
+{
+  "run": "2026-12-17-e4-s2e-kylie-irony",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "26.99308",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:06:59.211102+00:00",
+      "file": "S2E-KFM4-t01.wav",
+      "sha256": "1491f6bc53f6b707a0c2715278edc830599c4d40bc6f0b154b32ce34a006c55e",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:06:59.807998+00:00",
+      "file": "S2E-KFM4-t02.wav",
+      "sha256": "59b54324290cbea91b2c8fb7de81b1ce13bb99b7c6d65a2f1a6ef800d3f0d915",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:00.541691+00:00",
+      "file": "S2E-KFM4-t03.wav",
+      "sha256": "68e84f12fd329ffa27fdc4a78b434008643297cb3de80a1591ea77353b828960",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:01.291503+00:00",
+      "file": "S2E-KFM4-t04.wav",
+      "sha256": "1a0615b54407fd4c516674ef78f4a975b62ddd620dabe896f09afed589cc5ba4",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:02.443790+00:00",
+      "file": "S2E-KFM4-t05.wav",
+      "sha256": "3d389fb52462b1f844fff722fa52c499ccfbce0aa7046078c0f01d00d027f9cf",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:03.029014+00:00",
+      "file": "S2E-KFM4-t06.wav",
+      "sha256": "95bfcd541e2a71cddc481f4d6d2e271476ee33851354d76c316d37c632f66181",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:03.618709+00:00",
+      "file": "S2E-KFM4-t07.wav",
+      "sha256": "c6072c47356ae9930dc153c9fd95b38b51f096259e20b6b5df1c32f3634d4a6a",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:04.234533+00:00",
+      "file": "S2E-KFM4-t08.wav",
+      "sha256": "d9ecb55086f301ec72ed382bb7c5e5b2260051156c42621f0dd6dd0be9229354",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 9,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:04.880611+00:00",
+      "file": "S2E-KFM4-t09.wav",
+      "sha256": "e16f831657732b10564fcb7c1ad791de7fb1154f315e6019f6eaf8b7400b21ef",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 10,
+      "unit": "S2E-KFM4",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, amused, light, absurdist irony at its height, a rhetorical question tossed off, only a slight lift at the end, not taunting, not downbeat] Kylie fucking Minogue?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:07:05.495690+00:00",
+      "file": "S2E-KFM4-t10.wav",
+      "sha256": "5977c195790e7a62d0212d1d1fb2e16b28dc322ab0170fdbfb31c862c4f73285",
+      "input_bytes": 167,
+      "cost_usd_estimated": 0.00835,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "26.99308",
+    "package_balance": 250000
+  }
+}

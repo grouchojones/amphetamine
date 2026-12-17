@@ -515,7 +515,7 @@ How about it, Banquo? Fancy a bit of Mahatma Gandhi? Some Marlon fucking Brando?
 
 Who would you be if you had your time over again?
 
-Gordon fucking Brown?
+Kylie fucking Minogue?
 
 WOMAN
 
