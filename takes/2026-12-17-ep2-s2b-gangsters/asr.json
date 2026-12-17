@@ -1,0 +1,115 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2B-GANG-t01.wav": {
+      "duration": 1.2075,
+      "language_code": "en",
+      "request_id": "2c11207b-b76b-4118-b80b-b0d7c6e5b2ae",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    },
+    "S2B-GANG-t02.wav": {
+      "duration": 0.97525,
+      "language_code": "en",
+      "request_id": "c51745f0-e667-4727-9492-5de6253166ce",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    },
+    "S2B-GANG-t03.wav": {
+      "duration": 1.5325625,
+      "language_code": "en",
+      "request_id": "d2c8c2ec-63f2-4001-a321-48ef3549db84",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.08,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    },
+    "S2B-GANG-t04.wav": {
+      "duration": 1.5325625,
+      "language_code": "en",
+      "request_id": "2c8e23d2-4229-472e-9cf0-a9e86172dcb4",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.08,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    },
+    "S2B-GANG-t05.wav": {
+      "duration": 1.161,
+      "language_code": "en",
+      "request_id": "79183f99-2489-472b-ab1c-8fb1f3844a98",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    },
+    "S2B-GANG-t06.wav": {
+      "duration": 1.1145625,
+      "language_code": "en",
+      "request_id": "048c3e4f-b76c-40d2-b1d1-630af1bf94a8",
+      "segments": [
+        {
+          "end": 0.72,
+          "start": 0.0,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    },
+    "S2B-GANG-t07.wav": {
+      "duration": 1.39325,
+      "language_code": "en",
+      "request_id": "c64c3604-a44f-458d-90e1-5f783de0d11a",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.08,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    },
+    "S2B-GANG-t08.wav": {
+      "duration": 1.2539375,
+      "language_code": "en",
+      "request_id": "4be6be81-5e3e-4710-87ab-07173039e4b3",
+      "segments": [
+        {
+          "end": 0.8,
+          "start": 0.0,
+          "text": "Gangsters"
+        }
+      ],
+      "text": "Gangsters."
+    }
+  }
+}

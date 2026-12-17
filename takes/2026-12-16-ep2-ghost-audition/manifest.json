@@ -1,0 +1,60 @@
+{
+  "run": "2026-12-16-ep2-ghost-audition",
+  "what": "Director's ear picks: each reel is 1 s silence, his approved 'Have you taken drugs?' (S2C-01-t07), then the four candidates in order, 2 s apart, every clip at -23 LUFS so level doesn't sway the choice. The plain recipe ([a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, <light note>] <soft>...</soft>) that made his approved lines; pre-filtered on the director's notes (party sent with '.', ends flat; why and how sink).",
+  "reference": "takes/2026-12-02-s2c-h01/S2C-01-t07.wav",
+  "reels": {
+    "1-party": {
+      "order": [
+        "reference",
+        "1: takes/2026-12-16-ep2-s2c-party-plain-b/S2C-03S-t01.wav",
+        "2: takes/2026-12-16-ep2-s2c-party-plain-b/S2C-03S-t02.wav",
+        "3: takes/2026-12-16-ep2-s2c-party-plain-b/S2C-03S-t04.wav",
+        "4: takes/2026-12-16-ep2-s2c-party-plain-b/S2C-03S-t03.wav"
+      ],
+      "sha256": "283e1b2281cfc49286c1abcdfe60ed976137ca2cde4cdb765224d18429021b4f"
+    },
+    "2-why": {
+      "order": [
+        "reference",
+        "1: takes/2026-12-16-ep2-s2d-why-plain/S2D-01P-t02.wav",
+        "2: takes/2026-12-16-ep2-s2d-why-plain/S2D-01P-t04.wav",
+        "3: takes/2026-12-16-ep2-s2d-why-plain/S2D-01P-t07.wav",
+        "4: takes/2026-12-16-ep2-s2d-why-plain/S2D-01P-t08.wav"
+      ],
+      "sha256": "5eb89e257e00f02457ac24dbf66e86be1fd2bc8c922d41acb15d66f8b57a01b2"
+    },
+    "3-whereof": {
+      "order": [
+        "reference",
+        "1: takes/2026-12-16-ep2-s2d-whereof-how-plain/S2D-0304P-t01.wav",
+        "2: takes/2026-12-16-ep2-s2d-whereof-how-plain/S2D-0304P-t04.wav",
+        "3: takes/2026-12-16-ep2-s2d-whereof-how-plain/S2D-0304P-t08.wav",
+        "4: takes/2026-12-16-ep2-s2d-whereof-how-plain/S2D-0304P-t02.wav"
+      ],
+      "sha256": "b5d5262ca644b41c96687f4b8ea6b56430d8570bafec0a729d8732df7088cdc9"
+    },
+    "4-name": {
+      "order": [
+        "reference",
+        "1: takes/2026-12-16-ep2-s2d-name-plain/S2D-05P-t02.wav",
+        "2: takes/2026-12-16-ep2-s2d-name-plain/S2D-05P-t03.wav",
+        "3: takes/2026-12-16-ep2-s2d-name-plain/S2D-05P-t04.wav",
+        "4: takes/2026-12-16-ep2-s2d-name-plain/S2D-05P-t07.wav"
+      ],
+      "sha256": "fa81113f9a0496547a09f9af14f03de0e4ccbd0a68c616076d07381f8612a0c2"
+    },
+    "5-whereof-defeated": {
+      "what": "Director: 'the whereof needs to be more defeated. it is likely the most downbeat line in the play. apart from \"nothing\". it is of a piece with that'. 1 s silence, his 'Nothing.' (reference), take h's pick (S2D-0304P-t08) for comparison, then 5 candidates. Recipes: the plain recipe + 'quoting, half to himself, beaten, given up, the question asked of no one' (Q) or + 'querulous, plaintive, half to himself, given up' (R, sharing the words of 'Nothing.''s note). Pre-filtered on a sinking end and a narrow pitch range. All at -23 LUFS.",
+      "order": [
+        "reference: takes/2026-12-03-s2d-h09/S2D-09-t01.wav",
+        "current: takes/2026-12-16-ep2-s2d-whereof-how-plain/S2D-0304P-t08.wav",
+        "1: takes/2026-12-16-ep2-s2d-whereof-beaten/S2D-0304Q-t05.wav",
+        "2: takes/2026-12-16-ep2-s2d-whereof-plaintive/S2D-0304R-t03.wav",
+        "3: takes/2026-12-16-ep2-s2d-whereof-beaten/S2D-0304Q-t03.wav",
+        "4: takes/2026-12-16-ep2-s2d-whereof-beaten/S2D-0304Q-t07.wav",
+        "5: takes/2026-12-16-ep2-s2d-whereof-plaintive/S2D-0304R-t04.wav"
+      ],
+      "sha256": "0627bcb7e96929a7f7785d8a55e0df38a85678e6f7152a8d4841dcadff54f3f8"
+    }
+  }
+}

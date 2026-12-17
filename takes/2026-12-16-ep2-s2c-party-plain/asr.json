@@ -1,0 +1,167 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2C-03R-t01.wav": {
+      "duration": 2.229125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "483c3d2c-b179-44ae-b21c-ed2d03b86bc6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "live"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "above"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "your"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "own"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "party"
+        }
+      ],
+      "text": "You live above your own party?"
+    },
+    "S2C-03R-t02.wav": {
+      "duration": 2.13625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "83bf9549-79fb-4e2d-99c6-ec48d20bf1fa",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "live"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "above"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "your"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "own"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "party"
+        }
+      ],
+      "text": "You live above your own party?"
+    },
+    "S2C-03R-t03.wav": {
+      "duration": 2.3684375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "184c28a8-3231-431d-a81d-a3b4d3389ab1",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "live"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "above"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "your"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "own"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "party"
+        }
+      ],
+      "text": "You live above your own party."
+    },
+    "S2C-03R-t04.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7b608d52-4625-4193-8f0e-ccc9de724142",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "You"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "live"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "above"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "your"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "own"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "party"
+        }
+      ],
+      "text": "You live above your own party?"
+    }
+  }
+}

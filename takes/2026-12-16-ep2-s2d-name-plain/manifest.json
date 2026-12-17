@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2d-name-plain",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "30.24608",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:34.261318+00:00",
+      "file": "S2D-05P-t01.wav",
+      "sha256": "e813bb08acb5e9098765a332f0b727c133f1b38565549e5239380919614b43b5",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:34.876437+00:00",
+      "file": "S2D-05P-t02.wav",
+      "sha256": "e11c59ef93029a6112d404b649178c3fb2cdb0dc4c484fc5c02ab2c0e76a305f",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:35.381807+00:00",
+      "file": "S2D-05P-t03.wav",
+      "sha256": "f0367d8d76eb704083d2c5dbde2909c9b0862fee401f4f77f25eb4a22107c1cd",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:35.904362+00:00",
+      "file": "S2D-05P-t04.wav",
+      "sha256": "197bc35a617ab184bdec6cb833fd7968004d3ce9d5a35c9bb13e0b915433cad9",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:36.547230+00:00",
+      "file": "S2D-05P-t05.wav",
+      "sha256": "d5a95c82b0a128a9441284465042599ebe2e27300cd21c81b6beb8218da6472e",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:37.020835+00:00",
+      "file": "S2D-05P-t06.wav",
+      "sha256": "32b9617ebb2440a5f194f1486e73be05be930738f7f4ad8ecead712e6d9b5ff1",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:37.610809+00:00",
+      "file": "S2D-05P-t07.wav",
+      "sha256": "ba3085adff49b2d51b6bd9450c98837309e9120a1a4b1d71cfe01cf3971c31ae",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-05P",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:17:38.171494+00:00",
+      "file": "S2D-05P-t08.wav",
+      "sha256": "a9654ab5a73d4ed11a1214880e890a9383258035fc0c32539e8d3a9cbbb98634",
+      "input_bytes": 162,
+      "cost_usd_estimated": 0.0081,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "30.24608",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2d-who-are-you",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "33.17738",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:25.376796+00:00",
+      "file": "S2D-WHO-t01.wav",
+      "sha256": "59d693c084d9c7c7fb64938a387ebfed4699c69fa7e5111bbdbf84849a5edf16",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:28.208704+00:00",
+      "file": "S2D-WHO-t02.wav",
+      "sha256": "12696be1e062c3f1a0c6c47256ceeeb9b0d54fd96165c4155aac895bee45de5a",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:32.338703+00:00",
+      "file": "S2D-WHO-t03.wav",
+      "sha256": "eda01f794c3f950bc023a5b0614e6a909eef655dc57a7171b31bf12051f9d146",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:35.416512+00:00",
+      "file": "S2D-WHO-t04.wav",
+      "sha256": "dbdd2287dcb0c4f2bda91f29d89abf5a6dccf2ec1d5197a68291bbfdece3e53b",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:38.569926+00:00",
+      "file": "S2D-WHO-t05.wav",
+      "sha256": "a8fcecef96a76a23e6cd8503fc9e8f7e4414ed1fc29ec4232f576c255e2b3b9e",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:41.594070+00:00",
+      "file": "S2D-WHO-t06.wav",
+      "sha256": "34ce139a4bc21d07939fdcf7e47835678eb05bcb875054849394ff70cacde994",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:43.856576+00:00",
+      "file": "S2D-WHO-t07.wav",
+      "sha256": "364570d14013f01715bf9b0a96a102ef90762a483725ead0599ca7912f3bac91",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-WHO",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[gentle, kind, patient, soft and coaxing, as if to a lost child, only a light touch on remember, then a soft stress on are, not a question, falling] It doesn't matter what's in it. It matters if you can <emphasis>remember</emphasis> it. Who <emphasis>are</emphasis> you.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:45.619937+00:00",
+      "file": "S2D-WHO-t08.wav",
+      "sha256": "9f3d6d2081b1f0c522bac396d26fa9f84f954025d9c7912ca877f20f8716ebfe",
+      "input_bytes": 270,
+      "cost_usd_estimated": 0.0135,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "33.17738",
+    "package_balance": 250000
+  }
+}

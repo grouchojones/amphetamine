@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-16-v5-stitch-x8c",
+  "what": "the whole play with the director's Episode 2 notes (2026-12-16) in scenes 2b-2d: v5-stitch-x8 with the keeper's 2 s cut",
+  "how": "ffmpeg: 0-107.7 s joined to 108.7 s on with a 1 s qsin acrossfade (the x6c cut; verified: the same command on v5-stitch-x6 reproduces x6c bit for bit)",
+  "chain": [
+    "pipeline/stitch_doof.py base takes/2026-12-10-v5-stitch-g6 with ep2-s2b-mix, ep2-s2c-mix, ep2-s2d-mix and the locked 2e-2n -> v5-stitch-w8",
+    "pipeline/append_acks.py --overlap 3.0 acks-c -> v5-stitch-x8",
+    "the 2 s cut -> here"
+  ],
+  "versus_keeper_x6c": {
+    "identical_until_s": 271.46,
+    "2e_on": "identical to x6c, 1.96 s earlier"
+  },
+  "output_sha256": "2435bfeb71d6adb5342f03db4f1f34443049d416dd918ae403ed7ddab393e9c6",
+  "length_s": 1337.684
+}

@@ -1,0 +1,147 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "W2Z-SED-t01.wav": {
+      "duration": 1.5325625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8268c6b3-e03e-46a7-b9e6-4943d5e191ca",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "Do"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "feel"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2Z-SED-t02.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f8abbd25-b758-459b-bc63-781a35ad7eb1",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "you"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "feel"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "it"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2Z-SED-t03.wav": {
+      "duration": 1.4396875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f0e6884c-e434-40b2-a82b-fa179b1235ed",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.24,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "feel"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "it"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    },
+    "W2Z-SED-t04.wav": {
+      "duration": 1.579,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4b889023-8641-4feb-8091-d803bf1ded90",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "Do"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "you"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "feel"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "it"
+        },
+        {
+          "end": 1.12,
+          "start": 0.72,
+          "text": "too"
+        }
+      ],
+      "text": "Do you feel it too?"
+    }
+  }
+}

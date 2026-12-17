@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2d-nothing-knife",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "32.62568",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:33.344007+00:00",
+      "file": "S2D-KNIFE-t01.wav",
+      "sha256": "333c767d1d6571d595fe18d3079fd993a08ba99cd18eb385def64005be6782e4",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:35.148392+00:00",
+      "file": "S2D-KNIFE-t02.wav",
+      "sha256": "c876c8e99140afe2190c7f881978441587152caea02b0285c3bac8bd0de85c27",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:35.824002+00:00",
+      "file": "S2D-KNIFE-t03.wav",
+      "sha256": "a918847334766efc8aa3c121f63f7b63c6d391dec08f11ebe2808f2d624266e7",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:36.520693+00:00",
+      "file": "S2D-KNIFE-t04.wav",
+      "sha256": "04693dd9c99fd2afd621f7c56345c8387b873fc9cbf6882f989796d149b53b3b",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:37.536552+00:00",
+      "file": "S2D-KNIFE-t05.wav",
+      "sha256": "cb69146288ad28b78b9c31c5e6441cd4764451df7c3218afab25d971140b414b",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:38.628148+00:00",
+      "file": "S2D-KNIFE-t06.wav",
+      "sha256": "6b1bfd78c67d705f352b8eddf755e273587bc53f06316b308b0ab0c3e7573f69",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:39.474542+00:00",
+      "file": "S2D-KNIFE-t07.wav",
+      "sha256": "480f209119b5d5e7908cc786576d8bc80897f9c15951fe95f2310b08a735b10e",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-KNIFE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, then a sudden cold knife on the last word, final, cutting, not shouting, not angry] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:56:40.573307+00:00",
+      "file": "S2D-KNIFE-t08.wav",
+      "sha256": "247fc3e59daceb8a4a9285f504d4394dfd99043ff9386e60b34620a80fd37c9a",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "32.62568",
+    "package_balance": 250000
+  }
+}

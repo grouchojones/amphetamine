@@ -1,0 +1,279 @@
+{
+  "run": "2026-12-16-ep2-s2c-mix-d",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "6400fa990f1a4d0c8227f686f136c815b2248b1fe4c7a90035264d772d3ff935",
+  "sfx_sha256": "496abc677ea484fcfd947110c5dec9e52503827bcd66b796d6a6afbb3774e301",
+  "cues_file": "direction/scene2c-cues.json",
+  "cues": {
+    "_source": "Scene 2c (the drugs), script/Amphetamine v4.txt [TAKE] 333 to the [TAKE] before 'Why am I here?'. Man and Woman from s2c-x t02 (every line in the right voice; the only take with 'My boy here's' as written), each turn cut out and run with even gaps; the Ghost single-voice, at the window, over his shoulder (duller, more room), his questions rising and heard as questions. The doof-doof continues under, already settled. Tail 3.5 s holds the script's Pause. 2026-12-02, director on mix-b: a full beat before 'I might've taken a pill' (1.2 s); a beat and a chuckle before 'Man, this place' (1.0 s, chuckle MCH-t01 single-voice, 0.25 s, then the line). 2026-12-02, director on the keeper: one beat less before 'Have you taken drugs?' (lead 3.0 -> 2.0) and before 'I might've taken a pill' (1.2 -> 0.5). 2026-12-16, director on Episode 2: 'cut the uplift on \"party\"... it's not really a question, although the text should have it' (S2C-03P-t03: sent with '?', the pitch falling at the end, -2.7 st against the old take's +3.5; transcriber hears '.'); 'on \"we have an arrangement\" put the stress on arrangement not we' (single-voice S2C-ARR-t08, <emphasis>arrangement</emphasis>: 'arrangement' peaks 4.9 dB louder and 1.0 st higher than 'We'; the old turn had 'We' 1.9 dB louder; level-matched to the turn it replaces); 'cut a beat before \"why am i here\"' (tail 3.5 -> 2.5). Tail set to 2.5245 s, not 2.5: with it, 2b-2d are exactly four beats (124 bpm) shorter, so the continuous beat meets 2e-2n where the director approved it. 2026-12-16, director on take d: 'remove \"a pill?\" before \"and the rest\"' (her turn now starts at 10.46 s of X-t02, in the gap before 'And'; script v5 changed to match); 'take the stress of \"arrangement\" - make it flat' (S2C-ARRF-t08: 'We' and 'arrangement' within 1.2 st and 0.8 dB, the narrowest pitch range of 8, 1.28 s; level-matched to the turn it replaces). 2026-12-16, director: 'the ghost's voice changes line to line... could i choose a registry line? and we smooth around that?' and 'the registry line I would choose is \"nothing\" - it is so defeated. i do not mind the re-recording work.' The Ghost's whole side of Episode 2 recorded as one take (takes/2026-12-16-ep2-ghost-side, the 'Nothing.' recipe throughout, each line's notes as inline directions), cut into turns: GHOST-EP2-t06, whose lines spread 5.8 in pick_like distance (the separate takes spread 8.0); every question rises, 'Why am I here?' and 'How can I know...' sink. 'You live above your own party?' from t01 of the same run (+0.7 st, flat; t06's rose 6.2). One gain for the side (-4.1 dB against the exchange level: the old Ghost lines' mean, -21.0), its own dynamics kept. His 'Nothing.' (S2D-09-t01), the reference, unchanged. Gap: no long take came back as breathy or low as 'Nothing.' (side takes 80-90% voiced, 108-127 Hz; 'Nothing.' 52%, 85 Hz), even when asked for it throughout (takes/2026-12-16-ep2-ghost-side-b).",
+    "lead": 2.0,
+    "tail": 2.5245,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": true,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-16-ep2-ghost-side/GHOST-EP2-t06.wav",
+        [
+          [
+            "G",
+            14.74,
+            16.25,
+            {
+              "gain_db": -4.1
+            }
+          ]
+        ],
+        0.45
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "W",
+            1.96,
+            6.74
+          ]
+        ],
+        0.5
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "M",
+            7.08,
+            8.82
+          ]
+        ],
+        0.45
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "W",
+            10.46,
+            15.7
+          ]
+        ],
+        0.5
+      ],
+      [
+        "X",
+        "takes/2026-12-16-ep2-ghost-side/GHOST-EP2-t06.wav",
+        [
+          [
+            "G",
+            16.58,
+            18.57,
+            {
+              "file": "takes/2026-12-16-ep2-ghost-side/GHOST-EP2-t01.wav",
+              "match": [
+                16.74,
+                18.65
+              ],
+              "gain_db": -4.1
+            }
+          ]
+        ],
+        1.0
+      ],
+      [
+        "M",
+        "takes/2026-12-02-s2a-man-chuckle/MCH-t01.wav",
+        0.25,
+        -25.5
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "M",
+            18.44,
+            22.18
+          ]
+        ],
+        0.45
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "W",
+            0.0,
+            1.811,
+            {
+              "file": "takes/2026-12-16-ep2-s2c-arrangement-flat/S2C-ARRF-t08.wav",
+              "match": [
+                22.84,
+                24.5
+              ],
+              "offset_db": 0.0
+            }
+          ]
+        ],
+        0.45
+      ],
+      [
+        "X",
+        "takes/2026-12-02-s2c-x/X-t02.wav",
+        [
+          [
+            "M",
+            24.68,
+            26.1
+          ]
+        ],
+        0.45
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-02-s2c-h01/S2C-01-t07.wav",
+        "distance": 9.96,
+        "end_rise_st": 2.0,
+        "level": -20.7,
+        "candidates": 2
+      },
+      "03": {
+        "file": "takes/2026-12-02-s2c-h03/S2C-03-t03.wav",
+        "distance": 9.17,
+        "end_rise_st": 3.5,
+        "level": -21.6,
+        "candidates": 5
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-16-ep2-ghost-side/GHOST-EP2-t06.wav",
+      "sha256": "a13f975a4c55ba88233e1bb9baa59a9691321f830cfd2b80b31c40371ba123d3",
+      "span_s": [
+        14.74,
+        16.25
+      ],
+      "at_s": 2.0,
+      "gain_db": -4.1
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        1.96,
+        6.74
+      ],
+      "at_s": 3.96
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        7.08,
+        8.82
+      ],
+      "at_s": 9.24
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        10.46,
+        15.7
+      ],
+      "at_s": 11.43
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-16-ep2-ghost-side/GHOST-EP2-t01.wav",
+      "sha256": "77c94896ad49f0d8868154c4c180dc5a1f8ffa841921741cbe80880ae3c5c4f5",
+      "span_s": [
+        16.58,
+        18.57
+      ],
+      "at_s": 17.17,
+      "match": [
+        16.74,
+        18.65
+      ],
+      "gain_db": -4.1
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-man-chuckle/MCH-t01.wav",
+      "sha256": "af5b5fe2ac8b3c7cf8e79a3805c74367e4bf524ed9df4d4414e02342d039d6c8",
+      "at_s": 20.16
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        18.44,
+        22.18
+      ],
+      "at_s": 21.39
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-16-ep2-s2c-arrangement-flat/S2C-ARRF-t08.wav",
+      "sha256": "d94e71f7de4154827724ecedb19c61fd01cc3ae843f62c366d67006af0057c98",
+      "span_s": [
+        0.0,
+        1.811
+      ],
+      "at_s": 25.58,
+      "match": [
+        22.84,
+        24.5
+      ],
+      "offset_db": 0.0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2c-x/X-t02.wav",
+      "sha256": "2937974d8651882bbfa5c3a11c98ffd20bc96ef3051af824dbf5ef7bdab5bbda",
+      "span_s": [
+        24.68,
+        26.1
+      ],
+      "at_s": 27.84
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

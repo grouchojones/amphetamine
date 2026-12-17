@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-16-ep2-s2d-nothing-fact-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "30.32488",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-FACT2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, flat and certain, stating a plain fact, not an insult, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:01:02.345126+00:00",
+      "file": "S2D-FACT2-t01.wav",
+      "sha256": "84aaa09d0f092ab48fb1e1a156b04e9f98e355080e9fb15534aed9aa55805063",
+      "input_bytes": 101,
+      "cost_usd_estimated": 0.00505,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-FACT2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, flat and certain, stating a plain fact, not an insult, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:01:03.057777+00:00",
+      "file": "S2D-FACT2-t02.wav",
+      "sha256": "8a34507d9b61e0b53c60d24a4ab8a52454c6a07233f7876d5891358c80a4084b",
+      "input_bytes": 101,
+      "cost_usd_estimated": 0.00505,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-FACT2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, flat and certain, stating a plain fact, not an insult, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:01:04.022200+00:00",
+      "file": "S2D-FACT2-t03.wav",
+      "sha256": "c6ec2b321b9f625453ac874adf6ae04c02c73b209bef1b7c56160ce72860fd6f",
+      "input_bytes": 101,
+      "cost_usd_estimated": 0.00505,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-FACT2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, flat and certain, stating a plain fact, not an insult, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:01:04.908636+00:00",
+      "file": "S2D-FACT2-t04.wav",
+      "sha256": "c430c8740d7f4dea2a3bb428ec77107c0fe2d69c169d907cbcb608b256d4a468",
+      "input_bytes": 101,
+      "cost_usd_estimated": 0.00505,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-FACT2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, flat and certain, stating a plain fact, not an insult, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:01:05.555668+00:00",
+      "file": "S2D-FACT2-t05.wav",
+      "sha256": "5066797bf6c0f2e3a1901fa30debd343f8de8501acdc924e84ccc7953a8b1957",
+      "input_bytes": 101,
+      "cost_usd_estimated": 0.00505,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-FACT2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, flat and certain, stating a plain fact, not an insult, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:01:06.206116+00:00",
+      "file": "S2D-FACT2-t06.wav",
+      "sha256": "b61fb71f80c3476ec1f138349e72a44203eaa1bdab4c23e6712273928f98a697",
+      "input_bytes": 101,
+      "cost_usd_estimated": 0.00505,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "30.32488",
+    "package_balance": 250000
+  }
+}

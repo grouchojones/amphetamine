@@ -1,0 +1,25 @@
+{
+  "run": "2026-12-16-ep1-close-c",
+  "source": "takes/2026-12-16-ep1-dry/amphetamine-ep1-master.wav",
+  "source_sha256": "ccaeea9c2591953af1f31844754beb222d9c442ff353d1924760528a5b33c26e",
+  "old_scene": "takes/2026-12-08-v5-s2a-mix-j/scene.wav",
+  "new_scene": "takes/2026-12-16-ep1-s2a-mix-m/scene.wav",
+  "new_lines": [
+    "takes/2026-12-16-ep1-soliloquy-city-stress/S2-SOL-C-t05.wav",
+    "takes/2026-12-16-ep1-close-teasing/W2Z-TEA-t01.wav"
+  ],
+  "scene_2a_at_s": 197.433,
+  "gain": 0.853,
+  "fit_residual_db": -101.1,
+  "changed_span_s": [
+    198.257,
+    245.049
+  ],
+  "length_s": 293.7,
+  "lufs": -16.33,
+  "true_peak_dbtp": -1.07,
+  "output_sha256": "99e2898e52aceae0390d224f4cba19046ace4160c083dd2f165fc3a424130a49",
+  "mp3_sha256": "9d02e71a631c610b57ee78bbbf963dcbec1edfedec69290c0d5d4886aadf8a4a",
+  "tool": "takes/2026-12-16-ep1-close-c/build/ep1_close.py",
+  "tool_sha256": "5c1722669005fe9f6187bd0bb56ccf0bd264ee25e8c6fde0872ad6d041ec0c00"
+}

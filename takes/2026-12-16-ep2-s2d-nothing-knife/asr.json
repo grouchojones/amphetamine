@@ -1,0 +1,283 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-KNIFE-t01.wav": {
+      "duration": 3.018625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2bfc953e-1991-4ce6-9b44-6a894e1413a1",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.2,
+          "start": 1.04,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "know"
+        },
+        {
+          "end": 2.16,
+          "start": 1.44,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know nothing!"
+    },
+    "S2D-KNIFE-t02.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8ca8d72f-9845-4c66-98ba-273e69a10efd",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "know"
+        },
+        {
+          "end": 2.32,
+          "start": 1.44,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know [emphasis] nothing!"
+    },
+    "S2D-KNIFE-t03.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "61f49581-9e96-4786-be0b-3aef4035b085",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.04,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "know"
+        },
+        {
+          "end": 2.0,
+          "start": 1.28,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know [emphasis] nothing!"
+    },
+    "S2D-KNIFE-t04.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "154a8d6e-95a1-45c2-be95-f7e85233d7f2",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "You"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "know"
+        },
+        {
+          "end": 2.48,
+          "start": 1.68,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know [emphasis] nothing!"
+    },
+    "S2D-KNIFE-t05.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d9d2cfd1-f307-4e9f-a76b-8f58ce1e4284",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "up"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "know"
+        },
+        {
+          "end": 2.48,
+          "start": 1.76,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know [emphasis] nothing!"
+    },
+    "S2D-KNIFE-t06.wav": {
+      "duration": 2.55425,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0c75b1ad-0986-4201-ae70-702ca9774293",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "know"
+        },
+        {
+          "end": 2.16,
+          "start": 1.44,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know [emphasis] nothing!"
+    },
+    "S2D-KNIFE-t07.wav": {
+      "duration": 2.647125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "23073eca-f91d-437e-9554-6752f5bf1262",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.8,
+          "start": 0.56,
+          "text": "up"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "You"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "know"
+        },
+        {
+          "end": 2.24,
+          "start": 1.52,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know [emphasis] nothing!"
+    },
+    "S2D-KNIFE-t08.wav": {
+      "duration": 2.92575,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fd350c65-8a68-41be-be30-fea68859a21c",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "You"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "know"
+        },
+        {
+          "end": 2.48,
+          "start": 1.68,
+          "text": "nothing"
+        }
+      ],
+      "text": "[angry] Shut up! You know [emphasis] nothing!"
+    }
+  }
+}

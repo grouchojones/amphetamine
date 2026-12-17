@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-16-v5-stitch-x13c",
+  "what": "the whole play with Episode 2's notes of 2026-12-16 in 2b-2d, the Ghost's side of 2b-2d as one take, her last line 'Shut up, you know nothing.'",
+  "how": "ffmpeg: 0-107.7 s joined to 108.7 s on with a 1 s qsin acrossfade (the x6c cut, verified bit-exact on x6)",
+  "chain": [
+    "pipeline/stitch_doof.py, base takes/2026-12-10-v5-stitch-g6: ep2-s2b-mix-b, ep2-s2c-mix-d, ep2-s2d-mix-e, locked 2e-2n -> v5-stitch-w13",
+    "pipeline/append_acks.py --overlap 3.0 acks-c -> v5-stitch-x13",
+    "the 2 s cut -> here"
+  ],
+  "versus_keeper_x6c": {
+    "identical_until_s": 271.46,
+    "2e_on": "1.9355 s earlier = 4.0 beats at 124 bpm; voices and effects unchanged; the beat's per-beat variation differs (difference RMS -40.1 dB, below 150 Hz)"
+  },
+  "output_sha256": "439a90b73d43d5c8e0141c23408e67cd8b0c2ea2cbf7bbaa0c3bb86367cd842c",
+  "length_s": 1337.709
+}

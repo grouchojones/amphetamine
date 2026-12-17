@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2d-whereof-beaten",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "29.90278",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:31:48.321870+00:00",
+      "file": "S2D-0304Q-t01.wav",
+      "sha256": "f12c85f14290e3b50a82baa9a08139de4139a3e772ba7126b77a64a85648d4e6",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:31:50.647041+00:00",
+      "file": "S2D-0304Q-t02.wav",
+      "sha256": "a3fc167ad8117faaa74ba1b020a324d400d812efb8faa567e3890a3ebb1cddbd",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:31:52.106996+00:00",
+      "file": "S2D-0304Q-t03.wav",
+      "sha256": "a7a3d60947630318ca06c5628ecbcafe568e3d16f4583419b72f62157a4da4ad",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:31:53.928161+00:00",
+      "file": "S2D-0304Q-t04.wav",
+      "sha256": "6d37314469187371b6c6f81dda25fc167e7e14b04c081358d44b63f4a44fa5fd",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:31:55.769832+00:00",
+      "file": "S2D-0304Q-t05.wav",
+      "sha256": "6d68a3b0bdd74c3700a5402a7e03813e628b3cecdfe66abf7760c8428e39ca4f",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:31:57.294787+00:00",
+      "file": "S2D-0304Q-t06.wav",
+      "sha256": "f2ca868ae1380469fcf641439007572e986a51c16d4d6779b55c9c785c8e1f55",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:31:58.819367+00:00",
+      "file": "S2D-0304Q-t07.wav",
+      "sha256": "f01385dc8821be2909e18684fadbbe76afed0ab91e5baec24ef34cbe2a346c01",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-0304Q",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, quoting, half to himself, beaten, given up, the question asked of no one] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T07:32:00.301758+00:00",
+      "file": "S2D-0304Q-t08.wav",
+      "sha256": "495cab0c2bdd9ca31deb993a40fad4c23060bbd5add625c9a30fcceae8a67efd",
+      "input_bytes": 279,
+      "cost_usd_estimated": 0.01395,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "29.90278",
+    "package_balance": 250000
+  }
+}

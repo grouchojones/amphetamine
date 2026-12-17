@@ -79,6 +79,7 @@ def main():
     ap.add_argument("--units", help="JSON file of {id: {text, direction}} in place of the direction script")
     ap.add_argument("--cue", help="send this text verbatim: a sound cue, not script text")
     ap.add_argument("--takes", type=int, default=1)
+    ap.add_argument("--max-tokens", type=int, default=None, help="max_new_tokens; the API default (1024) cuts takes off at about 47 s. Left out, nothing is sent")
     a = ap.parse_args()
     from voices import token
     a.voice = token(a.voice)                       # recorded as <fish-voice:name>; resolved to the id in call()
@@ -110,6 +111,7 @@ def main():
         "format": "wav", "sample_rate": 44100,
         "prosody": {"speed": 1.0, "volume": 0, "normalize_loudness": False},
     }
+    if a.max_tokens: body["max_new_tokens"] = a.max_tokens
     out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"
     out.mkdir(parents=True, exist_ok=False)
     manifest = {

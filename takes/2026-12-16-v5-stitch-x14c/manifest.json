@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-16-v5-stitch-x14c",
+  "what": "the whole play with Episode 2's take e Ghost (the one-take side withdrawn) and her last line 'Shut up, you know nothing.' as a plain refutation (S2D-FACT-t06)",
+  "how": "ffmpeg: 0-107.7 s joined to 108.7 s on with a 1 s qsin acrossfade (the x6c cut, verified bit-exact on x6)",
+  "chain": [
+    "pipeline/stitch_doof.py, base takes/2026-12-10-v5-stitch-g6: ep2-s2b-mix-c, ep2-s2c-mix-e, ep2-s2d-mix-f, locked 2e-2n -> v5-stitch-w14",
+    "pipeline/append_acks.py --overlap 3.0 acks-c -> v5-stitch-x14",
+    "the 2 s cut -> here"
+  ],
+  "versus_keeper_x6c": {
+    "identical_until_s": 271.46,
+    "2e_on": "4.3549 s earlier = 9.0 beats at 124 bpm; voices and effects unchanged; the beat's per-beat variation differs (difference RMS -40.0 dB, below 150 Hz)"
+  },
+  "output_sha256": "ee5d54bfd9ddcb3f5b7717bb76706679a10fb74113f69b2ffa05e22ee1c1dbf1",
+  "length_s": 1335.29
+}

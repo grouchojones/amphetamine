@@ -1,0 +1,215 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2D-FACT2-t01.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "917284bd-072d-418a-8cc8-4741c3791aa7",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "up"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "You"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "know"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "nothing"
+        }
+      ],
+      "text": "Shut up. You know nothing."
+    },
+    "S2D-FACT2-t02.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f9de1c7d-2307-4517-8497-942b794af43d",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "You"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "know"
+        },
+        {
+          "end": 2.16,
+          "start": 1.52,
+          "text": "nothing"
+        }
+      ],
+      "text": "Shut up. You know nothing."
+    },
+    "S2D-FACT2-t03.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b5b6db7a-cb7a-4558-9e12-b8a4ef7b61ef",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "up"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "know"
+        },
+        {
+          "end": 1.92,
+          "start": 1.28,
+          "text": "nothing"
+        }
+      ],
+      "text": "Shut up. You know nothing."
+    },
+    "S2D-FACT2-t04.wav": {
+      "duration": 2.1826875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bb56f84d-fae9-4505-be91-ede8cbf9bfc5",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "up"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.28,
+          "start": 1.12,
+          "text": "know"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "nothing"
+        }
+      ],
+      "text": "Shut up. You know nothing."
+    },
+    "S2D-FACT2-t05.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f7fcd608-2575-437a-9b5d-c6316b189587",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "up"
+        },
+        {
+          "end": 1.12,
+          "start": 0.96,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "know"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "nothing"
+        }
+      ],
+      "text": "Shut up. You know nothing."
+    },
+    "S2D-FACT2-t06.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9be2c0e3-4810-44cc-a865-05991e603950",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Shut"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "up"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "You"
+        },
+        {
+          "end": 1.04,
+          "start": 0.88,
+          "text": "know"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "nothing"
+        }
+      ],
+      "text": "Shut up. You know nothing."
+    }
+  }
+}

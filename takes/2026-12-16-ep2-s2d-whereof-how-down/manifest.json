@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2d-whereof-how-down",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "33.17738",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:27.987674+00:00",
+      "file": "S2D-0304D-t01.wav",
+      "sha256": "1f6aba1e151684b3dd3bf8aca5d6317518009ff2907eaad20f49b0476dbb86a4",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:30.978593+00:00",
+      "file": "S2D-0304D-t02.wav",
+      "sha256": "9def0ac1baa1aaaf86b9aa3655750ba7bb9aa23784fa48a40ef66bd417ffb733",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:34.238283+00:00",
+      "file": "S2D-0304D-t03.wav",
+      "sha256": "3eb41d6115063f16dd1cf06b782c6a8ee131584c7f2ddd54126d08ee5d5144af",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:37.462899+00:00",
+      "file": "S2D-0304D-t04.wav",
+      "sha256": "328ec634d78c9e6b29bd1ef34b664ceacf4cb32aa0b27c400a6972abd2624dad",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:40.799600+00:00",
+      "file": "S2D-0304D-t05.wav",
+      "sha256": "d2aa776b961c4cb9ee1258f975d1740fc3454dfa31666921d23690349964ca61",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:43.235155+00:00",
+      "file": "S2D-0304D-t06.wav",
+      "sha256": "128b85edfcf594f3b2e03b5d4557174ab6dbb0cc509a4de115bdb2ed1b517b00",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:45.316053+00:00",
+      "file": "S2D-0304D-t07.wav",
+      "sha256": "f20ff754cc7b982ee84036a3e98f865ac1ba3c3232e800818dd0376a238f0275",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-0304D",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, the low voice still there under the breath, intimate, defeated, plain, normal pace, uncertain, groping for a half-remembered quotation, half to himself, never theatrical, not a stage whisper, downbeat, beaten, empty, the pitch sinking, then a quiet, lost question to himself] <soft>Whereof one cannot speak, thereof one must be silent. How can I know what I don't remember?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:47.126287+00:00",
+      "file": "S2D-0304D-t08.wav",
+      "sha256": "2d2040dc8217104fea5e3bf1d6418b8bbbcc392aa352589e15ce55007f18bad4",
+      "input_bytes": 403,
+      "cost_usd_estimated": 0.02015,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "33.17738",
+    "package_balance": 250000
+  }
+}

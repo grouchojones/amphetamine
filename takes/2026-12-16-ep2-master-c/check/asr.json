@@ -1,0 +1,349 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "end.wav": {
+      "duration": 12.0,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "19e08794-f395-4c7a-adad-462af7a4e403",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "What"
+        },
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "about"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "your"
+        },
+        {
+          "end": 0.72,
+          "start": 0.4,
+          "text": "wallet"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "You"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "got"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "a"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "phone"
+        },
+        {
+          "end": 4.32,
+          "start": 2.8,
+          "text": "Nothing"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "He"
+        },
+        {
+          "end": 4.72,
+          "start": 4.48,
+          "text": "was"
+        },
+        {
+          "end": 5.28,
+          "start": 4.72,
+          "text": "robbed"
+        },
+        {
+          "end": 5.68,
+          "start": 5.6,
+          "text": "I"
+        },
+        {
+          "end": 6.0,
+          "start": 5.68,
+          "text": "know"
+        },
+        {
+          "end": 6.08,
+          "start": 6.0,
+          "text": "it"
+        },
+        {
+          "end": 7.28,
+          "start": 6.88,
+          "text": "Shut"
+        },
+        {
+          "end": 7.6,
+          "start": 7.28,
+          "text": "up"
+        },
+        {
+          "end": 8.0,
+          "start": 7.92,
+          "text": "You"
+        },
+        {
+          "end": 8.16,
+          "start": 8.0,
+          "text": "know"
+        },
+        {
+          "end": 8.64,
+          "start": 8.16,
+          "text": "nothing"
+        },
+        {
+          "end": 8.8,
+          "start": 8.64,
+          "text": "at"
+        },
+        {
+          "end": 9.04,
+          "start": 8.8,
+          "text": "all"
+        }
+      ],
+      "text": "What about your wallet? You got a phone? Nothing. [loud] He was robbed! I know it! Shut up. You know nothing at all."
+    },
+    "why-whereof.wav": {
+      "duration": 20.0,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "72fe023c-b078-45b9-af36-f560a92876b9",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.0,
+          "text": "Polis"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "Why"
+        },
+        {
+          "end": 3.68,
+          "start": 3.6,
+          "text": "am"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "I"
+        },
+        {
+          "end": 4.32,
+          "start": 3.84,
+          "text": "here"
+        },
+        {
+          "end": 5.36,
+          "start": 5.2,
+          "text": "Good"
+        },
+        {
+          "end": 5.76,
+          "start": 5.36,
+          "text": "question"
+        },
+        {
+          "end": 6.08,
+          "start": 5.76,
+          "text": "Gov"
+        },
+        {
+          "end": 6.64,
+          "start": 6.48,
+          "text": "It's"
+        },
+        {
+          "end": 6.72,
+          "start": 6.64,
+          "text": "the"
+        },
+        {
+          "end": 7.2,
+          "start": 6.72,
+          "text": "question"
+        },
+        {
+          "end": 7.28,
+          "start": 7.2,
+          "text": "du"
+        },
+        {
+          "end": 7.84,
+          "start": 7.36,
+          "text": "jour"
+        },
+        {
+          "end": 8.4,
+          "start": 8.08,
+          "text": "Why"
+        },
+        {
+          "end": 8.48,
+          "start": 8.4,
+          "text": "the"
+        },
+        {
+          "end": 8.88,
+          "start": 8.48,
+          "text": "fuck"
+        },
+        {
+          "end": 8.96,
+          "start": 8.88,
+          "text": "are"
+        },
+        {
+          "end": 9.12,
+          "start": 8.96,
+          "text": "you"
+        },
+        {
+          "end": 9.44,
+          "start": 9.12,
+          "text": "here"
+        },
+        {
+          "end": 9.84,
+          "start": 9.44,
+          "text": "In"
+        },
+        {
+          "end": 10.08,
+          "start": 9.84,
+          "text": "our"
+        },
+        {
+          "end": 10.72,
+          "start": 10.16,
+          "text": "casa"
+        },
+        {
+          "end": 11.12,
+          "start": 10.96,
+          "text": "Is"
+        },
+        {
+          "end": 11.2,
+          "start": 11.12,
+          "text": "it"
+        },
+        {
+          "end": 11.84,
+          "start": 11.2,
+          "text": "amnesia"
+        },
+        {
+          "end": 12.32,
+          "start": 12.0,
+          "text": "Forget"
+        },
+        {
+          "end": 12.48,
+          "start": 12.32,
+          "text": "who"
+        },
+        {
+          "end": 12.72,
+          "start": 12.48,
+          "text": "you"
+        },
+        {
+          "end": 13.12,
+          "start": 12.72,
+          "text": "are"
+        },
+        {
+          "end": 14.32,
+          "start": 13.84,
+          "text": "Whereof"
+        },
+        {
+          "end": 14.56,
+          "start": 14.32,
+          "text": "one"
+        },
+        {
+          "end": 14.96,
+          "start": 14.56,
+          "text": "cannot"
+        },
+        {
+          "end": 15.44,
+          "start": 14.96,
+          "text": "speak"
+        },
+        {
+          "end": 16.96,
+          "start": 15.44,
+          "text": "thereof"
+        },
+        {
+          "end": 17.52,
+          "start": 17.2,
+          "text": "one"
+        },
+        {
+          "end": 17.84,
+          "start": 17.52,
+          "text": "must"
+        },
+        {
+          "end": 17.92,
+          "start": 17.84,
+          "text": "be"
+        },
+        {
+          "end": 18.48,
+          "start": 17.92,
+          "text": "silent"
+        },
+        {
+          "end": 19.36,
+          "start": 19.2,
+          "text": "How"
+        },
+        {
+          "end": 19.6,
+          "start": 19.36,
+          "text": "can"
+        },
+        {
+          "end": 19.68,
+          "start": 19.6,
+          "text": "I"
+        },
+        {
+          "end": 20.0,
+          "start": 19.68,
+          "text": "know"
+        }
+      ],
+      "text": "[echo] Polis. [echo] Why am I here? [echo] Good question, Gov. It's the question du jour. Why the fuck are you here? In our casa? Is it amnesia? Forget who you are? [echo] Whereof one cannot speak, thereof one must be silent. [echo] How can I know?"
+    }
+  }
+}

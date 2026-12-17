@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2c-arrangement",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "33.79298",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:55:57.973393+00:00",
+      "file": "S2C-ARR-t01.wav",
+      "sha256": "fe99b30fa8c5753d7840c558ede7d879d49454bb3e0574b64ec02e3c9ee9d694",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:55:58.647483+00:00",
+      "file": "S2C-ARR-t02.wav",
+      "sha256": "81e8b55ce67ad9c534ddbacdd2662a1ad7b03e68f0d73062fd674c7e62f738e9",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:55:59.439784+00:00",
+      "file": "S2C-ARR-t03.wav",
+      "sha256": "a28b346ebc6331aa829d49319670825c5797bd716cf9ed6944dc95cf7c0de6b4",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:56:00.106638+00:00",
+      "file": "S2C-ARR-t04.wav",
+      "sha256": "7adbd84b9da5d24afb10baac8ccadffa072b5ca7427e794fd4b01a21b14f5c67",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:56:01.677252+00:00",
+      "file": "S2C-ARR-t05.wav",
+      "sha256": "7efea9590ab0185521cd979bbec5495d7bd75c8965e09e1003c0af28dcb8e7be",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:56:02.293945+00:00",
+      "file": "S2C-ARR-t06.wav",
+      "sha256": "25f7e3a2f8758d758d7993b12f2c561df9d487e6ba43bc54bb896f7b78ad4291",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:56:03.058162+00:00",
+      "file": "S2C-ARR-t07.wav",
+      "sha256": "024dba00a75cbdff77d9d2083f79c4d2164867d429895a7a5657146df059f36f",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2C-ARR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, never emphatic] We have an <emphasis>arrangement</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T03:56:03.648682+00:00",
+      "file": "S2C-ARR-t08.wav",
+      "sha256": "d09cdd9eb0dfec202b42d3bf31b2446c903005ea032ec2b633a7f52234cb209e",
+      "input_bytes": 112,
+      "cost_usd_estimated": 0.0056,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "33.79298",
+    "package_balance": 250000
+  }
+}

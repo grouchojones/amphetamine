@@ -1,0 +1,220 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "end.wav": {
+      "duration": 53.0,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4ff87ef1-c0c3-4dd6-9985-05c49db34cd2",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.8,
+          "text": "Do"
+        },
+        {
+          "end": 1.2,
+          "start": 0.88,
+          "text": "you"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "feel"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "it"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "too"
+        },
+        {
+          "end": 14.24,
+          "start": 13.52,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 15.84,
+          "start": 15.44,
+          "text": "Words"
+        },
+        {
+          "end": 16.0,
+          "start": 15.84,
+          "text": "by"
+        },
+        {
+          "end": 16.56,
+          "start": 16.0,
+          "text": "Groucho"
+        },
+        {
+          "end": 17.12,
+          "start": 16.56,
+          "text": "Jones"
+        },
+        {
+          "end": 18.72,
+          "start": 18.24,
+          "text": "Original"
+        },
+        {
+          "end": 19.2,
+          "start": 18.72,
+          "text": "music"
+        },
+        {
+          "end": 19.44,
+          "start": 19.28,
+          "text": "by"
+        },
+        {
+          "end": 19.84,
+          "start": 19.44,
+          "text": "Liminal"
+        },
+        {
+          "end": 20.56,
+          "start": 19.84,
+          "text": "Distance"
+        },
+        {
+          "end": 22.08,
+          "start": 21.68,
+          "text": "Mixed"
+        },
+        {
+          "end": 22.24,
+          "start": 22.08,
+          "text": "by"
+        },
+        {
+          "end": 24.24,
+          "start": 22.24,
+          "text": "Vic20"
+        },
+        {
+          "end": 24.96,
+          "start": 24.24,
+          "text": "Synthetic"
+        },
+        {
+          "end": 25.52,
+          "start": 24.96,
+          "text": "voices"
+        },
+        {
+          "end": 25.68,
+          "start": 25.52,
+          "text": "by"
+        },
+        {
+          "end": 26.16,
+          "start": 25.68,
+          "text": "Fish"
+        },
+        {
+          "end": 27.84,
+          "start": 26.24,
+          "text": "Audio"
+        },
+        {
+          "end": 27.92,
+          "start": 27.84,
+          "text": "The"
+        },
+        {
+          "end": 28.32,
+          "start": 27.92,
+          "text": "voice"
+        },
+        {
+          "end": 28.4,
+          "start": 28.32,
+          "text": "of"
+        },
+        {
+          "end": 28.48,
+          "start": 28.4,
+          "text": "the"
+        },
+        {
+          "end": 28.96,
+          "start": 28.48,
+          "text": "ghost"
+        },
+        {
+          "end": 29.2,
+          "start": 29.04,
+          "text": "is"
+        },
+        {
+          "end": 29.76,
+          "start": 29.2,
+          "text": "cloned"
+        },
+        {
+          "end": 29.92,
+          "start": 29.76,
+          "text": "from"
+        },
+        {
+          "end": 30.08,
+          "start": 29.92,
+          "text": "the"
+        },
+        {
+          "end": 30.64,
+          "start": 30.08,
+          "text": "author's"
+        },
+        {
+          "end": 32.56,
+          "start": 31.84,
+          "text": "Sequencing"
+        },
+        {
+          "end": 32.72,
+          "start": 32.64,
+          "text": "by"
+        },
+        {
+          "end": 33.28,
+          "start": 32.8,
+          "text": "Claude"
+        },
+        {
+          "end": 33.76,
+          "start": 33.28,
+          "text": "Code"
+        },
+        {
+          "end": 35.2,
+          "start": 34.88,
+          "text": "Built"
+        },
+        {
+          "end": 35.36,
+          "start": 35.2,
+          "text": "in"
+        },
+        {
+          "end": 39.52,
+          "start": 35.36,
+          "text": "Python"
+        }
+      ],
+      "text": "[echo] Do you feel it too? [background music begins] Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Mixed by Vic20. Synthetic voices by Fish Audio. The voice of the ghost is cloned from the author's. Sequencing by Claude Code. Built in Python. [background music continues]"
+    }
+  }
+}

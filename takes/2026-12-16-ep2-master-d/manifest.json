@@ -1,0 +1,64 @@
+{
+  "run": "2026-12-16-ep2-master-d",
+  "what": "Episode 2 (podcast E3), scenes 2b-2d: cold open on the doof; Episode 1's end-A treatment; credits with 'Built in Python.'",
+  "director": "i owe a new episode!!! ... we will use the music treatment from the new first episode. / opening: cold open on the doof / credits: 'Built in Python'",
+  "source": "takes/2026-12-16-v5-stitch-x11c/continuous.wav",
+  "source_sha256": "6a5a8c20dfe084adca89ae475c0cf9f5b939e5fb32c18b04e157ebbe07507dd4",
+  "source_span_s": [
+    271.45,
+    433.29
+  ],
+  "keeper_2e_first_word_s": 432.57,
+  "notes": "2026-12-16: a beat less before 'Have you taken drugs?'; no uplift on 'party'; stress on 'arrangement'; a beat less before 'Why am I here?', more downbeat. See direction/scene2b/2c/2d-cues.json.",
+  "music": "takes/2026-12-15-ep1-end-title-music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+  "music_sha256": "f54918a72f832d74e0ecaf3b4f964ccacb8a24e61871edb885a8a147dbd079bf",
+  "credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav",
+  "credits_sha256": "6c0d47c36c5f7939836b4181225141ad4657435a9804c63b0596532b23856d6b",
+  "gains": {
+    "body": "x0.914 (v5-ep1 mastering) x -0.6 dB",
+    "theme_and_credits": "x -0.6 dB",
+    "as": "Episode 1 end-A"
+  },
+  "tool": "takes/2026-12-16-ep2-master-d/build/ep2_master.py",
+  "tool_sha256": "2efe9a1e620c6cf192194d040424ef059befe415155e5fff4abb1918617f4245",
+  "outputs": {
+    "amphetamine-ep2-master.wav": "f24d694756724c859e5ac7cef8525e9adb4462c50fa02b2d655e3234a29ead8e",
+    "amphetamine-ep2.mp3": "51d995d4af94e4afb29eacf762400f79bd4bea7c8f1e3bf63a255fba9c75dba0"
+  },
+  "measures": {
+    "length_s": 205.44,
+    "lufs": -19.59,
+    "true_peak_dbtp": -1.96,
+    "final_second_peak_dbfs": -23.0,
+    "cue_sheet_s": {
+      "1 s of silence": [
+        0.0,
+        1.0
+      ],
+      "doof in (0.5 s rise)": 1.0,
+      "'Shut up, you know nothing at all.' ends": 158.85,
+      "beat falls away (2.5 s qsin)": [
+        159.34,
+        161.84
+      ],
+      "theme in (source 2.0, 4.5 s esin, -8 dB)": 162.84,
+      "credits": 165.84,
+      "'Built in Python.' ends": 188.38,
+      "theme up (2 s)": 188.68,
+      "10 s fade to the breath (source 44.6)": [
+        195.44,
+        205.44
+      ]
+    },
+    "voice_over_music_lu_per_credit_line": [
+      12.9,
+      13.5,
+      12.9,
+      9.4,
+      9.3,
+      11.4,
+      9.1,
+      6.3
+    ]
+  }
+}
