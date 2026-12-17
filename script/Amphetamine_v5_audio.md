@@ -30,7 +30,7 @@ a play by Groucho Jones
 Before dawn, during the summer of 1998.
 
 *A note on place:*
-The markets, the vaults under them and the fire of 1851 are Smithfield's, and the club that overlooks them is fabric, not the Mass in Brixton. An artistic liberty.
+The markets, the vaults under them and the fire of 1851 are Smithfield's, and the club that overlooks them is fabric, not the Mass in Brixton. In 1998, before fabric existed, the author was taken down into those vaults by Billy Reilly, who went on to found the club; half of fabric now lies inside them. Putting the Mass's party from Brixton on top of them is an artistic liberty.
 
 ---
 
