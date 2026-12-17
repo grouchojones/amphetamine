@@ -1,0 +1,65 @@
+{
+  "run": "2026-12-17-e4-master-b",
+  "what": "E4 (scenes 2e-2j), first cut: cold open on the beat; E3's end treatment at E3's level",
+  "director": "lets start work now on the next episode / yes please. exciting",
+  "source": "takes/2026-12-17-e4-stitch-to-2j-b/continuous.wav",
+  "source_sha256": "f249e4f075c5bc037c65fdbe1d7c9d3ff7c47ee3881fd45e3dab2e5653fdcc91",
+  "source_span_s": [
+    433.0,
+    773.129
+  ],
+  "first_word_s": 435.0,
+  "notes": "2k (buzz 0.6 s, roll 0.8 s after its start) excluded by stitching only to 2j",
+  "music": "takes/2026-12-15-ep1-end-title-music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+  "music_sha256": "f54918a72f832d74e0ecaf3b4f964ccacb8a24e61871edb885a8a147dbd079bf",
+  "credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav",
+  "credits_sha256": "6c0d47c36c5f7939836b4181225141ad4657435a9804c63b0596532b23856d6b",
+  "gains": {
+    "body": "x0.914 (v5-ep1 mastering) x -0.6 dB",
+    "theme_and_credits": "x -0.6 dB x -3.06 dB",
+    "as": "E3 (ep2-master-o), against E4's scenes",
+    "whole": "+1.36 dB"
+  },
+  "tool": "takes/2026-12-17-e4-master-b/build/ep2_master.py",
+  "tool_sha256": "b5124e8af88dbed4c26130b8ac73339245bdb1f71fc96b04c19346274fe0ed99",
+  "outputs": {
+    "amphetamine-e4-master.wav": "88c1bf5d3a9466f985bfb55bc57062a46fcbc7db1ae5bb8bdbb721baa573a2da",
+    "amphetamine-e4.mp3": "2b6c5f8a4149f32262c6f30bc558e5f1e87afee5d05ce11dc5b9bf7a753eb309"
+  },
+  "measures": {
+    "length_s": 383.729,
+    "lufs": -19.72,
+    "true_peak_dbtp": -1.67,
+    "final_second_peak_dbfs": -28.7,
+    "cue_sheet_s": {
+      "1 s of silence": [
+        0.0,
+        1.0
+      ],
+      "doof in (0.5 s rise)": 1.0,
+      "'Now they're dead.' ends": 337.98,
+      "beat falls away (2.0 s qsin)": [
+        338.13,
+        340.13
+      ],
+      "theme in (source 2.0, 4.5 s esin, -8 dB)": 341.13,
+      "credits": 344.13,
+      "'Built in Python.' ends": 366.66,
+      "theme up (2 s)": 366.96,
+      "10 s fade to the breath (source 44.6)": [
+        373.73,
+        383.73
+      ]
+    },
+    "voice_over_music_lu_per_credit_line": [
+      12.9,
+      13.5,
+      12.9,
+      9.4,
+      9.3,
+      11.4,
+      9.1,
+      6.3
+    ]
+  }
+}

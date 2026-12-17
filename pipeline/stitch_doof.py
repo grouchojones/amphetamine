@@ -50,6 +50,10 @@ for (x, _), p in zip(S, pos): y[p:p + len(x)] += x
 pb = pos[0]; d0 = pb + int(mb["sfx"][0]["at_s"] * sr); D = sfx.doof(sr, -25, seconds=(n - d0) / sr) * mb["final_gain"]; ml = S[-1][1]; dc = [c for c in ml["cues"]["cues"] if c[0] == "sfx" and c[1] == "doof_under"][0]
 if len(dc) > 4 and "cut" in dc[4]:   # 2n, the raid: the one continuous beat stops dead where the last section's did
     D = D.copy(); i = pos[-1] + int((ml["sfx"][0]["at_s"] + dc[4]["cut"]) * sr) - d0; r = int(.003 * sr); D[i:i + r] *= np.linspace(1, 0, r)[:, None]; D[i + r:] = 0
+for (x, m), p in zip(S[1:], pos[1:]):   # a section's dips in the beat (doof_under {"duck": ...}, seconds from its own doof's start), on the one continuous beat
+    dc_ = [c for c in m["cues"]["cues"] if c[0] == "sfx" and c[1] == "doof_under"][0]
+    if len(dc_) > 4 and dc_[4].get("duck"):
+        o = (p + int(round(m["sfx"][0]["at_s"] * sr)) - d0) / sr; D = D * sfx.duck_env(len(D), sr, [[t + o] + list(r) for t, *r in dc_[4]["duck"]])[:, None]
 y[d0:d0 + len(D)] += D[:n - d0]
 pk = float(np.abs(y).max()); g = min(1, .97 / pk); y *= g
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False); sf.write(out / "continuous.wav", y, sr, subtype="PCM_16")

@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-17-e4-s2e-strange-long",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.76918",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-STRA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural, the word strange drawn out long and smooth, savouring it, not sung] I have this straaaaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:33:50.250942+00:00",
+      "file": "S2E-STRA-t01.wav",
+      "sha256": "aafd60c0b5c8d8bc5cd0bad61efc11b8743eb1d86b5197719eae8cdbaaec940b",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.0078,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-STRA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural, the word strange drawn out long and smooth, savouring it, not sung] I have this straaaaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:33:51.665749+00:00",
+      "file": "S2E-STRA-t02.wav",
+      "sha256": "0642f62a62bdff08fdb1db8f50d6ec5611491363fb89ffe9762e5ff9a5bdf95e",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.0078,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-STRA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural, the word strange drawn out long and smooth, savouring it, not sung] I have this straaaaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:33:52.828099+00:00",
+      "file": "S2E-STRA-t03.wav",
+      "sha256": "681130788d1057fce740661691d9c1983ef3d795185a88897600627227aa0b91",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.0078,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-STRA",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural, the word strange drawn out long and smooth, savouring it, not sung] I have this straaaaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:33:53.814178+00:00",
+      "file": "S2E-STRA-t04.wav",
+      "sha256": "84507439738457547d94b9fdf790a28797fe353724da626bee1101ec199778a2",
+      "input_bytes": 156,
+      "cost_usd_estimated": 0.0078,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.76918",
+    "package_balance": 250000
+  }
+}

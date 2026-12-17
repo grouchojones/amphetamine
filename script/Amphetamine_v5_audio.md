@@ -29,6 +29,9 @@ a play by Groucho Jones
 *Time:*
 Before dawn, during the summer of 1998.
 
+*A note on place:*
+The markets, the vaults under them and the fire of 1851 are Smithfield's, and the club that overlooks them is fabric, not the Mass in Brixton. In 1998, before fabric existed, the author was taken down into those vaults by Billy Reilly, who went on to found the club; half of fabric now lies inside them. Putting the Mass's party from Brixton on top of them is an artistic liberty.
+
 ---
 
 *The GHOST sits in the chair, his back to a large open window. He is beautifully dressed but his clothes are disheveled and his tie is askew. There are bruises and abrasions on his hands and face. The curtains are blowing in the wind. There is a flicker of lightning. A streetlight casts ambiguous shadows on the walls.*
@@ -562,7 +565,7 @@ You gotta stick with your kind.
 
 WOMAN
 
-What? You think his being beaten up has some deeper meaning?
+What? You think his being beaten up has some hidden meaning?
 
 MAN
 
@@ -588,7 +591,7 @@ Occam's razor.
 
 GHOST
 
-The sky over the markets. So soon, this time of year.
+First light, the sky over the rooves, so soon this time of year.
 
 *Pause.*
 
@@ -658,7 +661,7 @@ Why not? Alcohol makes people blurry.
 
 *(To the GHOST.)*
 
-Come on, work with us here.
+Come on Banquo, work with us here.
 
 GHOST
 
@@ -672,7 +675,7 @@ Yeah.
 
 Exactly.
 
-What's it like?
+What's it like, to be dead?
 
 WOMAN
 
@@ -696,7 +699,7 @@ And Banquo's your delivery boy.
 
 WOMAN
 
-Unlike you, I live in the physical world.
+Unlike you, both of you, I live in the physical world.
 
 *The MAN grins.*
 
@@ -712,7 +715,7 @@ What's that supposed to mean?
 
 MAN
 
-You think this is too solid flesh? Fuck you. Look inside the molecules, it's empty space. Go right down, inside the nuclei, it's energy.
+You think this is all too solid flesh? Fuck you. Look inside the molecules, it's empty space. Go right down, inside the nuclei, it's energy.
 
 Energy all the way down.
 
@@ -722,7 +725,7 @@ WOMAN
 
 *(Smirking.)*
 
-Lovely rhetoric darling, but what has it got to do with my logic?
+Lovely rhetoric darling, but what has it got to do with my point?
 
 MAN
 

@@ -1,0 +1,603 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2I-ARG-t01.wav": {
+      "duration": 4.179625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "48a77651-39fc-44a0-999f-279f50ad3739",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Lovely"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "rhetoric"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "darling"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "But"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "what"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "has"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "it"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "got"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "to"
+        },
+        {
+          "end": 2.8,
+          "start": 2.64,
+          "text": "do"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "with"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "my"
+        },
+        {
+          "end": 3.84,
+          "start": 3.12,
+          "text": "argument"
+        }
+      ],
+      "text": "Lovely rhetoric, darling. But what has it got to do with my argument?"
+    },
+    "S2I-ARG-t02.wav": {
+      "duration": 4.45825,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7f6af42c-dbe5-4ca7-865b-d611027f320b",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Lovely"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "rhetoric"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "darling"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "But"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "what"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "has"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "got"
+        },
+        {
+          "end": 2.72,
+          "start": 2.72,
+          "text": "to"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "do"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "with"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "my"
+        },
+        {
+          "end": 4.08,
+          "start": 3.36,
+          "text": "argument"
+        }
+      ],
+      "text": "Lovely rhetoric, darling. But what has it got to do with my argument?"
+    },
+    "S2I-ARG-t03.wav": {
+      "duration": 4.5975625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cb061ac7-4d4f-43a8-a93d-db63bae68382",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Lovely"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "rhetoric"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "darling"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "But"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "what"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "has"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "it"
+        },
+        {
+          "end": 2.88,
+          "start": 2.64,
+          "text": "got"
+        },
+        {
+          "end": 2.88,
+          "start": 2.88,
+          "text": "to"
+        },
+        {
+          "end": 3.12,
+          "start": 2.88,
+          "text": "do"
+        },
+        {
+          "end": 3.28,
+          "start": 3.12,
+          "text": "with"
+        },
+        {
+          "end": 3.44,
+          "start": 3.28,
+          "text": "my"
+        },
+        {
+          "end": 4.16,
+          "start": 3.52,
+          "text": "argument"
+        }
+      ],
+      "text": "Lovely rhetoric, darling. But what has it got to do with my argument?"
+    },
+    "S2I-ARG-t04.wav": {
+      "duration": 4.5046875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b2380fdf-4944-4e4d-af7e-1bacccba4f79",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Lovely"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "rhetoric"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "darling"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "But"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "what"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "has"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "it"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "got"
+        },
+        {
+          "end": 2.8,
+          "start": 2.8,
+          "text": "to"
+        },
+        {
+          "end": 3.04,
+          "start": 2.8,
+          "text": "do"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "with"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "my"
+        },
+        {
+          "end": 4.16,
+          "start": 3.36,
+          "text": "argument"
+        }
+      ],
+      "text": "Lovely rhetoric, darling. But what has it got to do with my argument?"
+    },
+    "S2I-ARG-t05.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "50179c7e-5ede-4e9c-9e7b-1ed80ac27e50",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Lovely"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "rhetoric"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "darling"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "But"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "what"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "has"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "got"
+        },
+        {
+          "end": 2.72,
+          "start": 2.72,
+          "text": "to"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "do"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "with"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "my"
+        },
+        {
+          "end": 3.84,
+          "start": 3.2,
+          "text": "argument"
+        }
+      ],
+      "text": "Lovely rhetoric, darling. But what has it got to do with my argument?"
+    },
+    "S2I-ARG-t06.wav": {
+      "duration": 4.4118125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d2e17e6e-e37f-4258-9843-b355f2cd853c",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Lovely"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "rhetoric"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "darling"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "But"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "what"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "has"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "got"
+        },
+        {
+          "end": 2.72,
+          "start": 2.72,
+          "text": "to"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "do"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "with"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "my"
+        },
+        {
+          "end": 4.0,
+          "start": 3.28,
+          "text": "argument"
+        }
+      ],
+      "text": "Lovely rhetoric, darling. But what has it got to do with my argument?"
+    },
+    "S2I-ARG-t07.wav": {
+      "duration": 4.365375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4d09f60d-3b75-43f4-83c4-fce12946686f",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Lovely"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "rhetoric"
+        },
+        {
+          "end": 1.36,
+          "start": 0.88,
+          "text": "darling"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "But"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "what"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "has"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 2.64,
+          "start": 2.4,
+          "text": "got"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "to"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "do"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "with"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "my"
+        },
+        {
+          "end": 4.0,
+          "start": 3.28,
+          "text": "argument"
+        }
+      ],
+      "text": "Lovely rhetoric, darling. But what has it got to do with [emphasis] my argument?"
+    },
+    "S2I-ARG-t08.wav": {
+      "duration": 5.2941875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "50b7e28a-8c66-4382-99bb-2ee8d5269681",
+      "segments": [
+        {
+          "end": 1.44,
+          "start": 0.88,
+          "text": "Lovely"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "rhetoric"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "darling"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "But"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "what"
+        },
+        {
+          "end": 3.36,
+          "start": 3.28,
+          "text": "has"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "it"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "got"
+        },
+        {
+          "end": 3.76,
+          "start": 3.76,
+          "text": "to"
+        },
+        {
+          "end": 4.0,
+          "start": 3.76,
+          "text": "do"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "with"
+        },
+        {
+          "end": 4.32,
+          "start": 4.16,
+          "text": "my"
+        },
+        {
+          "end": 5.04,
+          "start": 4.32,
+          "text": "argument"
+        }
+      ],
+      "text": "[chuckle] Lovely rhetoric, darling. But what has it got to do with my argument?"
+    }
+  }
+}

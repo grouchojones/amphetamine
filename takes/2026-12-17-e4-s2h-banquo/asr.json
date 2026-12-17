@@ -1,0 +1,363 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2H-BAN-t01.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "eab890ac-1c8e-47f4-a53d-7455889ea3cc",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.44,
+          "start": 0.96,
+          "text": "work"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "with"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "us"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    },
+    "S2H-BAN-t02.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "201ef22c-4eb7-49f1-ad94-f1683395afb2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "work"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "with"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "us"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    },
+    "S2H-BAN-t03.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "fab52bb9-464d-4c18-908e-1270df3e1821",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "work"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "with"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "us"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    },
+    "S2H-BAN-t04.wav": {
+      "duration": 2.322,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d43d83a4-edac-48e0-807f-9fb44855cdf5",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 0.96,
+          "start": 0.4,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "work"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "with"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "us"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    },
+    "S2H-BAN-t05.wav": {
+      "duration": 2.6006875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bc7453f3-f83b-4913-b70e-84ecf0324ad4",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "work"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "with"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "us"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    },
+    "S2H-BAN-t06.wav": {
+      "duration": 2.5078125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "45cde651-929d-4eeb-b695-2d0c39e4a269",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.44,
+          "start": 1.04,
+          "text": "work"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "with"
+        },
+        {
+          "end": 1.76,
+          "start": 1.6,
+          "text": "us"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    },
+    "S2H-BAN-t07.wav": {
+      "duration": 2.461375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "174bc6c9-16fd-4d28-b4b3-dd9296c52650",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 1.04,
+          "start": 0.4,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "work"
+        },
+        {
+          "end": 1.52,
+          "start": 1.36,
+          "text": "with"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "us"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    },
+    "S2H-BAN-t08.wav": {
+      "duration": 2.7864375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "99b56436-4510-48ae-ac31-c578399076f8",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "Come"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "on"
+        },
+        {
+          "end": 1.2,
+          "start": 0.48,
+          "text": "Banquo"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "work"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "with"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "us"
+        },
+        {
+          "end": 2.4,
+          "start": 1.92,
+          "text": "here"
+        }
+      ],
+      "text": "Come on, Banquo, work with us here."
+    }
+  }
+}

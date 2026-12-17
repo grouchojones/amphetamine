@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-17-e4-s2e-strange-drawl",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.76918",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-STRC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a lazy theatrical drawl, the vowel in strange stretched like a long sigh, natural, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:14.588848+00:00",
+      "file": "S2E-STRC-t01.wav",
+      "sha256": "b52f300482d26b21a977e189efcd59acb986636c1927bcfb879d6b26d553f857",
+      "input_bytes": 144,
+      "cost_usd_estimated": 0.0072,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-STRC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a lazy theatrical drawl, the vowel in strange stretched like a long sigh, natural, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:15.453489+00:00",
+      "file": "S2E-STRC-t02.wav",
+      "sha256": "85547b5229eefca736f545023be70d44b043c7d0b680376c3f6d37fabc6cc453",
+      "input_bytes": 144,
+      "cost_usd_estimated": 0.0072,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-STRC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a lazy theatrical drawl, the vowel in strange stretched like a long sigh, natural, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:16.452060+00:00",
+      "file": "S2E-STRC-t03.wav",
+      "sha256": "b5ca3a31ce063af4a46d0bfdda2304773f63b132e4f29ebaa6afcd03930ab064",
+      "input_bytes": 144,
+      "cost_usd_estimated": 0.0072,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-STRC",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, a lazy theatrical drawl, the vowel in strange stretched like a long sigh, natural, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:17.484041+00:00",
+      "file": "S2E-STRC-t04.wav",
+      "sha256": "9f110eee34c613895cd9025d68df80d53996b890ef20d79bc2faec5ebc9483cf",
+      "input_bytes": 144,
+      "cost_usd_estimated": 0.0072,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.76918",
+    "package_balance": 250000
+  }
+}

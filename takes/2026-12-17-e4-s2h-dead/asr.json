@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2H-DEAD-t01.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d429fff4-c121-467a-8001-5eb9a967ef5c",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.52,
+          "start": 0.8,
+          "text": "exactly"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "What's"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 2.96,
+          "start": 2.48,
+          "text": "like"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "to"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "be"
+        },
+        {
+          "end": 3.84,
+          "start": 3.36,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    },
+    "S2H-DEAD-t02.wav": {
+      "duration": 4.1331875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a31e8379-023b-4bbd-89de-d156f6c58b76",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.36,
+          "start": 0.72,
+          "text": "exactly"
+        },
+        {
+          "end": 2.24,
+          "start": 1.92,
+          "text": "What's"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "it"
+        },
+        {
+          "end": 2.8,
+          "start": 2.32,
+          "text": "like"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "to"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "be"
+        },
+        {
+          "end": 3.68,
+          "start": 3.28,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    },
+    "S2H-DEAD-t03.wav": {
+      "duration": 3.483,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e2c411d8-d9b8-4b62-ac72-8b57d333f0e0",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.28,
+          "start": 0.48,
+          "text": "exactly"
+        },
+        {
+          "end": 1.76,
+          "start": 1.52,
+          "text": "What's"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "it"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "like"
+        },
+        {
+          "end": 2.56,
+          "start": 2.48,
+          "text": "to"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "be"
+        },
+        {
+          "end": 3.12,
+          "start": 2.64,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    },
+    "S2H-DEAD-t04.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "546a928f-fe06-4549-94b6-e9fc7ad39438",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.36,
+          "start": 0.64,
+          "text": "exactly"
+        },
+        {
+          "end": 2.0,
+          "start": 1.76,
+          "text": "What's"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "it"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "like"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "to"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "be"
+        },
+        {
+          "end": 3.52,
+          "start": 3.04,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    },
+    "S2H-DEAD-t05.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "30465a46-cc14-4289-9645-5cc48adccc0b",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.36,
+          "start": 0.64,
+          "text": "exactly"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "What's"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "it"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "like"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "to"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "be"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    },
+    "S2H-DEAD-t06.wav": {
+      "duration": 4.3189375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "702bea25-dbbb-425b-8edb-6e6296ae19a5",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.6,
+          "start": 0.8,
+          "text": "exactly"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "What's"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "it"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "like"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "to"
+        },
+        {
+          "end": 3.44,
+          "start": 3.2,
+          "text": "be"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    },
+    "S2H-DEAD-t07.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9346d428-ddf2-4521-9d9a-1cf0c6df6bb3",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.28,
+          "start": 0.56,
+          "text": "exactly"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "What's"
+        },
+        {
+          "end": 2.0,
+          "start": 1.92,
+          "text": "it"
+        },
+        {
+          "end": 2.48,
+          "start": 2.0,
+          "text": "like"
+        },
+        {
+          "end": 2.64,
+          "start": 2.56,
+          "text": "to"
+        },
+        {
+          "end": 2.8,
+          "start": 2.64,
+          "text": "be"
+        },
+        {
+          "end": 3.28,
+          "start": 2.8,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    },
+    "S2H-DEAD-t08.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4b24d8c4-9ab3-40ca-9ad6-3f432d058a1c",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Yeah"
+        },
+        {
+          "end": 1.44,
+          "start": 0.72,
+          "text": "exactly"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "What's"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "it"
+        },
+        {
+          "end": 2.8,
+          "start": 2.32,
+          "text": "like"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "to"
+        },
+        {
+          "end": 3.2,
+          "start": 2.96,
+          "text": "be"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "dead"
+        }
+      ],
+      "text": "Yeah, exactly. What's it like to be dead?"
+    }
+  }
+}

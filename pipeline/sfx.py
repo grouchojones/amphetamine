@@ -73,7 +73,19 @@ def flicker(sr, db, seed=7003, seconds=1.4):
     return _lvl(np.stack([x * .9, x], 1), db)
 
 
-def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.5, 8.0), cut=None):
+def duck_env(n, sr, duck):
+    """Dips in the beat (E4, 2f: the room goes quiet for the far bird; director 2026-12-17). duck = [[t0, db, in_s, hold_s, out_s], ...]
+    in seconds from the beat's own start: a half-cosine down to db from t0, held, a half-cosine back up. 1.0 elsewhere."""
+    e = np.ones(n)
+    for t0, db, a, h, r in duck or []:
+        g = 10 ** (db / 20); i0, i1, i2, i3 = (int(round(v * sr)) for v in (t0, t0 + a, t0 + a + h, t0 + a + h + r))
+        for j0, j1, f in ((i0, i1, lambda u: 1 + (g - 1) * (.5 - .5 * np.cos(np.pi * u))), (i1, i2, lambda u: g + 0 * u), (i2, i3, lambda u: g + (1 - g) * (.5 - .5 * np.cos(np.pi * u)))):
+            j0c, j1c = max(0, min(n, j0)), max(0, min(n, j1))
+            if j1c > j0c: e[j0c:j1c] *= f((np.arange(j0c, j1c) - j0) / max(1, j1 - j0))
+    return e
+
+
+def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.5, 8.0), cut=None, duck=None):
     """The beat from below: a kick felt through the floor, low and dull, with an industrial hum under it.
     Rises to full by hold[0], stays to hold[1], settles by settle_db at hold[2] under the talk. db = level at full."""
     rng = np.random.default_rng(seed); n = int(seconds * sr); t = np.arange(n) / sr; beat = 60 / bpm
@@ -90,6 +102,7 @@ def doof(sr, db, seconds=80.0, seed=7006, bpm=124, settle_db=-7.0, hold=(2.0, 5.
     x = np.stack([y, y * .97], 1) * env[:, None]
     full = x[int(hold[0] * sr):int(hold[1] * sr)]
     x = x * 10 ** (db / 20) / np.sqrt((full ** 2).mean())
+    if duck: x = x * duck_env(len(x), sr, duck)[:, None]
     if cut is not None:   # 2n, the raid: the beat stops dead (mid-beat), 3 ms ramp so it is a cut, not a click
         i = int(cut * sr); r = int(.003 * sr); x[i:i + r] *= np.linspace(1, 0, r)[:len(x[i:i + r]), None]; x[i + r:] = 0
     return x

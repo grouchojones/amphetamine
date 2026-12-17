@@ -1,0 +1,225 @@
+{
+  "run": "2026-12-17-e4-lines-audition",
+  "what": "E4 line changes (director 2026-12-17): per line, the current reading then the new takes in number order, each loudness-matched to the current one, 1.2 s apart. hidden: takes 6, 7 left out (ASR hears \"he's being beaten\").",
+  "lines": {
+    "hidden": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "run": "2026-12-17-e4-s2f-hidden",
+      "reference": [
+        "takes/2026-12-03-s2f-woman-deeper/WDM-t03.wav",
+        0,
+        3.85
+      ]
+    },
+    "firstlight": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2f-firstlight",
+      "reference": [
+        "takes/2026-12-08-v5-ghost-sky/S2F-SKY-t07.wav",
+        null,
+        null
+      ]
+    },
+    "banquo": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2h-banquo",
+      "reference": [
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        0,
+        1.7
+      ]
+    },
+    "dead": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2h-dead",
+      "reference": [
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        2.12,
+        4.74
+      ]
+    },
+    "both": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2i-both",
+      "reference": [
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        0,
+        2.82
+      ]
+    },
+    "flesh": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2i-flesh",
+      "reference": [
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        7.0,
+        10.65
+      ]
+    },
+    "argument": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2i-argument",
+      "reference": [
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        25.64,
+        30.18
+      ]
+    },
+    "firstlight-b": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2f-firstlight-b",
+      "reference": [
+        "takes/2026-12-08-v5-ghost-sky/S2F-SKY-t07.wav",
+        null,
+        null
+      ]
+    },
+    "point": {
+      "order": [
+        "current",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "run": "2026-12-17-e4-s2i-point"
+    },
+    "strange": {
+      "order": [
+        "current",
+        "S2E-STR-t01.wav",
+        "S2E-STR-t02.wav",
+        "S2E-STR-t03.wav",
+        "S2E-STR-t04.wav",
+        "S2E-STR-t05.wav",
+        "S2E-STR-t06.wav",
+        "S2E-STR2-t01.wav",
+        "S2E-STR2-t02.wav",
+        "S2E-STR2-t03.wav",
+        "S2E-STR2-t04.wav",
+        "S2E-STR2-t05.wav",
+        "S2E-STR2-t06.wav"
+      ],
+      "note": "1-6: \"straaaange\" spelled out, one smooth vowel; 7-12: \"strange\" in <slow>"
+    },
+    "strange-b": {
+      "order": [
+        "current",
+        "S2E-STRA-t01.wav",
+        "S2E-STRB-t01.wav",
+        "S2E-STRC-t04.wav"
+      ],
+      "note": "three approaches, 4 takes each; of each, the take with the longest \"strange\" (ASR word length)",
+      "picked": [
+        [
+          "e4-s2e-strange-long",
+          "S2E-STRA-t01.wav",
+          1.28
+        ],
+        [
+          "e4-s2e-strange-slowword",
+          "S2E-STRB-t01.wav",
+          1.28
+        ],
+        [
+          "e4-s2e-strange-drawl",
+          "S2E-STRC-t04.wav",
+          1.12
+        ]
+      ]
+    }
+  },
+  "picks": {
+    "hidden": 5,
+    "banquo": 1,
+    "dead": 1,
+    "both": 2,
+    "firstlight": "firstlight-b 8",
+    "flesh": 1,
+    "argument": "none: text changed to 'my point' (director)",
+    "point": 4,
+    "bird": "d"
+  }
+}
