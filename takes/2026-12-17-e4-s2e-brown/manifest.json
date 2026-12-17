@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-17-e4-s2e-brown",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.17138",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-GFB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[back to cocky at once, grinning] Gordon fucking Brown?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:35:38.048927+00:00",
+      "file": "S2E-GFB-t01.wav",
+      "sha256": "8bcd12bc37f97556156bee5cdfeaeeda83416231c4c0c2e0f3374836ef9de6c5",
+      "input_bytes": 55,
+      "cost_usd_estimated": 0.00275,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-GFB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[back to cocky at once, grinning] Gordon fucking Brown?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:35:38.827020+00:00",
+      "file": "S2E-GFB-t02.wav",
+      "sha256": "f99227d54b302da138efa55f15d1816e34f2641945c957703549653feaf1a9d9",
+      "input_bytes": 55,
+      "cost_usd_estimated": 0.00275,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-GFB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[back to cocky at once, grinning] Gordon fucking Brown?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:35:40.369061+00:00",
+      "file": "S2E-GFB-t03.wav",
+      "sha256": "8d0f436eec6e20bd1a275c7c1d3522e33f4a1d8acf00e119b690b4d404fa0fd1",
+      "input_bytes": 55,
+      "cost_usd_estimated": 0.00275,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-GFB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[back to cocky at once, grinning] Gordon fucking Brown?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:35:41.019061+00:00",
+      "file": "S2E-GFB-t04.wav",
+      "sha256": "075daa7630ecc6c9ed3149b125726b0f5b2db60faece2c822aff05f18c468053",
+      "input_bytes": 55,
+      "cost_usd_estimated": 0.00275,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2E-GFB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[back to cocky at once, grinning] Gordon fucking Brown?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:35:41.776848+00:00",
+      "file": "S2E-GFB-t05.wav",
+      "sha256": "ac562f2bbb8c42048b5da83b29fcdc4e75da64526e442730792b248abb5fdca5",
+      "input_bytes": 55,
+      "cost_usd_estimated": 0.00275,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2E-GFB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[back to cocky at once, grinning] Gordon fucking Brown?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:35:42.449638+00:00",
+      "file": "S2E-GFB-t06.wav",
+      "sha256": "6af8fee56261a1c8835a6022464707177ee1a4a41c674451f9902c5c9d90aa95",
+      "input_bytes": 55,
+      "cost_usd_estimated": 0.00275,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.17138",
+    "package_balance": 250000
+  }
+}

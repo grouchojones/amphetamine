@@ -1,0 +1,439 @@
+{
+  "run": "2026-12-17-e4-s2i-mix-h",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "6400fa990f1a4d0c8227f686f136c815b2248b1fe4c7a90035264d772d3ff935",
+  "sfx_sha256": "feddb19885a3d44563b52e402f02962905d6bcf9e6490590f3ab6251fa773edd",
+  "cues_file": "direction/scene2i-cues.json",
+  "cues": {
+    "_source": "Scene 2i (no fucking spoon), script/Amphetamine v4.txt [TAKE] 'The GHOST remains silent. After a while the WOMAN smiles.' to the [TAKE] before 'The WOMAN looks outside and gasps.'. Man and Woman from s2i-x t06 (every turn in the right voice, and the only take where the transcriber does not hear 'Fuck you' as angry); his laughing 'That's the spirit!' and '(Laughing.) Innit?' from t03 (also all in the right voice, both heard laughing). Her '(Laughing.) You know you're infuriating?' single-voice, WIF-t01.wav (laughing, fond: darkest, lowest of the laughing takes), 1 dB under. The Ghost single-voice in his whisper, nearest S2-06. Woman a step more wistful; Man on a roll, 'Energy all the way down.' a touch of real wonder (engineer's suggestion). Beats: the Ghost's silence 'after a while' (lead 3 s); 0.8 s as the Man grins; 0.8 s as he holds up his hand. Tail 1.5 s: the gasp opens the next section. E4 (2026-12-17), director: 'Unlike you, both of you, ...' S2I-BOTH-t02 with a beat less before it (lead 2.516); 'all too solid flesh? Fuck you.' S2I-FLESH-t01, then the old take from 'Look' (0.32 s between, as before); 'my point' S2I-PT-t04; half a beat less before 'You know you're infuriating?' (0.408). Tail 1.5747: E4's three changed scenes then add exactly 10 beats, so 2j on stays on the beat. E4 take b notes: another beat less before 'Unlike you' (lead 2.0321). Tail 1.4870: 2e, 2f, 2h, 2i together exactly 5 beats longer than in the play before E4's notes, so 2j on stays on the beat. E4 take c note: another half beat off before 'Unlike you' (lead 1.7902). Tail 1.7289: 2e-2i together exactly 5 beats longer than before E4's notes. Tail 1.3589: 2e-2i together exactly 5 beats longer than before E4's notes. Tail 1.2851: 2e-2i together exactly 4 beats longer than before E4's notes. Tail 1.3889: 2e-2i together exactly 5 beats longer than before E4's notes. Tail 1.6528: 2e-2i together exactly 6 beats longer than before E4's notes.",
+    "lead": 1.7902,
+    "tail": 1.6528176431863069,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "W",
+            0.03,
+            4.52,
+            {
+              "file": "takes/2026-12-17-e4-s2i-both/S2I-BOTH-t02.wav",
+              "match": [
+                0,
+                2.82
+              ]
+            }
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            3.4,
+            4.5
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "W",
+            5.08,
+            6.66
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            0,
+            3.56,
+            {
+              "file": "takes/2026-12-17-e4-s2i-flesh/S2I-FLESH-t01.wav",
+              "match": [
+                7.0,
+                10.4
+              ]
+            }
+          ],
+          [
+            "M",
+            10.67,
+            18.02,
+            {
+              "gap_before": 0.32
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            18.6,
+            20.98
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            21.4,
+            25.14
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "W",
+            0,
+            4.12,
+            {
+              "file": "takes/2026-12-17-e4-s2i-point/S2I-PT-t04.wav",
+              "match": [
+                25.64,
+                30.18
+              ]
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            30.6,
+            42.34
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2i-h01/S2I-01-t04.wav",
+        0.65,
+        -19.6
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            44.52,
+            46.02,
+            {
+              "file": "takes/2026-12-03-s2i-x/X-t03.wav",
+              "match": [
+                42.44,
+                43.94
+              ]
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "W",
+            44.44,
+            48.42
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            48.68,
+            54.26
+          ]
+        ],
+        0.408
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "W",
+            0.0,
+            2.74,
+            {
+              "file": "takes/2026-12-03-s2i-woman-infuriating/WIF-t01.wav",
+              "match": [
+                54.6,
+                56.82
+              ],
+              "offset_db": -1.0
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2i-x/X-t06.wav",
+        [
+          [
+            "M",
+            60.04,
+            60.74,
+            {
+              "file": "takes/2026-12-03-s2i-x/X-t03.wav",
+              "match": [
+                57.0,
+                57.86
+              ]
+            }
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-03-s2i-h01/S2I-01-t04.wav",
+        "distance": 3.71,
+        "end_rise_st": -1.7,
+        "level": -19.6,
+        "candidates": 16
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "W",
+      "file": "takes/2026-12-17-e4-s2i-both/S2I-BOTH-t02.wav",
+      "sha256": "2ddefa42c9ddcf0e552c0a3cb9f54cac00ae061acbb54822f07946500c3f0028",
+      "span_s": [
+        0.03,
+        4.52
+      ],
+      "at_s": 1.79,
+      "match": [
+        0,
+        2.82
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        3.4,
+        4.5
+      ],
+      "at_s": 7.08
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        5.08,
+        6.66
+      ],
+      "at_s": 8.83
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-17-e4-s2i-flesh/S2I-FLESH-t01.wav",
+      "sha256": "e8d580306881e93e66660607e453de2c6ad414ed0812d28ac3e37c2c5da41a6f",
+      "span_s": [
+        0,
+        3.56
+      ],
+      "at_s": 11.21,
+      "match": [
+        7.0,
+        10.4
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        10.67,
+        18.02
+      ],
+      "at_s": 15.09,
+      "gap_before": 0.32
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        18.6,
+        20.98
+      ],
+      "at_s": 23.09
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        21.4,
+        25.14
+      ],
+      "at_s": 26.12
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-17-e4-s2i-point/S2I-PT-t04.wav",
+      "sha256": "ca2cd08023e7392b3a78ebb68f24615d10170b63f7741a7bd0cf6b0f87fa687c",
+      "span_s": [
+        0,
+        4.12
+      ],
+      "at_s": 30.51,
+      "match": [
+        25.64,
+        30.18
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        30.6,
+        42.34
+      ],
+      "at_s": 35.28
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2i-h01/S2I-01-t04.wav",
+      "sha256": "89f9e17aa7e86a0258f68408bc205e33bc877cc6eb7ffd7c6fab6f1dd3f4fb69",
+      "at_s": 47.72
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t03.wav",
+      "sha256": "610b85587f135ec2901ce392801903cdbc9cec3ecac61b9e35f3066747b87e35",
+      "span_s": [
+        44.52,
+        46.02
+      ],
+      "at_s": 49.94,
+      "match": [
+        42.44,
+        43.94
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        44.44,
+        48.42
+      ],
+      "at_s": 52.09
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t06.wav",
+      "sha256": "b97e7c803757919210ce6676d8d3241605344f758ed6dbc7fab9792c03787c02",
+      "span_s": [
+        48.68,
+        54.26
+      ],
+      "at_s": 56.72
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2i-woman-infuriating/WIF-t01.wav",
+      "sha256": "9004ec4a4812086fb657600cb611d523c44e4c1cd0c0df518ee26643281e456b",
+      "span_s": [
+        0.0,
+        2.74
+      ],
+      "at_s": 62.71,
+      "match": [
+        54.6,
+        56.82
+      ],
+      "offset_db": -1.0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2i-x/X-t03.wav",
+      "sha256": "610b85587f135ec2901ce392801903cdbc9cec3ecac61b9e35f3066747b87e35",
+      "span_s": [
+        60.04,
+        60.74
+      ],
+      "at_s": 66.1,
+      "match": [
+        57.0,
+        57.86
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -4.71,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

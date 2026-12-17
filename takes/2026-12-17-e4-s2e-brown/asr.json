@@ -1,0 +1,155 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2E-GFB-t01.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "15116c67-4736-44ad-b365-766870b9168f",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Gordon"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.68,
+          "start": 1.04,
+          "text": "Brown"
+        }
+      ],
+      "text": "Gordon fucking Brown!"
+    },
+    "S2E-GFB-t02.wav": {
+      "duration": 1.9040625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8921dd76-25c2-45af-a11d-554239b2edb6",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Gordon"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "Brown"
+        }
+      ],
+      "text": "[angry] Gordon fucking Brown!"
+    },
+    "S2E-GFB-t03.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e22b99ba-59a0-4f50-8185-62eace9ae6f9",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "Gordon"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "fucking"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "Brown"
+        }
+      ],
+      "text": "[angry] Gordon fucking Brown!"
+    },
+    "S2E-GFB-t04.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7bd73957-57a3-42b4-94a7-d6caa43f8e7e",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Gordon"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "Brown"
+        }
+      ],
+      "text": "Gordon fucking Brown?"
+    },
+    "S2E-GFB-t05.wav": {
+      "duration": 1.9505,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a8a75ffc-cd88-4f62-bd6a-ffbe085121cb",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Gordon"
+        },
+        {
+          "end": 1.04,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "Brown"
+        }
+      ],
+      "text": "Gordon fucking Brown?"
+    },
+    "S2E-GFB-t06.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3bf2a0b1-1339-4c28-8260-e12903ba03a9",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Gordon"
+        },
+        {
+          "end": 1.12,
+          "start": 0.48,
+          "text": "fucking"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "Brown"
+        }
+      ],
+      "text": "[shocked] Gordon fucking Brown?"
+    }
+  }
+}
