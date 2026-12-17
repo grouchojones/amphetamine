@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2c-arrangement-flat",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "33.17738",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:25.261172+00:00",
+      "file": "S2C-ARRF-t01.wav",
+      "sha256": "fb1df407d4df15994b6c5ce90e88a1b364f8b4747412872e67b2a5125c98af8c",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:27.508307+00:00",
+      "file": "S2C-ARRF-t02.wav",
+      "sha256": "a8a84d10a5249f39ae6838092dbdf4b42deea4346282c75154ac0abc2f73f4f4",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:28.625571+00:00",
+      "file": "S2C-ARRF-t03.wav",
+      "sha256": "2db6a8d463f454a47b74f028a3b221e70bc6a431de32e0edb0be4405020d1093",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:30.510547+00:00",
+      "file": "S2C-ARRF-t04.wav",
+      "sha256": "bf245eeace64429de7095bf1f8a1908023c92850cb101defb8c0f3df824dc213",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:31.473464+00:00",
+      "file": "S2C-ARRF-t05.wav",
+      "sha256": "9203fb419b43833b1725639f38fb4d2b367ac9d79500c7e2b288d86f6686fdff",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:32.658035+00:00",
+      "file": "S2C-ARRF-t06.wav",
+      "sha256": "fc05aadf4fb007bc02f9b915f380bd91c96314abe39f33f93287644e57f44bbe",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:34.401031+00:00",
+      "file": "S2C-ARRF-t07.wav",
+      "sha256": "ede79f79ea11928b5c5b806914e35b7243b1fee7887e65bca136bebeb63ebd5d",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2C-ARRF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sharing a joke, exhausted and wired, quick, light, offhand, flat, no stress on any word, never emphatic] We have an arrangement.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:43:35.720453+00:00",
+      "file": "S2C-ARRF-t08.wav",
+      "sha256": "d94e71f7de4154827724ecedb19c61fd01cc3ae843f62c366d67006af0057c98",
+      "input_bytes": 129,
+      "cost_usd_estimated": 0.00645,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "33.17738",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "end.wav": {
+      "duration": 25.0,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d210bf61-684c-4060-8fd4-cd521a6e2d7b",
+      "segments": [
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "You"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "got"
+        },
+        {
+          "end": 0.8,
+          "start": 0.8,
+          "text": "a"
+        },
+        {
+          "end": 2.08,
+          "start": 0.8,
+          "text": "phone"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "Nothing"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "He"
+        },
+        {
+          "end": 4.0,
+          "start": 3.84,
+          "text": "was"
+        },
+        {
+          "end": 4.56,
+          "start": 4.0,
+          "text": "robbed"
+        },
+        {
+          "end": 5.04,
+          "start": 4.88,
+          "text": "I"
+        },
+        {
+          "end": 5.36,
+          "start": 5.04,
+          "text": "know"
+        },
+        {
+          "end": 5.68,
+          "start": 5.36,
+          "text": "it"
+        },
+        {
+          "end": 6.56,
+          "start": 6.16,
+          "text": "Shut"
+        },
+        {
+          "end": 7.04,
+          "start": 6.56,
+          "text": "up"
+        },
+        {
+          "end": 7.2,
+          "start": 7.04,
+          "text": "You"
+        },
+        {
+          "end": 7.36,
+          "start": 7.2,
+          "text": "know"
+        },
+        {
+          "end": 8.08,
+          "start": 7.36,
+          "text": "nothing"
+        },
+        {
+          "end": 15.92,
+          "start": 15.2,
+          "text": "Amphetamine"
+        },
+        {
+          "end": 17.52,
+          "start": 17.12,
+          "text": "Words"
+        },
+        {
+          "end": 17.68,
+          "start": 17.52,
+          "text": "by"
+        },
+        {
+          "end": 18.24,
+          "start": 17.68,
+          "text": "Groucho"
+        },
+        {
+          "end": 18.8,
+          "start": 18.24,
+          "text": "Jones"
+        },
+        {
+          "end": 20.4,
+          "start": 19.92,
+          "text": "Original"
+        },
+        {
+          "end": 20.88,
+          "start": 20.4,
+          "text": "music"
+        },
+        {
+          "end": 21.12,
+          "start": 20.96,
+          "text": "by"
+        },
+        {
+          "end": 21.52,
+          "start": 21.12,
+          "text": "Liminal"
+        },
+        {
+          "end": 22.24,
+          "start": 21.52,
+          "text": "Distance"
+        },
+        {
+          "end": 23.76,
+          "start": 23.36,
+          "text": "Mixed"
+        },
+        {
+          "end": 23.92,
+          "start": 23.76,
+          "text": "by"
+        },
+        {
+          "end": 24.96,
+          "start": 23.92,
+          "text": "Vic20"
+        }
+      ],
+      "text": "[echo] You got a phone? [echo] Nothing. [echo] He was robbed! I know it! [echo] Shut up. You know nothing. [background music begins] Amphetamine. Words by Groucho Jones. Original music by Liminal Distance. Mixed by Vic20."
+    }
+  }
+}

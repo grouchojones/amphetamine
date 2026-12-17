@@ -1,0 +1,304 @@
+{
+  "run": "2026-12-16-ep2-ghost-side-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "31.60328",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:15.295802+00:00",
+      "file": "GHOST-EP2B-t01.wav",
+      "sha256": "9cd29a373a53fdf9f5467619c9395b24a1ca21eac9caa4f177af6b4a51949de3",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:23.025322+00:00",
+      "file": "GHOST-EP2B-t02.wav",
+      "sha256": "caad1b78eb06cb1cc45491c630fe9a0cb9bdb740b23b68006bc6dc7f360421bc",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:29.905385+00:00",
+      "file": "GHOST-EP2B-t03.wav",
+      "sha256": "b3faaab01c0b1d859a81f47f38d9b216b8a2fd01d06041ece1c10a3ae673c72c",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:36.855670+00:00",
+      "file": "GHOST-EP2B-t04.wav",
+      "sha256": "30f0e343d85b0b8fbea5a1a29e98494a4369b686fa5c3f00165adad63af8ff64",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:41.920473+00:00",
+      "file": "GHOST-EP2B-t05.wav",
+      "sha256": "f657c1a1300484e5be327377dd9ad5801c6fd6d8dbb9e8e8e0b17701afdacb8a",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:48.198650+00:00",
+      "file": "GHOST-EP2B-t06.wav",
+      "sha256": "9cbbfb6e6a92628ab54777975fa43e13af7ede54d134a4cb41cb341dd38668c3",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:53.966184+00:00",
+      "file": "GHOST-EP2B-t07.wav",
+      "sha256": "01cab7e20728fcb621136d1cba32fa1e052ba521daf6245951e2a2093cd2a81d",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "GHOST-EP2B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[the whole speech low, breathy and defeated, the voice of a man who has given up] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>What's going on down there?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, wondering] <soft>A house party? Is this your house?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>Club promoters?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>A rave in a church?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Isn't it rude, to leave your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a real question, rising a little at the end] <soft>You have boys?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a genuine, almost naive question, rising a little at the end] <soft>Have you taken drugs?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, a quiet wondering remark, not really a question, flat, the pitch falling at the end] <soft>You live above your own party?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, downbeat, beaten, empty, the pitch sinking] <soft>Why am I here?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, slow, heavy, uncertain, groping for a half-remembered quotation, half to himself, never theatrical] <soft>Whereof one cannot speak, thereof one must be silent.</soft> [the question asked of no one, sinking, not rising] <soft>How can I know what I don't remember?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, quoting, wry, half to himself] <soft>What's in a name?</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, plain] <soft>I remember I have an injury.</soft> [pause] [low, sunk, defeated, more breath than voice, a breathy murmur close to the ear, half voice and half breath, plain, normal pace, querulous, plaintive, a little complaining] <soft>Nothing.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        },
+        "max_new_tokens": 4096
+      },
+      "generated_at": "2026-12-16T04:59:58.855108+00:00",
+      "file": "GHOST-EP2B-t08.wav",
+      "sha256": "2fa319ffee79fbce9a96fce1c30e1451b7b8413970c03ef02791575e3ac3e5ea",
+      "input_bytes": 3084,
+      "cost_usd_estimated": 0.1542,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "31.60328",
+    "package_balance": 250000
+  }
+}

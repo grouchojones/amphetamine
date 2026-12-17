@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-16-ep2-credits-mix",
+  "what": "Episode 1's credits with the last line 'Written in Python.' replaced by 'Built in Python.' (director 2026-12-16: 'written' is ambiguous). Lines 1-7 sample-identical to the approved mix.",
+  "base": "takes/2026-12-11-ep1-credits-mix/ep1-credits.wav",
+  "base_sha256": "2304ab69c06aa6c09f7aa50cd33c05f7af909448754d8fe25a973a2a8476bbc2",
+  "new_line": "takes/2026-12-16-ep2-credits-w3/CREDITS-W3-t03.wav",
+  "new_line_sha256": "68c6124aebc8103c770d114b2026dbc95f6c06a7a2a107213df5156ec16f13ff",
+  "new_line_span_s": [
+    17.04,
+    18.37
+  ],
+  "placed_at_s": 21.33,
+  "take_choice": "t03 of 6 (all six word-perfect): nearest the approved line in length (1.33 vs 1.37 s) and final pitch (131 vs 132 Hz); runner-up t02",
+  "gain": 0.7677,
+  "level": "RMS-matched to the approved last line",
+  "edge_fades_ms": 5,
+  "length_s": 22.66,
+  "output_sha256": "6c0d47c36c5f7939836b4181225141ad4657435a9804c63b0596532b23856d6b"
+}

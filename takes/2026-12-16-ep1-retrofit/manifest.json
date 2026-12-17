@@ -1,0 +1,40 @@
+{
+  "run": "2026-12-16-ep1-retrofit",
+  "what": "Episode 1 (podcast E2) retrofit: 'Built in Python.', Episode 2's end balance (take l), 1 s lead",
+  "base": "takes/2026-12-15-ep1-end-title-music/amphetamine-ep1-master-end-A.wav",
+  "base_sha256": "82c0d2646cce9d7711ace6cfab9f1fb2e038ac3fd7f6913622c1ad56f3e48e6f",
+  "old_credits": "takes/2026-12-11-ep1-credits-mix/ep1-credits.wav",
+  "new_credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav",
+  "new_credits_sha256": "6c0d47c36c5f7939836b4181225141ad4657435a9804c63b0596532b23856d6b",
+  "music": "takes/2026-12-15-ep1-end-title-music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+  "old_end_removed_residual_db": {
+    "279-283": -57.7,
+    "283-305": -86.8,
+    "305-end": -80.1
+  },
+  "identical_to_end_A_before_music_s": [
+    0,
+    279.5
+  ],
+  "identical": true,
+  "end": {
+    "credits_at_s": 283.5,
+    "credits_gain": "x -0.6 dB x +1.3 dB",
+    "music_in_s": 280.5,
+    "last_word_s": 306.04,
+    "rise": "0.3 s after the last word, over 2 s, to -4 dB (end-A: to full)",
+    "fade_s": [
+      313.1,
+      323.1
+    ]
+  },
+  "length_s": 323.1,
+  "lufs": -16.19,
+  "true_peak_dbtp": -1.07,
+  "credits_lufs": -13.7,
+  "loudest_3s_after_credits": -17.6,
+  "output_sha256": "c52a81300fa02be544391e53622f2e40eaad85725e2a84a5619bb3f456682946",
+  "mp3_sha256": "9d0e12b01eda8733fa5e671050a89351eed046b979e7ff882cac1ecd2fe95af2",
+  "tool": "takes/2026-12-16-ep1-retrofit/build/ep1_retrofit.py",
+  "tool_sha256": "8d275793f1dda7f4b93bccbbd41d4ee465c805295f897cd28e646172a21cd38a"
+}

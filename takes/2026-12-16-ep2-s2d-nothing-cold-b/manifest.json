@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2d-nothing-cold-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "31.75708",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:44.038512+00:00",
+      "file": "S2D-COLD2-t01.wav",
+      "sha256": "7ce2ee7f2ecfff3c239a50c3447aab2ad85447a13c8c66f3c6e6118d089deb9e",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:45.040987+00:00",
+      "file": "S2D-COLD2-t02.wav",
+      "sha256": "85ff927f7c048d1e3a101c6ae61c7acd0119dac8c4bdc84e28fb75813f339133",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:46.069382+00:00",
+      "file": "S2D-COLD2-t03.wav",
+      "sha256": "e5eb764e9ea37a6894484fa693d191c31750a90421e31347c40b1597ab7f5200",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:47.045076+00:00",
+      "file": "S2D-COLD2-t04.wav",
+      "sha256": "6391a43fa9332f03fc65696dc58b77e997ec36479186f5057a7fcedfc4736635",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:48.257654+00:00",
+      "file": "S2D-COLD2-t05.wav",
+      "sha256": "b89ed0bec328b526c7a1f4a1a387a145debf93fc5a4f1ab349612c5c7f4fa172",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:49.080044+00:00",
+      "file": "S2D-COLD2-t06.wav",
+      "sha256": "290b461e326fb7668152b1798d1718026ce8f96a449d6aa184b697fef96abc0c",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:49.917432+00:00",
+      "file": "S2D-COLD2-t07.wav",
+      "sha256": "97dbff2b853e4f9c45adf0d23ad6faa3eeae210de29491a530bbdc8b09073e57",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-COLD2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, defeated, quiet, tired, giving up on him, low, not raised, the weight of the line landing quietly on its last word, cold, final] Shut up, you know nothing.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:51.123605+00:00",
+      "file": "S2D-COLD2-t08.wav",
+      "sha256": "d1302ce10667bc4e7eb22a9377026fdbc65753fa030e4ba9599f252fb913e92c",
+      "input_bytes": 166,
+      "cost_usd_estimated": 0.0083,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "31.75708",
+    "package_balance": 250000
+  }
+}

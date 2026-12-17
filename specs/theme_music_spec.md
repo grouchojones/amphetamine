@@ -53,6 +53,8 @@ Episode 1 runs from the opening to "Do you feel it too?", then the credits, then
 
 ### Placement 1 — BED: the theme's statement
 
+**Cut from Episode 1 on 2026-12-16** (director: "i made a mistake with this episode. i want to cut the early theme music at 1.20. the dry audio of ep2 is superior."; `takes/2026-12-16-ep1-dry`). The statement is gone: 29.4 s were cut between the wind after "…I'm smart." and the air before the house music, joined with a 0.4 s crossfade in wind only. The house music now fades up about 2.3 s after "smart". Episode 1, like Episode 2, opens dry. The theme plays only under the end credits. The steps below record what was built and signed off on 2026-12-10.
+
 1. Episode opens as assembled: wind and distant house music at 0:00, poem 0:05–0:30, title at 0:35, thunder at 0:38. No theme.
 2. The trivia (0:44.6–1:15.4) is dry: no theme under it.
 3. 1:16.4, after 1 s of silence: BED enters (source 0:02.0), 1.5 s quarter-sine rise, and plays alone at its solo level (+3.1 dB on the source: its loudest moments 6 dB under the dialogue's loudest).
@@ -67,6 +69,8 @@ Episode 1 has no fragment. The fragment belongs to Episode 4 (the Fibonacci coun
 ### Placement 3 — Credits and CURTAIN (ending C3, signed off)
 
 **Superseded for Episode 1 on 2026-12-15** (director: "listen-end-A"; `takes/2026-12-15-ep1-end-title-music`). This is the end treatment from Escape From Samsara. The credits are unchanged. The music under them is now the theme's opening, from source 0:02.0: it enters 3 s before the credits at −8 dB (4.5 s esin), rises 0.3 s after "Written in Python." over 2 s, then fades over 10 s into the breath at source 0:44.6. The episode ends there, at 5:22.1. CURTAIN no longer plays. This ending breaks two rules below: it adds a fade on the tail, and it runs past 0:35.4. The director: "don't worry about bibles - we can always be creative." The same run removes the beep at source 0:10.31–0:10.47 from the opening statement (master 1:24.71–1:24.87), using the repaired copy of the music. Steps 1–3 below still stand.
+
+**Revised for Episodes 1 and 2 on 2026-12-16** (listener: "the end credits are a bit flat and quiet. except for the music, which is a bit loud. it is the swell of loudness at the end."; director: "by 'flat' my listener meant quiet"; chose trial "l"). The credits come up 2 dB. After the last word the theme rises only to 4 dB under full, not to full, then makes the same 10 s fade. The last line is now "Built in Python." (was "Written in Python."). Each episode also opens with 1 s of silence. Episode 2 (`takes/2026-12-17-ep2-master-o`) sets its end against its quieter scenes: theme and credits are 3.7 dB under Episode 1's gains, then the whole episode is raised 2 dB. Episode 1 (`takes/2026-12-16-ep1-close-c`) raises its credits by 1.3 dB, not 2, because that is the most that stays at or under −1 dBTP.
 
 1. "Do you feel it too?" (4:29.7–4:31.0) plays out whole: scene 2a's own ending, the word's room tail and the dying beat, over about 2.5 s. It is seductive, not a query: never cut or fade into the word.
 2. 4:33.0: the beat from below swells back (1.5 s rise), plays briefly and falls away (`pipeline/ep_coda.py --no-wind --rise 1.5`).

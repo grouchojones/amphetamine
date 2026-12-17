@@ -1,0 +1,71 @@
+{
+  "run": "2026-12-16-ep2-master",
+  "what": "Episode 2 (podcast E3), scenes 2b-2d: cold open on the doof; Episode 1's end-A treatment; credits with 'Built in Python.'",
+  "director": "i owe a new episode!!! ... we will use the music treatment from the new first episode. / opening: cold open on the doof / credits: 'Built in Python'",
+  "source": "takes/2026-12-10-v5-stitch-x6c/continuous.wav",
+  "source_sha256": "4186bbf0935174133d996e41163a4fa742dfd46ad73b430b8e9a2a490998b31a",
+  "source_span_s": [
+    271.45,
+    435.7
+  ],
+  "keeper_2e_first_word_s": 435.95,
+  "music": "takes/2026-12-15-ep1-end-title-music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+  "music_sha256": "f54918a72f832d74e0ecaf3b4f964ccacb8a24e61871edb885a8a147dbd079bf",
+  "credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav",
+  "credits_sha256": "6c0d47c36c5f7939836b4181225141ad4657435a9804c63b0596532b23856d6b",
+  "gains": {
+    "body": "x0.914 (v5-ep1 mastering) x -0.6 dB",
+    "theme_and_credits": "x -0.6 dB",
+    "as": "Episode 1 end-A"
+  },
+  "tool": "takes/2026-12-16-ep2-master/build/ep2_master.py",
+  "tool_sha256": "c9fcfd6025dfe6dce89fd99f65f389d657d9992dd5501dd2d1c7ac37a0bb1e3e",
+  "outputs": {
+    "amphetamine-ep2-master.wav": "c974af06ff271cd373598d460e01a127897a92ab18071d0bba39f7fde313a56e",
+    "amphetamine-ep2.mp3": "ae51cec78db496bcac7bc58dfe7288d4138524e63f6b218c11b9af00e04a44a5"
+  },
+  "measures": {
+    "length_s": 207.85,
+    "lufs": -19.64,
+    "true_peak_dbtp": -1.96,
+    "final_second_peak_dbfs": -23.0,
+    "cue_sheet_s": {
+      "doof in (0.5 s rise)": 0.0,
+      "'Shut up, you know nothing at all.' ends": 161.26,
+      "beat falls away (2.5 s qsin)": [
+        161.75,
+        164.25
+      ],
+      "theme in (source 2.0, 4.5 s esin, -8 dB)": 165.25,
+      "credits": 168.25,
+      "'Built in Python.' ends": 190.79,
+      "theme up (2 s)": 191.09,
+      "10 s fade to the breath (source 44.6)": [
+        197.85,
+        207.85
+      ]
+    },
+    "voice_over_music_lu_per_credit_line": [
+      12.9,
+      13.5,
+      12.9,
+      9.4,
+      9.3,
+      11.4,
+      9.1,
+      6.3
+    ]
+  },
+  "version_B": {
+    "what": "as the master, with the scenes (0-165.25 s) raised to the -1 dBTP limit; theme and credits unchanged, so they sit lower against the dialogue than in Episode 1",
+    "files": {
+      "amphetamine-ep2-master-B-scenes-up.wav": "e19ce67aa84d5740f39e8060445e0be97d66ddbcad0a53d50179a4264b1cf3ee",
+      "amphetamine-ep2-B-scenes-up.mp3": "f2d2b75dcfae4c3b7ad13a773273a1e56f68ed250be2bd6528779ffbf1a10fb8"
+    },
+    "body_gain_db": 3.2,
+    "lufs": -18.16,
+    "true_peak_dbtp": -1.0,
+    "body_lufs": -19.19
+  },
+  "version_A_note": "the master as built: Episode 1's gains exactly; integrated -19.6 LUFS (Episode 1's loud opening is what lifts it to -16)"
+}

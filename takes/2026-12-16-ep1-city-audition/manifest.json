@@ -1,0 +1,25 @@
+{
+  "run": "2026-12-16-ep1-city-audition",
+  "what": "Listener, via the director: 'the city at night' has an uplift when it should be a decay. Each pair: his 'The sound of no rain falling.' (S2-06-t01), the mix's 1.0 s, then the city line; 0 = the current take (S2-07D-t05: 'night' +0.5 st over 'city', rising slightly within the word), then five new takes pre-filtered for a falling, fading 'night'. Lines at their mix loudness, all -3 dB.",
+  "recipes": {
+    "T (trail)": "plain recipe + 'trailing off, dying away at the end', text ending '...'",
+    "W (whisper)": "the 'no rain falling' recipe + 'trailing off', text ending '...'",
+    "S (split)": "plain recipe + 'trailing off, dying away at the end', sent as 'It's like a beating heart. The city at night.'"
+  },
+  "order": [
+    "0 (current): takes/2026-12-06-ep1-ghost-city/S2-07D-t05.wav",
+    "1: takes/2026-12-16-ep1-city-trail/S2-07T-t02.wav",
+    "2: takes/2026-12-16-ep1-city-trail/S2-07T-t05.wav",
+    "3: takes/2026-12-16-ep1-city-whisper/S2-07W-t04.wav",
+    "4: takes/2026-12-16-ep1-city-whisper/S2-07W-t06.wav",
+    "5: takes/2026-12-16-ep1-city-split/S2-07S-t03.wav"
+  ],
+  "measures": {
+    "1 T-t02": "'night' -3.6 st under 'city', falling 2.8 st within it, 4.6 dB under 'heart'",
+    "2 T-t05": "-2.9 st, falling 2.3, -0.8 dB",
+    "3 W-t04": "-3.1 st, falling 0.8, -3.4 dB",
+    "4 W-t06": "-2.5 st, falling 1.1, -0.4 dB",
+    "5 S-t03": "-2.8 st, falls (pitch tracking unsure within 'night'), +0.6 dB"
+  },
+  "sha256": "1ec157ce23794c89e060117ede068e3517a82acace176c01a334c2de995d9e61"
+}

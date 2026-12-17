@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-17-v5-stitch-x18c",
+  "what": "the whole play with Episode 2 take l's scenes plus 'Gangsters.' in 2b (2026-12-17); 'Gangsters.' 2 dB lower (director: 'slightly too loud')",
+  "how": "ffmpeg: 0-107.7 s joined to 108.7 s on with a 1 s qsin acrossfade (the x6c cut, verified bit-exact on x6)",
+  "chain": [
+    "pipeline/stitch_doof.py, base takes/2026-12-10-v5-stitch-g6: ep2-s2b-mix-e, ep2-s2c-mix-f, ep2-s2d-mix-i, locked 2e-2n -> v5-stitch-w18",
+    "pipeline/append_acks.py --overlap 3.0 acks-c -> v5-stitch-x18",
+    "the 2 s cut -> here"
+  ],
+  "versus_keeper_x6c": {
+    "identical_until_s": 271.46,
+    "2e_on": "1.9355 s earlier = 4.0 beats at 124 bpm; voices and effects unchanged; the beat's per-beat variation differs (difference RMS -40.1 dB, below 150 Hz)"
+  },
+  "output_sha256": "190bd29b4499c0e23c14b181848966f85cf60867791bcd54b9a4bc80fe6de88b",
+  "length_s": 1337.709
+}

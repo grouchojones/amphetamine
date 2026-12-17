@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-16-ep2-s2d-nothing-cold",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "31.75708",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:44.322166+00:00",
+      "file": "S2D-COLD-t01.wav",
+      "sha256": "b80eace91bbeaaf31de14aa2994ffa69192e314a2b3888406f9eb83fa71869f2",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:45.949291+00:00",
+      "file": "S2D-COLD-t02.wav",
+      "sha256": "d079430442485bb3c85edee4808db00b06029930d367212f4b3e104a6139bc24",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:47.052765+00:00",
+      "file": "S2D-COLD-t03.wav",
+      "sha256": "45c78b3752d45308a6471d05c210a8238be439534901c3e948ad0b612af1101e",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:48.126720+00:00",
+      "file": "S2D-COLD-t04.wav",
+      "sha256": "6ccf8aed0d579aef67d12373d7e454af6ce87ab36c3d3b96a7424bfdda1db9fd",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:49.054499+00:00",
+      "file": "S2D-COLD-t05.wav",
+      "sha256": "7c427cea6097fa59733bb1dcb4650d670ab57dc4528e4d496487728998841652",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:49.967844+00:00",
+      "file": "S2D-COLD-t06.wav",
+      "sha256": "faed15a7e2678b095ac371a653d3066cad6466cd08c30217bf5b6acccb823158",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:51.160002+00:00",
+      "file": "S2D-COLD-t07.wav",
+      "sha256": "dda188e5258c80063155403fd0843a31fe27ba722cc7ffa5b5b7e4a8aa00c472",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2D-COLD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[quiet, low, cold and final, resigned, dismissive of him, never raised, a sting in the last word] Shut up, you know <emphasis>nothing</emphasis>.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-16T04:57:52.511736+00:00",
+      "file": "S2D-COLD-t08.wav",
+      "sha256": "d8e08188a81bdc84852c04c04f91cafe4e4cc31f86df63b129b3d33fba4fde4f",
+      "input_bytes": 145,
+      "cost_usd_estimated": 0.00725,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "31.75708",
+    "package_balance": 250000
+  }
+}

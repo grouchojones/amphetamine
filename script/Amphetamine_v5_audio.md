@@ -302,7 +302,7 @@ Boys, from the hood, ya know what I mean?
 
 WOMAN
 
-It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn. And our boys are Yardies.
+It's not a hood, dear, it's a manor. We're in Brixton, not Brooklyn. And our boys are Yardies. Gangsters.
 
 MAN
 
@@ -346,7 +346,7 @@ I might've taken a pill.
 
 WOMAN
 
-A pill? And the rest. Don't look so coy. My boy here's quite the psychonaut.
+And the rest. Don't look so coy. My boy here's quite the psychonaut.
 
 GHOST
 
@@ -416,7 +416,7 @@ WOMAN
 
 It doesn't matter what's in it. It matters if you can *remember* it.
 
-Do you remember your name?
+Who *are* you.
 
 MAN
 
@@ -458,7 +458,7 @@ He was robbed. I know it.
 
 WOMAN
 
-Shut up, you know nothing at all.
+Shut up, you know nothing.
 
 
 

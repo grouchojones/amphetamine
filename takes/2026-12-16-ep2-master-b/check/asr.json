@@ -1,0 +1,604 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "check-end.wav": {
+      "duration": 13.0,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8e77da22-6b5e-453b-8114-ace68aa8681c",
+      "segments": [
+        {
+          "end": 0.0,
+          "start": 0.0,
+          "text": "About"
+        },
+        {
+          "end": 0.32,
+          "start": 0.16,
+          "text": "your"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "wallet"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "You"
+        },
+        {
+          "end": 1.36,
+          "start": 1.2,
+          "text": "got"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "a"
+        },
+        {
+          "end": 2.72,
+          "start": 1.44,
+          "text": "phone"
+        },
+        {
+          "end": 3.28,
+          "start": 2.72,
+          "text": "Nothing"
+        },
+        {
+          "end": 4.4,
+          "start": 4.24,
+          "text": "He"
+        },
+        {
+          "end": 4.56,
+          "start": 4.4,
+          "text": "was"
+        },
+        {
+          "end": 5.2,
+          "start": 4.56,
+          "text": "robbed"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "I"
+        },
+        {
+          "end": 5.92,
+          "start": 5.6,
+          "text": "know"
+        },
+        {
+          "end": 6.0,
+          "start": 5.92,
+          "text": "it"
+        },
+        {
+          "end": 7.6,
+          "start": 7.12,
+          "text": "Shut"
+        },
+        {
+          "end": 7.84,
+          "start": 7.6,
+          "text": "up"
+        },
+        {
+          "end": 8.24,
+          "start": 8.16,
+          "text": "You"
+        },
+        {
+          "end": 8.4,
+          "start": 8.24,
+          "text": "know"
+        },
+        {
+          "end": 8.88,
+          "start": 8.4,
+          "text": "nothing"
+        },
+        {
+          "end": 9.04,
+          "start": 8.88,
+          "text": "at"
+        },
+        {
+          "end": 9.36,
+          "start": 9.04,
+          "text": "all"
+        }
+      ],
+      "text": "About your wallet. You got a phone? Nothing. [loud] He was robbed! I know it! Shut up. You know nothing at all."
+    },
+    "listen-notes.wav": {
+      "duration": 46.0,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "13eb8543-3cac-41da-9d06-b268eb1d7cca",
+      "segments": [
+        {
+          "end": 1.04,
+          "start": 1.04,
+          "text": "I"
+        },
+        {
+          "end": 1.36,
+          "start": 1.04,
+          "text": "don't"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "know"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "what"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "you"
+        },
+        {
+          "end": 2.32,
+          "start": 1.76,
+          "text": "mean"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "especially"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "on"
+        },
+        {
+          "end": 3.36,
+          "start": 3.12,
+          "text": "club"
+        },
+        {
+          "end": 3.84,
+          "start": 3.36,
+          "text": "nights"
+        },
+        {
+          "end": 5.44,
+          "start": 4.88,
+          "text": "Sometimes"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "it's"
+        },
+        {
+          "end": 5.76,
+          "start": 5.6,
+          "text": "like"
+        },
+        {
+          "end": 5.92,
+          "start": 5.76,
+          "text": "the"
+        },
+        {
+          "end": 6.32,
+          "start": 5.92,
+          "text": "Tower"
+        },
+        {
+          "end": 6.56,
+          "start": 6.32,
+          "text": "of"
+        },
+        {
+          "end": 6.96,
+          "start": 6.56,
+          "text": "Babel"
+        },
+        {
+          "end": 7.12,
+          "start": 6.96,
+          "text": "in"
+        },
+        {
+          "end": 7.36,
+          "start": 7.12,
+          "text": "here"
+        },
+        {
+          "end": 10.32,
+          "start": 10.16,
+          "text": "Have"
+        },
+        {
+          "end": 10.4,
+          "start": 10.32,
+          "text": "you"
+        },
+        {
+          "end": 10.72,
+          "start": 10.4,
+          "text": "taken"
+        },
+        {
+          "end": 11.28,
+          "start": 10.72,
+          "text": "drugs"
+        },
+        {
+          "end": 12.64,
+          "start": 12.0,
+          "text": "Me"
+        },
+        {
+          "end": 13.04,
+          "start": 12.64,
+          "text": "No"
+        },
+        {
+          "end": 13.68,
+          "start": 13.44,
+          "text": "I'm"
+        },
+        {
+          "end": 13.76,
+          "start": 13.68,
+          "text": "on"
+        },
+        {
+          "end": 13.84,
+          "start": 13.76,
+          "text": "a"
+        },
+        {
+          "end": 14.4,
+          "start": 13.84,
+          "text": "natural"
+        },
+        {
+          "end": 14.72,
+          "start": 14.4,
+          "text": "high"
+        },
+        {
+          "end": 15.28,
+          "start": 15.04,
+          "text": "Me"
+        },
+        {
+          "end": 15.44,
+          "start": 15.28,
+          "text": "and"
+        },
+        {
+          "end": 15.84,
+          "start": 15.44,
+          "text": "Captain"
+        },
+        {
+          "end": 16.24,
+          "start": 15.84,
+          "text": "Jack"
+        },
+        {
+          "end": 16.48,
+          "start": 16.24,
+          "text": "here"
+        },
+        {
+          "end": 17.44,
+          "start": 17.36,
+          "text": "I"
+        },
+        {
+          "end": 17.76,
+          "start": 17.44,
+          "text": "might"
+        },
+        {
+          "end": 17.84,
+          "start": 17.76,
+          "text": "have"
+        },
+        {
+          "end": 18.16,
+          "start": 17.84,
+          "text": "taken"
+        },
+        {
+          "end": 18.24,
+          "start": 18.16,
+          "text": "a"
+        },
+        {
+          "end": 18.72,
+          "start": 18.24,
+          "text": "pill"
+        },
+        {
+          "end": 19.52,
+          "start": 19.52,
+          "text": "A"
+        },
+        {
+          "end": 20.16,
+          "start": 19.52,
+          "text": "pill"
+        },
+        {
+          "end": 20.64,
+          "start": 20.48,
+          "text": "and"
+        },
+        {
+          "end": 20.8,
+          "start": 20.64,
+          "text": "the"
+        },
+        {
+          "end": 21.28,
+          "start": 20.8,
+          "text": "rest"
+        },
+        {
+          "end": 22.0,
+          "start": 21.76,
+          "text": "Don't"
+        },
+        {
+          "end": 22.08,
+          "start": 22.0,
+          "text": "look"
+        },
+        {
+          "end": 22.32,
+          "start": 22.08,
+          "text": "so"
+        },
+        {
+          "end": 22.8,
+          "start": 22.32,
+          "text": "coy"
+        },
+        {
+          "end": 23.44,
+          "start": 23.28,
+          "text": "My"
+        },
+        {
+          "end": 23.68,
+          "start": 23.44,
+          "text": "boy"
+        },
+        {
+          "end": 23.92,
+          "start": 23.68,
+          "text": "here"
+        },
+        {
+          "end": 24.0,
+          "start": 23.92,
+          "text": "is"
+        },
+        {
+          "end": 24.4,
+          "start": 24.08,
+          "text": "quite"
+        },
+        {
+          "end": 24.48,
+          "start": 24.4,
+          "text": "the"
+        },
+        {
+          "end": 25.28,
+          "start": 24.48,
+          "text": "psychonaut"
+        },
+        {
+          "end": 26.16,
+          "start": 26.0,
+          "text": "You"
+        },
+        {
+          "end": 26.32,
+          "start": 26.16,
+          "text": "live"
+        },
+        {
+          "end": 26.64,
+          "start": 26.32,
+          "text": "above"
+        },
+        {
+          "end": 26.8,
+          "start": 26.64,
+          "text": "your"
+        },
+        {
+          "end": 26.8,
+          "start": 26.8,
+          "text": "own"
+        },
+        {
+          "end": 27.36,
+          "start": 27.04,
+          "text": "party"
+        },
+        {
+          "end": 30.64,
+          "start": 30.08,
+          "text": "Man"
+        },
+        {
+          "end": 30.8,
+          "start": 30.64,
+          "text": "this"
+        },
+        {
+          "end": 31.2,
+          "start": 30.8,
+          "text": "place"
+        },
+        {
+          "end": 31.28,
+          "start": 31.2,
+          "text": "is"
+        },
+        {
+          "end": 31.44,
+          "start": 31.28,
+          "text": "like"
+        },
+        {
+          "end": 31.52,
+          "start": 31.44,
+          "text": "the"
+        },
+        {
+          "end": 32.24,
+          "start": 31.52,
+          "text": "fucking"
+        },
+        {
+          "end": 32.64,
+          "start": 32.24,
+          "text": "anti"
+        },
+        {
+          "end": 32.88,
+          "start": 32.64,
+          "text": "room"
+        },
+        {
+          "end": 32.96,
+          "start": 32.88,
+          "text": "to"
+        },
+        {
+          "end": 33.68,
+          "start": 32.96,
+          "text": "heaven"
+        },
+        {
+          "end": 34.4,
+          "start": 34.24,
+          "text": "We"
+        },
+        {
+          "end": 34.56,
+          "start": 34.4,
+          "text": "have"
+        },
+        {
+          "end": 34.64,
+          "start": 34.56,
+          "text": "an"
+        },
+        {
+          "end": 35.6,
+          "start": 34.64,
+          "text": "arrangement"
+        },
+        {
+          "end": 36.72,
+          "start": 36.56,
+          "text": "With"
+        },
+        {
+          "end": 36.88,
+          "start": 36.72,
+          "text": "the"
+        },
+        {
+          "end": 37.6,
+          "start": 36.88,
+          "text": "police"
+        },
+        {
+          "end": 40.56,
+          "start": 40.32,
+          "text": "Why"
+        },
+        {
+          "end": 40.72,
+          "start": 40.56,
+          "text": "am"
+        },
+        {
+          "end": 40.88,
+          "start": 40.72,
+          "text": "I"
+        },
+        {
+          "end": 41.28,
+          "start": 40.88,
+          "text": "here"
+        },
+        {
+          "end": 43.04,
+          "start": 42.8,
+          "text": "Good"
+        },
+        {
+          "end": 43.44,
+          "start": 43.04,
+          "text": "question"
+        },
+        {
+          "end": 43.76,
+          "start": 43.44,
+          "text": "Gov"
+        },
+        {
+          "end": 44.24,
+          "start": 44.08,
+          "text": "It's"
+        },
+        {
+          "end": 44.32,
+          "start": 44.24,
+          "text": "the"
+        },
+        {
+          "end": 44.88,
+          "start": 44.32,
+          "text": "question"
+        },
+        {
+          "end": 44.96,
+          "start": 44.88,
+          "text": "du"
+        },
+        {
+          "end": 45.68,
+          "start": 44.96,
+          "text": "jour"
+        },
+        {
+          "end": 45.68,
+          "start": 45.68,
+          "text": "Why"
+        }
+      ],
+      "text": "I don't know what you mean, especially on club nights. Sometimes it's like the Tower of Babel in here. Have you taken drugs? [loud] Me? No. I'm on a natural high. Me and Captain Jack here. I might have taken a pill. A pill and the rest. Don't look so coy. My boy here is quite the psychonaut. You live above your own party. [chuckle] Man, this place is like the fucking anti-room to heaven. We have an arrangement. With the police. [low voice] Why am I here? Good question, Gov. It's the question du jour. Why..."
+    }
+  }
+}

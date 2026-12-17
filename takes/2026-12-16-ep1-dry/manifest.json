@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-16-ep1-dry",
+  "source": "takes/2026-12-16-ep1-retrofit/amphetamine-ep1-master.wav",
+  "source_sha256": "c52a81300fa02be544391e53622f2e40eaad85725e2a84a5619bb3f456682946",
+  "cut_s": [
+    76.8,
+    106.6
+  ],
+  "crossfade_s": 0.4,
+  "removed_s": 29.4,
+  "after_cut": "every time from the join on is earlier by removed_s",
+  "length_s": 293.7,
+  "lufs": -16.38,
+  "true_peak_dbtp": -1.07,
+  "output_sha256": "ccaeea9c2591953af1f31844754beb222d9c442ff353d1924760528a5b33c26e",
+  "mp3_sha256": "618bbe503291ea3e50426634b3dbbb32c23147d647d722c5a25bae8960443946",
+  "tool": "takes/2026-12-16-ep1-dry/build/ep1_dry.py",
+  "tool_sha256": "c8bf2353c663be18d6ba92362de1d14e992e2c9fe5dfc1f484d801ea0d9d9104"
+}

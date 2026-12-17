@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-16-v5-stitch-x11c",
+  "what": "the whole play with the director's Episode 2 notes of 2026-12-16 (three rounds) in 2b-2d",
+  "how": "ffmpeg: 0-107.7 s joined to 108.7 s on with a 1 s qsin acrossfade (the x6c cut, verified bit-exact on x6)",
+  "chain": [
+    "pipeline/stitch_doof.py, base takes/2026-12-10-v5-stitch-g6: ep2-s2b-mix, ep2-s2c-mix-b, ep2-s2d-mix-c, locked 2e-2n -> v5-stitch-w11",
+    "pipeline/append_acks.py --overlap 3.0 acks-c -> v5-stitch-x11",
+    "the 2 s cut -> here"
+  ],
+  "versus_keeper_x6c": {
+    "identical_until_s": 271.46,
+    "2e_on": "3.3871 s earlier = 7.0 beats at 124 bpm; voices and effects unchanged; the beat's per-beat variation differs (difference RMS -39.7 dB, below 150 Hz)"
+  },
+  "output_sha256": "6a5a8c20dfe084adca89ae475c0cf9f5b939e5fb32c18b04e157ebbe07507dd4",
+  "length_s": 1336.257
+}

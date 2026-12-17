@@ -1,0 +1,53 @@
+{
+  "run": "2026-12-16-ep1-close-audition",
+  "what": "Director: 'let's audition some new closing lines. \"Do you feel it too?\" show me the man's question, then versions of her line.' Each pair: the Man's 'Can you feel it? The electricity?' (as in the mix: xc/X-t06 10.7-13.55), 1.3 s (the mix's gap), then her line; each reel opens with the current line (0) then four new takes of one direction. Lines at the loudness the mix gives them, all -4 dB.",
+  "directions": {
+    "seductive": "[low, slow, seductive, close to him, a smile in it]",
+    "wistful": "[wistful, quiet, a little sad, half to herself]",
+    "intimate": "[soft, intimate, almost a whisper, drawn to him]",
+    "teasing": "[teasing, playful, amused, leaning in]",
+    "current": "[distracted, tired, half to herself, looking away, low and flat, drifting, a gentle stress on you] Do <emphasis>you</emphasis> feel it too?"
+  },
+  "reels": {
+    "1-seductive": {
+      "order": [
+        "0 (current, W2E-t06): takes/2026-12-06-ep1-woman-you/W2E-t06.wav",
+        "1: takes/2026-12-16-ep1-close-seductive/W2Z-SED-t01.wav",
+        "2: takes/2026-12-16-ep1-close-seductive/W2Z-SED-t02.wav",
+        "3: takes/2026-12-16-ep1-close-seductive/W2Z-SED-t03.wav",
+        "4: takes/2026-12-16-ep1-close-seductive/W2Z-SED-t04.wav"
+      ],
+      "sha256": "c67a3c30d26660a4a45e4b986169f49b4755278e4776c5f09a12e8e0002b6511"
+    },
+    "2-wistful": {
+      "order": [
+        "0 (current, W2E-t06): takes/2026-12-06-ep1-woman-you/W2E-t06.wav",
+        "1: takes/2026-12-16-ep1-close-wistful/W2Z-WIS-t01.wav",
+        "2: takes/2026-12-16-ep1-close-wistful/W2Z-WIS-t02.wav",
+        "3: takes/2026-12-16-ep1-close-wistful/W2Z-WIS-t03.wav",
+        "4: takes/2026-12-16-ep1-close-wistful/W2Z-WIS-t04.wav"
+      ],
+      "sha256": "96da518bba5c5d1204f72955f99c21b4e87805b0fdac9585d66d1d4102fdfbbf"
+    },
+    "3-intimate": {
+      "order": [
+        "0 (current, W2E-t06): takes/2026-12-06-ep1-woman-you/W2E-t06.wav",
+        "1: takes/2026-12-16-ep1-close-intimate/W2Z-INT-t01.wav",
+        "2: takes/2026-12-16-ep1-close-intimate/W2Z-INT-t02.wav",
+        "3: takes/2026-12-16-ep1-close-intimate/W2Z-INT-t03.wav",
+        "4: takes/2026-12-16-ep1-close-intimate/W2Z-INT-t04.wav"
+      ],
+      "sha256": "17065055dd818d0b5d73a0447d2282ead4091d42de333a990820e3736c69d3cc"
+    },
+    "4-teasing": {
+      "order": [
+        "0 (current, W2E-t06): takes/2026-12-06-ep1-woman-you/W2E-t06.wav",
+        "1: takes/2026-12-16-ep1-close-teasing/W2Z-TEA-t01.wav",
+        "2: takes/2026-12-16-ep1-close-teasing/W2Z-TEA-t02.wav",
+        "3: takes/2026-12-16-ep1-close-teasing/W2Z-TEA-t03.wav",
+        "4: takes/2026-12-16-ep1-close-teasing/W2Z-TEA-t04.wav"
+      ],
+      "sha256": "3c2828f8ace34925cb01ec6aa31a4a91b11b3ece0c4f0f21b1ef8ffa86afbb85"
+    }
+  }
+}
