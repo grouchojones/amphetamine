@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-17-e4-s2e-strange-slowword",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.76918",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-STRB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural] I have this <slow>straaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:02.533055+00:00",
+      "file": "S2E-STRB-t01.wav",
+      "sha256": "7c34c8b806490d89817bae92747e8f611983ac10bfbb549d48ad5664327111a2",
+      "input_bytes": 99,
+      "cost_usd_estimated": 0.00495,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-STRB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural] I have this <slow>straaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:03.633837+00:00",
+      "file": "S2E-STRB-t02.wav",
+      "sha256": "fbc4b708f2ec1f62a2dd90e8d706715a577c60f7eb9a694f2c1e864ba4e45ddf",
+      "input_bytes": 99,
+      "cost_usd_estimated": 0.00495,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-STRB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural] I have this <slow>straaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:04.536169+00:00",
+      "file": "S2E-STRB-t03.wav",
+      "sha256": "99ae7e96c8ddb4929f2387fe9d46b84273234af2635bc1e4d824751a9964c722",
+      "input_bytes": 99,
+      "cost_usd_estimated": 0.00495,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-STRB",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, enjoying himself, natural] I have this <slow>straaaange</slow> sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:34:05.389864+00:00",
+      "file": "S2E-STRB-t04.wav",
+      "sha256": "5ee5fc9f0ee5abd822efc4659b13c91d149a0649a71cad3deb55b380af2388fa",
+      "input_bytes": 99,
+      "cost_usd_estimated": 0.00495,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.76918",
+    "package_balance": 250000
+  }
+}

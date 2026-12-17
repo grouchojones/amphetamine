@@ -1,0 +1,483 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2I-FLESH-t01.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "486159f2-1d08-4771-a48e-2f0aae128642",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "think"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "all"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "too"
+        },
+        {
+          "end": 1.68,
+          "start": 1.2,
+          "text": "solid"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "flesh"
+        },
+        {
+          "end": 2.88,
+          "start": 2.4,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? Fuck you."
+    },
+    "S2I-FLESH-t02.wav": {
+      "duration": 4.179625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4680ffef-b55a-45dc-975d-98ffd04f4652",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "think"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "all"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "too"
+        },
+        {
+          "end": 1.68,
+          "start": 1.2,
+          "text": "solid"
+        },
+        {
+          "end": 2.32,
+          "start": 1.68,
+          "text": "flesh"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.84,
+          "start": 3.2,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? [angry] [emphasis] Fuck you!"
+    },
+    "S2I-FLESH-t03.wav": {
+      "duration": 4.179625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "eb088521-a98d-436f-aea2-13a02028bda0",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "You"
+        },
+        {
+          "end": 0.56,
+          "start": 0.32,
+          "text": "think"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "this"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "is"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "all"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "too"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "solid"
+        },
+        {
+          "end": 2.4,
+          "start": 1.76,
+          "text": "flesh"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.76,
+          "start": 3.2,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? [angry] [shout] Fuck you!"
+    },
+    "S2I-FLESH-t04.wav": {
+      "duration": 3.622375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f205c687-ee3e-4144-a224-4e0fa2639c38",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "think"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "all"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "too"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "solid"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "flesh"
+        },
+        {
+          "end": 2.88,
+          "start": 2.32,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? [angry] Fuck you!"
+    },
+    "S2I-FLESH-t05.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "887ad456-928b-4d75-a694-ac8b87a6cd07",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.4,
+          "start": 0.16,
+          "text": "think"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "this"
+        },
+        {
+          "end": 0.72,
+          "start": 0.56,
+          "text": "is"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "all"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "too"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "solid"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "flesh"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.44,
+          "start": 2.96,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? [angry] [emphasis] Fuck you!"
+    },
+    "S2I-FLESH-t06.wav": {
+      "duration": 3.9474375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "40f71d36-a09f-4f1d-aa2e-d598f894970e",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "think"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.72,
+          "text": "all"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "too"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "solid"
+        },
+        {
+          "end": 2.32,
+          "start": 1.76,
+          "text": "flesh"
+        },
+        {
+          "end": 3.04,
+          "start": 2.48,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.6,
+          "start": 3.04,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? [angry] Fuck you!"
+    },
+    "S2I-FLESH-t07.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2f1c7892-8a5f-4b7c-b379-7db437401208",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "think"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "is"
+        },
+        {
+          "end": 0.88,
+          "start": 0.72,
+          "text": "all"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "too"
+        },
+        {
+          "end": 1.6,
+          "start": 1.12,
+          "text": "solid"
+        },
+        {
+          "end": 2.24,
+          "start": 1.6,
+          "text": "flesh"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? [angry] Fuck you!"
+    },
+    "S2I-FLESH-t08.wav": {
+      "duration": 3.901,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "db0b46f8-bb29-4ab9-9de9-0a06d35e72ba",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "You"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "think"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.8,
+          "text": "all"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "too"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "solid"
+        },
+        {
+          "end": 2.32,
+          "start": 1.76,
+          "text": "flesh"
+        },
+        {
+          "end": 3.04,
+          "start": 2.48,
+          "text": "Fuck"
+        },
+        {
+          "end": 3.6,
+          "start": 3.04,
+          "text": "you"
+        }
+      ],
+      "text": "You think this is all too solid flesh? [angry] Fuck you!"
+    }
+  }
+}

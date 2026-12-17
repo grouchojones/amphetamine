@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2F-FL-t01.wav": {
+      "duration": 4.0403125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "35f6101f-c789-4cd2-9848-524cbeaac1f3",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "So"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "soon"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "this"
+        },
+        {
+          "end": 3.2,
+          "start": 2.88,
+          "text": "time"
+        },
+        {
+          "end": 3.28,
+          "start": 3.2,
+          "text": "of"
+        },
+        {
+          "end": 3.68,
+          "start": 3.28,
+          "text": "year"
+        }
+      ],
+      "text": "First light. So soon, this time of year."
+    },
+    "S2F-FL-t02.wav": {
+      "duration": 3.5294375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "080843bf-1dc3-424b-8186-ae1977f9e9f3",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "light"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "So"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "soon"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "this"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "time"
+        },
+        {
+          "end": 2.8,
+          "start": 2.72,
+          "text": "of"
+        },
+        {
+          "end": 3.2,
+          "start": 2.8,
+          "text": "year"
+        }
+      ],
+      "text": "First light. So soon, this time of year."
+    },
+    "S2F-FL-t03.wav": {
+      "duration": 4.1331875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0d9867a6-fa3e-4552-a92b-624e8cdd9326",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.8,
+          "start": 0.32,
+          "text": "light"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "So"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "soon"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "this"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "time"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "of"
+        },
+        {
+          "end": 3.44,
+          "start": 3.04,
+          "text": "year"
+        }
+      ],
+      "text": "First light. So soon, this time of year."
+    },
+    "S2F-FL-t04.wav": {
+      "duration": 3.6688125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "81ee9a75-9e9e-4c4c-8ee9-2ae28d0b4ec9",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "So"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "soon"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "this"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "time"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "of"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "year"
+        }
+      ],
+      "text": "First light. So soon this time of year."
+    },
+    "S2F-FL-t05.wav": {
+      "duration": 3.575875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d165e1de-c979-42d2-a847-a89f4ea9e876",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "so"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "soon"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "this"
+        },
+        {
+          "end": 2.24,
+          "start": 2.0,
+          "text": "time"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "of"
+        },
+        {
+          "end": 2.8,
+          "start": 2.4,
+          "text": "year"
+        }
+      ],
+      "text": "First light, so soon this time of year."
+    },
+    "S2F-FL-t06.wav": {
+      "duration": 3.29725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2c0c9ca2-9bf1-421b-a302-35a4894f9385",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "light"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "so"
+        },
+        {
+          "end": 1.92,
+          "start": 1.28,
+          "text": "soon"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "this"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "time"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "of"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "year"
+        }
+      ],
+      "text": "First light, so soon this time of year."
+    },
+    "S2F-FL-t07.wav": {
+      "duration": 3.390125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d8edb950-40ea-4115-b409-947a08bcd6d8",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "light"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "so"
+        },
+        {
+          "end": 1.84,
+          "start": 1.28,
+          "text": "soon"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "this"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "time"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "of"
+        },
+        {
+          "end": 2.8,
+          "start": 2.48,
+          "text": "year"
+        }
+      ],
+      "text": "First light, so soon this time of year."
+    },
+    "S2F-FL-t08.wav": {
+      "duration": 3.71525,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a69d05e8-e574-470d-81d4-8b41c1ac0dde",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "light"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "so"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "soon"
+        },
+        {
+          "end": 2.16,
+          "start": 2.0,
+          "text": "this"
+        },
+        {
+          "end": 2.4,
+          "start": 2.16,
+          "text": "time"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "of"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "year"
+        }
+      ],
+      "text": "First light, so soon this time of year."
+    }
+  }
+}

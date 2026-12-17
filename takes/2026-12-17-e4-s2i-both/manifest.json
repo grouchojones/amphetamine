@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2i-both",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "28.22448",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:49.515845+00:00",
+      "file": "S2I-BOTH-t01.wav",
+      "sha256": "4f2d1ba940f5bc4ffaf5ce292aba425544093638bf8ec2d8091261ee07c96dfc",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:50.848470+00:00",
+      "file": "S2I-BOTH-t02.wav",
+      "sha256": "2ddefa42c9ddcf0e552c0a3cb9f54cac00ae061acbb54822f07946500c3f0028",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:51.999359+00:00",
+      "file": "S2I-BOTH-t03.wav",
+      "sha256": "2f81e8f3f6ad2cbe938000a32d8bc39bef20a5054a2295125b56cf1de327525c",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:53.639640+00:00",
+      "file": "S2I-BOTH-t04.wav",
+      "sha256": "ba8baa0634d7be9eb09dcb08c4ee2c4799bce2d859bb222d19bd8499c9882193",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:54.933205+00:00",
+      "file": "S2I-BOTH-t05.wav",
+      "sha256": "9e9964422c0a7f0a159a01cedc7379b99ef9890b4251311de260edbf90e40975",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:56.304475+00:00",
+      "file": "S2I-BOTH-t06.wav",
+      "sha256": "4c152a1d7ca7ad78d99ae936e16f32032708c6a6f85733475a944d369149ef86",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:57.586157+00:00",
+      "file": "S2I-BOTH-t07.wav",
+      "sha256": "010b7db3b6211796414a3ba90b8e7fa34f46295077d544cad5bfeee639890b44",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2I-BOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smiling, wistful, quiet, gently superior, warm] Unlike you, both of you, I live in the physical world.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:59.300502+00:00",
+      "file": "S2I-BOTH-t08.wav",
+      "sha256": "dbef1855f8863f27eecebe71794b86d2e672f7a5a2c58bc6c2e110eff3b49e5f",
+      "input_bytes": 103,
+      "cost_usd_estimated": 0.00515,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "28.22448",
+    "package_balance": 250000
+  }
+}

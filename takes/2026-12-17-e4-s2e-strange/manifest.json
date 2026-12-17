@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-17-e4-s2e-strange",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.84958",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-STR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, drawing out the word strange as one smooth long vowel, not sung, no wobble, easy, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:30:28.697409+00:00",
+      "file": "S2E-STR-t01.wav",
+      "sha256": "f358fef9189c4982fe014799b94493b7d45d9e8069329c4b2e850abd53b0ae52",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00795,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-STR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, drawing out the word strange as one smooth long vowel, not sung, no wobble, easy, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:30:29.749672+00:00",
+      "file": "S2E-STR-t02.wav",
+      "sha256": "2fe1b97b99d0370182d4fa9e6affe891856bda3bfc1238e9ef7679efd6a018a4",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00795,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-STR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, drawing out the word strange as one smooth long vowel, not sung, no wobble, easy, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:30:31.093125+00:00",
+      "file": "S2E-STR-t03.wav",
+      "sha256": "38efb848f5967361a9511abdd241e61e8464740080795c842a076b3947244a1a",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00795,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-STR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, drawing out the word strange as one smooth long vowel, not sung, no wobble, easy, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:30:32.050425+00:00",
+      "file": "S2E-STR-t04.wav",
+      "sha256": "3192b5d39baa9cdfc7d6833056f0b91ce80b26d83e25625b7407072c7272c969",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00795,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2E-STR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, drawing out the word strange as one smooth long vowel, not sung, no wobble, easy, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:30:32.935327+00:00",
+      "file": "S2E-STR-t05.wav",
+      "sha256": "d886dcc72ce5df809a7b55f638372b187dc5fb594a39627090f5e3b2014f267c",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00795,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2E-STR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[mocking, lightly spooky, drawing out the word strange as one smooth long vowel, not sung, no wobble, easy, enjoying himself] I have this straaaange sensation.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:30:33.893612+00:00",
+      "file": "S2E-STR-t06.wav",
+      "sha256": "c0dd32ebb6814a1ea40c559cdd6a7aa82ea201182019c7e16cdab7c3a80239a6",
+      "input_bytes": 159,
+      "cost_usd_estimated": 0.00795,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.84958",
+    "package_balance": 250000
+  }
+}

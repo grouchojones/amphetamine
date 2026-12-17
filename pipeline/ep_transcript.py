@@ -11,7 +11,7 @@ spec, d, asr = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(s
 A = next(iter(asr["results"].values()))
 num = {"11": "eleven", "30": "thirty", "1221": "twelve twenty one"}
 norm = lambda s: re.sub(r"[^a-z0-9' ]", " ", s.lower().replace("\u2019", "'").replace("tranquiliser", "tranquilizer").replace("ix ", "the ninth ")
-                        .replace("st peter", "saint peter").replace("1,748,000", "1 748 000").replace("luv", "love").replace("who're", "who are").replace("whizz", "whiz")).split()
+                        .replace("st peter", "saint peter").replace("1,748,000", "1 748 000").replace("luv", "love").replace("who're", "who are").replace("whizz", "whiz").replace("humph", "hmm").replace("innit", "in it")).split()
 W = [(w, s) for s in A["segments"] for w in norm(s["text"])]
 R, own = [], []
 for j, (_, text) in enumerate(spec["lines"]):

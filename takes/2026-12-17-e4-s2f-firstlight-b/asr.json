@@ -1,0 +1,603 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2F-FL2-t01.wav": {
+      "duration": 5.7585625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5ba114b6-5160-43ad-bf3f-d3cce022bf94",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "light"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "The"
+        },
+        {
+          "end": 2.08,
+          "start": 1.68,
+          "text": "sky"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "over"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "the"
+        },
+        {
+          "end": 3.12,
+          "start": 2.4,
+          "text": "roofs"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "So"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "soon"
+        },
+        {
+          "end": 4.24,
+          "start": 4.08,
+          "text": "this"
+        },
+        {
+          "end": 4.48,
+          "start": 4.24,
+          "text": "time"
+        },
+        {
+          "end": 4.56,
+          "start": 4.48,
+          "text": "of"
+        },
+        {
+          "end": 4.96,
+          "start": 4.56,
+          "text": "year"
+        }
+      ],
+      "text": "First light. The sky over the roofs. So soon this time of year."
+    },
+    "S2F-FL2-t02.wav": {
+      "duration": 4.9226875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aef6314c-49bb-4793-8e77-4c986ffbd5c8",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "the"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "sky"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "over"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.72,
+          "start": 2.08,
+          "text": "roofs"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "So"
+        },
+        {
+          "end": 3.68,
+          "start": 3.28,
+          "text": "soon"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "this"
+        },
+        {
+          "end": 4.08,
+          "start": 3.84,
+          "text": "time"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "of"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "year"
+        }
+      ],
+      "text": "First light, the sky over the roofs. So soon this time of year."
+    },
+    "S2F-FL2-t03.wav": {
+      "duration": 4.87625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2ec2939f-0f71-4e3c-bf52-0045eb9661f8",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "the"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "sky"
+        },
+        {
+          "end": 1.92,
+          "start": 1.76,
+          "text": "over"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "the"
+        },
+        {
+          "end": 2.72,
+          "start": 2.08,
+          "text": "roofs"
+        },
+        {
+          "end": 3.2,
+          "start": 2.96,
+          "text": "so"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "soon"
+        },
+        {
+          "end": 3.76,
+          "start": 3.68,
+          "text": "this"
+        },
+        {
+          "end": 4.08,
+          "start": 3.76,
+          "text": "time"
+        },
+        {
+          "end": 4.16,
+          "start": 4.08,
+          "text": "of"
+        },
+        {
+          "end": 4.48,
+          "start": 4.16,
+          "text": "year"
+        }
+      ],
+      "text": "First light, the sky over the roofs, so soon this time of year."
+    },
+    "S2F-FL2-t04.wav": {
+      "duration": 5.61925,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "66ff57dc-c9e3-4f44-8e9f-52473d0c5589",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "the"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "sky"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "over"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "roofs"
+        },
+        {
+          "end": 3.52,
+          "start": 3.28,
+          "text": "So"
+        },
+        {
+          "end": 3.92,
+          "start": 3.52,
+          "text": "soon"
+        },
+        {
+          "end": 4.08,
+          "start": 3.92,
+          "text": "this"
+        },
+        {
+          "end": 4.32,
+          "start": 4.08,
+          "text": "time"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "of"
+        },
+        {
+          "end": 4.8,
+          "start": 4.48,
+          "text": "year"
+        }
+      ],
+      "text": "First light, the sky over the roofs. So soon this time of year."
+    },
+    "S2F-FL2-t05.wav": {
+      "duration": 5.6656875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7164ba44-641f-49be-8df0-19955414de0a",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.6,
+          "start": 1.6,
+          "text": "The"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "sky"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "over"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "the"
+        },
+        {
+          "end": 3.12,
+          "start": 2.4,
+          "text": "roofs"
+        },
+        {
+          "end": 3.84,
+          "start": 3.52,
+          "text": "So"
+        },
+        {
+          "end": 4.24,
+          "start": 3.84,
+          "text": "soon"
+        },
+        {
+          "end": 4.4,
+          "start": 4.24,
+          "text": "this"
+        },
+        {
+          "end": 4.64,
+          "start": 4.4,
+          "text": "time"
+        },
+        {
+          "end": 4.8,
+          "start": 4.64,
+          "text": "of"
+        },
+        {
+          "end": 5.2,
+          "start": 4.8,
+          "text": "year"
+        }
+      ],
+      "text": "First light. The sky over the roofs. So soon this time of year."
+    },
+    "S2F-FL2-t06.wav": {
+      "duration": 4.9226875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a0db4d6a-5185-4b16-8083-bf46f1f84499",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "the"
+        },
+        {
+          "end": 1.68,
+          "start": 1.2,
+          "text": "sky"
+        },
+        {
+          "end": 1.84,
+          "start": 1.68,
+          "text": "over"
+        },
+        {
+          "end": 2.0,
+          "start": 1.84,
+          "text": "the"
+        },
+        {
+          "end": 2.64,
+          "start": 2.0,
+          "text": "roofs"
+        },
+        {
+          "end": 3.12,
+          "start": 2.8,
+          "text": "so"
+        },
+        {
+          "end": 3.52,
+          "start": 3.12,
+          "text": "soon"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "this"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "time"
+        },
+        {
+          "end": 4.08,
+          "start": 4.0,
+          "text": "of"
+        },
+        {
+          "end": 4.48,
+          "start": 4.08,
+          "text": "year"
+        }
+      ],
+      "text": "First light, the sky over the roofs, so soon this time of year."
+    },
+    "S2F-FL2-t07.wav": {
+      "duration": 5.4335,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0e8e6cca-808c-4392-89f9-ef4fc2f94737",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.8,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "The"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "sky"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "over"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "the"
+        },
+        {
+          "end": 3.04,
+          "start": 2.32,
+          "text": "roofs"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "So"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "soon"
+        },
+        {
+          "end": 4.24,
+          "start": 4.08,
+          "text": "this"
+        },
+        {
+          "end": 4.48,
+          "start": 4.24,
+          "text": "time"
+        },
+        {
+          "end": 4.64,
+          "start": 4.48,
+          "text": "of"
+        },
+        {
+          "end": 4.96,
+          "start": 4.64,
+          "text": "year"
+        }
+      ],
+      "text": "First light. The sky over the roofs. So soon this time of year."
+    },
+    "S2F-FL2-t08.wav": {
+      "duration": 5.9443125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7fbd9b01-c2e7-42c8-9404-e39ec7b87972",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "First"
+        },
+        {
+          "end": 0.88,
+          "start": 0.4,
+          "text": "light"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "the"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "sky"
+        },
+        {
+          "end": 2.08,
+          "start": 1.92,
+          "text": "over"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "roofs"
+        },
+        {
+          "end": 3.6,
+          "start": 3.36,
+          "text": "So"
+        },
+        {
+          "end": 4.0,
+          "start": 3.6,
+          "text": "soon"
+        },
+        {
+          "end": 4.16,
+          "start": 4.0,
+          "text": "this"
+        },
+        {
+          "end": 4.4,
+          "start": 4.16,
+          "text": "time"
+        },
+        {
+          "end": 4.56,
+          "start": 4.4,
+          "text": "of"
+        },
+        {
+          "end": 4.88,
+          "start": 4.56,
+          "text": "year"
+        }
+      ],
+      "text": "First light, the sky over the roofs. So soon this time of year."
+    }
+  }
+}

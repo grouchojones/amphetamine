@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2f-hidden",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "28.35398",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:17.047190+00:00",
+      "file": "S2F-HID-t01.wav",
+      "sha256": "eb421b06f081cb8a70552317632546de4d896100b2cde11012ca11fb56ff211e",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:19.099062+00:00",
+      "file": "S2F-HID-t02.wav",
+      "sha256": "d118433288bdcfa7f82faf3517d018d8bdda3349d16f5d6dca5b5839d4bb94aa",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:20.838267+00:00",
+      "file": "S2F-HID-t03.wav",
+      "sha256": "af9df922b050a9e85cb372cc72ad043d8efbd1ac2bf6617272fa2f85a781bcd7",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:22.253028+00:00",
+      "file": "S2F-HID-t04.wav",
+      "sha256": "0573e19b564a6dc76bcba9bc70a712bca2d5a32f0ec4f7f693163ce3d8075d6d",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:23.501073+00:00",
+      "file": "S2F-HID-t05.wav",
+      "sha256": "f18608d0471b8b52554d8810eda647b49f8c3b56e0ae22fe3bb094e0244202ad",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:24.470112+00:00",
+      "file": "S2F-HID-t06.wav",
+      "sha256": "8d435abc18e7996269fc6de417a847444791bbeedd2de25b218e6b733fea6433",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:25.672870+00:00",
+      "file": "S2F-HID-t07.wav",
+      "sha256": "d2d73a4c1bc6695c232cf3e85839432153edd5f5b1812c4f7e8064e9c1f15850",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2F-HID",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, gently sceptical, puzzled, quiet, not accusing] What? You think his being beaten up has some hidden meaning?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:26.747380+00:00",
+      "file": "S2F-HID-t08.wav",
+      "sha256": "3be0339d76d703ad0138946d62583b79dea0336b8912d50c2664e0857bf7c0d0",
+      "input_bytes": 118,
+      "cost_usd_estimated": 0.0059,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "28.35398",
+    "package_balance": 250000
+  }
+}

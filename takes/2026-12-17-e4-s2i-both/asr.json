@@ -1,0 +1,523 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2I-BOTH-t01.wav": {
+      "duration": 4.9226875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6b5da2df-43a2-441a-a6b3-1960709fd926",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "both"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "of"
+        },
+        {
+          "end": 1.84,
+          "start": 1.6,
+          "text": "you"
+        },
+        {
+          "end": 2.64,
+          "start": 2.4,
+          "text": "I"
+        },
+        {
+          "end": 3.04,
+          "start": 2.64,
+          "text": "live"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "in"
+        },
+        {
+          "end": 3.2,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.84,
+          "start": 3.2,
+          "text": "physical"
+        },
+        {
+          "end": 4.32,
+          "start": 3.84,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    },
+    "S2I-BOTH-t02.wav": {
+      "duration": 4.87625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "51da15b4-559f-4596-a602-bfb79d8ea5a0",
+      "segments": [
+        {
+          "end": 0.88,
+          "start": 0.08,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.88,
+          "start": 0.88,
+          "text": "you"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "both"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "of"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "you"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "I"
+        },
+        {
+          "end": 3.04,
+          "start": 2.72,
+          "text": "live"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "in"
+        },
+        {
+          "end": 3.2,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.76,
+          "start": 3.2,
+          "text": "physical"
+        },
+        {
+          "end": 4.32,
+          "start": 3.76,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    },
+    "S2I-BOTH-t03.wav": {
+      "duration": 4.5975625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "48b3703c-a30a-4bee-b913-436b2948fdf7",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.6,
+          "start": 1.36,
+          "text": "both"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "of"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "you"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "I"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "live"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "in"
+        },
+        {
+          "end": 3.2,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.76,
+          "start": 3.2,
+          "text": "physical"
+        },
+        {
+          "end": 4.16,
+          "start": 3.76,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    },
+    "S2I-BOTH-t04.wav": {
+      "duration": 4.2725,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a998c665-018c-48ba-a50b-5eb6db46be58",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "both"
+        },
+        {
+          "end": 1.52,
+          "start": 1.44,
+          "text": "of"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "you"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "I"
+        },
+        {
+          "end": 2.72,
+          "start": 2.48,
+          "text": "live"
+        },
+        {
+          "end": 2.8,
+          "start": 2.72,
+          "text": "in"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "the"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "physical"
+        },
+        {
+          "end": 3.84,
+          "start": 3.36,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    },
+    "S2I-BOTH-t05.wav": {
+      "duration": 4.551125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "17ea0095-bea0-46d2-bca3-38f73764620a",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "both"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "of"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "you"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "I"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "live"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "in"
+        },
+        {
+          "end": 3.04,
+          "start": 3.04,
+          "text": "the"
+        },
+        {
+          "end": 3.52,
+          "start": 3.04,
+          "text": "physical"
+        },
+        {
+          "end": 3.92,
+          "start": 3.52,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    },
+    "S2I-BOTH-t06.wav": {
+      "duration": 4.5975625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "76be3bc2-1d65-4502-98e3-0406417ad019",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 1.52,
+          "start": 1.28,
+          "text": "both"
+        },
+        {
+          "end": 1.68,
+          "start": 1.52,
+          "text": "of"
+        },
+        {
+          "end": 1.92,
+          "start": 1.68,
+          "text": "you"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "I"
+        },
+        {
+          "end": 2.96,
+          "start": 2.64,
+          "text": "live"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "in"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "the"
+        },
+        {
+          "end": 3.68,
+          "start": 3.12,
+          "text": "physical"
+        },
+        {
+          "end": 4.16,
+          "start": 3.68,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    },
+    "S2I-BOTH-t07.wav": {
+      "duration": 4.5975625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9ca42345-8c14-4660-82f1-1f8d60005d31",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.0,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "you"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "both"
+        },
+        {
+          "end": 1.68,
+          "start": 1.6,
+          "text": "of"
+        },
+        {
+          "end": 2.0,
+          "start": 1.68,
+          "text": "you"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "I"
+        },
+        {
+          "end": 2.96,
+          "start": 2.72,
+          "text": "live"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "in"
+        },
+        {
+          "end": 3.12,
+          "start": 3.12,
+          "text": "the"
+        },
+        {
+          "end": 3.68,
+          "start": 3.12,
+          "text": "physical"
+        },
+        {
+          "end": 4.16,
+          "start": 3.68,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    },
+    "S2I-BOTH-t08.wav": {
+      "duration": 4.87625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c339e3f4-e900-4358-b1e7-ff6f75e2028d",
+      "segments": [
+        {
+          "end": 0.56,
+          "start": 0.0,
+          "text": "Unlike"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "you"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "both"
+        },
+        {
+          "end": 1.6,
+          "start": 1.44,
+          "text": "of"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "you"
+        },
+        {
+          "end": 2.64,
+          "start": 2.4,
+          "text": "I"
+        },
+        {
+          "end": 2.96,
+          "start": 2.64,
+          "text": "live"
+        },
+        {
+          "end": 3.12,
+          "start": 2.96,
+          "text": "in"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "the"
+        },
+        {
+          "end": 3.76,
+          "start": 3.2,
+          "text": "physical"
+        },
+        {
+          "end": 4.24,
+          "start": 3.76,
+          "text": "world"
+        }
+      ],
+      "text": "Unlike you, both of you, I live in the physical world."
+    }
+  }
+}

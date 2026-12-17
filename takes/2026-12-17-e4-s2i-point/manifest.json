@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2i-point",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.93048",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:35.110195+00:00",
+      "file": "S2I-PT-t01.wav",
+      "sha256": "27b6ae7b13bb718a4a5a6aa81d89db7ad1c3a292bfce49c9a6a34eb88193756a",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:36.411183+00:00",
+      "file": "S2I-PT-t02.wav",
+      "sha256": "828962784e53698ed95a21bca212606ed29d5941ace4d06abf7fad455186d22d",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:38.122792+00:00",
+      "file": "S2I-PT-t03.wav",
+      "sha256": "9e5563e57102726d632b768b93d1c4d61a46a88c2dd1812f656ce19ef326daf4",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:40.098094+00:00",
+      "file": "S2I-PT-t04.wav",
+      "sha256": "ca2cd08023e7392b3a78ebb68f24615d10170b63f7741a7bd0cf6b0f87fa687c",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:41.297223+00:00",
+      "file": "S2I-PT-t05.wav",
+      "sha256": "f4a5263f93771c889781a4435cc3a246dc665995885b149825e68fb6592ae9c2",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:42.568216+00:00",
+      "file": "S2I-PT-t06.wav",
+      "sha256": "ef2fc1333e3dcb7739f9be4397d95bd83225ce76ed827b112e20769318808be2",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:44.505752+00:00",
+      "file": "S2I-PT-t07.wav",
+      "sha256": "7c422358c1afc0797ab9826f019829e5ec188a94ba43fac5964ebe8249ab849e",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2I-PT",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[smirking, fond, dry, wistful] Lovely rhetoric darling, but what has it got to do with my point?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:08:45.678069+00:00",
+      "file": "S2I-PT-t08.wav",
+      "sha256": "2b76b78397e97a76fe023c37117b53f3980f44a6f7193c1006f207de0667bb12",
+      "input_bytes": 96,
+      "cost_usd_estimated": 0.0048,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.93048",
+    "package_balance": 250000
+  }
+}

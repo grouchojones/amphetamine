@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2h-dead",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "28.30678",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:26.493166+00:00",
+      "file": "S2H-DEAD-t01.wav",
+      "sha256": "6abcc171a1274507b40ffb96a03c044868b3aa3d6a14992b12bf88ff4042f5db",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:27.627448+00:00",
+      "file": "S2H-DEAD-t02.wav",
+      "sha256": "5ac4e4a5f7e6a294bc4a3465b6024b50f223afd664e88a0711bbade4a7ff148e",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:29.168690+00:00",
+      "file": "S2H-DEAD-t03.wav",
+      "sha256": "ec144e8d172222f5f8499e399755b4122210cd31058f8bde1598c4b686b00fdb",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:30.195928+00:00",
+      "file": "S2H-DEAD-t04.wav",
+      "sha256": "e7d66569f74a3e19842584710f474a01dab7c685e93f2d3ef0b3f593cdca0585",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:31.249585+00:00",
+      "file": "S2H-DEAD-t05.wav",
+      "sha256": "071076a4ee8a7dd7c3bb7d8e845f121c7216cea5d781bb6fef45c0dfea399435",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:32.183370+00:00",
+      "file": "S2H-DEAD-t06.wav",
+      "sha256": "c38656a46f2c6bd3d1c4584a68dab8ae2b0a7da3f66dc6aaeeb72d7cc1177f21",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:33.641113+00:00",
+      "file": "S2H-DEAD-t07.wav",
+      "sha256": "f7a61420b23e54c003febc6be5c586361f52e5553ae3ead9afc31535e7a03e63",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2H-DEAD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[eager, cocky, then quieter, really asking] Yeah. Exactly. What's it like, to be dead?",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:56:34.641129+00:00",
+      "file": "S2H-DEAD-t08.wav",
+      "sha256": "e48b3538df86f1a939eb2bebaa7ab15b2e3b9bd976e21ab2162b646990f13ee9",
+      "input_bytes": 86,
+      "cost_usd_estimated": 0.0043,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "28.30678",
+    "package_balance": 250000
+  }
+}

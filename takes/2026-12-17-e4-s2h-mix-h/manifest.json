@@ -1,0 +1,283 @@
+{
+  "run": "2026-12-17-e4-s2h-mix-h",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "6400fa990f1a4d0c8227f686f136c815b2248b1fe4c7a90035264d772d3ff935",
+  "sfx_sha256": "feddb19885a3d44563b52e402f02962905d6bcf9e6490590f3ab6251fa773edd",
+  "cues_file": "direction/scene2h-cues.json",
+  "cues": {
+    "_source": "Scene 2h (work with us / chicken karma), script/Amphetamine v4.txt [TAKE] '(To the GHOST.) Come on, work with us here.' to the [TAKE] before 'The GHOST remains silent.'. Man and Woman from a Man+Woman exchange, s2h-x t01 (every turn in the right voice; in 6 of 8 her phone voice scored as the Man's); her '(Laughing.)' line from t05, where the transcriber hears a chuckle (that turn in her voice). The Ghost single-voice in his whisper, his questions only from takes that rise (01: see ghost_picks). Woman a step more wistful, here warm and playful; Man cocky, 'What's it like?' a real question (engineer's suggestion). Beats: 0.5 s as she mimics a phone. Tail 2 s: the Ghost's silence opens the next section. Director on mix-a (v4 saved): the Ghost's 'My moral conundrum? Metaphysics?' now 'My metaphysics?' (S2H-04, n run t08, rises 4.5 st, nearest S2-06); a pause before her laughing line (0.65 -> 1.5 s); a pause and a hmph before 'And he's your delivery man.' (1.2 s, then WHM2-t03: '[a short amused grunt through the nose, mouth closed, a fond smile, wistful] Hmph.', nearest of the single grunts to 2e's WHM-t04, 2 dB under, 0.5 s before the line). Director, considering (v4 not changed): 'And Banquo's your delivery man.' - the first time she uses the Man's name for the stranger. WBQ-t01 (amused, soft, fond, dry: darkest, lowest of 8, every take heard as 'Banquo's'), 1 dB under. Director on mix-c: the beat before her laugh shorter (1.5 -> 1.0 s); 'You' was under the laugh: single-voice WES-t06 ('[a short soft laugh first, then the words clear...] Ha... You just want some easy spirituality.': the laugh ends 0.56 s before 'You', dark and low), 1 dB under; trying 'Light on the physics' for 'radioactivity' (v4 not changed): WCK-t06, nearest of 8 to the exchange turn. Director then: 'radium', not 'physics' (v4 changed): WCR-t01.wav, nearest to the physics take WCK-t06. Director: 'boy' for 'man' (v4: 'And he's your delivery boy.'; 'Banquo's' still on trial): WBB-t08.wav, nearest to WBQ-t01. Director: 'banquo is in' (v4: 'And Banquo's your delivery boy.') - her first use of the name. 2026-12-08, v5: 'Light on the spices' (was radium). WCS3-t01: 'karma' spelled car-ma, as every plain take came back 'korma' once 'spices' was in the line. E4 (2026-12-17), director: 'Come on Banquo, work with us here.' S2H-BAN-t01; 'Yeah. Exactly. What's it like, to be dead?' S2H-DEAD-t01.",
+    "lead": 1.0,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "M",
+            0,
+            2.36,
+            {
+              "file": "takes/2026-12-17-e4-s2h-banquo/S2H-BAN-t01.wav",
+              "match": [
+                0,
+                1.7
+              ]
+            }
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2h-w01/S2H-01-t02.wav",
+        0.6,
+        -20.9
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2h-n04/S2H-04-t08.wav",
+        0.65,
+        -20.8
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "M",
+            0,
+            4.04,
+            {
+              "file": "takes/2026-12-17-e4-s2h-dead/S2H-DEAD-t01.wav",
+              "match": [
+                2.12,
+                4.74
+              ]
+            }
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "W",
+            0.0,
+            3.76,
+            {
+              "file": "takes/2026-12-03-s2h-woman-easy/WES-t06.wav",
+              "match": [
+                5.48,
+                8.18
+              ],
+              "offset_db": -1.0
+            }
+          ]
+        ],
+        0.5
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "W",
+            0.0,
+            4.92,
+            {
+              "file": "takes/2026-12-08-v5-woman-spices-c/WCS3-t01.wav",
+              "match": [
+                8.68,
+                14.26
+              ]
+            }
+          ]
+        ],
+        1.2
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2h-x/X-t01.wav",
+        [
+          [
+            "W",
+            0.0,
+            0.6,
+            {
+              "file": "takes/2026-12-03-s2h-woman-hmph/WHM2-t03.wav",
+              "match": [
+                14.68,
+                16.5
+              ],
+              "offset_db": -2.0
+            }
+          ],
+          [
+            "W",
+            0.0,
+            1.94,
+            {
+              "file": "takes/2026-12-03-s2h-woman-banquo-boy/WBB-t08.wav",
+              "match": [
+                14.68,
+                16.5
+              ],
+              "gap_before": 0.5,
+              "offset_db": -1.0
+            }
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-03-s2h-w01/S2H-01-t02.wav",
+        "end_rise_st": 1.9,
+        "level": -20.9,
+        "note": "engineer: of 24 takes only one rose 2+ st, far from S2-06 (distance 10.3); this one rises 1.9 st, is heard as a question, distance 4.3"
+      },
+      "04": {
+        "file": "takes/2026-12-03-s2h-n04/S2H-04-t08.wav",
+        "distance": 2.89,
+        "end_rise_st": 4.5,
+        "level": -20.8,
+        "candidates": 12
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "M",
+      "file": "takes/2026-12-17-e4-s2h-banquo/S2H-BAN-t01.wav",
+      "sha256": "5d43eda7183e5b4e6127f7b41993fccd4ec45d6bd84ea8e77e3b32f4c56e51bf",
+      "span_s": [
+        0,
+        2.36
+      ],
+      "at_s": 1.0,
+      "match": [
+        0,
+        1.7
+      ]
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2h-w01/S2H-01-t02.wav",
+      "sha256": "bdb9ed2a31c063ebea434c2bee35e7fbb92ce186214bdd3d028e614984696996",
+      "at_s": 4.06
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2h-n04/S2H-04-t08.wav",
+      "sha256": "f3cd66d1abf7c8991cb722796e7a44829dbc34cb792e03b6f3de998f487dac47",
+      "at_s": 7.0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-17-e4-s2h-dead/S2H-DEAD-t01.wav",
+      "sha256": "6abcc171a1274507b40ffb96a03c044868b3aa3d6a14992b12bf88ff4042f5db",
+      "span_s": [
+        0,
+        4.04
+      ],
+      "at_s": 9.02,
+      "match": [
+        2.12,
+        4.74
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-easy/WES-t06.wav",
+      "sha256": "cc60deb52d3af7684543f733e388644f3559dee9ee946746b48d76d0561d9038",
+      "span_s": [
+        0.0,
+        3.76
+      ],
+      "at_s": 14.06,
+      "match": [
+        5.48,
+        8.18
+      ],
+      "offset_db": -1.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-08-v5-woman-spices-c/WCS3-t01.wav",
+      "sha256": "07fb7685af9ce65d170db12772ecc5cfa85a46634d0dcae5b53f1a233883a24a",
+      "span_s": [
+        0.0,
+        4.92
+      ],
+      "at_s": 18.32,
+      "match": [
+        8.68,
+        14.26
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-hmph/WHM2-t03.wav",
+      "sha256": "f52a862b3457ba086bda1fef9a18981ccb30524816766dbb47627eabed49bed2",
+      "span_s": [
+        0.0,
+        0.6
+      ],
+      "at_s": 24.44,
+      "match": [
+        14.68,
+        16.5
+      ],
+      "offset_db": -2.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2h-woman-banquo-boy/WBB-t08.wav",
+      "sha256": "23d8a15b78f4c0f2fccaec6c40841a2992cc1968987167d1458b12c1001c67ef",
+      "span_s": [
+        0.0,
+        1.94
+      ],
+      "at_s": 25.45,
+      "match": [
+        14.68,
+        16.5
+      ],
+      "gap_before": 0.5,
+      "offset_db": -1.0
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.5,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

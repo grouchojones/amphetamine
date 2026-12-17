@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2f-firstlight",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "28.35398",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:43.710562+00:00",
+      "file": "S2F-FL-t01.wav",
+      "sha256": "7837f19342c6fbbf53bea3a759bb71b5b01e50c8c9e56bce790b1afd7d28b2ae",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:45.029090+00:00",
+      "file": "S2F-FL-t02.wav",
+      "sha256": "bf822bb1fdcfb0eb65fec3dbd6458c2cb803629c6e92ac201c19e8eac5205480",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:46.450497+00:00",
+      "file": "S2F-FL-t03.wav",
+      "sha256": "6ddf279b219ae8a5cd294504d634f329962235dcc470e2ea2cce4d6b536c9563",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:48.002888+00:00",
+      "file": "S2F-FL-t04.wav",
+      "sha256": "c6718d619fb7aac942e6607de7dbc28fd0abca0a0945d5a380b05f826dd1ef56",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:49.906031+00:00",
+      "file": "S2F-FL-t05.wav",
+      "sha256": "cc09317924be3c0b0b7b4e788db242c9c9480f54c394caf0e4114c004c63dc81",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:50.944507+00:00",
+      "file": "S2F-FL-t06.wav",
+      "sha256": "42a05a4d7959a040a90bdca402c2fbabce9519c9fc9349daf781f3721ddd2445",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:51.977045+00:00",
+      "file": "S2F-FL-t07.wav",
+      "sha256": "6d78d79e0572a90f36a764fb71a2dfda9cfc0d5002f8484063f220d5fb159351",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2F-FL",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, so soon, this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:55:53.099189+00:00",
+      "file": "S2F-FL-t08.wav",
+      "sha256": "316d858eddbcd9a353d2bb177c11358e530431fbf6236e1ca434c92ff9f96a6c",
+      "input_bytes": 182,
+      "cost_usd_estimated": 0.0091,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "28.35398",
+    "package_balance": 250000
+  }
+}

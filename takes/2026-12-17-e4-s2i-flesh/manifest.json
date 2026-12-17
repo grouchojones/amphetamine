@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2i-flesh",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "28.15568",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:11.671507+00:00",
+      "file": "S2I-FLESH-t01.wav",
+      "sha256": "e8d580306881e93e66660607e453de2c6ad414ed0812d28ac3e37c2c5da41a6f",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:12.799435+00:00",
+      "file": "S2I-FLESH-t02.wav",
+      "sha256": "62c06ce76d54b9cbc3cb293465733bd699abb51680a13aef468e87184d9315bb",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:13.933747+00:00",
+      "file": "S2I-FLESH-t03.wav",
+      "sha256": "edc811327937b8373f4e2c21f5451036e9be3103254d58e450ea168ac562a719",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:15.114656+00:00",
+      "file": "S2I-FLESH-t04.wav",
+      "sha256": "6726bfc4de923598a1ec6383df0934b26ac405e444af8762169811f1c70a2322",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:16.157420+00:00",
+      "file": "S2I-FLESH-t05.wav",
+      "sha256": "4ac9fc86d6c061b36db1ce5480419234957b0374e7a167e46bc13acf8bfcca22",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:17.520415+00:00",
+      "file": "S2I-FLESH-t06.wav",
+      "sha256": "6138a1cfec26d883fe4bfad1296156c0b73033880ca07f2dd99b3edf2f520225",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:18.932097+00:00",
+      "file": "S2I-FLESH-t07.wav",
+      "sha256": "f6ea595bab90db2fd20b9981f7bbc676613aa48802d7d76139cb1713d427e69d",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2I-FLESH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[on a roll, cocky, mock theatrical, pleased with himself] You think this is all too solid flesh? Fuck you.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T05:57:20.230905+00:00",
+      "file": "S2I-FLESH-t08.wav",
+      "sha256": "9b98a877bbb562b8371e31c571afbfd3c0e34058518b6278b06fac2633194958",
+      "input_bytes": 106,
+      "cost_usd_estimated": 0.0053,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "28.15568",
+    "package_balance": 250000
+  }
+}

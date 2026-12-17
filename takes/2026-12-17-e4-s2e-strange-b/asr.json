@@ -1,0 +1,215 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2E-STR2-t01.wav": {
+      "duration": 3.204375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b872ece8-5245-4d3b-af81-70d4f604d4ab",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 1.84,
+          "start": 0.8,
+          "text": "strange"
+        },
+        {
+          "end": 2.8,
+          "start": 1.84,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [emphasis] strange sensation."
+    },
+    "S2E-STR2-t02.wav": {
+      "duration": 3.204375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3bf7be90-6060-41b1-b1b8-0a9dd24b98b6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 1.92,
+          "start": 0.88,
+          "text": "strange"
+        },
+        {
+          "end": 2.88,
+          "start": 1.92,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [emphasis] strange sensation."
+    },
+    "S2E-STR2-t03.wav": {
+      "duration": 3.3436875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "5d3101c9-570f-4df1-9267-0bde2e9394a0",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 1.92,
+          "start": 0.88,
+          "text": "strange"
+        },
+        {
+          "end": 2.88,
+          "start": 1.92,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this strange sensation."
+    },
+    "S2E-STR2-t04.wav": {
+      "duration": 3.1115,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2f59d3cd-9932-47c5-acc8-2f42c0c975db",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 1.92,
+          "start": 0.8,
+          "text": "strange"
+        },
+        {
+          "end": 2.8,
+          "start": 1.92,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [emphasis] strange sensation."
+    },
+    "S2E-STR2-t05.wav": {
+      "duration": 3.2508125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a4d1591e-d292-4baf-8f7b-131084f79378",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "have"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "this"
+        },
+        {
+          "end": 1.84,
+          "start": 0.64,
+          "text": "strange"
+        },
+        {
+          "end": 2.8,
+          "start": 1.84,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [emphasis] strange sensation."
+    },
+    "S2E-STR2-t06.wav": {
+      "duration": 3.993875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4d07412e-015c-46d7-8501-98e2abccb23c",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "I"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "have"
+        },
+        {
+          "end": 0.88,
+          "start": 0.56,
+          "text": "this"
+        },
+        {
+          "end": 2.24,
+          "start": 1.04,
+          "text": "strange"
+        },
+        {
+          "end": 3.28,
+          "start": 2.24,
+          "text": "sensation"
+        }
+      ],
+      "text": "I have this [emphasis] strange sensation."
+    }
+  }
+}

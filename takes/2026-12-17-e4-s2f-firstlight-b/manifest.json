@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2f-firstlight-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "28.01738",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:27.062233+00:00",
+      "file": "S2F-FL2-t01.wav",
+      "sha256": "8d054bcb541df3ec8f5626de4a9ef838744770a90758be1ab1edd0e06cc56c7d",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:29.056899+00:00",
+      "file": "S2F-FL2-t02.wav",
+      "sha256": "9f08ed99fc20c8be53552fbdf1f96a6c69c2f6664323ffc161a89c06f44bde3d",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:31.261653+00:00",
+      "file": "S2F-FL2-t03.wav",
+      "sha256": "0c8c115c8fa8c4bdafab83d057837eb943ba0bac188be587ea47ba1504076a60",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:32.864782+00:00",
+      "file": "S2F-FL2-t04.wav",
+      "sha256": "8c3921b54360ff43248dd417361d6efb1ff53c0c8b095f97bac1784f3f998a17",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:34.801420+00:00",
+      "file": "S2F-FL2-t05.wav",
+      "sha256": "e4cc0abf0c920dc3b2d66b17f9fad6e5e267cfe296b28b85873f606cb8e7adad",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:36.303529+00:00",
+      "file": "S2F-FL2-t06.wav",
+      "sha256": "d26deb02ff6b34f8e8b23682d3de19c6f1df60678790a491f07705610b8caf87",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:38.027684+00:00",
+      "file": "S2F-FL2-t07.wav",
+      "sha256": "13dc6134f0605d4217b9e8170e5a076e8183548775b82dd57caad379f63e9303",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2F-FL2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, plain, half voice and half breath, normal pace, turned to the window, quiet, wistful] <soft>First light, the sky over the rooves, so soon this time of year.</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T06:06:39.265618+00:00",
+      "file": "S2F-FL2-t08.wav",
+      "sha256": "639ceea5a01ac1fdc0a55f7f4cc0bab93357a7d1385e8b4c970536c6af8bdaf1",
+      "input_bytes": 206,
+      "cost_usd_estimated": 0.0103,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "28.01738",
+    "package_balance": 250000
+  }
+}
