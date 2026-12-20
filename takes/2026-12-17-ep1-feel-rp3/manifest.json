@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-17-ep1-feel-rp3",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "26.86858",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W2Z-RP3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost flat, cool] Do *you* [then warm, seductive, intimate] feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T13:02:07.080391+00:00",
+      "file": "W2Z-RP3-t01.wav",
+      "sha256": "5a2042c75171cfb52eebb93a409ffc9f68f2e0f215bfd2e58067ba9b94849fdd",
+      "input_bytes": 74,
+      "cost_usd_estimated": 0.0037,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "W2Z-RP3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost flat, cool] Do *you* [then warm, seductive, intimate] feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T13:02:07.481808+00:00",
+      "file": "W2Z-RP3-t02.wav",
+      "sha256": "5d2ecbe7633e5fc3cf74aecb752729cf3260f9b25a263cf10d31e41f4dee9b02",
+      "input_bytes": 74,
+      "cost_usd_estimated": 0.0037,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "W2Z-RP3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost flat, cool] Do *you* [then warm, seductive, intimate] feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T13:02:07.979071+00:00",
+      "file": "W2Z-RP3-t03.wav",
+      "sha256": "c6cf513624243f74d536a3b11df1d165787d0b33fe9d38bef8c60b57638afec7",
+      "input_bytes": 74,
+      "cost_usd_estimated": 0.0037,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "W2Z-RP3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost flat, cool] Do *you* [then warm, seductive, intimate] feel it too?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T13:02:08.417003+00:00",
+      "file": "W2Z-RP3-t04.wav",
+      "sha256": "f54e988d5358457516b2dab3dcb829939483b78a927e74f0c5820bcc7ad25f12",
+      "input_bytes": 74,
+      "cost_usd_estimated": 0.0037,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "26.86858",
+    "package_balance": 250000
+  }
+}

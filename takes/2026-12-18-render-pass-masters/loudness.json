@@ -1,0 +1,146 @@
+{
+ "tool": "takes/2026-12-18-render-pass-masters/build/loudness.py",
+ "targets": {
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -1.0,
+  "credits_vs_dialogue_lu": "0 +-1"
+ },
+ "episodes": {
+  "E1": {
+   "source": "takes/2026-12-17-render-pass-regain/E1-regain.wav",
+   "source_sha256": "cbb747f79d7ea8a360e5e3b0e5d33b45199c2fa99494ea09f5ada760637886dd",
+   "out": "takes/2026-12-18-render-pass-masters/E1-master.wav",
+   "out_sha256": "46923b0ea36b126b6a458c7ec8aa80ab81d49d6641f60370824e00e7edbef79b",
+   "whole_gain_db": -1.4,
+   "limiter_max_reduction_db": 0.0,
+   "iterations": 2,
+   "whole": {
+    "I": -16.0,
+    "LRA": 12.3,
+    "TP": -2.7
+   },
+   "dialogue-gated programme": {
+    "I": -14.4,
+    "LRA": 4.2,
+    "TP": -2.7
+   }
+  },
+  "E2": {
+   "source": "takes/2026-12-17-render-pass-regain/E2-regain.wav",
+   "source_sha256": "9e77cea4e3560a9bd92fa1ab1bc987580e3a00aec290f9dec0fb15abe017d2e2",
+   "credits_gain_db": -3.0,
+   "credits_gain_from_s": [
+    250.85,
+    251.35
+   ],
+   "out": "takes/2026-12-18-render-pass-masters/E2-master.wav",
+   "out_sha256": "3d75b7b58f8772846590dbf03e7515e2f60513f96129178b037bce59847e771a",
+   "whole_gain_db": 0.8,
+   "limiter_max_reduction_db": -0.1,
+   "iterations": 2,
+   "whole": {
+    "I": -16.0,
+    "LRA": 15.2,
+    "TP": -1.2
+   },
+   "programme 0-251.10": {
+    "I": -15.6,
+    "LRA": 15.5,
+    "TP": -1.2
+   },
+   "credits 254.10-end": {
+    "I": -18.1,
+    "LRA": 9.3,
+    "TP": -3.3
+   },
+   "dialogue-gated programme": {
+    "I": -14.8,
+    "LRA": 12.2,
+    "TP": -1.2
+   },
+   "credits voice lines (music under)": {
+    "I": -14.8,
+    "LRA": 3.4,
+    "TP": -3.3
+   }
+  },
+  "E3": {
+   "source": "takes/2026-12-17-render-pass-regain/E3-regain.wav",
+   "source_sha256": "8eafdab2e62996d1d00676655d4a161310e5bebae863bea1be7eaa772ca62751",
+   "credits_gain_db": -5.7,
+   "credits_gain_from_s": [
+    163.93,
+    164.43
+   ],
+   "out": "takes/2026-12-18-render-pass-masters/E3-master.wav",
+   "out_sha256": "123ebd6a6c3db448938de2a8b1071987d42927f6348eb6599f651e1e0d5e10dc",
+   "whole_gain_db": 5.2,
+   "limiter_max_reduction_db": -4.42,
+   "iterations": 4,
+   "whole": {
+    "I": -16.0,
+    "LRA": 7.7,
+    "TP": -1.2
+   },
+   "programme 0-164.18": {
+    "I": -15.7,
+    "LRA": 6.1,
+    "TP": -1.2
+   },
+   "credits 167.18-end": {
+    "I": -17.4,
+    "LRA": 9.9,
+    "TP": -2.7
+   },
+   "dialogue-gated programme": {
+    "I": -14.7,
+    "LRA": 4.6,
+    "TP": -1.2
+   },
+   "credits voice lines (music under)": {
+    "I": -14.1,
+    "LRA": 3.2,
+    "TP": -2.7
+   }
+  },
+  "E4": {
+   "source": "takes/2026-12-17-render-pass-regain/E4-regain.wav",
+   "source_sha256": "50ba93b99991ef25614eb8f03f40efe7deeffe39bb282690a8832b59e0811657",
+   "credits_gain_db": -5.9,
+   "credits_gain_from_s": [
+    338.94,
+    339.44
+   ],
+   "out": "takes/2026-12-18-render-pass-masters/E4-master.wav",
+   "out_sha256": "d1b34f68182e58e547d83e665921fb0f3423f25b631f13766b3545bd6d7a0b16",
+   "whole_gain_db": 5.5,
+   "limiter_max_reduction_db": -4.81,
+   "iterations": 6,
+   "whole": {
+    "I": -16.0,
+    "LRA": 7.9,
+    "TP": -1.1
+   },
+   "programme 0-339.19": {
+    "I": -15.9,
+    "LRA": 7.2,
+    "TP": -1.1
+   },
+   "credits 342.19-end": {
+    "I": -17.3,
+    "LRA": 9.9,
+    "TP": -2.6
+   },
+   "dialogue-gated programme": {
+    "I": -15.0,
+    "LRA": 5.0,
+    "TP": -1.1
+   },
+   "credits voice lines (music under)": {
+    "I": -14.2,
+    "LRA": 4.2,
+    "TP": -2.6
+   }
+  }
+ }
+}

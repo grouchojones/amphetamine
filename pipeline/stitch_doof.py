@@ -17,7 +17,7 @@ A, _ = sf.read(ROOT / a.base)
 import thunder, birds
 KW = lambda c: c[4] if len(c) > 4 else {}
 KEEP = {"siren_pass": lambda c: sfx.siren_pass(sr, c[3], **KW(c)), "buzz": lambda c: sfx.buzz(sr, c[3]),
-        "roll": lambda c: thunder.roll(sr, c[3], **KW(c)), "boom": lambda c: thunder.boom(sr, c[3], **KW(c)), "click": lambda c: sfx.click(sr, c[3]), "door_slam": lambda c: sfx.door_slam(sr, c[3]), "heaven_door": lambda c: sfx.heaven_door(sr, c[3]), "sirens_arrive": lambda c: sfx.sirens_arrive(sr, c[3], **KW(c)), "car_doors": lambda c: sfx.car_doors(sr, c[3], **KW(c)),
+        "roll": lambda c: thunder.roll(sr, c[3], **KW(c)), "boom": lambda c: thunder.boom(sr, c[3], **KW(c)), "real": lambda c: thunder.real(sr, c[3], **KW(c)), "click": lambda c: sfx.click(sr, c[3]), "door_slam": lambda c: sfx.door_slam(sr, c[3]), "heaven_door": lambda c: sfx.heaven_door(sr, c[3]), "sirens_arrive": lambda c: sfx.sirens_arrive(sr, c[3], **KW(c)), "car_doors": lambda c: sfx.car_doors(sr, c[3], **KW(c)),
         "bird": lambda c: birds.single(sr, c[3], **KW(c)), "chorus": lambda c: birds.chorus(sr, db=c[3], **KW(c))}   # other sfx a section may carry, re-made exactly
 def snap(z, s, i0, w=int(.006 * sr)):   # at_s is rounded to 10 ms: find the effect's exact sample in the stem (i may be < 0: it began before the scene)
     zz = z.mean(1) if z.ndim > 1 else z; ss = s.mean(1) if s.ndim > 1 else s; L = int(4 * sr); best, bi = None, i0

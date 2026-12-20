@@ -1,0 +1,111 @@
+{
+  "run": "e5-thunder-audition",
+  "tool": "takes/2026-12-19-e5-thunder-audition/build/reel.py",
+  "licence": "all sources Public domain on Wikimedia Commons",
+  "source_sha256": {
+    "Orage.wav": "cf8fbf4c2b40785cd60b9d0442ea4165384d966835e75fc4e6f4e314463e30aa",
+    "Rain_thunder_and_other_noises.wav": "6ee55b903ee3a628fdf42526b6fc406b90e54c1195f826522c6809169cb7c2fe",
+    "Thunder_and_rain_on_a_v.wav": "bc2b4b799a95f7315928edf2fe15f809fae927415a06161c250c7b12a486a41e",
+    "Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.wav": "e1e358e5f22c6b8036c90f9b7b0c38522f0ecece167fa51a9b8eaa96e248767a",
+    "Thunderstorm_after_hot_summer_day_17_minutes_03_of_04.wav": "fe4195022f007fcb6cf4104c25232dc7eed773d1af2082e49ed433c7e1ae2380"
+  },
+  "processing": "low-pass 1 kHz (4th order), high-pass 30 Hz, 0.5 s fade in, 3 s fade out, 11 s",
+  "placed_at_s": 0.8,
+  "level": "loudest second (40-1000 Hz) = old roll+boom",
+  "candidates": {
+    "1": {
+      "file": "Orage.wav",
+      "commons": "File:Orage.ogv",
+      "from_s": 23.9,
+      "len_s": 11.0,
+      "gain_db": -1.17
+    },
+    "2": {
+      "file": "Rain_thunder_and_other_noises.wav",
+      "commons": "File:Rain thunder and other noises.ogg",
+      "from_s": 10.0,
+      "len_s": 11.0,
+      "gain_db": 5.74
+    },
+    "3": {
+      "file": "Rain_thunder_and_other_noises.wav",
+      "commons": "File:Rain thunder and other noises.ogg",
+      "from_s": 143.5,
+      "len_s": 11.0,
+      "gain_db": 7.35
+    },
+    "4": {
+      "file": "Thunder_and_rain_on_a_v.wav",
+      "commons": "File:Thunder and rain on a v.ogg",
+      "from_s": 3.4000000000000004,
+      "len_s": 11.0,
+      "gain_db": -2.43
+    },
+    "5": {
+      "file": "Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.wav",
+      "commons": "File:Thunderstorm after hot summer day 17 minutes 02 of 04.ogg",
+      "from_s": 224.2,
+      "len_s": 11.0,
+      "gain_db": -10.55
+    },
+    "6": {
+      "file": "Thunderstorm_after_hot_summer_day_17_minutes_03_of_04.wav",
+      "commons": "File:Thunderstorm after hot summer day 17 minutes 03 of 04.ogg",
+      "from_s": 183.0,
+      "len_s": 11.0,
+      "gain_db": -5.27
+    },
+    "7": {
+      "file": "Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.wav",
+      "commons": "File:Thunderstorm after hot summer day 17 minutes 02 of 04.ogg",
+      "from_s": 95.6,
+      "len_s": 11.0,
+      "gain_db": -6.44
+    },
+    "8": {
+      "file": "Thunderstorm_after_hot_summer_day_17_minutes_03_of_04.wav",
+      "commons": "File:Thunderstorm after hot summer day 17 minutes 03 of 04.ogg",
+      "from_s": 77.2,
+      "len_s": 11.0,
+      "gain_db": -5.09
+    }
+  },
+  "reel_marks": [
+    [
+      "0 current (synth roll + boom)",
+      1.0
+    ],
+    [
+      "1 Orage @ 24.9 s",
+      22.5
+    ],
+    [
+      "2 Rain_thunder_and_other_noises @ 11.0 s",
+      44.0
+    ],
+    [
+      "3 Rain_thunder_and_other_noises @ 144.5 s",
+      65.5
+    ],
+    [
+      "4 Thunder_and_rain_on_a_v @ 4.4 s",
+      87.0
+    ],
+    [
+      "5 Thunderstorm_after_hot_summer_day_17_minutes_02_of_04 @ 225.2 s",
+      108.5
+    ],
+    [
+      "6 Thunderstorm_after_hot_summer_day_17_minutes_03_of_04 @ 184.0 s",
+      130.0
+    ],
+    [
+      "7 Thunderstorm_after_hot_summer_day_17_minutes_02_of_04 @ 96.6 s",
+      151.5
+    ],
+    [
+      "8 Thunderstorm_after_hot_summer_day_17_minutes_03_of_04 @ 78.2 s",
+      173.0
+    ]
+  ]
+}

@@ -909,7 +909,7 @@ MAN
 
 Friedrich Nietzsche.
 
-A sadly underrated race, the Krauts. More than just Hitler and beer.
+A sadly underrated race, the Hun. More than just Hitler and beer.
 
 *The MAN recites beautifully again.*
 
@@ -951,7 +951,7 @@ GHOST
 
 *(Softly, downbeat.)*
 
-Is that what you mean? God lived and died? Or he never existed at all.
+Is that what you believe? God lived and died? Or he never existed at all.
 
 MAN
 
@@ -963,7 +963,9 @@ Fuck knows. I can't make head nor tail of it. I like the look of the words on th
 
 MAN
 
-London at night. What a funny old dancefloor this is.
+*He chuckles softly.*
+
+What a silly old dancefloor this is.
 
 GHOST
 
@@ -993,7 +995,7 @@ We *chose* this. No one makes us do it. It's strange as fuck, but fuck me, it's 
 
 WOMAN
 
-It's like we're in another world. Sometimes we're the last place open.
+It's like we're in another world. Sometimes we're the last place open at night.
 
 *The MAN recites, beautifully.*
 
@@ -1034,9 +1036,11 @@ WOMAN
 
 Maybe it's true.
 
-He's constructed an alternative reality from the script of the Matrix and he lives there now.
+He's constructed an alternative reality and he lives there now.
 
-But it isn't all good. Sometimes I'm frightened too.
+*Silence.*
+
+Sometimes I'm frightened too.
 
 *The MAN turns his head to look at them. The WOMAN looks intently back.*
 
@@ -1049,8 +1053,6 @@ Sometimes, he's like some kind of fucking space cadet.
 *Strobing blue lights play across the room. The MAN backs away from the window.*
 
 WOMAN
-
-Oh, he blasts his way into the spiritual world, armed with some half-baked ideas, expecting to find bliss, but instead he finds nothing.
 
 Maybe there *is* nothing?
 
@@ -1072,7 +1074,7 @@ There's arrangements and there's arrangements. That lot are the Flying Squad. Lo
 
 GHOST
 
-So, you're organised crime?
+You're organised crime?
 
 WOMAN
 
@@ -1129,10 +1131,6 @@ GHOST
 *(Counting, almost to himself.)*
 
 One. One. Two. Three. Five.
-
-*(Pause.)*
-
-There's safety in numbers.
 
 MAN
 

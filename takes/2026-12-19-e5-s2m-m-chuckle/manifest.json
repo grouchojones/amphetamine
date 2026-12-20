@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-19-e5-s2m-m-chuckle",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "26.17453",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:35.364466+00:00",
+      "file": "S2M-M1C-t01.wav",
+      "sha256": "e6b82aba70b9d4d0da626ffddfe528edad2c2e8f0721e03aebdcfb6bcbe0dc76",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:37.981599+00:00",
+      "file": "S2M-M1C-t02.wav",
+      "sha256": "2573c3247e7d45420d0d63f7ceb8c1ef44f073d6ee1bbbfeb4244e1f61180d31",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:39.480552+00:00",
+      "file": "S2M-M1C-t03.wav",
+      "sha256": "cdba72550b693ccb272c9a585c20625829dd0104eb261807e3aaab12aaf77549",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:41.003763+00:00",
+      "file": "S2M-M1C-t04.wav",
+      "sha256": "f9812dd6a696c44cce691bc65078cd7d6fb8c70db086e883caffb875c4552903",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:42.159352+00:00",
+      "file": "S2M-M1C-t05.wav",
+      "sha256": "bc56279a87dfbb2f60f64cc991c487a6565b26914f0c3ad6a462254defea721e",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:43.176448+00:00",
+      "file": "S2M-M1C-t06.wav",
+      "sha256": "24037c132287780b4c7744b7ad24a6793cfb78357cb2e63d81751fd5e08aea4f",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:44.294069+00:00",
+      "file": "S2M-M1C-t07.wav",
+      "sha256": "fb90ca2f9f3a861a7d83eead641b47ac8b775e94479cfe54f1c4f0449ec0fd68",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2M-M1C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft chuckle, warm, to himself] [easy, fond, looking out of the window, warm, a little wired] London at night. What a funny old dancefloor this is.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:45.353172+00:00",
+      "file": "S2M-M1C-t08.wav",
+      "sha256": "00025c27bdc1a58b048bb141a6875252eebd2752470029ff84b18069d81f452c",
+      "input_bytes": 150,
+      "cost_usd_estimated": 0.0075,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "26.17453",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "run": "2026-12-19-e5-s2k-nothunder",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "5d95f783b99fd4f8d1095a376de2807e1ece87a493b19224442935c12f0a5d9c",
+  "sfx_sha256": "feddb19885a3d44563b52e402f02962905d6bcf9e6490590f3ab6251fa773edd",
+  "cues_file": "C:/Users/6jone/AppData/Local/Temp/claude/s/541220859209/scratchpad/2k-nothunder.json",
+  "cues": {
+    "_source": "AUDITION ONLY: scene 2k as mix-h with the synthesised roll and boom taken out, so real thunder can be laid in its place.",
+    "lead": 4.4,
+    "tail": 2.0,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 90.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "sfx",
+        "buzz",
+        -3.8,
+        -33
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "W",
+            0.04,
+            3.22
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "W",
+            3.96,
+            8.02
+          ]
+        ],
+        1.4
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            8.52,
+            10.1
+          ]
+        ],
+        1.0
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "W",
+            0.0,
+            0.98,
+            {
+              "file": "takes/2026-12-04-s2k-woman-we-do/WDO-t07.wav",
+              "match": [
+                10.92,
+                11.7
+              ]
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "M",
+            11.56,
+            18.9
+          ]
+        ],
+        1.3
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t06.wav",
+        [
+          [
+            "W",
+            19.32,
+            21.06
+          ]
+        ],
+        0.25
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "M",
+            21.24,
+            24.74
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "W",
+            25.4,
+            26.9
+          ]
+        ],
+        0.2
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "M",
+            0,
+            1.46,
+            {
+              "file": "takes/2026-12-05-s2k-man-thats-b/MYU-t05.wav",
+              "match": [
+                26.92,
+                28.5
+              ]
+            }
+          ]
+        ],
+        0.35
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            29.16,
+            38.34
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-xb/X-t07.wav",
+        [
+          [
+            "W",
+            39.24,
+            42.5
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            41.24,
+            44.18
+          ]
+        ],
+        0.9
+      ],
+      [
+        "X",
+        "takes/2026-12-04-s2k-x/X-t06.wav",
+        [
+          [
+            "M",
+            44.52,
+            50.1
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {}
+  },
+  "lines": [
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        0.04,
+        3.22
+      ],
+      "at_s": 4.4
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        3.96,
+        8.02
+      ],
+      "at_s": 8.48
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        8.52,
+        10.1
+      ],
+      "at_s": 13.94
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-woman-we-do/WDO-t07.wav",
+      "sha256": "d20c5c8b18c954f3c9a133d907e640993954f62f2985ecb51c1e9c1f26a5f207",
+      "span_s": [
+        0.0,
+        0.98
+      ],
+      "at_s": 16.52,
+      "match": [
+        10.92,
+        11.7
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        11.56,
+        18.9
+      ],
+      "at_s": 18.15
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-xb/X-t06.wav",
+      "sha256": "72bc5845ab68c35314d23a732d7550f67f0690343b414034bf92f074b1d2ec86",
+      "span_s": [
+        19.32,
+        21.06
+      ],
+      "at_s": 26.79
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        21.24,
+        24.74
+      ],
+      "at_s": 28.78
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        25.4,
+        26.9
+      ],
+      "at_s": 32.93
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-05-s2k-man-thats-b/MYU-t05.wav",
+      "sha256": "b955df177f05c20120570644771795ff7866cdd8a43c7ee7d5fafe9f56e8748b",
+      "span_s": [
+        0,
+        1.46
+      ],
+      "at_s": 34.63,
+      "match": [
+        26.92,
+        28.5
+      ]
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        29.16,
+        38.34
+      ],
+      "at_s": 36.44
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-04-s2k-xb/X-t07.wav",
+      "sha256": "037e6951f654672060e64c1efb6b7e7596e3711a6e6a6ed557dc44b96054fa63",
+      "span_s": [
+        39.24,
+        42.5
+      ],
+      "at_s": 46.27
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        41.24,
+        44.18
+      ],
+      "at_s": 50.18
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-04-s2k-x/X-t06.wav",
+      "sha256": "b1cf11052ec14a0f14d2bea95cbff3acc123d16dbafa155b88a378867938a5f6",
+      "span_s": [
+        44.52,
+        50.1
+      ],
+      "at_s": 54.02
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -2.1,
+      "db": -32
+    },
+    {
+      "cue": "buzz",
+      "at_s": 0.6,
+      "db": -33
+    }
+  ],
+  "final_gain": 0.79
+}

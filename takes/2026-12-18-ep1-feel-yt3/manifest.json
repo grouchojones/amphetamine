@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-18-ep1-feel-yt3",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "26.81608",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "W2Z-YT3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, pointed, warm and seductive, the weight on you and on too, feel it thrown away] Do *YOU* feel it *TOO*?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T09:00:18.572287+00:00",
+      "file": "W2Z-YT3-t01.wav",
+      "sha256": "0fb14f1ebc1957f58fc43ea7f76ec09f21e31d9787eb3a78f85de5d0983c826b",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00575,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "W2Z-YT3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, pointed, warm and seductive, the weight on you and on too, feel it thrown away] Do *YOU* feel it *TOO*?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T09:00:19.132528+00:00",
+      "file": "W2Z-YT3-t02.wav",
+      "sha256": "75d9c6adc8b37b3496fb22a0b6d01a30aa2ea0a4846c29b20e1381d986c52f98",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00575,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "W2Z-YT3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, pointed, warm and seductive, the weight on you and on too, feel it thrown away] Do *YOU* feel it *TOO*?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T09:00:19.550723+00:00",
+      "file": "W2Z-YT3-t03.wav",
+      "sha256": "c2b7eb9d3e71781030f88b4993bbc0f4f15594655458e64133cbdfc8384adce4",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00575,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "W2Z-YT3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, pointed, warm and seductive, the weight on you and on too, feel it thrown away] Do *YOU* feel it *TOO*?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T09:00:20.100176+00:00",
+      "file": "W2Z-YT3-t04.wav",
+      "sha256": "c9a52192b54c790962760c9c12a88159770377d50db5a904be302744853d60be",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00575,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "W2Z-YT3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, pointed, warm and seductive, the weight on you and on too, feel it thrown away] Do *YOU* feel it *TOO*?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T09:00:20.585824+00:00",
+      "file": "W2Z-YT3-t05.wav",
+      "sha256": "7f8942e25ee04a043abbb82307a2a0a827a31c585f788a2f817bed0303413abf",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00575,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "W2Z-YT3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[sarcastic, pointed, warm and seductive, the weight on you and on too, feel it thrown away] Do *YOU* feel it *TOO*?",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T09:00:20.980366+00:00",
+      "file": "W2Z-YT3-t06.wav",
+      "sha256": "66cecf95cae7db290e2a8ce1ce473bd2208a0a493dc906e8fa0adb2c5e5faaaa",
+      "input_bytes": 115,
+      "cost_usd_estimated": 0.00575,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "26.81608",
+    "package_balance": 250000
+  }
+}

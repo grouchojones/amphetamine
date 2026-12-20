@@ -1,0 +1,36 @@
+{
+  "run": "2026-12-19-e5-assembly-c",
+  "source": "takes/2026-12-19-v5-stitch-x22/continuous.wav",
+  "source_sha256": "dc789e79228a8aa1e5bdeb7688612f342e922fa0e98ba2b28fa48835dc8359d6",
+  "source_from_s": 769.5,
+  "music": "takes/2026-12-15-ep1-end-title-music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+  "credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav",
+  "credits_sha256": "6c0d47c36c5f7939836b4181225141ad4657435a9804c63b0596532b23856d6b",
+  "gains": {
+    "body": "x0.914 x -0.6 dB (as E4)",
+    "theme_and_credits": "x -0.6 dB x -3.06 dB, credits +2 dB (as E4)"
+  },
+  "cue_sheet_s": {
+    "1 s of silence": [
+      0,
+      1.0
+    ],
+    "beat and buzz in (0.5 s rise)": 1.0,
+    "acks: last word ends": 507.07,
+    "theme in (4.5 s esin, -8 dB)": 509.07,
+    "credits": 512.07,
+    "'Built in Python.' ends": 534.61,
+    "theme up (2 s)": 534.91,
+    "10 s fade to the breath": [
+      541.67,
+      551.67
+    ],
+    "end": 551.67
+  },
+  "length_s": 551.675,
+  "lufs": -20.96,
+  "true_peak_dbtp": -2.27,
+  "tool": "takes/2026-12-19-e5-assembly-c/build/e5_assembly.py",
+  "tool_sha256": "2bac03449b3376418d10c2d4b26fc1a730125ee91716e3bcd63d3da040fbe43b",
+  "output_sha256": "0d92e3c5daebb9e1c4f3d5ba8f20dcf83a9cd39fc141a09ac8e0d1a30cb18796"
+}

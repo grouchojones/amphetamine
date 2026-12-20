@@ -10,7 +10,7 @@ import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 import sfx, thunder, traffic, birds
 ROOT = Path(__file__).resolve().parent.parent; sr = 44100
-ap = argparse.ArgumentParser(); ap.add_argument("cues", type=Path); ap.add_argument("--label", required=True); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("cues", type=Path); ap.add_argument("--label", required=True); ap.add_argument("--line-stems", action="store_true", help="also write each placed line, final gain applied, to lines/ (render pass audit)"); a = ap.parse_args()
 C = json.loads(a.cues.read_text(encoding="utf-8")); H = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
 rng = np.random.default_rng(1998); L = int(.55 * sr); ir = rng.standard_normal((L, 2)) * np.exp(-np.arange(L) / sr * 9)[:, None]
 for d, g in ((.011, .5), (.019, .4), (.031, .3), (.047, .2)): ir[int(d * sr), 0] += g * 8; ir[int((d + .004) * sr), 1] += g * 8
@@ -22,7 +22,7 @@ def act(y):
 def trim(x, db=45):
     n = sr // 100; e = 20 * np.log10(np.sqrt((x[:len(x)//n*n].reshape(-1, n) ** 2).mean(1)) + 1e-9); k = np.where(e > np.percentile(e, 95) - db)[0]
     y = x[max(0, k[0] - 2) * n:min(len(x), (k[-1] + 6) * n)].copy(); r = np.linspace(0, 1, sr // 200); y[:len(r)] *= r; y[-len(r):] *= r[::-1]; return y
-SPACE = {"intimate": (-3.0, .25, None), "close": (1.0, .45, None), "window": (-2.5, 1.5, 4500), "dry": (1.5, .25, None)}   # 2n: (dB, wet x, lowpass Hz): her caress close to the Ghost, then the window; the hiding hush; the dark
+SPACE = {"intimate": (-3.0, .25, None), "close": (1.0, .45, None), "window": (-2.5, 1.5, 4500), "dry": (1.5, .25, None), "nearer": (.5, .67, None)}   # 2n: (dB, wet x, lowpass Hz): her caress close to the Ghost, then the window; the hiding hush; the dark; nearer: half a step closer than the room, her own pan (render pass 2, the closing line)
 def place(y, v, level=None, gain=None, space=None):
     l, r, wet, filt = PLACE[v]; y = y * gain if gain is not None else y * 10 ** ((LEVEL[v] if level is None else level) / 20) / act(y)
     if space:
@@ -74,6 +74,7 @@ for at, p in fx:
         "thud": lambda: thunder.strike(sr, db, rolls=thunder.THUD, body_lev=.5, crack_db=-6, seconds=12.0),
         "roll": lambda: thunder.roll(sr, db, **(p[4] if len(p) > 4 else {})),
         "boom": lambda: thunder.boom(sr, db, **(p[4] if len(p) > 4 else {})),
+        "real": lambda: thunder.real(sr, db, **p[4]),
          "bird": lambda: birds.single(sr, db, **(p[4] if len(p) > 4 else {})), "chorus": lambda: birds.chorus(sr, db=db, **(p[4] if len(p) > 4 else {})), "car": lambda: traffic.cars(int(9 * sr), sr, [4.5], db, 7004, hum_db=-90), "doof": lambda: sfx.doof(sr, db, seconds=n / sr - at), "doof_under": lambda: sfx.doof(sr, db, seconds=n / sr - at, settle_db=0.0, hold=(1.0, 1.5, 2.0), **(p[4] if len(p) > 4 else {})), "click": lambda: sfx.click(sr, db), "door_slam": lambda: sfx.door_slam(sr, db), "heaven_door": lambda: sfx.heaven_door(sr, db), "sirens_arrive": lambda: sfx.sirens_arrive(sr, db, **(p[4] if len(p) > 4 else {})), "car_doors": lambda: sfx.car_doors(sr, db, **(p[4] if len(p) > 4 else {}))}.get(name)
     if x is None:   # a file: far-off voices
         y = rd(name); y = sosfilt(butter(2, (180, 1700), "band", fs=sr, output="sos"), y); y = y * 10 ** (db / 20) / act(y)
@@ -103,6 +104,9 @@ if CO:               # the transition to the acknowledgments. In scene.wav only 
     mix = np.concatenate([mix, co * C["gain"]]); S = np.concatenate([S, np.zeros((Lc, 2))])
 pk = float(np.abs(mix).max()); g = min(1, .97 / pk); mix *= g
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
+if a.line_stems:   # each line as it sits in scene.wav (same gains, pre-PCM): scene.wav = sum(lines) + stem-sfx + bed, to rounding
+    (out / "lines").mkdir()
+    for j, (at, z) in enumerate(voice): np.save(out / "lines" / f"{j:02d}-{rows[j]['voice']}.npy", (z * C["gain"] * g).astype(np.float32)); rows[j]["sample"] = int(at * sr)
 sf.write(out / "scene.wav", mix, sr, subtype="PCM_16"); sf.write(out / "stem-sfx.wav", S * C["gain"] * g, sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/scene2a.py", "tool_sha256": H("pipeline/scene2a.py"), "sfx_sha256": H("pipeline/sfx.py"),
     "cues_file": a.cues.as_posix(), "cues": C, "lines": rows, "sfx": placed, "final_gain": round(float(C["gain"] * g), 4)}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

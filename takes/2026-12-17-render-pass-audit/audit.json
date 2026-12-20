@@ -1,0 +1,139 @@
+{
+ "spec": "specs/ep1_render_pass_spec.md \u00a71.1",
+ "tool": "takes/2026-12-17-render-pass-audit/build/audit.py",
+ "measured_with": "ffmpeg version 7.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+ "episodes": {
+  "E1 trailer (promo-k)": {
+   "file": "takes/2026-12-05-promo-k/promo.wav",
+   "sha256": "7b3a54ac3125dac7a2697891715a1a6557b669124b8021bde453801833454573",
+   "format": "44100 Hz, 2 ch, PCM_24",
+   "length_s": 108.406,
+   "whole": {
+    "I_lufs": -14.2,
+    "LRA_lu": 12.7,
+    "true_peak_dbfs": -1.0
+   },
+   "dialogue-gated programme (19 lines)": {
+    "I_lufs": -12.7,
+    "LRA_lu": 4.7,
+    "true_peak_dbfs": -1.0
+   },
+   "dialogue-gated Ghost (15 lines)": {
+    "I_lufs": -12.5,
+    "LRA_lu": 4.1,
+    "true_peak_dbfs": -1.0
+   }
+  },
+  "E2 (ep1-close-c)": {
+   "file": "takes/2026-12-16-ep1-close-c/amphetamine-ep1-master.wav",
+   "sha256": "99e2898e52aceae0390d224f4cba19046ace4160c083dd2f165fc3a424130a49",
+   "format": "44100 Hz, 2 ch, PCM_16",
+   "length_s": 293.7,
+   "whole": {
+    "I_lufs": -16.3,
+    "LRA_lu": 15.2,
+    "true_peak_dbfs": -1.1
+   },
+   "programme 0-251.10": {
+    "I_lufs": -16.4,
+    "LRA_lu": 15.8,
+    "true_peak_dbfs": -2.8
+   },
+   "credits 254.10-end": {
+    "I_lufs": -15.9,
+    "LRA_lu": 9.3,
+    "true_peak_dbfs": -1.1
+   },
+   "dialogue-gated programme (51 lines)": {
+    "I_lufs": -15.5,
+    "LRA_lu": 11.7,
+    "true_peak_dbfs": -2.8
+   },
+   "dialogue-gated Ghost (30 lines)": {
+    "I_lufs": -13.9,
+    "LRA_lu": 13.5,
+    "true_peak_dbfs": -2.8
+   },
+   "credits voice lines only (8 lines, music under)": {
+    "I_lufs": -12.6,
+    "LRA_lu": 3.4,
+    "true_peak_dbfs": -1.1
+   },
+   "final_second_peak_dbfs": -27.0
+  },
+  "E3 (ep2-master-o)": {
+   "file": "takes/2026-12-17-ep2-master-o/amphetamine-ep2-master.wav",
+   "sha256": "c4605d8c670a2b7c9da2c8eefac04d8c6268f7e3bfa888f5356d51cfccefba71",
+   "format": "44100 Hz, 2 ch, PCM_16",
+   "length_s": 206.78,
+   "whole": {
+    "I_lufs": -19.2,
+    "LRA_lu": 9.4,
+    "true_peak_dbfs": -1.9
+   },
+   "programme 0-164.18": {
+    "I_lufs": -20.4,
+    "LRA_lu": 6.7,
+    "true_peak_dbfs": -1.9
+   },
+   "credits 167.18-end": {
+    "I_lufs": -16.9,
+    "LRA_lu": 9.9,
+    "true_peak_dbfs": -2.2
+   },
+   "dialogue-gated programme (47 lines)": {
+    "I_lufs": -19.4,
+    "LRA_lu": 5.3,
+    "true_peak_dbfs": -1.9
+   },
+   "dialogue-gated Ghost (14 lines)": {
+    "I_lufs": -23.3,
+    "LRA_lu": 3.2,
+    "true_peak_dbfs": -3.9
+   },
+   "credits voice lines only (8 lines, music under)": {
+    "I_lufs": -13.6,
+    "LRA_lu": 3.2,
+    "true_peak_dbfs": -2.2
+   },
+   "final_second_peak_dbfs": -28.7
+  },
+  "E4 (e4-master-j)": {
+   "file": "takes/2026-12-17-e4-master-j/amphetamine-e4-master.wav",
+   "sha256": "1ac91ee2a7083b8e81fbb18428d23679ea4a2ddf05b965a8c648567d29b2839c",
+   "format": "44100 Hz, 2 ch, PCM_16",
+   "length_s": 381.793,
+   "whole": {
+    "I_lufs": -19.7,
+    "LRA_lu": 9.4,
+    "true_peak_dbfs": -1.8
+   },
+   "programme 0-339.19": {
+    "I_lufs": -20.4,
+    "LRA_lu": 8.2,
+    "true_peak_dbfs": -1.8
+   },
+   "credits 342.19-end": {
+    "I_lufs": -16.9,
+    "LRA_lu": 9.9,
+    "true_peak_dbfs": -2.2
+   },
+   "dialogue-gated programme (59 lines)": {
+    "I_lufs": -19.7,
+    "LRA_lu": 5.8,
+    "true_peak_dbfs": -1.8
+   },
+   "dialogue-gated Ghost (7 lines)": {
+    "I_lufs": -24.1,
+    "LRA_lu": 2.9,
+    "true_peak_dbfs": -7.1
+   },
+   "credits voice lines only (8 lines, music under)": {
+    "I_lufs": -13.8,
+    "LRA_lu": 4.2,
+    "true_peak_dbfs": -2.2
+   },
+   "final_second_peak_dbfs": -28.7
+  }
+ }
+}
