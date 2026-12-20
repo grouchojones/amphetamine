@@ -1,0 +1,26 @@
+{
+  "run": "2026-12-17-e4-s2e-kylie-flatten",
+  "tool": "takes/2026-12-17-e4-s2e-kylie-flatten/build/flatten.py",
+  "tool_sha256": "c599ae86a2abe67f2e1cf0f5328f4711e805d1d1f8ce382778ef6199aa0a141e",
+  "source": "takes/2026-12-17-e4-s2e-kylie-dry/S2E-KFM2-t06.wav",
+  "source_sha256": "bb8a53ae801e57c9455967def4f7c80a50cefc037122ceef0e32cbe3905f40e3",
+  "word_s": [
+    0.96,
+    1.67
+  ],
+  "base_hz": 119.2,
+  "original_rise_st": 5.0,
+  "method": "Praat PSOLA (parselmouth 0.4.7): pitch points above the opening pitch of 'Minogue' scaled in log pitch",
+  "outputs": {
+    "S2E-KFM2-t06-lift-2st.wav": {
+      "target_rise_st": 2.0,
+      "measured_rise_st": 1.96,
+      "sha256": "02a6c49dd84da38ae2548e57bd35138ed293dc730953cdab4e56aacb1b2b4bda"
+    },
+    "S2E-KFM2-t06-lift-1st.wav": {
+      "target_rise_st": 1.0,
+      "measured_rise_st": 0.97,
+      "sha256": "305730a68e08ec077ab914418559bec17b2915f2d09efe0859c0de3f3d0f1d31"
+    }
+  }
+}

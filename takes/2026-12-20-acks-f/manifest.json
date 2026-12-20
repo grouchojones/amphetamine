@@ -1,0 +1,112 @@
+{
+  "run": "2026-12-20-acks-f",
+  "tool": "pipeline/acks.py",
+  "tool_sha256": "777902e6b13cfad146bd1d3eb1d401a6dac962ec1bd03495696989d1a65e0270",
+  "args": {
+    "man": "takes/2026-12-05-ack-m-b/ACK-M-t02.wav",
+    "ghost": "none",
+    "voice_db": -19.0,
+    "ghost_db": -19.0,
+    "para_gap": 0.9,
+    "speaker_gap": 1.6,
+    "lead": 5.5,
+    "tail": 4.0,
+    "wind_db": 4.0,
+    "wind_under_db": -4.0,
+    "wind_offset": 4.0,
+    "label": "acks-f",
+    "drop": "M1",
+    "end_after": [
+      "M3:hopkins"
+    ]
+  },
+  "inputs": {
+    "takes/2026-12-05-ack-m-b/ACK-M-t02.wav": "de074dc3adce3ef43a53e9fc92a88466227c7a5bbf77829b8569e9b097f5223f",
+    "direction/acknowledgements.json": "6fe67cebd59a2e957c2dca9f035cec680648f559c64a8e90cdd27660ddf0c595"
+  },
+  "paragraphs_s": {
+    "M": [
+      [
+        0.08,
+        0.96
+      ],
+      [
+        1.6,
+        2.88
+      ],
+      [
+        3.6,
+        11.28
+      ],
+      [
+        11.84,
+        28.4
+      ],
+      [
+        28.72,
+        42.56
+      ],
+      [
+        43.2,
+        63.28
+      ],
+      [
+        63.92,
+        73.76
+      ],
+      [
+        73.84,
+        89.68
+      ],
+      [
+        90.32,
+        105.28
+      ]
+    ],
+    "G": []
+  },
+  "placed": [
+    {
+      "voice": "M",
+      "at_s": 5.5,
+      "len_s": 1.26
+    },
+    {
+      "voice": "M",
+      "at_s": 7.66,
+      "len_s": 8.03
+    },
+    {
+      "voice": "M",
+      "at_s": 16.59,
+      "len_s": 14.6
+    },
+    {
+      "voice": "M",
+      "at_s": 32.09,
+      "len_s": 14.25
+    },
+    {
+      "voice": "M",
+      "at_s": 47.24,
+      "len_s": 20.48
+    },
+    {
+      "voice": "M",
+      "at_s": 68.62,
+      "len_s": 11.18
+    },
+    {
+      "voice": "M",
+      "at_s": 80.7,
+      "len_s": 14.85
+    },
+    {
+      "voice": "M",
+      "at_s": 96.45,
+      "len_s": 15.36
+    }
+  ],
+  "gain": 1,
+  "length_s": 115.81
+}

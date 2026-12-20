@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-19-e5-s2k-w-london-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "25.85873",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:23:52.679262+00:00",
+      "file": "S2K-W-LON2-t01.wav",
+      "sha256": "7a4f803197b7caac6482a30da3a98671f6c0f4e1975fbd2b1399649379630bcc",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:23:54.693226+00:00",
+      "file": "S2K-W-LON2-t02.wav",
+      "sha256": "aa26cbb018102f45831f96980fb4aeb6debf1d23acb0d5bb6d76fef67ccb284d",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:23:56.464068+00:00",
+      "file": "S2K-W-LON2-t03.wav",
+      "sha256": "00d475cb658c03f3c1d5d05fbb4d932d9126ad2489ebabff1af97ab78cc1173e",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:23:58.124797+00:00",
+      "file": "S2K-W-LON2-t04.wav",
+      "sha256": "45e206b8bb8c24b1394280eb4ec773165b85ed72d1e888dc0d3e97614ab67238",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:23:59.952336+00:00",
+      "file": "S2K-W-LON2-t05.wav",
+      "sha256": "e529093197d9b69f30e24c8328e476e5f88ec8a2e1e957f8bad8db42c839ea96",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:24:01.882335+00:00",
+      "file": "S2K-W-LON2-t06.wav",
+      "sha256": "1662f2f6da05173f0192871d632f846b267d5da84b834c335b3314ed74ff80a4",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:24:03.532151+00:00",
+      "file": "S2K-W-LON2-t07.wav",
+      "sha256": "50c7b8a9ef5ad4b51efb26d77771a0435bb98046b89ffb948d47aa975ec12f35",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2K-W-LON2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[wistful, faraway, quiet, looking out of the window] Where is that storm? Why isn't it here? [long pause] [pensive, very quiet, almost under her breath, resigned, slow, low, to herself] <soft>London's such an old girl. Even the weather's worn out.</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:24:05.467730+00:00",
+      "file": "S2K-W-LON2-t08.wav",
+      "sha256": "ba30634c584d3f4f663b5218e8c71dcfa5f0b795e6fb5cc17e00d7057ba32c93",
+      "input_bytes": 254,
+      "cost_usd_estimated": 0.0127,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "25.85873",
+    "package_balance": 250000
+  }
+}

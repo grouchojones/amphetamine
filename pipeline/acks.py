@@ -18,7 +18,11 @@ ap.add_argument("--para-gap", type=float, default=0.9); ap.add_argument("--speak
 ap.add_argument("--lead", type=float, default=2.5); ap.add_argument("--tail", type=float, default=4.0)
 ap.add_argument("--wind-db", type=float, default=4.0, help="the wind at the start, as the coda left it (dB on the stem)")
 ap.add_argument("--wind-under-db", type=float, default=-4.0, help="the wind under the voices")
-ap.add_argument("--wind-offset", type=float, default=4.0); ap.add_argument("--label", required=True); a = ap.parse_args()
+ap.add_argument("--wind-offset", type=float, default=4.0); ap.add_argument("--label", required=True)
+ap.add_argument("--drop", default="", help="paragraphs left out, e.g. M1 (0-based); --ghost none leaves out the Ghost's part")
+ap.add_argument("--end-after", nargs="*", default=[], help="end a paragraph after a word, e.g. M3:hopkins (the rest of it cut)")
+a = ap.parse_args()
+DROP = set(filter(None, a.drop.split(","))); ENDS = {e.split(":")[0]: e.split(":")[1].lower() for e in a.end_after}
 S = json.loads((ROOT / "direction/acknowledgements.json").read_text(encoding="utf-8"))
 H = lambda p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
 norm = lambda s: re.sub(r"[^a-z0-9' ]", " ", re.sub(r"\[[^\]]*\]", "", s.lower().replace("’", "'").replace("'cause", "cos")
@@ -44,7 +48,7 @@ def paragraphs(take, lines):
     return out
 
 
-def part(take, lines, db):
+def part(take, lines, db, who="M"):
     x, s = sf.read(ROOT / take); assert s == sr; x = x if x.ndim == 1 else x.mean(1)
     x = sosfilt(butter(1, 90, "high", fs=sr, output="sos"), x); x = x * 10 ** (db / 20) / act(x)   # one gain for the part: its own dynamics kept
     P = paragraphs(take, lines); segs = []
@@ -65,18 +69,28 @@ def part(take, lines, db):
         assert best[0] >= 15, f"no pause between paragraphs {j} and {j + 1}"
         cuts.append(((best[1] + best[2]) / 2) / 100)
     B = [0.0] + cuts + [len(x) / sr]
+    A = json.loads(((ROOT / take).parent / "asr.json").read_text(encoding="utf-8"))["results"][Path(take).name]["segments"]
     for j in range(len(P)):
-        y = x[int(B[j] * sr):int(B[j + 1] * sr)].copy()
+        e1 = B[j + 1]
+        if f"{who}{j}" in ENDS:   # 2026-12-19, director: cut 'He called it that. Not me.' and 'Make of that what you will.': end in the pause after the word
+            w = [s_ for s_ in A if P[j][0] <= s_["start"] <= P[j][1] and ENDS[f"{who}{j}"] in norm(s_["text"])][-1]
+            m0 = int(w["end"] * 100); m1 = m0
+            while not quiet[m0] and m0 < m1 + 30: m0 += 1
+            m1 = m0
+            while quiet[m1]: m1 += 1
+            assert m1 - m0 >= 10, f"no pause after {ENDS[f'{who}{j}']}"; e1 = (m0 + m1) / 2 / 100
+        y = x[int(B[j] * sr):int(e1 * sr)].copy()
         q = np.flatnonzero(~quiet[int(B[j] * 100):int(B[j + 1] * 100)])   # trim to the voice, keeping 0.12 s / 0.3 s of air
         y = y[max(0, int((q[0] / 100 - .12) * sr)):int((q[-1] / 100 + .3) * sr)].copy(); r = int(.01 * sr)
         y[:r] *= np.linspace(0, 1, r); y[-r:] *= np.linspace(1, 0, r); segs.append(y)
     return segs, P
 
 
-man, Pm = part(a.man, S["M_lines"], a.voice_db); gho, Pg = part(a.ghost, S["G_lines"], a.ghost_db)
+man, Pm = part(a.man, S["M_lines"], a.voice_db); gho, Pg = part(a.ghost, S["G_lines"], a.ghost_db, "G") if a.ghost != "none" else ([], [])
+man = [y for j, y in enumerate(man) if f"M{j}" not in DROP]; gho = [y for j, y in enumerate(gho) if f"G{j}" not in DROP]
 t, placed = a.lead, []
 for k, segs in (("M", man), ("G", gho)):
-    if k == "G": t += a.speaker_gap - a.para_gap
+    if k == "G" and segs: t += a.speaker_gap - a.para_gap
     for y in segs: placed.append((k, t, y)); t += len(y) / sr + a.para_gap
 t_end = t - a.para_gap; n = int((t_end + a.tail) * sr); tt = np.arange(n) / sr
 voice = np.zeros(n)
@@ -89,7 +103,7 @@ mix = np.stack([voice, voice], 1) + W * .79      # the wind at the play's final 
 pk = float(np.abs(mix).max()); g = min(1, .97 / pk); mix *= g
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False); sf.write(out / "acks.wav", mix, sr, subtype="PCM_16")
 (out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/acks.py", "tool_sha256": H("pipeline/acks.py"), "args": vars(a),
-    "inputs": {p: H(p) for p in (a.man, a.ghost, "direction/acknowledgements.json")}, "paragraphs_s": {"M": Pm, "G": Pg},
+    "inputs": {p: H(p) for p in (a.man, a.ghost, "direction/acknowledgements.json") if p != "none"}, "paragraphs_s": {"M": Pm, "G": Pg},
     "placed": [{"voice": k, "at_s": round(at, 2), "len_s": round(len(y) / sr, 2)} for k, at, y in placed], "gain": round(g, 4), "length_s": round(n / sr, 2)},
     indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 print(out.name, "length", round(n / sr, 1), "gain", round(g, 3), [(k, round(at, 1)) for k, at, _ in placed])

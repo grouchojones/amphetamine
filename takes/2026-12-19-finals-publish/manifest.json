@@ -1,0 +1,68 @@
+{
+ "run": "takes/2026-12-19-finals-publish",
+ "date": "2026-12-19",
+ "tool": "takes/2026-12-19-finals-publish/build/finals.py",
+ "tool_sha256": "ac0d383aab9e9db83a8e8356e34a815a7426f411ff6f54258ad8c55897bbdc5b",
+ "purpose": "director: 'these are the finals' - MP3s and new transcripts for the shelf",
+ "masters_from": "takes/2026-12-18-render-pass-masters-b",
+ "mp3": "ffmpeg libmp3lame 192k, tags title/artist=Groucho Jones/album=Amphetamine",
+ "asr": {
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+   "language": "en",
+   "ignore_timestamps": "false",
+   "diarize": "false"
+  }
+ },
+ "episodes": {
+  "E1": {
+   "master": "takes/2026-12-18-render-pass-masters-b/E1-master.wav",
+   "master_sha256": "2a41ae8bace3ee578e1952409073da19e5ab987c65cbe4aa7a5f67fcba841ae2",
+   "transcript_from": "takes/2026-12-05-promo-k",
+   "transcript_timing": "copied: master is the promo at a static gain, same 4780720 frames",
+   "mp3": "takes/2026-12-19-finals-publish/E1.mp3",
+   "mp3_sha256": "1cf8c9ebf4592e3039a6f0feffd30cf594debab689b9c8959d17faf9033929a1",
+   "srt": "takes/2026-12-19-finals-publish/E1/transcript.srt",
+   "srt_sha256": "0344f564129b843d587e0e3a459e310408065d5e873174fea4da20fa4e214696",
+   "txt": "takes/2026-12-19-finals-publish/E1/transcript.txt"
+  },
+  "E2": {
+   "master": "takes/2026-12-18-render-pass-masters-b/E2-master.wav",
+   "master_sha256": "0f06322d78a1dba70f33102a15342bcf101236fbeff5db27dcb9299d24584a06",
+   "transcript_spec": "direction/ep1-transcript.json",
+   "transcript_timing": "Fish ASR of this master",
+   "asr_request_id": "84a12eff-1bc3-42bf-b5ae-32f21f98a120",
+   "mp3": "takes/2026-12-19-finals-publish/E2.mp3",
+   "mp3_sha256": "44766628de397290849afe86074cac73d3815851a7600b93c9f4544213f9437c",
+   "srt": "takes/2026-12-19-finals-publish/E2/transcript.srt",
+   "srt_sha256": "b64876a077da7935db250bd01552d2b8412a0a4201dffb3c940d186727b562b3",
+   "txt": "takes/2026-12-19-finals-publish/E2/transcript.txt"
+  },
+  "E3": {
+   "master": "takes/2026-12-18-render-pass-masters-b/E3-master.wav",
+   "master_sha256": "2be5fd67f46c770718e0c76f75a4d9404cf3dc7effab04602267fdf261410893",
+   "transcript_spec": "direction/ep2-transcript.json",
+   "transcript_timing": "Fish ASR of this master",
+   "asr_request_id": "c4596250-3847-40c4-aafd-4cbfa2eda164",
+   "mp3": "takes/2026-12-19-finals-publish/E3.mp3",
+   "mp3_sha256": "39cd98e7f1fadfeecc6f0af14f8c73fbac9910caf815fb8d34417b79b08a1af7",
+   "srt": "takes/2026-12-19-finals-publish/E3/transcript.srt",
+   "srt_sha256": "d3e04a12a1ff73b34e7a2ccb220c81511b1ce56fb927477bbf4d23e191211be2",
+   "txt": "takes/2026-12-19-finals-publish/E3/transcript.txt"
+  },
+  "E4": {
+   "master": "takes/2026-12-18-render-pass-masters-b/E4-master.wav",
+   "master_sha256": "2b29747aec2e318109f0462e0143928767d4a2d810609fd2b12fb25079df117e",
+   "transcript_spec": "direction/e4-transcript.json",
+   "transcript_timing": "Fish ASR of this master",
+   "asr_request_id": "ea87e012-9daa-480d-8767-b5fa42257270",
+   "mp3": "takes/2026-12-19-finals-publish/E4.mp3",
+   "mp3_sha256": "198f926375e46503b0f423e3c140c476384daae45f207d637467deecc6d2676e",
+   "srt": "takes/2026-12-19-finals-publish/E4/transcript.srt",
+   "srt_sha256": "d175a43a222abe8f5cdc164f583f4caf6dd40921ff4f908014b65e42d505c758",
+   "txt": "takes/2026-12-19-finals-publish/E4/transcript.txt"
+  }
+ },
+ "transcript_rerun": "2026-12-19: E2-E4 transcripts re-made from the same asr.json after pipeline/ep_transcript.py split the script's 'Vic20' into 'vic 20' to match this ASR (it heard two words; the credit ended 1.6 s early). No new ASR call."
+}

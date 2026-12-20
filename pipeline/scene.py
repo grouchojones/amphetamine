@@ -9,7 +9,7 @@ from scipy.signal import butter, sosfilt, fftconvolve
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("units"); ap.add_argument("takes"); ap.add_argument("--ambience", required=True); ap.add_argument("--label", required=True)
 ap.add_argument("--lead", type=float, default=7.0); ap.add_argument("--room-db", type=float, default=-4.0, help="Woman, relative to full"); ap.add_argument("--woman-tempo", type=float, default=1.0, help="Woman only, pitch kept (ffmpeg atempo); 10 percent at most"); ap.add_argument("--ghost-tempo", type=float, default=1.0, help="Ghost, pitch kept; at most 10 percent"); ap.add_argument("--tempo-unit", action="append", default=[], help="UNIT=FACTOR overrides the voice tempo"); ap.add_argument("--ghost-db", type=float, default=0.0, help="Ghost, relative to full; gain only, no processing"); ap.add_argument("--ghost-level", type=float, help="set every Ghost line to this active RMS (dBFS, before --gain); gain only; replaces --ghost-db"); ap.add_argument("--ghost-level-unit", action="append", default=[], help="UNIT=dBFS overrides --ghost-level"); ap.add_argument("--gain", type=float, default=.79)
-ap.add_argument("--bed-offset", type=float, default=60.0); ap.add_argument("--tail", type=float, default=6.0)
+ap.add_argument("--bed-offset", type=float, default=60.0); ap.add_argument("--tail", type=float, default=6.0); ap.add_argument("--line-stems", action="store_true", help="also write each placed line, final gain applied, to lines/ (render pass audit)")
 a = ap.parse_args(); sr = 44100
 U = json.loads((ROOT / a.units).read_text(encoding="utf-8")); T = json.loads((ROOT / a.takes).read_text(encoding="utf-8"))
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
@@ -53,6 +53,9 @@ hp = sosfilt(butter(1, 60, "high", fs=sr, output="sos"), st["music"], axis=0)
 st["music"] = hp * door[:, None]; st["bass"] = st["bass"] * np.minimum(door, 2.0)[:, None]
 bed = sum(st.values()) * np.clip((n / sr - tt) / 3, 0, 1)[:, None]
 mix = (mix + bed) * a.gain; pk = np.abs(mix).max(); g = min(1, .97 / pk); mix *= g
+if a.line_stems:   # each line as it sits in scene.wav (same gains, pre-PCM)
+    (out / "lines").mkdir()
+    for j, (s_, z) in enumerate(parts): np.save(out / "lines" / f"{j:02d}-{rows[j]['voice']}.npy", (z * a.gain * g).astype(np.float32)); rows[j]["sample"] = int(s_ * sr)
 sf.write(out / "scene.wav", mix, sr, subtype="PCM_16"); sf.write(out / "stem-bed.wav", bed * a.gain * g, sr, subtype="PCM_16")
-(out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/scene.py", "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "args": vars(a), "silence_after_s": T["silence_after_s"], "parts": rows, "final_gain": round(float(a.gain * g), 4)}, indent=2) + "\n")
+(out / "manifest.json").write_text(json.dumps({"run": out.name, "tool": "pipeline/scene.py", "tool_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), "args": {k: v for k, v in vars(a).items() if k != "line_stems"}, "silence_after_s": T["silence_after_s"], "parts": rows, "final_gain": round(float(a.gain * g), 4)}, indent=2) + "\n")
 print("length", round(n / sr, 1), "gain", round(g, 3), [(r["unit"], r["starts_at_s"]) for r in rows])

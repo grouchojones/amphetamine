@@ -107,3 +107,17 @@ def boom(sr, db, seed=1855, seconds=5.0):
     out = sosfilt(butter(2, 28, "high", fs=sr, output="sos"), out, axis=0)
     out *= np.clip((seconds - t) / 1.0, 0, 1)[:, None]
     return out * 10 ** (db / 20) / np.sqrt((out[:sr] ** 2).mean())
+
+
+def real(sr, db, file, from_s, seconds=11.0, lowpass=1000):
+    """2k, director: 'the storm still sounds a bit staticky. can we make real thunder? ... a realist, distant peal of thunder,
+    not bins being rolled on concrete.' A recorded peal (public domain, Wikimedia Commons; takes/2026-12-19-thunder-sources),
+    cut from from_s (1 s before its onset), low-passed (distance, and it takes out the rain), high-passed 30 Hz, 0.5 s in,
+    3 s out. db = gain in dB on the recording as cut (picked in takes/2026-12-19-e5-thunder-audition, candidate 2)."""
+    import soundfile as sf
+    from pathlib import Path
+    x, r = sf.read(Path(__file__).resolve().parent.parent / file); assert r == sr and x.ndim == 2
+    i0 = int(from_s * sr); x = x[i0:i0 + int(seconds * sr)]
+    x = sosfilt(butter(2, 30, "high", fs=sr, output="sos"), sosfilt(butter(4, lowpass, fs=sr, output="sos"), x, axis=0), axis=0)
+    t = np.arange(len(x)) / sr
+    return x * (np.clip(t / .5, 0, 1) * np.clip((seconds - t) / 3.0, 0, 1))[:, None] * 10 ** (db / 20)

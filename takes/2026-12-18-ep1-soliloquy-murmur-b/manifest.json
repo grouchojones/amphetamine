@@ -1,0 +1,191 @@
+{
+  "run": "2026-12-18-ep1-soliloquy-murmur-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "26.72678",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2-SOL-N",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, a soliloquy, listening to the city, to himself; the last line said to nobody, under his breath, beaten, undramatic, the voice dropping and fading, a sigh more than a statement] <whisper>Can you hear it? [pause] Sirens. Can you hear them? [pause] Distant traffic. [pause] An argument, something about a dog. [laughs softly] Can you believe it? A dog! [pause] The sound of no rain falling. [pause] It's like a beating heart, the city at night.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T11:07:22.655238+00:00",
+      "file": "S2-SOL-N-t01.wav",
+      "sha256": "784456e749a229d2edad7b691308eb6f684f097c5af8a791ba38efe77d3ae5a8",
+      "input_bytes": 578,
+      "cost_usd_estimated": 0.0289,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2-SOL-N",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, a soliloquy, listening to the city, to himself; the last line said to nobody, under his breath, beaten, undramatic, the voice dropping and fading, a sigh more than a statement] <whisper>Can you hear it? [pause] Sirens. Can you hear them? [pause] Distant traffic. [pause] An argument, something about a dog. [laughs softly] Can you believe it? A dog! [pause] The sound of no rain falling. [pause] It's like a beating heart, the city at night.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T11:07:26.337868+00:00",
+      "file": "S2-SOL-N-t02.wav",
+      "sha256": "119927a997f07ba5a45baaa3f96e5514de1e534d9f705d13b680f15e35f337a2",
+      "input_bytes": 578,
+      "cost_usd_estimated": 0.0289,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2-SOL-N",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, a soliloquy, listening to the city, to himself; the last line said to nobody, under his breath, beaten, undramatic, the voice dropping and fading, a sigh more than a statement] <whisper>Can you hear it? [pause] Sirens. Can you hear them? [pause] Distant traffic. [pause] An argument, something about a dog. [laughs softly] Can you believe it? A dog! [pause] The sound of no rain falling. [pause] It's like a beating heart, the city at night.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T11:07:31.003196+00:00",
+      "file": "S2-SOL-N-t03.wav",
+      "sha256": "6bd2d6c07bbf88a249b51157bee1dfdec0406e12cb7fceb92e4504810fb4bf29",
+      "input_bytes": 578,
+      "cost_usd_estimated": 0.0289,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2-SOL-N",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, a soliloquy, listening to the city, to himself; the last line said to nobody, under his breath, beaten, undramatic, the voice dropping and fading, a sigh more than a statement] <whisper>Can you hear it? [pause] Sirens. Can you hear them? [pause] Distant traffic. [pause] An argument, something about a dog. [laughs softly] Can you believe it? A dog! [pause] The sound of no rain falling. [pause] It's like a beating heart, the city at night.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T11:07:34.801624+00:00",
+      "file": "S2-SOL-N-t04.wav",
+      "sha256": "10ec67d472c6252ab15a843f6027b8668087582129da9f8597bfc6befd9646bd",
+      "input_bytes": 578,
+      "cost_usd_estimated": 0.0289,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2-SOL-N",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a soft voiced murmur, not a full whisper, the low voice still there under the breath, intimate, defeated, plain, normal pace, a soliloquy, listening to the city, to himself; the last line said to nobody, under his breath, beaten, undramatic, the voice dropping and fading, a sigh more than a statement] <whisper>Can you hear it? [pause] Sirens. Can you hear them? [pause] Distant traffic. [pause] An argument, something about a dog. [laughs softly] Can you believe it? A dog! [pause] The sound of no rain falling. [pause] It's like a beating heart, the city at night.</whisper>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-18T11:07:39.499784+00:00",
+      "file": "S2-SOL-N-t05.wav",
+      "sha256": "25f0a20c86faf301edcecd6ea1881af0cd8b3e6231df86a8f86e306d8e653129",
+      "input_bytes": 578,
+      "cost_usd_estimated": 0.0289,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "26.72678",
+    "package_balance": 250000
+  }
+}

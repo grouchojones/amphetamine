@@ -1,0 +1,485 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-W2N-t01.wav": {
+      "duration": 5.6656875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "801ab2ce-b3a7-4e4e-9349-94b35e457b17",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "like"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we're"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "another"
+        },
+        {
+          "end": 1.76,
+          "start": 1.04,
+          "text": "world"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "Sometimes"
+        },
+        {
+          "end": 3.36,
+          "start": 3.2,
+          "text": "we're"
+        },
+        {
+          "end": 3.44,
+          "start": 3.36,
+          "text": "the"
+        },
+        {
+          "end": 3.92,
+          "start": 3.44,
+          "text": "last"
+        },
+        {
+          "end": 4.16,
+          "start": 3.92,
+          "text": "place"
+        },
+        {
+          "end": 4.56,
+          "start": 4.24,
+          "text": "open"
+        },
+        {
+          "end": 4.72,
+          "start": 4.56,
+          "text": "at"
+        },
+        {
+          "end": 5.28,
+          "start": 4.72,
+          "text": "night"
+        }
+      ],
+      "text": "It's like we're in another world. Sometimes we're the last place open at night."
+    },
+    "S2M-W2N-t02.wav": {
+      "duration": 5.340625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d34912c4-9300-4b50-9d6f-cc69602d52aa",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "like"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we're"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "another"
+        },
+        {
+          "end": 1.68,
+          "start": 1.04,
+          "text": "world"
+        },
+        {
+          "end": 3.04,
+          "start": 2.32,
+          "text": "Sometimes"
+        },
+        {
+          "end": 3.12,
+          "start": 3.04,
+          "text": "we're"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "the"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "last"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "place"
+        },
+        {
+          "end": 4.32,
+          "start": 4.0,
+          "text": "open"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "at"
+        },
+        {
+          "end": 4.96,
+          "start": 4.48,
+          "text": "night"
+        }
+      ],
+      "text": "It's like we're in another world. Sometimes we're the last place open at night."
+    },
+    "S2M-W2N-t03.wav": {
+      "duration": 5.6656875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "af1bbe4b-7228-439f-a632-d70fc79a8538",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "like"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we're"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "another"
+        },
+        {
+          "end": 1.76,
+          "start": 1.04,
+          "text": "world"
+        },
+        {
+          "end": 3.04,
+          "start": 2.4,
+          "text": "Sometimes"
+        },
+        {
+          "end": 3.2,
+          "start": 3.04,
+          "text": "we're"
+        },
+        {
+          "end": 3.2,
+          "start": 3.2,
+          "text": "the"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "last"
+        },
+        {
+          "end": 4.0,
+          "start": 3.68,
+          "text": "place"
+        },
+        {
+          "end": 4.4,
+          "start": 4.08,
+          "text": "open"
+        },
+        {
+          "end": 4.48,
+          "start": 4.4,
+          "text": "at"
+        },
+        {
+          "end": 5.04,
+          "start": 4.48,
+          "text": "night"
+        }
+      ],
+      "text": "It's like we're in another world. Sometimes we're the last place open at night."
+    },
+    "S2M-W2N-t04.wav": {
+      "duration": 5.1084375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "675c18ae-6dfc-4979-b536-b90104ff8ec6",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.16,
+          "text": "like"
+        },
+        {
+          "end": 0.64,
+          "start": 0.48,
+          "text": "we're"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "in"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "another"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "world"
+        },
+        {
+          "end": 2.72,
+          "start": 2.16,
+          "text": "Sometimes"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "we're"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "the"
+        },
+        {
+          "end": 3.44,
+          "start": 2.96,
+          "text": "last"
+        },
+        {
+          "end": 3.76,
+          "start": 3.44,
+          "text": "place"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "open"
+        },
+        {
+          "end": 4.24,
+          "start": 4.16,
+          "text": "at"
+        },
+        {
+          "end": 4.72,
+          "start": 4.24,
+          "text": "night"
+        }
+      ],
+      "text": "It's like we're in another world. Sometimes we're the last place open at night."
+    },
+    "S2M-W2N-t05.wav": {
+      "duration": 5.2013125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "27ff6456-a7d9-4548-8a40-f4bf87758b4a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.4,
+          "start": 0.24,
+          "text": "like"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "we're"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "in"
+        },
+        {
+          "end": 0.96,
+          "start": 0.64,
+          "text": "another"
+        },
+        {
+          "end": 1.52,
+          "start": 0.96,
+          "text": "world"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "Sometimes"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "we're"
+        },
+        {
+          "end": 3.04,
+          "start": 2.96,
+          "text": "the"
+        },
+        {
+          "end": 3.52,
+          "start": 3.04,
+          "text": "last"
+        },
+        {
+          "end": 3.84,
+          "start": 3.52,
+          "text": "place"
+        },
+        {
+          "end": 4.16,
+          "start": 3.84,
+          "text": "open"
+        },
+        {
+          "end": 4.24,
+          "start": 4.16,
+          "text": "at"
+        },
+        {
+          "end": 4.72,
+          "start": 4.24,
+          "text": "night"
+        }
+      ],
+      "text": "It's like we're in another world. Sometimes we're the last place open at night."
+    },
+    "S2M-W2N-t06.wav": {
+      "duration": 5.062,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "64b07a3e-ff56-4827-8d1d-7ed8f8982ec6",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "like"
+        },
+        {
+          "end": 0.4,
+          "start": 0.32,
+          "text": "we're"
+        },
+        {
+          "end": 0.48,
+          "start": 0.4,
+          "text": "in"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "another"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "world"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "Sometimes"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "we're"
+        },
+        {
+          "end": 2.8,
+          "start": 2.72,
+          "text": "the"
+        },
+        {
+          "end": 3.2,
+          "start": 2.8,
+          "text": "last"
+        },
+        {
+          "end": 3.44,
+          "start": 3.2,
+          "text": "place"
+        },
+        {
+          "end": 3.76,
+          "start": 3.44,
+          "text": "open"
+        },
+        {
+          "end": 3.92,
+          "start": 3.76,
+          "text": "at"
+        },
+        {
+          "end": 4.32,
+          "start": 3.92,
+          "text": "night"
+        }
+      ],
+      "text": "It's like we're in another world. Sometimes we're the last place open at night."
+    }
+  }
+}

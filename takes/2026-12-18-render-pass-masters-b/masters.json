@@ -1,0 +1,223 @@
+{
+ "decisions": {
+  "2026-12-18 rebuild": "director: revert all per-line gain; masters = originals + take 5 splice (E2) + credits gain-down + one gain to -16 LUFS / -1.0 dBTP. Nothing else touches the mix.",
+  "2026-12-18 E3/E4": "director: 'Leave E3 and E4 on gain alone - no limiter'. They stay at about -19.9 / -19.8 LUFS integrated, true peak -1.1 dBTP (the ceiling stops the gain).",
+  "2026-12-18 E2 city": "director: 'the city, at night' too dramatic -> murmured S2-SOL-M-t02 (pick 1); E2 rebuilt from close-e",
+  "2026-12-18 E3 injury": "director: 'i remember i have an injury' a touch too loud -> scene 2d cue level -1 dB; E3 rebuilt from master-p (master-o + that line)",
+  "2026-12-19 E5": "E5 first cut (takes/2026-12-19-e5-assembly-a): director chose the E2-E4 end (theme + credits). Credits gain measured on E5 (-5.7 dB); gain only, so -20.2 LUFS at the -1.0 dBTP ceiling, like E3/E4. Not yet heard by the director."
+ },
+ "tool": "takes/2026-12-18-render-pass-masters-b/build/masters.py",
+ "tool_sha256": "de0f627395708ef50b6734150210e6d44a4284b574220d75ae15e9fdf33039b6",
+ "targets": {
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -1.0
+ },
+ "episodes": {
+  "E1": {
+   "source": "takes/2026-12-05-promo-k/promo.wav",
+   "source_sha256": "7b3a54ac3125dac7a2697891715a1a6557b669124b8021bde453801833454573",
+   "out": "takes/2026-12-18-render-pass-masters-b/E1-master.wav",
+   "out_sha256": "2a41ae8bace3ee578e1952409073da19e5ab987c65cbe4aa7a5f67fcba841ae2",
+   "whole_gain_db": -1.8,
+   "peak_limited": false,
+   "check_max_abs_residual_lsb": 1.5,
+   "check_rms_residual_dbfs": -93.1,
+   "whole": {
+    "I": -16.0,
+    "LRA": 12.7,
+    "TP": -2.8
+   },
+   "dialogue-gated programme": {
+    "I": -14.5,
+    "LRA": 4.7,
+    "TP": -2.8
+   }
+  },
+  "E2": {
+   "source": "takes/2026-12-18-ep1-close-e/amphetamine-ep1-master.wav",
+   "source_sha256": "62c1bbed8d94d08668cea78c563486a0fe729364b48227977b6fa6f2c37905fa",
+   "credits_gain_db": -3.0,
+   "credits_gain_from_s": [
+    250.85,
+    251.35
+   ],
+   "out": "takes/2026-12-18-render-pass-masters-b/E2-master.wav",
+   "out_sha256": "0f06322d78a1dba70f33102a15342bcf101236fbeff5db27dcb9299d24584a06",
+   "whole_gain_db": 0.8,
+   "peak_limited": false,
+   "check_max_abs_residual_lsb": 1.5,
+   "check_rms_residual_dbfs": -93.0,
+   "whole": {
+    "I": -16.0,
+    "LRA": 15.5,
+    "TP": -2.0
+   },
+   "programme 0-251.10": {
+    "I": -15.6,
+    "LRA": 15.8,
+    "TP": -2.0
+   },
+   "credits 254.10-end": {
+    "I": -18.1,
+    "LRA": 9.3,
+    "TP": -3.3
+   },
+   "dialogue-gated programme": {
+    "I": -14.7,
+    "LRA": 11.7,
+    "TP": -2.0
+   },
+   "credits voice lines (music under)": {
+    "I": -14.8,
+    "LRA": 3.4,
+    "TP": -3.3
+   },
+   "credits_voice_minus_dialogue_lu": -0.1,
+   "splice_vs_close_c": {
+    "same_length": true,
+    "differs_s": [
+     [
+      218.954,
+      223.054
+     ],
+     [
+      241.296,
+      245.049
+     ]
+    ],
+    "samples_differing": 322187
+   }
+  },
+  "E3": {
+   "source": "takes/2026-12-18-ep2-master-p/amphetamine-ep2-master.wav",
+   "source_sha256": "4ccffbf9ae6121a3ea769f0b7fb2f8392ffad263bfe20fb60fc4fbb6bcc69ac0",
+   "credits_gain_db": -5.7,
+   "credits_gain_from_s": [
+    163.93,
+    164.43
+   ],
+   "splice_vs_master_o": {
+    "source_changed_span_s": [
+     138.589,
+     141.172
+    ],
+    "line": "I remember I have an injury.",
+    "db": -1.0
+   },
+   "out": "takes/2026-12-18-render-pass-masters-b/E3-master.wav",
+   "out_sha256": "2be5fd67f46c770718e0c76f75a4d9404cf3dc7effab04602267fdf261410893",
+   "whole_gain_db": 0.85,
+   "peak_limited": true,
+   "check_max_abs_residual_lsb": 1.498,
+   "check_rms_residual_dbfs": -93.0,
+   "whole": {
+    "I": -19.9,
+    "LRA": 8.4,
+    "TP": -1.1
+   },
+   "programme 0-164.18": {
+    "I": -19.5,
+    "LRA": 6.8,
+    "TP": -1.1
+   },
+   "credits 167.18-end": {
+    "I": -21.8,
+    "LRA": 9.9,
+    "TP": -7.0
+   },
+   "dialogue-gated programme": {
+    "I": -18.5,
+    "LRA": 5.3,
+    "TP": -1.1
+   },
+   "credits voice lines (music under)": {
+    "I": -18.5,
+    "LRA": 3.2,
+    "TP": -7.0
+   },
+   "credits_voice_minus_dialogue_lu": 0.0
+  },
+  "E4": {
+   "source": "takes/2026-12-17-e4-master-j/amphetamine-e4-master.wav",
+   "source_sha256": "1ac91ee2a7083b8e81fbb18428d23679ea4a2ddf05b965a8c648567d29b2839c",
+   "credits_gain_db": -5.9,
+   "credits_gain_from_s": [
+    338.94,
+    339.44
+   ],
+   "out": "takes/2026-12-18-render-pass-masters-b/E4-master.wav",
+   "out_sha256": "2b29747aec2e318109f0462e0143928767d4a2d810609fd2b12fb25079df117e",
+   "whole_gain_db": 0.75,
+   "peak_limited": true,
+   "check_max_abs_residual_lsb": 1.498,
+   "check_rms_residual_dbfs": -92.9,
+   "whole": {
+    "I": -19.8,
+    "LRA": 8.9,
+    "TP": -1.1
+   },
+   "programme 0-339.19": {
+    "I": -19.6,
+    "LRA": 8.2,
+    "TP": -1.1
+   },
+   "credits 342.19-end": {
+    "I": -22.1,
+    "LRA": 9.9,
+    "TP": -7.3
+   },
+   "dialogue-gated programme": {
+    "I": -18.9,
+    "LRA": 5.8,
+    "TP": -1.1
+   },
+   "credits voice lines (music under)": {
+    "I": -18.9,
+    "LRA": 4.2,
+    "TP": -7.3
+   },
+   "credits_voice_minus_dialogue_lu": 0.0
+  },
+  "E5": {
+   "source": "takes/2026-12-20-e5-assembly-k/e5-assembly.wav",
+   "source_sha256": "ae4eb31872e7cd80381a525f555bedf79e87b49df32b696129aeca80205d0fac",
+   "credits_gain_db": -5.7,
+   "credits_gain_from_s": [
+    507.29,
+    507.79
+   ],
+   "out": "takes/2026-12-18-render-pass-masters-b/E5-master.wav",
+   "out_sha256": "82f08b4ede206d6ae026a7f76e8d42d771e4dba84272072a530cbf577b020f71",
+   "whole_gain_db": 1.25,
+   "peak_limited": true,
+   "check_max_abs_residual_lsb": 1.5,
+   "check_rms_residual_dbfs": -92.8,
+   "whole": {
+    "I": -20.2,
+    "LRA": 12.0,
+    "TP": -1.0
+   },
+   "programme 0-507.54": {
+    "I": -20.0,
+    "LRA": 12.1,
+    "TP": -1.0
+   },
+   "credits 510.54-end": {
+    "I": -22.7,
+    "LRA": 9.9,
+    "TP": -8.0
+   },
+   "dialogue-gated programme": {
+    "I": -19.7,
+    "LRA": 9.7,
+    "TP": -1.0
+   },
+   "credits voice lines (music under)": {
+    "I": -19.6,
+    "LRA": 4.2,
+    "TP": -8.0
+   },
+   "credits_voice_minus_dialogue_lu": 0.1
+  }
+ }
+}

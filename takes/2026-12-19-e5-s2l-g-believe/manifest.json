@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-19-e5-s2l-g-believe",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "26.17453",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:25.226852+00:00",
+      "file": "S2L-07B-t01.wav",
+      "sha256": "f183c91c4b5e187491529fc142bb27a7330e1fe7d44a554a3a610f6108db4a34",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:26.156616+00:00",
+      "file": "S2L-07B-t02.wav",
+      "sha256": "90ebecbb488beed4dfdbf059df8d06b5e07b0e93672f823d312c41a94715d5af",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:27.177430+00:00",
+      "file": "S2L-07B-t03.wav",
+      "sha256": "6e4fd5305a5c244718d70ea9783d3e3c19fc0d0ac2c8517664c2afedc49eb412",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:27.921582+00:00",
+      "file": "S2L-07B-t04.wav",
+      "sha256": "c90fa9ce825ed81d7fa5de3931408b93167edcaa766620debc7354f414042e3d",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:29.615591+00:00",
+      "file": "S2L-07B-t05.wav",
+      "sha256": "b0a2cd6d145dd007dcaee5ecbf0c7e59e8a6d1faa2ab1b78490ec5d634948d74",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:30.495202+00:00",
+      "file": "S2L-07B-t06.wav",
+      "sha256": "48bda59d67784636987c8638cf54d08016315f709aa3015226acec2ee713c280",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:31.446963+00:00",
+      "file": "S2L-07B-t07.wav",
+      "sha256": "58afa100144d17e693114b0ea2280ec030fc1e82c1691b822beb5e36f1127ad4",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2L-07B",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, soft, downbeat, not challenging, wondering, seeing the abyss, half voice and half breath, unhurried] <soft>Is that what you believe? God lived and died?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:32.271332+00:00",
+      "file": "S2L-07B-t08.wav",
+      "sha256": "f2d22dc0c57becb662f02c182e03e8cbaf36ba614649e5f4e93fb2f517c19248",
+      "input_bytes": 202,
+      "cost_usd_estimated": 0.0101,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "26.17453",
+    "package_balance": 250000
+  }
+}

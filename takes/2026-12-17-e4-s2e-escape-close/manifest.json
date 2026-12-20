@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2e-escape-close",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.47108",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:08.778122+00:00",
+      "file": "S2E-0506C-t01.wav",
+      "sha256": "dd9470a9cada9ee010a21c1a1bfdc9ae4d434361307e5a816fe0f6de3fc7e287",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:09.982970+00:00",
+      "file": "S2E-0506C-t02.wav",
+      "sha256": "b9386517ce3246ebd31bfdb78468b87798935bb7bc5b06c1ed5617a112bdf03d",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:11.259954+00:00",
+      "file": "S2E-0506C-t03.wav",
+      "sha256": "452103b19d1f9aec52e599b1df9042ad571177538c3bbe0eef3863de39de537e",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:12.212883+00:00",
+      "file": "S2E-0506C-t04.wav",
+      "sha256": "a273d20b71f498fd23dffb953f00bd9b17823677ada0baaa9300cec2edbc68b2",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:14.193475+00:00",
+      "file": "S2E-0506C-t05.wav",
+      "sha256": "da3fecf9488fa52a283ffe103af41c16154286cc71f9e527b43e6b6d1047466f",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:15.319291+00:00",
+      "file": "S2E-0506C-t06.wav",
+      "sha256": "65917f265a82a5923b934cb9c3873fb2573357d5e75e7e78adf20cb36812f303",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:16.712891+00:00",
+      "file": "S2E-0506C-t07.wav",
+      "sha256": "bc8136d5f13c9a32606a7b98a4f8b49a0f165c1fffa183f8ed93a9768342f996",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2E-0506C",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low murmur, close and intimate, defeated, plain, normal pace, more voice than breath, a genuine question, gently curious, then a quiet afterthought, just as close] <soft>Is that so bad?</soft> [pause] <soft>To escape from reality?</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T07:13:18.259059+00:00",
+      "file": "S2E-0506C-t08.wav",
+      "sha256": "26057596841cd9102033740356ff1ebf6298988ac420d29451f897051f590b7b",
+      "input_bytes": 240,
+      "cost_usd_estimated": 0.012,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.47108",
+    "package_balance": 250000
+  }
+}

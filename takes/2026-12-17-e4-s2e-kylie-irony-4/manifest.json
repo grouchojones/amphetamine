@@ -1,0 +1,396 @@
+{
+  "run": "2026-12-17-e4-s2e-kylie-irony-4",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "6400fa990f1a4d0c8227f686f136c815b2248b1fe4c7a90035264d772d3ff935",
+  "sfx_sha256": "feddb19885a3d44563b52e402f02962905d6bcf9e6490590f3ab6251fa773edd",
+  "cues_file": "takes/2026-12-17-e4-kylie-audition-d/2e-cues-4.json",
+  "cues": {
+    "_source": "Scene 2e (not really here / Banquo), script/Amphetamine v4.txt [TAKE] 'The GHOST examines his own hand' to the [TAKE] before 'So Sherlock, why's he not a ghost?'. Man and Woman from a Man+Woman exchange (s2e-x t01, the only take with every line in the right voice; every Man line clearly himself); Woman a step more wistful than 2d; Man cocky, his 'Who would you be...' the mask slipping (engineer's suggestion). Ghost single-voice in his whisper, nearest S2-06; his two questions only from takes that rise. Liquid pace as 2d (0.65 s gaps). Tail 3.5 s holds the script's Pause. The Man's three turns: a beat (0.8 s) before the sincere 'Who would you be...', then 'Tony fucking Blair?' close behind (0.3 s). Engineer, before the director's first listen: 'Darling, please shut up' came out annoyed in the exchange (the transcriber's tag), against her arc; single-voice W2ES-t06 (weary, wistful, fond: lowest, flattest, darkest of 8), 1.5 dB under. 2026-12-03, director on mix-b: a real ghostly 'straaaange' (single-voice MSTR-t06 from a 'long wailing vowel of a cartoon ghost' direction with the vowel spelled out: the word held 3.7 s; the slow tag and plain spelling gave 1.1-1.7 s); a self-satisfied chuckle after it (MCA-t01, the amused batch); her 'Humph' as the sound, not the word (WHM-t04: '[a short sceptical grunt through the nose, mouth closed] Hmph.', a 0.1 s nasal scoff, 2 dB under the word it replaces). Director on mix-c: 'strange' split in two and a bit too long: the take's 0.7 s gap closed and the held vowel shortened (pipeline/join_cut.py: keep 0-2.00 s and 3.46 s-end, 0.15 s crossfade), the word now 2.2 s unbroken against 3.7 s. E4 take b notes (2026-12-17): a beat less before 'So Sherlock' (2e tail 3.0161). E4 (2026-12-17), director: 'make it less like a yodel... a smooth straaaange... natural': S2E-STRA-t01. E4 (2026-12-17), director: 'a discontinuity between Is that so bad? and To escape from reality? not the same voice' -> both as one take in his plain recipe, S2E-0506-t08 (its own 1.4 s pause), level -21.7 (between the two old lines'). Director: 'the reality line is a bit too soft... louder and closer, like that doesn't follow': 'To escape from reality?' +0.7 dB in takes/2026-12-17-e4-s2e-escape-edit; row level -21.1 keeps 'Is that so bad?' where it was. (Withdrawn: the +0.7 dB edit. Measured in take e, 'To escape from reality?' is already as loud as 'I don't think that follows.' (-22.4 vs -23.4 LUFS) but 3 dB breathier (4-8 kHz): 'closer' is more voice, not level.) Director's pick from escape-b: S2E-0506C-t08 ('more voice than breath', second line 'just as close'), level -21.7. Director's pick (escape-close audition 3): S2E-0506W-t06.wav at -20.7. Director: '3 but just one notch quieter' -> -21.7. Director (2026-12-17, 'i'll take that', E4 now): 'Gordon fucking Brown?' S2E-GFB-t05.wav in place of 'Tony fucking Blair?'. Audition: ironic 'Kylie fucking Minogue?' S2E-KFM4-t04.wav.",
+    "lead": 1.5,
+    "tail": 3.0161,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2e-w01/S2E-01-t02.wav",
+        0.65,
+        -20.7
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "W",
+            0,
+            1.62
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "M",
+            2.04,
+            3.86
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "W",
+            0.02,
+            2.3,
+            {
+              "file": "takes/2026-12-03-s2e-woman-darling/W2ES-t06.wav",
+              "match": [
+                3.8,
+                6.02
+              ],
+              "offset_db": -1.5
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "M",
+            0.03,
+            3.32,
+            {
+              "file": "takes/2026-12-17-e4-s2e-strange-long/S2E-STRA-t01.wav",
+              "match": [
+                6.36,
+                9.54
+              ],
+              "offset_db": 0
+            }
+          ]
+        ],
+        0.2
+      ],
+      [
+        "M",
+        "takes/2026-12-02-s2a-man-chuckle-amused/MCA-t01.wav",
+        0.65,
+        -25.5
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "W",
+            9.8,
+            13.54
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-17-e4-s2e-escape-whisper/S2E-0506W-t06.wav",
+        0.65,
+        -21.7
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "M",
+            13.72,
+            28.9
+          ]
+        ],
+        0.8
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "M",
+            29.08,
+            32.02
+          ]
+        ],
+        0.3
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "M",
+            0,
+            2.04,
+            {
+              "file": "takes/2026-12-17-e4-s2e-kylie-irony/S2E-KFM4-t04.wav",
+              "match": [
+                32.44,
+                34.02
+              ]
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "W",
+            34.84,
+            36.5
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "M",
+            36.84,
+            38.58
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2e-x/X-t01.wav",
+        [
+          [
+            "W",
+            0.03,
+            0.36,
+            {
+              "file": "takes/2026-12-03-s2e-woman-hmph-b/WHM-t04.wav",
+              "match": [
+                38.84,
+                39.7
+              ],
+              "offset_db": -2.0
+            }
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-03-s2e-w01/S2E-01-t02.wav",
+        "distance": 2.18,
+        "end_rise_st": -0.5,
+        "level": -20.7,
+        "candidates": 16
+      },
+      "05": {
+        "file": "takes/2026-12-03-s2e-n05/S2E-05-t04.wav",
+        "distance": 7.91,
+        "end_rise_st": 2.0,
+        "level": -21.6,
+        "candidates": 1
+      },
+      "06": {
+        "file": "takes/2026-12-03-s2e-w06b/S2E-06-t04.wav",
+        "distance": 3.01,
+        "end_rise_st": 2.0,
+        "level": -21.8,
+        "candidates": 13
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2e-w01/S2E-01-t02.wav",
+      "sha256": "e7724cde1ff202429f91b81537dcb3336397cd6bad6a9f142168cb70f29a0c49",
+      "at_s": 1.5
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        0,
+        1.62
+      ],
+      "at_s": 4.73
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        2.04,
+        3.86
+      ],
+      "at_s": 7.0
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-woman-darling/W2ES-t06.wav",
+      "sha256": "9eb163b6f670805eea40ce75ed52bf570f30bde7192ea77a28ba82f4edfa5fea",
+      "span_s": [
+        0.02,
+        2.3
+      ],
+      "at_s": 9.47,
+      "match": [
+        3.8,
+        6.02
+      ],
+      "offset_db": -1.5
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-17-e4-s2e-strange-long/S2E-STRA-t01.wav",
+      "sha256": "aafd60c0b5c8d8bc5cd0bad61efc11b8743eb1d86b5197719eae8cdbaaec940b",
+      "span_s": [
+        0.03,
+        3.32
+      ],
+      "at_s": 12.4,
+      "match": [
+        6.36,
+        9.54
+      ],
+      "offset_db": 0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-02-s2a-man-chuckle-amused/MCA-t01.wav",
+      "sha256": "b7af70579ee38df6e18276adf3554ea0a4d604f987e21747a4289cbae855b713",
+      "at_s": 15.89
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        9.8,
+        13.54
+      ],
+      "at_s": 17.85
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-17-e4-s2e-escape-whisper/S2E-0506W-t06.wav",
+      "sha256": "ad987bebc7493bdd7bea3851a69c9e42d5c25b0b7edf6fe18772ac56683b1329",
+      "at_s": 22.29
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        13.72,
+        28.9
+      ],
+      "at_s": 27.0
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        29.08,
+        32.02
+      ],
+      "at_s": 42.98
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-17-e4-s2e-kylie-irony/S2E-KFM4-t04.wav",
+      "sha256": "1a0615b54407fd4c516674ef78f4a975b62ddd620dabe896f09afed589cc5ba4",
+      "span_s": [
+        0,
+        2.04
+      ],
+      "at_s": 46.22,
+      "match": [
+        32.44,
+        34.02
+      ]
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        34.84,
+        36.5
+      ],
+      "at_s": 48.91
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2e-x/X-t01.wav",
+      "sha256": "036a8382058942a49db79624c1001df3355bfd9726a4bf58c93aaa693d5a7281",
+      "span_s": [
+        36.84,
+        38.58
+      ],
+      "at_s": 51.22
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2e-woman-hmph-b/WHM-t04.wav",
+      "sha256": "0c880df56992ae9a077ec275d8ac78e0a2742f5faa265d31fc7963f8baab1260",
+      "span_s": [
+        0.03,
+        0.36
+      ],
+      "at_s": 53.61,
+      "match": [
+        38.84,
+        39.7
+      ],
+      "offset_db": -2.0
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.0,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

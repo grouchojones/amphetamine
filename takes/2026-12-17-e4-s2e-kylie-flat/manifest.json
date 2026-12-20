@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-17-e4-s2e-kylie-flat",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "27.05708",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:44.895974+00:00",
+      "file": "S2E-KFM3-t01.wav",
+      "sha256": "ef3b2234931887cf98cb9418fb8ebdc7d9aa938c0487b51f20dcbafd42f6cfeb",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:45.542468+00:00",
+      "file": "S2E-KFM3-t02.wav",
+      "sha256": "412ff243dd9494f80437601688ac765c5feb9a9b009b570626f300cdff56b930",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:46.188717+00:00",
+      "file": "S2E-KFM3-t03.wav",
+      "sha256": "365f867cc2d9f31d893cdafb321e31e1474b43d9505ece66ae8f27b4fe6fa129",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:47.810893+00:00",
+      "file": "S2E-KFM3-t04.wav",
+      "sha256": "a5a74b02277e6bee17b6a743bc13b58e8117528ac72fa622113c5ece49453ef1",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:48.327719+00:00",
+      "file": "S2E-KFM3-t05.wav",
+      "sha256": "8efe1d3f73f2eb88061fee40059f3fabfc614c2aaec9731ea6a1bb2876462cd7",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:48.878233+00:00",
+      "file": "S2E-KFM3-t06.wav",
+      "sha256": "e6d2b0d706e3ff14d4150174cc2bdaec1bb894f2450e81c0aa46bad2608f7cbe",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:49.517769+00:00",
+      "file": "S2E-KFM3-t07.wav",
+      "sha256": "9e0d864f0d6ba3a2554e936ff63599ecd12fd216bffcb7ec6159622097ddc847",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2E-KFM3",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, deadpan, quiet, half to himself, rhetorical, not a question, the pitch falling at the end, existential, a little shrug in it] Kylie fucking Minogue.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-17T08:02:50.213156+00:00",
+      "file": "S2E-KFM3-t08.wav",
+      "sha256": "e511a6ed5bde620efd0124324ced81b525ea26a2214c2fd43f4377853a3c65f1",
+      "input_bytes": 154,
+      "cost_usd_estimated": 0.0077,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "27.05708",
+    "package_balance": 250000
+  }
+}

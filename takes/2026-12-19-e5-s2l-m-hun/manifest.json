@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-19-e5-s2l-m-hun",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "25.44123",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:28:48.329190+00:00",
+      "file": "MFN-HUN-t01.wav",
+      "sha256": "4240f8f7421ddc980dcf6fbeb23b1d959b5c63cf50bda6992b2d4b11b6e0c93a",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:28:51.462681+00:00",
+      "file": "MFN-HUN-t02.wav",
+      "sha256": "8daf226d80d5533dd3a16ad9efc92061c02b9a98b4c30969739dc322f95c3745",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:28:53.062017+00:00",
+      "file": "MFN-HUN-t03.wav",
+      "sha256": "b2593d1c49bb636d25978165e994a5d8a58519e9c2f7b542b0a550d80ab5067d",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:28:54.849954+00:00",
+      "file": "MFN-HUN-t04.wav",
+      "sha256": "331f72adeb0d573fbd13aa829081f71c6c40c1e478a2031285af727486f007e4",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:28:56.768487+00:00",
+      "file": "MFN-HUN-t05.wav",
+      "sha256": "634080c28153ddc969f4a009d088a39f47f1ef2dff8f7b029d7b90bc30d9c70a",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:28:59.031397+00:00",
+      "file": "MFN-HUN-t06.wav",
+      "sha256": "c130a201da1192b774f40c4d0e46430fc4b50750f1c821ed3bbd94bdf72c08ca",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:29:01.123137+00:00",
+      "file": "MFN-HUN-t07.wav",
+      "sha256": "6febb0ffbdd5d977f670c7658bf645a8bb4c9ef09fc8bcb3c21a6de6356bba84",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "MFN-HUN",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[chatty, cheeky, pleased with himself] [laughs] Friedrich Nietzsche. A sadly underrated race, the Hun. More than just Hitler and beer.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T15:29:04.225639+00:00",
+      "file": "MFN-HUN-t08.wav",
+      "sha256": "1a93f9fdd530a04fac0bc1d19ff31ec631dada9c9b233399c5d0b5c12e82d1fd",
+      "input_bytes": 134,
+      "cost_usd_estimated": 0.0067,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "25.44123",
+    "package_balance": 250000
+  }
+}

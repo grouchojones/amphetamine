@@ -1,0 +1,14 @@
+Render pass, final (gain only). ffmpeg ebur128=peak=true; raw summaries in raw/<ep>-after.txt. Before: takes/2026-12-17-render-pass-audit/audit-raw.txt.
+
+ep | whole-file gain | credits gain | whole I / LRA / TP | dialogue-gated I | credits voice - dialogue | residual vs original x gain (max LSB, rms dBFS)
+E1 | -1.80 dB | - | -16.0 / 12.7 / -2.8 | -14.5 | - | 1.5, -93.1
+E2 | +0.80 dB | -3.0 | -16.0 / 15.5 / -2.0 | -14.7 | -0.1 | 1.5, -93.0
+E3 | +0.85 dB | -5.7 | -19.9 / 8.4 / -1.1 | -18.5 | 0.0 | 1.498, -93.0
+E4 | +0.75 dB | -5.9 | -19.8 / 8.9 / -1.1 | -18.9 | 0.0 | 1.498, -92.9
+E5 | +1.15 dB | -5.7 | -20.2 / 11.0 / -1.1 | -19.8 | 0.1 | 1.5, -92.8   (first cut, not yet heard)
+
+E2 source close-e = close-c + two splices; differs from close-c only at [[218.954, 223.054], [241.296, 245.049]] s (the murmured 'city at night'; the closing line).
+E3 source master-p = master-o + 'I remember I have an injury.' 1 dB down (scene 2d cue level); differs from master-o only at 2:18.6-2:21.2.
+E3 and E4 stop short of -16 at the -1.0 dBTP ceiling; no limiter, by the director's decision.
+No per-line gain anywhere. The per-line Ghost measurements (takes/2026-12-17-render-pass-regain/per-line.txt) are a report only; its WAVs and takes/2026-12-18-render-pass-masters/ are superseded.
+Decisions: {"2026-12-18 rebuild": "director: revert all per-line gain; masters = originals + take 5 splice (E2) + credits gain-down + one gain to -16 LUFS / -1.0 dBTP. Nothing else touches the mix.", "2026-12-18 E3/E4": "director: 'Leave E3 and E4 on gain alone - no limiter'. They stay at about -19.9 / -19.8 LUFS integrated, true peak -1.1 dBTP (the ceiling stops the gain).", "2026-12-18 E2 city": "director: 'the city, at night' too dramatic -> murmured S2-SOL-M-t02 (pick 1); E2 rebuilt from close-e", "2026-12-18 E3 injury": "director: 'i remember i have an injury' a touch too loud -> scene 2d cue level -1 dB; E3 rebuilt from master-p (master-o + that line)", "2026-12-19 E5": "E5 first cut (takes/2026-12-19-e5-assembly-a): director chose the E2-E4 end (theme + credits). Credits gain measured on E5 (-5.7 dB); gain only, so -20.2 LUFS at the -1.0 dBTP ceiling, like E3/E4. Not yet heard by the director."}

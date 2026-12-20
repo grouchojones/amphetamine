@@ -1,0 +1,226 @@
+{
+  "run": "2026-12-19-e5-s2n-w-nothing",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "26.17453",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-W-NOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, soft, resigned, to herself, intimate, no lift] <soft>Maybe there is nothing? [pause] How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:16:59.085939+00:00",
+      "file": "S2N-W-NOTH-t01.wav",
+      "sha256": "ff91367604445ad04b4d1ae0f27d9a9e96abb1260854ecd5be04c093a7a47430",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.009,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-W-NOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, soft, resigned, to herself, intimate, no lift] <soft>Maybe there is nothing? [pause] How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:17:00.403697+00:00",
+      "file": "S2N-W-NOTH-t02.wav",
+      "sha256": "e0ad551af984400631e14129bd1a1134e552b7789cc936a6c0e862362ecfe932",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.009,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-W-NOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, soft, resigned, to herself, intimate, no lift] <soft>Maybe there is nothing? [pause] How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:17:01.724169+00:00",
+      "file": "S2N-W-NOTH-t03.wav",
+      "sha256": "40e6d7e8304419f3f56452b642a8c92fe0c2e58719f959b9ec32cbbff3e6ccf3",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.009,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-W-NOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, soft, resigned, to herself, intimate, no lift] <soft>Maybe there is nothing? [pause] How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:17:02.995052+00:00",
+      "file": "S2N-W-NOTH-t04.wav",
+      "sha256": "3f0d4497d319053ea7674c390abbd47260e0f58a675e4764583e42973b5b1944",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.009,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-W-NOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, soft, resigned, to herself, intimate, no lift] <soft>Maybe there is nothing? [pause] How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:17:04.739752+00:00",
+      "file": "S2N-W-NOTH-t05.wav",
+      "sha256": "9569d27a062c7398cec1b0db20666f5ad141f4a61aa995c19c862da1537d7c75",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.009,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-W-NOTH",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[almost a whisper, breathy, very quiet, soft, resigned, to herself, intimate, no lift] <soft>Maybe there is nothing? [pause] How can we have enlightenment without suffering?</soft>",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-19T14:17:05.950523+00:00",
+      "file": "S2N-W-NOTH-t06.wav",
+      "sha256": "9c98ff05ced3da244fe7b1c2e2dc53bed125d0575d7c56a0182bb311399b9dbc",
+      "input_bytes": 180,
+      "cost_usd_estimated": 0.009,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "26.17453",
+    "package_balance": 250000
+  }
+}
