@@ -1,0 +1,156 @@
+{
+  "run": "2026-12-20-s2m-w-magpie-resigned",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "24.48123",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W-MAGR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, weary, a long low sigh of an 'ohhh', falling, not surprised, not bright, her normal speaking voice at a normal distance, not breathy, understated] Ohhh... the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:29:45.230927+00:00",
+      "file": "S2M-W-MAGR-t01.wav",
+      "sha256": "2ff2804ac396020112c35c9848db29816da67f6e034e72a22696691f353406fa",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W-MAGR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, weary, a long low sigh of an 'ohhh', falling, not surprised, not bright, her normal speaking voice at a normal distance, not breathy, understated] Ohhh... the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:29:46.573920+00:00",
+      "file": "S2M-W-MAGR-t02.wav",
+      "sha256": "476ffbc9e017225d7b3629117f05de8058054290a00798c8272a467206f8e2f6",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W-MAGR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, weary, a long low sigh of an 'ohhh', falling, not surprised, not bright, her normal speaking voice at a normal distance, not breathy, understated] Ohhh... the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:29:47.592298+00:00",
+      "file": "S2M-W-MAGR-t03.wav",
+      "sha256": "009d2f871d79b5dd0c98215f5cc6cc28e63e19b75a13660ce83a359affda1031",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W-MAGR",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[resigned, weary, a long low sigh of an 'ohhh', falling, not surprised, not bright, her normal speaking voice at a normal distance, not breathy, understated] Ohhh... the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:29:48.636404+00:00",
+      "file": "S2M-W-MAGR-t04.wav",
+      "sha256": "c769cc84e42bea1f2a661f925d2b04e545cd133b4338d24735a1f58eb80ae6bf",
+      "input_bytes": 184,
+      "cost_usd_estimated": 0.0092,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "24.48123",
+    "package_balance": 250000
+  }
+}

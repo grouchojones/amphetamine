@@ -1,0 +1,243 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-W-MAG-t01.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "248d1020-ce23-4fd9-83ca-1e999357c66e",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "the"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "magpie"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W-MAG-t02.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "e6398a0c-ff9d-4049-9fed-e804bf007937",
+      "segments": [
+        {
+          "end": 0.48,
+          "start": 0.08,
+          "text": "Oh"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "magpie"
+        },
+        {
+          "end": 1.68,
+          "start": 1.04,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W-MAG-t03.wav": {
+      "duration": 1.9969375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "cde92c43-eb12-4bb5-82cb-553653b19253",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "Oh"
+        },
+        {
+          "end": 0.56,
+          "start": 0.48,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "magpie"
+        },
+        {
+          "end": 1.6,
+          "start": 1.04,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W-MAG-t04.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f2fba313-b2cb-4fc9-ad26-588c14e9e018",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.8,
+          "start": 0.72,
+          "text": "the"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "magpie"
+        },
+        {
+          "end": 1.92,
+          "start": 1.28,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W-MAG-t05.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ad8fe7cd-8330-4f6b-b91e-34df1beb4959",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "the"
+        },
+        {
+          "end": 1.04,
+          "start": 0.64,
+          "text": "magpie"
+        },
+        {
+          "end": 1.68,
+          "start": 1.04,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W-MAG-t06.wav": {
+      "duration": 2.0898125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d5e2c2d2-548f-49bd-b5cb-34e3843c5435",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "Oh"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "the"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "magpie"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W-MAG-t07.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "655f03f4-a541-45d3-8eec-f4935337723c",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "Oh"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "the"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "magpie"
+        },
+        {
+          "end": 1.92,
+          "start": 1.2,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    },
+    "S2M-W-MAG-t08.wav": {
+      "duration": 2.2755625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "8bf6c48a-5cfa-4751-bbfe-a35d4259dc41",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "Oh"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "the"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "magpie"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "swoops"
+        }
+      ],
+      "text": "Oh, the magpie swoops."
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-20-s2m-w-magpie",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "24.66333",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:02.507889+00:00",
+      "file": "S2M-W-MAG-t01.wav",
+      "sha256": "0d5b506f0dee3ab3a9d7f39d2cd1e70093b0f925b823eedb96409b9dbaa7aeab",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:03.247647+00:00",
+      "file": "S2M-W-MAG-t02.wav",
+      "sha256": "6a4e7841e4e32809cd6579091330767d7cdfcc344118fcc2fe02b9d902f25c0b",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:03.934405+00:00",
+      "file": "S2M-W-MAG-t03.wav",
+      "sha256": "f6f6e4da451c56ee836d74a0418ac4e275453a1a329289d6f5c7cee7107ff53d",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:04.560642+00:00",
+      "file": "S2M-W-MAG-t04.wav",
+      "sha256": "ac05a860901f27105a3178e03ea840d7aff6fb2d8ae3961fe30b4733dce87469",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:05.207606+00:00",
+      "file": "S2M-W-MAG-t05.wav",
+      "sha256": "b7633bf3f2cab5c0fcc13ac709a38ef5f23e250baecfd39a0f6fb77a9cc212a4",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:05.828014+00:00",
+      "file": "S2M-W-MAG-t06.wav",
+      "sha256": "3e927f9d4476ec49d532ba3573669e8a86b06a4087de8f4033736bf61f470389",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:06.489151+00:00",
+      "file": "S2M-W-MAG-t07.wav",
+      "sha256": "fc01e2ccc6e8253f43e241c5a187fdf269d11fd954533eeccdd36aa3d88bede1",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2M-W-MAG",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[plain, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, understated, matter-of-fact, a quiet observation, not acted] Oh, the magpie swoops.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:17:07.218033+00:00",
+      "file": "S2M-W-MAG-t08.wav",
+      "sha256": "f5da279a635536f370b15b8fad4d2c0e5cbaeb1cdf2cecb39ad2cbc0b2e039b8",
+      "input_bytes": 183,
+      "cost_usd_estimated": 0.00915,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "24.66333",
+    "package_balance": 250000
+  }
+}

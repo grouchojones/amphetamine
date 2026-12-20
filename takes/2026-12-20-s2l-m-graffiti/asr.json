@@ -1,0 +1,453 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2L-GRAF-t01.wav": {
+      "duration": 4.8298125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9e926509-c2a4-443c-80b2-994bc216fdd3",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "God"
+        },
+        {
+          "end": 0.56,
+          "start": 0.4,
+          "text": "is"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "dead"
+        },
+        {
+          "end": 1.68,
+          "start": 1.12,
+          "text": "signed"
+        },
+        {
+          "end": 2.16,
+          "start": 1.68,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 3.04,
+          "start": 2.48,
+          "text": "Nietzsche's"
+        },
+        {
+          "end": 3.52,
+          "start": 3.04,
+          "text": "dead"
+        },
+        {
+          "end": 4.08,
+          "start": 3.52,
+          "text": "signed"
+        },
+        {
+          "end": 4.48,
+          "start": 4.08,
+          "text": "God"
+        }
+      ],
+      "text": "[imitate other people's voice] \"God is dead, signed Nietzsche. Nietzsche's dead, signed God.\""
+    },
+    "S2L-GRAF-t02.wav": {
+      "duration": 4.5046875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2d0ebf66-7bf0-44ae-8478-ee129be4b05d",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "God"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.88,
+          "start": 0.48,
+          "text": "dead"
+        },
+        {
+          "end": 1.36,
+          "start": 0.96,
+          "text": "Signed"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 2.56,
+          "start": 2.24,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "is"
+        },
+        {
+          "end": 3.12,
+          "start": 2.72,
+          "text": "dead"
+        },
+        {
+          "end": 4.16,
+          "start": 3.2,
+          "text": "Signed"
+        },
+        {
+          "end": 4.16,
+          "start": 4.16,
+          "text": "God"
+        }
+      ],
+      "text": "[imitate the sound of the machine] \"God is dead.\" Signed, Nietzsche. \"Nietzsche is dead.\" Signed, God."
+    },
+    "S2L-GRAF-t03.wav": {
+      "duration": 5.0155625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "68583151-a0d3-42aa-944d-c3b8ec0b61b9",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.08,
+          "text": "God"
+        },
+        {
+          "end": 0.64,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "dead"
+        },
+        {
+          "end": 1.76,
+          "start": 1.2,
+          "text": "signed"
+        },
+        {
+          "end": 2.16,
+          "start": 1.76,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 3.12,
+          "start": 2.64,
+          "text": "Nietzsche's"
+        },
+        {
+          "end": 3.52,
+          "start": 3.12,
+          "text": "dead"
+        },
+        {
+          "end": 4.16,
+          "start": 3.6,
+          "text": "signed"
+        },
+        {
+          "end": 4.64,
+          "start": 4.24,
+          "text": "God"
+        }
+      ],
+      "text": "[imitate someone's voice] \"God is dead, signed Nietzsche. Nietzsche's dead, signed God.\""
+    },
+    "S2L-GRAF-t04.wav": {
+      "duration": 4.6904375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a23b8b7f-c9e1-478c-8f38-ca1a8ef3d0ae",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "God"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "dead"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "signed"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 2.72,
+          "start": 2.32,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 2.88,
+          "start": 2.72,
+          "text": "is"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "dead"
+        },
+        {
+          "end": 3.84,
+          "start": 3.36,
+          "text": "signed"
+        },
+        {
+          "end": 4.32,
+          "start": 3.92,
+          "text": "God"
+        }
+      ],
+      "text": "[imitate other people's voice] \"God is dead, signed Nietzsche. Nietzsche is dead, signed God.\""
+    },
+    "S2L-GRAF-t05.wav": {
+      "duration": 4.969125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "068b0413-12da-4539-923b-b9fa8e3f4084",
+      "segments": [
+        {
+          "end": 0.32,
+          "start": 0.0,
+          "text": "God"
+        },
+        {
+          "end": 0.48,
+          "start": 0.32,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "dead"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "signed"
+        },
+        {
+          "end": 2.0,
+          "start": 1.52,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "Nietzsche's"
+        },
+        {
+          "end": 3.44,
+          "start": 2.96,
+          "text": "dead"
+        },
+        {
+          "end": 4.0,
+          "start": 3.44,
+          "text": "signed"
+        },
+        {
+          "end": 4.56,
+          "start": 4.0,
+          "text": "God"
+        }
+      ],
+      "text": "[loud] God is dead, signed Nietzsche. Nietzsche's dead, signed God!"
+    },
+    "S2L-GRAF-t06.wav": {
+      "duration": 5.61925,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a89eba32-a527-4110-9a31-f279e7e62ac7",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.08,
+          "text": "God"
+        },
+        {
+          "end": 0.8,
+          "start": 0.48,
+          "text": "is"
+        },
+        {
+          "end": 1.28,
+          "start": 0.8,
+          "text": "dead"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "signed"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 3.52,
+          "start": 3.04,
+          "text": "Nietzsche's"
+        },
+        {
+          "end": 4.0,
+          "start": 3.52,
+          "text": "dead"
+        },
+        {
+          "end": 4.8,
+          "start": 4.16,
+          "text": "signed"
+        },
+        {
+          "end": 5.28,
+          "start": 4.8,
+          "text": "God"
+        }
+      ],
+      "text": "[imitate other people's voice] \"God is dead, signed Nietzsche. Nietzsche's dead, signed God.\""
+    },
+    "S2L-GRAF-t07.wav": {
+      "duration": 5.1084375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4ed977ae-97ab-429d-b392-8419a3d8c846",
+      "segments": [
+        {
+          "end": 0.4,
+          "start": 0.0,
+          "text": "God"
+        },
+        {
+          "end": 0.72,
+          "start": 0.48,
+          "text": "is"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "dead"
+        },
+        {
+          "end": 1.76,
+          "start": 1.28,
+          "text": "Signed"
+        },
+        {
+          "end": 2.24,
+          "start": 1.76,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 3.2,
+          "start": 2.64,
+          "text": "Nietzsche's"
+        },
+        {
+          "end": 3.68,
+          "start": 3.2,
+          "text": "dead"
+        },
+        {
+          "end": 4.64,
+          "start": 3.68,
+          "text": "Signed"
+        },
+        {
+          "end": 4.64,
+          "start": 4.64,
+          "text": "God"
+        }
+      ],
+      "text": "[imitate Nietzsche's voice] \"God is dead.\" Signed, Nietzsche. [imitate God's voice] \"Nietzsche's dead.\" Signed, God."
+    },
+    "S2L-GRAF-t08.wav": {
+      "duration": 4.6904375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "7fd0f4ab-a5eb-459f-849f-0681ff107c55",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "God"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "is"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "dead"
+        },
+        {
+          "end": 1.52,
+          "start": 1.04,
+          "text": "Signed"
+        },
+        {
+          "end": 1.92,
+          "start": 1.52,
+          "text": "Nietzsche"
+        },
+        {
+          "end": 2.8,
+          "start": 2.32,
+          "text": "Nietzsche's"
+        },
+        {
+          "end": 3.28,
+          "start": 2.8,
+          "text": "dead"
+        },
+        {
+          "end": 4.32,
+          "start": 3.36,
+          "text": "Signed"
+        },
+        {
+          "end": 4.32,
+          "start": 4.32,
+          "text": "God"
+        }
+      ],
+      "text": "\"God is dead.\" Signed, Nietzsche. \"Nietzsche's dead.\" Signed, God."
+    }
+  }
+}

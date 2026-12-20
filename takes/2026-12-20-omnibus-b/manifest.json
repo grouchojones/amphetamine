@@ -1,0 +1,54 @@
+{
+  "run": "2026-12-20-omnibus-b",
+  "source": "takes/2026-12-20-v5-stitch-x30/continuous.wav",
+  "source_sha256": "c0f288aed374134c741558703b09bda3dd5e930a33f8b646075285154df195cc",
+  "dry_cut_play_s": [
+    75.8,
+    107.6
+  ],
+  "removed_s": 31.4,
+  "music": "takes/2026-12-15-ep1-end-title-music/Gas Stop, Prom Night [2316851213] beep-repaired.wav",
+  "credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav",
+  "credits_sha256": "6c0d47c36c5f7939836b4181225141ad4657435a9804c63b0596532b23856d6b",
+  "gains": {
+    "body": "x0.914 x -0.6 dB (as E5)",
+    "theme_and_credits": "x -0.6 dB x -3.06 dB, credits +2 dB (as E5)"
+  },
+  "opening": {
+    "source": "takes/2026-12-18-ep1-close-e/amphetamine-ep1-master.wav",
+    "source_sha256": "62c1bbed8d94d08668cea78c563486a0fe729364b48227977b6fa6f2c37905fa",
+    "until_s": 180.0,
+    "gain_fitted": 0.99997,
+    "fit_residual_db": -108.9,
+    "crossfade_s": 0.05
+  },
+  "cue_sheet_s": {
+    "1 s of silence": [
+      0,
+      1.0
+    ],
+    "dry cut join (0.4 s crossfade)": 76.8,
+    "acks: last word ends": 1243.64,
+    "theme in (4.5 s esin, -8 dB)": 1245.64,
+    "credits": 1248.64,
+    "'Built in Python.' ends": 1271.18,
+    "theme up (2 s)": 1271.48,
+    "10 s fade to the breath": [
+      1278.24,
+      1288.24
+    ],
+    "end": 1288.24
+  },
+  "chapters_s": {
+    "E2 - episode 1 (the opening, scene 1, 2a)": 0.0,
+    "E3 - episode 2 (2b-2d)": 243.14,
+    "E4 - episode 3 (2e-2j)": 402.69,
+    "E5 - episode 4 (2k-2n, acknowledgements)": 739.1
+  },
+  "length_s": 1288.243,
+  "lufs": -19.98,
+  "true_peak_dbtp": -2.28,
+  "tool": "takes/2026-12-20-omnibus-b/build/omnibus.py",
+  "tool_sha256": "d2d250da771863631277f023b7186889d121996ea9ff693bbe3b5f592becbe79",
+  "output_sha256": "768f029bc4687ca0105caa7f8a0a1ae72fab6734664e58be26845de4462d7403"
+}

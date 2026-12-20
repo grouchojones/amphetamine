@@ -1,0 +1,13 @@
+{
+ "run": "2026-12-20-omnibus-audit",
+ "what": "Before the full play: is every episode's locked audio the same as the continuous play (takes/2026-12-20-v5-stitch-x30)?",
+ "director": "'i am interested in the transitions between episodes' / 'yes please'",
+ "tool": "build/audit.py (1 s windows, one fitted gain, residual > -40 dB flagged)",
+ "result": {
+  "E3": "identical body (play 273.5-435.4); only the first second (fade-in) and the edge before the credits differ",
+  "E4": "identical body (play 433.1-770.0); same edges",
+  "E5": "identical body (play 769.5-1274.8); same edge",
+  "E2": "identical except the theme statement at 1:20: cut from E2 on 2026-12-16 (takes/2026-12-16-ep1-dry, 'the dry audio is superior', 29.4 s, play 75.8-105.6 incl. its tail to ~140 s) but still in the play. The murmured 'city, at night' and the closing-line splice ARE in the play."
+ },
+ "decision_needed": "cut the 1:20 theme statement from the full play as in E2, or keep it"
+}

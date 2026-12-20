@@ -1,125 +1,27 @@
 {
  "episode": 1,
  "podcast_episode": 2,
- "run": "takes/2026-12-16-ep1-close-c",
- "file": "takes/2026-12-16-ep1-close-c/amphetamine-ep1-master.wav",
- "mp3": "takes/2026-12-16-ep1-close-c/amphetamine-ep1.mp3",
- "mp3_sha256": "9d02e71a631c610b57ee78bbbf963dcbec1edfedec69290c0d5d4886aadf8a4a",
- "master_sha256": "99e2898e52aceae0390d224f4cba19046ace4160c083dd2f165fc3a424130a49",
+ "run": "takes/2026-12-20-ep1-free-party",
+ "file": "takes/2026-12-18-render-pass-masters-b/E2-master.wav",
+ "mp3": "takes/leaderboard/_PUBLISH/E2 - episode 1.mp3",
+ "mp3_sha256": "04fc32dc4be4bf1f60bee02d38446e9b508147e493ba740c13cdcb7a99208b93",
+ "master_sha256": "c96a5ad2072ca09ad2bf9b0a2cbf4e839f47bb0d9967d35f5886b74c7e1d4d8a",
  "source_play": "takes/2026-12-10-v5-stitch-x6c",
  "length_s": 293.7,
- "transcript": "takes/2026-12-16-ep1-close-c/transcript.srt and transcript.txt (direction/ep1-transcript.json)",
- "status": "locked, director 2026-12-16: 'i'll keep that'. The dry version with (1) the Ghost's soliloquy, 'Can you hear it?' to '...the city at night.', as one take (S2-SOL-C-t05; 'all this needs to be in one voice. it's a soliloquy'; the weight on 'city', 'at night' a decay) and (2) her closing line, teasing (W2Z-TEA-t01). Scene 2a re-rendered (takes/2026-12-16-ep1-s2a-mix-m) and the difference added into the dry master; nothing else moved.",
+ "transcript": "takes/2026-12-20-ep1-free-party/transcript.txt and .srt (direction/ep1-transcript.json)",
+ "status": "re-locked 2026-12-20: the opening line 'A room, above an illegal free party. 1998.' (room-free-party t06) in place of 'A room, in London. 1998.', laid into close-e (old take subtracted, new one at its loudness); then the render-pass master. director 2026-12-20: 'i accept' (the 'stage' peak in the opening line caps the gain: E2 0.9 dB, the full play 1.4 dB quieter than before; no per-line gain, no limiter).",
  "previous": {
-  "episode": 1,
-  "podcast_episode": 2,
-  "run": "takes/2026-12-16-ep1-dry",
-  "file": "takes/2026-12-16-ep1-dry/amphetamine-ep1-master.wav",
-  "mp3": "takes/2026-12-16-ep1-dry/amphetamine-ep1.mp3",
-  "mp3_sha256": "618bbe503291ea3e50426634b3dbbb32c23147d647d722c5a25bae8960443946",
-  "master_sha256": "ccaeea9c2591953af1f31844754beb222d9c442ff353d1924760528a5b33c26e",
-  "source_play": "takes/2026-12-10-v5-stitch-x6c",
-  "length_s": 293.7,
-  "transcript": "takes/2026-12-16-ep1-dry/transcript.srt and transcript.txt (direction/ep1-transcript.json)",
-  "status": "locked, director 2026-12-16: 'very good. huge improvement.' The retrofit with the theme's opening statement cut (director: 'i made a mistake with this episode. i want to cut the early theme music at 1.20. the dry audio of ep2 is superior. end credits are perfect.'): 29.4 s out after '...I'm smart.', joined in wind.",
-  "previous": {
-   "episode": 1,
-   "podcast_episode": 2,
-   "run": "takes/2026-12-16-ep1-retrofit",
-   "file": "takes/2026-12-16-ep1-retrofit/amphetamine-ep1-master.wav",
-   "mp3": "takes/2026-12-16-ep1-retrofit/amphetamine-ep1.mp3",
-   "mp3_sha256": "9d0e12b01eda8733fa5e671050a89351eed046b979e7ff882cac1ecd2fe95af2",
-   "master_sha256": "c52a81300fa02be544391e53622f2e40eaad85725e2a84a5619bb3f456682946",
-   "source_play": "takes/2026-12-10-v5-stitch-x6c",
-   "length_s": 323.1,
-   "transcript": "takes/2026-12-16-ep1-retrofit/transcript.srt and transcript.txt (direction/ep1-transcript.json)",
-   "status": "locked, director 2026-12-16: 'yes'. End-A edited: 'Built in Python.'; the end as Episode 2's take l (credits +1.3 dB, the most under -1 dBTP; the theme's lift after the last word to -4 dB); 1 s of silence at the start.",
-   "previous": {
-    "episode": 1,
-    "run": "takes/2026-12-15-ep1-end-title-music",
-    "file": "takes/2026-12-15-ep1-end-title-music/amphetamine-ep1-master-end-A.wav",
-    "mp3": "takes/2026-12-15-ep1-end-title-music/amphetamine-ep1-end-A.mp3",
-    "mp3_sha256": "0e6e429d04edfc5c24cfa4e68a0f84abb7768a843e3a8d1ec9581a48b7ddaa87",
-    "master_sha256": "82c0d2646cce9d7711ace6cfab9f1fb2e038ac3fd7f6913622c1ad56f3e48e6f",
-    "source_play": "takes/2026-12-10-v5-stitch-x6c",
-    "length_s": 322.1,
-    "transcript": "takes/2026-12-15-ep1-end-title-music/transcript.srt (copied from ep1-master-theme-d: no spoken word moved)",
-    "status": "locked, director 2026-12-15: 'listen-end-A' (chosen from A, C and the current ending). The approved master-theme-d with (1) the opening theme's beep removed ('the opening credits are fine except for the beep') and (2) the end over the theme's opening, Samsara's end treatment: music from source 2.0 s, in 3 s before the credits at -8 dB, up after the last word, 10 s fade to the breath at source 44.6 s. Credits unchanged.",
-    "previous": {
-     "episode": 1,
-     "run": "takes/2026-12-11-ep1-master-theme-d",
-     "mp3_sha256": "549b52f21784dc3b93464a1caf6f8569a440d08eafc373f892eac60821660fc0",
-     "master_sha256": "542a293f865384dac45ea8a3c06927ead00c39f5c1be8659bb13f2da19d34968",
-     "source_play": "takes/2026-12-10-v5-stitch-x6c",
-     "length_s": 325.635,
-     "transcript": "takes/2026-12-11-ep1-master-theme-d/transcript.srt (direction/ep1-transcript.json)",
-     "status": "locked, director 2026-12-11 on the revised credits: 'love it - perfect' (on ep1-master-theme-c: 'that's a keeper. a great demo.')",
-     "previous": {
-      "episode": 1,
-      "run": "takes/2026-12-10-ep1-master-theme-c",
-      "mp3_sha256": "9883f34318c08dae752c58bcb1b1d31e018a77cd02cdc226825f502268e8c937",
-      "master_sha256": "470b9ed48d1ecfb83458f3d826080945e3a1bada27ec6f0b75e6e9ed0dc6a9a0",
-      "source_play": "takes/2026-12-10-v5-stitch-x6c",
-      "length_s": 325.635,
-      "transcript": "takes/2026-12-10-ep1-master-theme-c/transcript.srt (direction/ep1-transcript.json)",
-      "status": "locked, director 2026-12-10: 'that fade is better / and cut a beat before the doof' (on ep1-master-theme-b: demo E + ending C3); then 'that's a keeper. a great demo.'",
-      "previous": {
-       "episode": 1,
-       "run": "takes/2026-12-10-ep1-master-theme-b",
-       "mp3_sha256": "49bcf2fd1f3e2794a94ebec88a9c6fc4995d5dda9d2a3036277d2fdd85edcae0",
-       "master_sha256": "87dbd60dcbbf4513b8b47fdadc92cc204f64633a0eaa035af12cbcacb727b1e3",
-       "source_play": "takes/2026-12-10-v5-stitch-x6",
-       "length_s": 327.635,
-       "transcript": "takes/2026-12-10-ep1-master-theme-b/transcript.srt (direction/ep1-transcript.json)",
-       "status": "locked, director 2026-12-10: demo E 'good, let's mix that in'; ending C3 'that's a keeper. can u mix episode 1 now?'",
-       "previous": {
-        "episode": 1,
-        "run": "takes/2026-12-10-v5-ep1",
-        "mp3_sha256": "46819c78f58cf4efd7be9c8298168d346be0cb539ba066f0e2673103c89dfebe",
-        "source": "takes/2026-12-10-v5-stitch-x",
-        "cut_s": [
-         0,
-         239.12
-        ],
-        "transcript": "takes/2026-12-10-v5-ep1/transcript.srt (direction/ep1-transcript.json)",
-        "status": "locked v5, director 2026-12-10: 'perfect. a long haul but worth it.'",
-        "previous": {
-         "episode": 1,
-         "run": "takes/2026-12-06-ep1-d",
-         "mp3_sha256": "55d7bad13643b13fcc54e00c34c24cc99130e0890d3e2f96e55781c2f3634165",
-         "source": "takes/2026-12-06-stitch-x",
-         "cut_s": [
-          0,
-          236.05
-         ],
-         "transcript": "takes/2026-12-06-ep1-d/transcript.srt (direction/ep1-transcript.json)",
-         "note": "director 2026-12-06: 'i'll keep that'. Replaces ep1-a."
-        }
-       }
-      }
-     }
-    },
-    "podcast": {
-     "episode": "E2",
-     "title": "I May Be Dead, But I'm Smart",
-     "note": "director 2026-12-15: 'we just did the podcast's E2, I May Be Dead, But I'm Smart'. This project's 'Episode 1' is the podcast's E2."
-    }
-   },
-   "podcast": {
-    "episode": "E2",
-    "title": "I May Be Dead, But I'm Smart",
-    "note": "director 2026-12-15: 'we just did the podcast's E2, I May Be Dead, But I'm Smart'. This project's 'Episode 1' is the podcast's E2."
-   }
-  },
-  "podcast": {
-   "episode": "E2",
-   "title": "I May Be Dead, But I'm Smart",
-   "note": "director 2026-12-15: 'we just did the podcast's E2, I May Be Dead, But I'm Smart'. This project's 'Episode 1' is the podcast's E2."
-  }
+  "run": "takes/2026-12-16-ep1-close-c",
+  "file": "takes/2026-12-16-ep1-close-c/amphetamine-ep1-master.wav",
+  "master_sha256": "99e2898e52aceae0390d224f4cba19046ace4160c083dd2f165fc3a424130a49",
+  "mp3_sha256": "9d02e71a631c610b57ee78bbbf963dcbec1edfedec69290c0d5d4886aadf8a4a",
+  "status": "locked, director 2026-12-16: 'i'll keep that'. The dry version with (1) the Ghost's soliloquy, 'Can you hear it?' to '...the city at night.', as one take (S2-SOL-C-t05; 'all this needs to be in one voice. it's a soliloquy'; the weight on 'city', 'at night' a decay) and (2) her closing line, teasing (W2Z-TEA-t01). Scene 2a re-rendered (takes/2026-12-16-ep1-s2a-mix-m) and the difference added into the dry master; nothing else moved."
  },
  "podcast": {
   "episode": "E2",
   "title": "I May Be Dead, But I'm Smart",
   "note": "director 2026-12-15: 'we just did the podcast's E2, I May Be Dead, But I'm Smart'. This project's 'Episode 1' is the podcast's E2."
- }
+ },
+ "lufs": -16.9,
+ "true_peak_dbtp": -1.0
 }

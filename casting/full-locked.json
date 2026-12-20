@@ -1,0 +1,23 @@
+{
+ "episode": "the full play (omnibus), for Christmas Eve",
+ "run": "takes/2026-12-20-omnibus-c",
+ "file": "takes/2026-12-18-render-pass-masters-b/FULL-master.wav",
+ "master_sha256": "54b6b6425b08e4752ec1673091dc17f7b04e273faf21e5e8bf6062607b3e4377",
+ "shelf": "takes/leaderboard/_PUBLISH/FULL - the full play master.wav (+ transcript .txt/.srt)",
+ "mp3": "takes/leaderboard/_PUBLISH/FULL - the full play.mp3",
+ "mp3_sha256": "d35716a1467fd07692bdce48318c8514c4b7893ebc347ae301f130b62e7293ce",
+ "mp3_encoding": "ffmpeg libmp3lame 192k, tags title='Amphetamine - the full play', artist=Groucho Jones, album=Amphetamine",
+ "length_s": 1308.512,
+ "lufs": -20.2,
+ "true_peak_dbtp": -1.0,
+ "mastering": "render-pass rule: credits gain-down -4.4 dB, one gain -0.15 dB (capped by -1 dBTP), no limiter, no per-line gain",
+ "chapters_s": {
+  "E2 - episode 1 (the opening, scene 1, 2a)": 0.0,
+  "E3 - episode 2 (2b-2d)": 243.14,
+  "E4 - episode 3 (2e-2j)": 402.69,
+  "E5 - episode 4 (2k-2n, acknowledgements)": 739.1
+ },
+ "transcript": "takes/2026-12-20-omnibus-c/transcript.txt and .srt (direction/omnibus-transcript.json)",
+ "status": "locked 2026-12-20: director 'rebuild. good work', then director 2026-12-20: 'i accept' (the 'stage' peak in the opening line caps the gain: E2 0.9 dB, the full play 1.4 dB quieter than before; no per-line gain, no limiter). Publishing is the director's.",
+ "previous_candidates": "FULL-master-omnibus-b (beside the master): the whole-play mp3 shared earlier"
+}

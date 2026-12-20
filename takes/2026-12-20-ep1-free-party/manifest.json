@@ -1,0 +1,26 @@
+{
+  "run": "2026-12-20-ep1-free-party",
+  "source": "takes/2026-12-18-ep1-close-e/amphetamine-ep1-master.wav",
+  "source_sha256": "62c1bbed8d94d08668cea78c563486a0fe729364b48227977b6fa6f2c37905fa",
+  "old_take": "takes/2026-11-30-casting-ref-a-b7/B7-t04.wav",
+  "old_trim_s": [
+    0.05,
+    5.78
+  ],
+  "new_take": "takes/2026-12-20-room-free-party/B7-FREE-t06.wav",
+  "new_take_sha256": "f1786d28e5389f6ae754ab74d90c84b3210d88cb69063371dc3d6c0f7b861018",
+  "b7_at_s": 105.9,
+  "old_gain": 0.65388,
+  "new_gain": 0.72321,
+  "residual_db": -23.9,
+  "bed_before_db": -24.7,
+  "changed_span_s": [
+    105.9,
+    113.795
+  ],
+  "length_s": 293.7,
+  "subtype": "PCM_16",
+  "output_sha256": "c010f2326e983ad0f1e1ed37cc4b07f133742d50061e8e8d8ba52fe407d1f7cd",
+  "tool": "takes/2026-12-20-ep1-free-party/build/ep1_free_party.py",
+  "tool_sha256": "883378be0cc539b4cff2f3fb34ce7f826ec8892fe93b5de6ee3ef5597615c2e0"
+}

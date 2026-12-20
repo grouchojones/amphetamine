@@ -1,0 +1,643 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B7-FREE-t01.wav": {
+      "duration": 7.0124375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "dc3bca02-d3ea-4b0d-9b0d-a103073edef8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.04,
+          "start": 0.8,
+          "text": "above"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "an"
+        },
+        {
+          "end": 1.52,
+          "start": 1.12,
+          "text": "illegal"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "free"
+        },
+        {
+          "end": 2.4,
+          "start": 1.84,
+          "text": "party"
+        },
+        {
+          "end": 3.76,
+          "start": 2.64,
+          "text": "1998"
+        },
+        {
+          "end": 4.72,
+          "start": 4.48,
+          "text": "Enter"
+        },
+        {
+          "end": 4.8,
+          "start": 4.72,
+          "text": "a"
+        },
+        {
+          "end": 5.2,
+          "start": 4.8,
+          "text": "girl"
+        },
+        {
+          "end": 5.36,
+          "start": 5.2,
+          "text": "from"
+        },
+        {
+          "end": 5.76,
+          "start": 5.36,
+          "text": "stage"
+        },
+        {
+          "end": 6.24,
+          "start": 5.76,
+          "text": "left"
+        }
+      ],
+      "text": "A room above an illegal free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE-t02.wav": {
+      "duration": 7.4304375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "9a97245d-c721-4dfa-9a83-1f727abca17c",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "above"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "an"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "illegal"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "free"
+        },
+        {
+          "end": 2.56,
+          "start": 2.08,
+          "text": "party"
+        },
+        {
+          "end": 4.24,
+          "start": 3.12,
+          "text": "1998"
+        },
+        {
+          "end": 5.44,
+          "start": 5.12,
+          "text": "Enter"
+        },
+        {
+          "end": 5.44,
+          "start": 5.44,
+          "text": "a"
+        },
+        {
+          "end": 5.84,
+          "start": 5.44,
+          "text": "girl"
+        },
+        {
+          "end": 6.08,
+          "start": 5.84,
+          "text": "from"
+        },
+        {
+          "end": 6.4,
+          "start": 6.08,
+          "text": "stage"
+        },
+        {
+          "end": 6.88,
+          "start": 6.4,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above an illegal free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE-t03.wav": {
+      "duration": 7.476875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2147c893-8a0d-468b-a123-718c989d4e66",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.12,
+          "start": 0.8,
+          "text": "above"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "an"
+        },
+        {
+          "end": 1.6,
+          "start": 1.2,
+          "text": "illegal"
+        },
+        {
+          "end": 1.92,
+          "start": 1.6,
+          "text": "free"
+        },
+        {
+          "end": 2.48,
+          "start": 1.92,
+          "text": "party"
+        },
+        {
+          "end": 4.08,
+          "start": 3.04,
+          "text": "1998"
+        },
+        {
+          "end": 5.12,
+          "start": 4.88,
+          "text": "Enter"
+        },
+        {
+          "end": 5.2,
+          "start": 5.12,
+          "text": "a"
+        },
+        {
+          "end": 5.6,
+          "start": 5.2,
+          "text": "girl"
+        },
+        {
+          "end": 5.84,
+          "start": 5.6,
+          "text": "from"
+        },
+        {
+          "end": 6.24,
+          "start": 5.84,
+          "text": "stage"
+        },
+        {
+          "end": 6.72,
+          "start": 6.24,
+          "text": "left"
+        }
+      ],
+      "text": "A room above an illegal free party. 1998. Enter a girl from stage left."
+    },
+    "B7-FREE-t04.wav": {
+      "duration": 8.219875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "f823f9ad-89f5-4aab-b1b3-7dc32e879357",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "above"
+        },
+        {
+          "end": 1.6,
+          "start": 1.52,
+          "text": "an"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "illegal"
+        },
+        {
+          "end": 2.32,
+          "start": 2.08,
+          "text": "free"
+        },
+        {
+          "end": 2.88,
+          "start": 2.32,
+          "text": "party"
+        },
+        {
+          "end": 4.72,
+          "start": 3.6,
+          "text": "1998"
+        },
+        {
+          "end": 6.08,
+          "start": 5.76,
+          "text": "Enter"
+        },
+        {
+          "end": 6.08,
+          "start": 6.08,
+          "text": "a"
+        },
+        {
+          "end": 6.48,
+          "start": 6.08,
+          "text": "girl"
+        },
+        {
+          "end": 6.72,
+          "start": 6.48,
+          "text": "from"
+        },
+        {
+          "end": 7.12,
+          "start": 6.72,
+          "text": "stage"
+        },
+        {
+          "end": 7.6,
+          "start": 7.12,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above an illegal free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE-t05.wav": {
+      "duration": 7.7090625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4f80402f-3a7e-44ac-95b5-f592ba2590d3",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "above"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "an"
+        },
+        {
+          "end": 1.76,
+          "start": 1.36,
+          "text": "illegal"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "free"
+        },
+        {
+          "end": 2.64,
+          "start": 2.08,
+          "text": "party"
+        },
+        {
+          "end": 4.16,
+          "start": 3.12,
+          "text": "1998"
+        },
+        {
+          "end": 5.44,
+          "start": 5.12,
+          "text": "Enter"
+        },
+        {
+          "end": 5.44,
+          "start": 5.44,
+          "text": "a"
+        },
+        {
+          "end": 5.84,
+          "start": 5.44,
+          "text": "girl"
+        },
+        {
+          "end": 6.08,
+          "start": 5.84,
+          "text": "from"
+        },
+        {
+          "end": 6.48,
+          "start": 6.08,
+          "text": "stage"
+        },
+        {
+          "end": 6.96,
+          "start": 6.48,
+          "text": "left"
+        }
+      ],
+      "text": "A room above an illegal free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE-t06.wav": {
+      "duration": 7.8948125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "c3f6433f-6fc3-40d3-8508-beda2458dad5",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "above"
+        },
+        {
+          "end": 1.44,
+          "start": 1.28,
+          "text": "an"
+        },
+        {
+          "end": 1.84,
+          "start": 1.44,
+          "text": "illegal"
+        },
+        {
+          "end": 2.16,
+          "start": 1.84,
+          "text": "free"
+        },
+        {
+          "end": 2.72,
+          "start": 2.16,
+          "text": "party"
+        },
+        {
+          "end": 4.32,
+          "start": 3.28,
+          "text": "1998"
+        },
+        {
+          "end": 5.52,
+          "start": 5.28,
+          "text": "Enter"
+        },
+        {
+          "end": 5.6,
+          "start": 5.52,
+          "text": "a"
+        },
+        {
+          "end": 6.0,
+          "start": 5.6,
+          "text": "girl"
+        },
+        {
+          "end": 6.24,
+          "start": 6.0,
+          "text": "from"
+        },
+        {
+          "end": 6.64,
+          "start": 6.24,
+          "text": "stage"
+        },
+        {
+          "end": 7.12,
+          "start": 6.64,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above an illegal free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE-t07.wav": {
+      "duration": 7.8948125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b29631eb-d92b-4259-8c8a-d11931dfb6da",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.44,
+          "start": 1.12,
+          "text": "above"
+        },
+        {
+          "end": 1.44,
+          "start": 1.44,
+          "text": "an"
+        },
+        {
+          "end": 1.92,
+          "start": 1.44,
+          "text": "illegal"
+        },
+        {
+          "end": 2.16,
+          "start": 1.92,
+          "text": "free"
+        },
+        {
+          "end": 2.72,
+          "start": 2.16,
+          "text": "party"
+        },
+        {
+          "end": 4.48,
+          "start": 3.36,
+          "text": "1998"
+        },
+        {
+          "end": 5.68,
+          "start": 5.36,
+          "text": "Enter"
+        },
+        {
+          "end": 5.76,
+          "start": 5.68,
+          "text": "a"
+        },
+        {
+          "end": 6.08,
+          "start": 5.76,
+          "text": "girl"
+        },
+        {
+          "end": 6.24,
+          "start": 6.08,
+          "text": "from"
+        },
+        {
+          "end": 6.72,
+          "start": 6.24,
+          "text": "stage"
+        },
+        {
+          "end": 7.2,
+          "start": 6.72,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above an illegal free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE-t08.wav": {
+      "duration": 7.15175,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ab47c1c7-9f0e-4633-b589-bcd21e2fdb60",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.04,
+          "start": 0.72,
+          "text": "above"
+        },
+        {
+          "end": 1.12,
+          "start": 1.04,
+          "text": "an"
+        },
+        {
+          "end": 1.52,
+          "start": 1.12,
+          "text": "illegal"
+        },
+        {
+          "end": 1.84,
+          "start": 1.52,
+          "text": "free"
+        },
+        {
+          "end": 2.4,
+          "start": 1.84,
+          "text": "party"
+        },
+        {
+          "end": 3.92,
+          "start": 2.8,
+          "text": "1998"
+        },
+        {
+          "end": 5.2,
+          "start": 4.96,
+          "text": "Enter"
+        },
+        {
+          "end": 5.28,
+          "start": 5.2,
+          "text": "a"
+        },
+        {
+          "end": 5.6,
+          "start": 5.28,
+          "text": "girl"
+        },
+        {
+          "end": 5.76,
+          "start": 5.6,
+          "text": "from"
+        },
+        {
+          "end": 6.24,
+          "start": 5.76,
+          "text": "stage"
+        },
+        {
+          "end": 6.72,
+          "start": 6.24,
+          "text": "left"
+        }
+      ],
+      "text": "A room above an illegal free party, 1998. Enter a girl from stage left."
+    }
+  }
+}
