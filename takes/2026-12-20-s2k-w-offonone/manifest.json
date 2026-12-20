@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-20-s2k-w-offonone",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "24.66333",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:55.706163+00:00",
+      "file": "S2K-W-OFF-t01.wav",
+      "sha256": "4b4b0bdc1b64d543cd785382c235a33d1fcbdff2459d37ca1fa18d719f2b516d",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:56.386772+00:00",
+      "file": "S2K-W-OFF-t02.wav",
+      "sha256": "fad1f4578c2adf92091158fbd1087b7adc9783eeb23abfef40ebb5383b2f1053",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:56.963262+00:00",
+      "file": "S2K-W-OFF-t03.wav",
+      "sha256": "2949b432c9075c2cc99e0ac3c7154d45bd1e5d41f8e4622dc9395b0f85c9f700",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:57.602868+00:00",
+      "file": "S2K-W-OFF-t04.wav",
+      "sha256": "659cee1928b8086497028d09902c4c91aa1d8e77dcfde3849d71fb41de2a04d4",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:58.111649+00:00",
+      "file": "S2K-W-OFF-t05.wav",
+      "sha256": "95ffa669291622e3dd0753f8967bc25bc7eb073a4c2a2fc0f97a0ba7b47d74d8",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:58.710047+00:00",
+      "file": "S2K-W-OFF-t06.wav",
+      "sha256": "b75659e7891db92e6386c67f6751b339b6ce1b0f4e3c5fc1f703072ac9facac4",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:59.245477+00:00",
+      "file": "S2K-W-OFF-t07.wav",
+      "sha256": "83ba9428dcfe491b2f45c371111b4e5e3324d35c68fcbe633a4f557333c968ab",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2K-W-OFF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:woman-w2>",
+      "voice_name": "woman-w2",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[dry, fond, a little amused, conversational, her normal speaking voice at a normal distance, not whispered, not breathy, not bitter, understated, an aside] He's off on one.",
+        "reference_id": "<fish-voice:woman-w2>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T07:16:59.823874+00:00",
+      "file": "S2K-W-OFF-t08.wav",
+      "sha256": "80b3149c36de798212bc105013a4f25ffadb92915ae51efc945c394e2a88a1e1",
+      "input_bytes": 172,
+      "cost_usd_estimated": 0.0086,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "24.66333",
+    "package_balance": 250000
+  }
+}

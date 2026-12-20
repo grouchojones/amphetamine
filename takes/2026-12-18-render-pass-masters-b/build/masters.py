@@ -13,10 +13,11 @@ O = "takes/2026-12-18-render-pass-masters-b"; sr = 44100; TARGET, CEIL = -16.0, 
 H = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
 CG = json.load(open("takes/2026-12-18-render-pass-masters/loudness.json"))["episodes"]
 EP = {"E1": ("takes/2026-12-05-promo-k/promo.wav", "takes/2026-12-05-promo-k/transcript.srt", None, None),
-      "E2": ("takes/2026-12-18-ep1-close-e/amphetamine-ep1-master.wav", "takes/2026-12-16-ep1-close-c/transcript.srt", 251.1, 254.1),
+      "E2": ("takes/2026-12-20-ep1-free-party/amphetamine-ep1-master.wav", "takes/2026-12-20-ep1-free-party/transcript.srt", 251.1, 254.1),
       "E3": ("takes/2026-12-18-ep2-master-p/amphetamine-ep2-master.wav", "takes/2026-12-17-ep2-master-o/transcript.srt", 164.18, 167.18),
       "E4": ("takes/2026-12-17-e4-master-j/amphetamine-e4-master.wav", "takes/2026-12-17-e4-master-j/transcript.srt", 339.19, 342.19),
-      "E5": ("takes/2026-12-20-e5-assembly-k/e5-assembly.wav", "takes/2026-12-20-e5-assembly-k/transcript.srt", 507.54, 510.54)}   # E5 (2026-12-19): credits gain measured here, not in the old pass
+      "E5": ("takes/2026-12-20-e5-assembly-l/e5-assembly.wav", "takes/2026-12-20-e5-assembly-l/transcript.srt", 527.81, 530.81),
+      "FULL": ("takes/2026-12-20-omnibus-c/omnibus-assembly.wav", "takes/2026-12-20-omnibus-c/transcript.srt", 1265.91, 1268.91)}   # E5 (2026-12-19): credits gain measured here, not in the old pass
 def eb(x, tag):
     p = f"{O}/seg/{tag}.wav"; sf.write(p, x.astype(np.float32), sr, subtype="FLOAT")
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", p, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr

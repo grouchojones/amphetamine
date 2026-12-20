@@ -60,7 +60,7 @@ In London, before dawn, you can always hear the sound of distant house music.
 
 *(He gestures round the room.)*
 
-A room, in London. 1998. Enter a girl from stage left.
+A room, above an illegal free party. 1998. Enter a girl from stage left.
 
 
 

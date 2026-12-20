@@ -7,7 +7,7 @@
   "2026-12-19 E5": "E5 first cut (takes/2026-12-19-e5-assembly-a): director chose the E2-E4 end (theme + credits). Credits gain measured on E5 (-5.7 dB); gain only, so -20.2 LUFS at the -1.0 dBTP ceiling, like E3/E4. Not yet heard by the director."
  },
  "tool": "takes/2026-12-18-render-pass-masters-b/build/masters.py",
- "tool_sha256": "de0f627395708ef50b6734150210e6d44a4284b574220d75ae15e9fdf33039b6",
+ "tool_sha256": "d8d30912b8e6e3e7d68c56c19d79d52fc0f0bea15b262424c5a2699a074af282",
  "targets": {
   "integrated_lufs": -16.0,
   "true_peak_dbtp": -1.0
@@ -34,48 +34,52 @@
    }
   },
   "E2": {
-   "source": "takes/2026-12-18-ep1-close-e/amphetamine-ep1-master.wav",
-   "source_sha256": "62c1bbed8d94d08668cea78c563486a0fe729364b48227977b6fa6f2c37905fa",
+   "source": "takes/2026-12-20-ep1-free-party/amphetamine-ep1-master.wav",
+   "source_sha256": "c010f2326e983ad0f1e1ed37cc4b07f133742d50061e8e8d8ba52fe407d1f7cd",
    "credits_gain_db": -3.0,
    "credits_gain_from_s": [
     250.85,
     251.35
    ],
    "out": "takes/2026-12-18-render-pass-masters-b/E2-master.wav",
-   "out_sha256": "0f06322d78a1dba70f33102a15342bcf101236fbeff5db27dcb9299d24584a06",
-   "whole_gain_db": 0.8,
-   "peak_limited": false,
+   "out_sha256": "c96a5ad2072ca09ad2bf9b0a2cbf4e839f47bb0d9967d35f5886b74c7e1d4d8a",
+   "whole_gain_db": -0.15,
+   "peak_limited": true,
    "check_max_abs_residual_lsb": 1.5,
    "check_rms_residual_dbfs": -93.0,
    "whole": {
-    "I": -16.0,
+    "I": -16.9,
     "LRA": 15.5,
-    "TP": -2.0
+    "TP": -1.0
    },
    "programme 0-251.10": {
-    "I": -15.6,
-    "LRA": 15.8,
-    "TP": -2.0
+    "I": -16.5,
+    "LRA": 15.9,
+    "TP": -1.0
    },
    "credits 254.10-end": {
-    "I": -18.1,
+    "I": -19.1,
     "LRA": 9.3,
-    "TP": -3.3
+    "TP": -4.2
    },
    "dialogue-gated programme": {
-    "I": -14.7,
-    "LRA": 11.7,
-    "TP": -2.0
+    "I": -15.7,
+    "LRA": 11.5,
+    "TP": -1.0
    },
    "credits voice lines (music under)": {
-    "I": -14.8,
-    "LRA": 3.4,
-    "TP": -3.3
+    "I": -15.9,
+    "LRA": 4.0,
+    "TP": -4.2
    },
-   "credits_voice_minus_dialogue_lu": -0.1,
+   "credits_voice_minus_dialogue_lu": -0.2,
    "splice_vs_close_c": {
     "same_length": true,
     "differs_s": [
+     [
+      105.9,
+      113.795
+     ],
      [
       218.954,
       223.054
@@ -85,7 +89,7 @@
       245.049
      ]
     ],
-    "samples_differing": 322187
+    "samples_differing": 656372
    }
   },
   "E3": {
@@ -179,45 +183,86 @@
    "credits_voice_minus_dialogue_lu": 0.0
   },
   "E5": {
-   "source": "takes/2026-12-20-e5-assembly-k/e5-assembly.wav",
-   "source_sha256": "ae4eb31872e7cd80381a525f555bedf79e87b49df32b696129aeca80205d0fac",
+   "source": "takes/2026-12-20-e5-assembly-l/e5-assembly.wav",
+   "source_sha256": "929b28c8582b91ddcb9da5ee9d42a523877d0df9d774773deb1413f409a3621d",
    "credits_gain_db": -5.7,
    "credits_gain_from_s": [
-    507.29,
-    507.79
+    527.56,
+    528.06
    ],
    "out": "takes/2026-12-18-render-pass-masters-b/E5-master.wav",
-   "out_sha256": "82f08b4ede206d6ae026a7f76e8d42d771e4dba84272072a530cbf577b020f71",
-   "whole_gain_db": 1.25,
+   "out_sha256": "963c43b08efdc59b7302df4aba192d9d8c962ed13c4982754840e9c4754cc8ad",
+   "whole_gain_db": 1.55,
    "peak_limited": true,
    "check_max_abs_residual_lsb": 1.5,
-   "check_rms_residual_dbfs": -92.8,
+   "check_rms_residual_dbfs": -92.9,
    "whole": {
-    "I": -20.2,
+    "I": -19.8,
     "LRA": 12.0,
     "TP": -1.0
    },
-   "programme 0-507.54": {
-    "I": -20.0,
-    "LRA": 12.1,
+   "programme 0-527.81": {
+    "I": -19.7,
+    "LRA": 11.9,
     "TP": -1.0
    },
-   "credits 510.54-end": {
-    "I": -22.7,
+   "credits 530.81-end": {
+    "I": -22.4,
     "LRA": 9.9,
-    "TP": -8.0
+    "TP": -7.7
    },
    "dialogue-gated programme": {
-    "I": -19.7,
-    "LRA": 9.7,
+    "I": -19.3,
+    "LRA": 9.4,
     "TP": -1.0
    },
    "credits voice lines (music under)": {
-    "I": -19.6,
-    "LRA": 4.2,
-    "TP": -8.0
+    "I": -19.4,
+    "LRA": 4.1,
+    "TP": -7.7
    },
-   "credits_voice_minus_dialogue_lu": 0.1
+   "credits_voice_minus_dialogue_lu": -0.1
+  },
+  "FULL": {
+   "source": "takes/2026-12-20-omnibus-c/omnibus-assembly.wav",
+   "source_sha256": "769b7960f2c6290683a49f4166804a6c638742c2657fe76f276010c857d94f98",
+   "credits_gain_db": -4.4,
+   "credits_gain_from_s": [
+    1265.66,
+    1266.16
+   ],
+   "out": "takes/2026-12-18-render-pass-masters-b/FULL-master.wav",
+   "out_sha256": "54b6b6425b08e4752ec1673091dc17f7b04e273faf21e5e8bf6062607b3e4377",
+   "whole_gain_db": -0.15,
+   "peak_limited": true,
+   "check_max_abs_residual_lsb": 1.5,
+   "check_rms_residual_dbfs": -92.9,
+   "whole": {
+    "I": -20.2,
+    "LRA": 13.0,
+    "TP": -1.0
+   },
+   "programme 0-1265.91": {
+    "I": -20.2,
+    "LRA": 12.9,
+    "TP": -1.0
+   },
+   "credits 1268.91-end": {
+    "I": -22.8,
+    "LRA": 9.9,
+    "TP": -8.1
+   },
+   "dialogue-gated programme": {
+    "I": -19.8,
+    "LRA": 11.3,
+    "TP": -1.0
+   },
+   "credits voice lines (music under)": {
+    "I": -19.8,
+    "LRA": 4.2,
+    "TP": -8.1
+   },
+   "credits_voice_minus_dialogue_lu": 0.0
   }
  }
 }

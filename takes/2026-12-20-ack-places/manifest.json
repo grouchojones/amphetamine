@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-20-ack-places",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "24.91233",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:28:37.704652+00:00",
+      "file": "ACK-PLACE-t01.wav",
+      "sha256": "432ec90d985afa02d17495e21fb7b39c5c95159553f6b936f2d4ffaf6cf4196c",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:28:44.105726+00:00",
+      "file": "ACK-PLACE-t02.wav",
+      "sha256": "5dee8d3f57e86a6320115d52789d2eac33bdf9f1d28654098c47972a1fa4d284",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:28:48.622212+00:00",
+      "file": "ACK-PLACE-t03.wav",
+      "sha256": "f36fa30a5b3d9fc8f7648d282ce7feabec10365ae6e1c38fc96bdc71e814ac04",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:28:52.368893+00:00",
+      "file": "ACK-PLACE-t04.wav",
+      "sha256": "d4d63a6d40440510359e4ec57b2173a6c770cb54dfd16ad63750a19648af92b9",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:28:55.973549+00:00",
+      "file": "ACK-PLACE-t05.wav",
+      "sha256": "7893c5e013e8d9822aafbadc0d9651b3aec4996baa4365e52d8082dfafc457d8",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:28:59.797363+00:00",
+      "file": "ACK-PLACE-t06.wav",
+      "sha256": "f7f681c58329d2989d2214706161246c72b21f212bf15f86c338a1e45cadcd0d",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:29:05.265381+00:00",
+      "file": "ACK-PLACE-t07.wav",
+      "sha256": "7fbe95b7757f5c06b8d8858e7744b115f869375d42d68678604328ab55c455e8",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "ACK-PLACE",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The places are real. [pause] The room is in the eaves of St Matthew's church, on Brixton green, above the club called Mass. [pause] The markets, the vaults and the fire are Smithfield, where Fabric is now. [pause] The author left neurones in both.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T06:29:08.498679+00:00",
+      "file": "ACK-PLACE-t08.wav",
+      "sha256": "7795b9f464878fd6b9dbc95131e793733e1b2e634737c3c89edcebd593460794",
+      "input_bytes": 350,
+      "cost_usd_estimated": 0.0175,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "24.91233",
+    "package_balance": 250000
+  }
+}

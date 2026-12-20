@@ -1,0 +1,1723 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "ACK-PLACE-t01.wav": {
+      "duration": 20.1549375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2bb55b1a-5036-4d3b-9551-c78cf467bc16",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "places"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "are"
+        },
+        {
+          "end": 1.76,
+          "start": 1.12,
+          "text": "real"
+        },
+        {
+          "end": 2.88,
+          "start": 2.8,
+          "text": "The"
+        },
+        {
+          "end": 3.36,
+          "start": 2.88,
+          "text": "room"
+        },
+        {
+          "end": 3.52,
+          "start": 3.36,
+          "text": "is"
+        },
+        {
+          "end": 3.68,
+          "start": 3.52,
+          "text": "in"
+        },
+        {
+          "end": 3.84,
+          "start": 3.68,
+          "text": "the"
+        },
+        {
+          "end": 4.32,
+          "start": 3.84,
+          "text": "eaves"
+        },
+        {
+          "end": 4.4,
+          "start": 4.32,
+          "text": "of"
+        },
+        {
+          "end": 4.8,
+          "start": 4.4,
+          "text": "Saint"
+        },
+        {
+          "end": 5.36,
+          "start": 4.8,
+          "text": "Matthew's"
+        },
+        {
+          "end": 5.92,
+          "start": 5.36,
+          "text": "Church"
+        },
+        {
+          "end": 6.4,
+          "start": 6.16,
+          "text": "on"
+        },
+        {
+          "end": 6.96,
+          "start": 6.4,
+          "text": "Brixton"
+        },
+        {
+          "end": 7.44,
+          "start": 6.96,
+          "text": "Green"
+        },
+        {
+          "end": 8.08,
+          "start": 7.68,
+          "text": "above"
+        },
+        {
+          "end": 8.16,
+          "start": 8.08,
+          "text": "the"
+        },
+        {
+          "end": 8.64,
+          "start": 8.16,
+          "text": "club"
+        },
+        {
+          "end": 9.04,
+          "start": 8.64,
+          "text": "called"
+        },
+        {
+          "end": 9.76,
+          "start": 9.04,
+          "text": "Mass"
+        },
+        {
+          "end": 10.72,
+          "start": 10.64,
+          "text": "The"
+        },
+        {
+          "end": 11.52,
+          "start": 10.72,
+          "text": "markets"
+        },
+        {
+          "end": 11.84,
+          "start": 11.68,
+          "text": "the"
+        },
+        {
+          "end": 12.4,
+          "start": 11.84,
+          "text": "vaults"
+        },
+        {
+          "end": 12.56,
+          "start": 12.48,
+          "text": "and"
+        },
+        {
+          "end": 12.64,
+          "start": 12.56,
+          "text": "the"
+        },
+        {
+          "end": 13.28,
+          "start": 12.64,
+          "text": "fire"
+        },
+        {
+          "end": 13.6,
+          "start": 13.52,
+          "text": "are"
+        },
+        {
+          "end": 14.56,
+          "start": 13.68,
+          "text": "Smithfield"
+        },
+        {
+          "end": 15.04,
+          "start": 14.96,
+          "text": "where"
+        },
+        {
+          "end": 15.68,
+          "start": 15.04,
+          "text": "Fabric"
+        },
+        {
+          "end": 15.84,
+          "start": 15.68,
+          "text": "is"
+        },
+        {
+          "end": 16.24,
+          "start": 15.84,
+          "text": "now"
+        },
+        {
+          "end": 17.12,
+          "start": 16.96,
+          "text": "The"
+        },
+        {
+          "end": 17.52,
+          "start": 17.12,
+          "text": "author"
+        },
+        {
+          "end": 18.0,
+          "start": 17.52,
+          "text": "left"
+        },
+        {
+          "end": 18.88,
+          "start": 18.0,
+          "text": "neurons"
+        },
+        {
+          "end": 19.2,
+          "start": 18.96,
+          "text": "in"
+        },
+        {
+          "end": 19.76,
+          "start": 19.2,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church, on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where Fabric is now. The author left neurons in both."
+    },
+    "ACK-PLACE-t02.wav": {
+      "duration": 17.4614375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "42b049a6-43b7-4992-8060-9c19ecac4639",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "places"
+        },
+        {
+          "end": 0.8,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.36,
+          "start": 0.8,
+          "text": "real"
+        },
+        {
+          "end": 2.08,
+          "start": 2.0,
+          "text": "The"
+        },
+        {
+          "end": 2.48,
+          "start": 2.08,
+          "text": "room"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "is"
+        },
+        {
+          "end": 2.8,
+          "start": 2.64,
+          "text": "in"
+        },
+        {
+          "end": 2.96,
+          "start": 2.8,
+          "text": "the"
+        },
+        {
+          "end": 3.44,
+          "start": 2.96,
+          "text": "eaves"
+        },
+        {
+          "end": 3.52,
+          "start": 3.44,
+          "text": "of"
+        },
+        {
+          "end": 3.92,
+          "start": 3.52,
+          "text": "Saint"
+        },
+        {
+          "end": 4.4,
+          "start": 3.92,
+          "text": "Matthew's"
+        },
+        {
+          "end": 4.88,
+          "start": 4.4,
+          "text": "Church"
+        },
+        {
+          "end": 5.12,
+          "start": 4.96,
+          "text": "on"
+        },
+        {
+          "end": 5.68,
+          "start": 5.12,
+          "text": "Brixton"
+        },
+        {
+          "end": 6.16,
+          "start": 5.68,
+          "text": "Green"
+        },
+        {
+          "end": 6.8,
+          "start": 6.4,
+          "text": "above"
+        },
+        {
+          "end": 6.88,
+          "start": 6.8,
+          "text": "the"
+        },
+        {
+          "end": 7.28,
+          "start": 6.88,
+          "text": "club"
+        },
+        {
+          "end": 7.6,
+          "start": 7.28,
+          "text": "called"
+        },
+        {
+          "end": 8.32,
+          "start": 7.6,
+          "text": "Mass"
+        },
+        {
+          "end": 8.96,
+          "start": 8.88,
+          "text": "The"
+        },
+        {
+          "end": 9.76,
+          "start": 8.96,
+          "text": "markets"
+        },
+        {
+          "end": 9.92,
+          "start": 9.76,
+          "text": "the"
+        },
+        {
+          "end": 10.4,
+          "start": 9.92,
+          "text": "vaults"
+        },
+        {
+          "end": 10.64,
+          "start": 10.48,
+          "text": "and"
+        },
+        {
+          "end": 10.72,
+          "start": 10.64,
+          "text": "the"
+        },
+        {
+          "end": 11.28,
+          "start": 10.72,
+          "text": "fire"
+        },
+        {
+          "end": 11.36,
+          "start": 11.28,
+          "text": "are"
+        },
+        {
+          "end": 12.32,
+          "start": 11.36,
+          "text": "Smithfield"
+        },
+        {
+          "end": 12.64,
+          "start": 12.56,
+          "text": "where"
+        },
+        {
+          "end": 13.28,
+          "start": 12.64,
+          "text": "fabric"
+        },
+        {
+          "end": 13.44,
+          "start": 13.28,
+          "text": "is"
+        },
+        {
+          "end": 13.84,
+          "start": 13.44,
+          "text": "now"
+        },
+        {
+          "end": 14.56,
+          "start": 14.4,
+          "text": "The"
+        },
+        {
+          "end": 14.96,
+          "start": 14.56,
+          "text": "author"
+        },
+        {
+          "end": 15.36,
+          "start": 14.96,
+          "text": "left"
+        },
+        {
+          "end": 16.16,
+          "start": 15.36,
+          "text": "neurons"
+        },
+        {
+          "end": 16.48,
+          "start": 16.16,
+          "text": "in"
+        },
+        {
+          "end": 16.96,
+          "start": 16.48,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where fabric is now. The author left neurons in both."
+    },
+    "ACK-PLACE-t03.wav": {
+      "duration": 16.1146875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "08dca772-4004-47fb-9e3d-71a8608e8db5",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "places"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "real"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "The"
+        },
+        {
+          "end": 2.16,
+          "start": 1.84,
+          "text": "room"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "is"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "in"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "eaves"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "of"
+        },
+        {
+          "end": 3.36,
+          "start": 2.96,
+          "text": "Saint"
+        },
+        {
+          "end": 3.76,
+          "start": 3.36,
+          "text": "Matthew's"
+        },
+        {
+          "end": 4.32,
+          "start": 3.76,
+          "text": "Church"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "on"
+        },
+        {
+          "end": 5.04,
+          "start": 4.48,
+          "text": "Brixton"
+        },
+        {
+          "end": 5.44,
+          "start": 5.04,
+          "text": "Green"
+        },
+        {
+          "end": 6.08,
+          "start": 5.68,
+          "text": "above"
+        },
+        {
+          "end": 6.16,
+          "start": 6.08,
+          "text": "the"
+        },
+        {
+          "end": 6.56,
+          "start": 6.16,
+          "text": "club"
+        },
+        {
+          "end": 6.8,
+          "start": 6.56,
+          "text": "called"
+        },
+        {
+          "end": 7.44,
+          "start": 6.8,
+          "text": "Mass"
+        },
+        {
+          "end": 8.16,
+          "start": 8.08,
+          "text": "The"
+        },
+        {
+          "end": 8.88,
+          "start": 8.16,
+          "text": "markets"
+        },
+        {
+          "end": 9.04,
+          "start": 8.88,
+          "text": "the"
+        },
+        {
+          "end": 9.52,
+          "start": 9.04,
+          "text": "vaults"
+        },
+        {
+          "end": 9.68,
+          "start": 9.52,
+          "text": "and"
+        },
+        {
+          "end": 9.68,
+          "start": 9.68,
+          "text": "the"
+        },
+        {
+          "end": 10.24,
+          "start": 9.68,
+          "text": "fire"
+        },
+        {
+          "end": 10.24,
+          "start": 10.24,
+          "text": "are"
+        },
+        {
+          "end": 11.2,
+          "start": 10.32,
+          "text": "Smithfield"
+        },
+        {
+          "end": 11.52,
+          "start": 11.44,
+          "text": "where"
+        },
+        {
+          "end": 12.16,
+          "start": 11.52,
+          "text": "Fabric"
+        },
+        {
+          "end": 12.24,
+          "start": 12.16,
+          "text": "is"
+        },
+        {
+          "end": 12.64,
+          "start": 12.24,
+          "text": "now"
+        },
+        {
+          "end": 13.28,
+          "start": 13.2,
+          "text": "The"
+        },
+        {
+          "end": 13.68,
+          "start": 13.28,
+          "text": "author"
+        },
+        {
+          "end": 14.08,
+          "start": 13.68,
+          "text": "left"
+        },
+        {
+          "end": 14.8,
+          "start": 14.08,
+          "text": "neurons"
+        },
+        {
+          "end": 15.04,
+          "start": 14.8,
+          "text": "in"
+        },
+        {
+          "end": 15.52,
+          "start": 15.04,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where Fabric is now. The author left neurons in both."
+    },
+    "ACK-PLACE-t04.wav": {
+      "duration": 16.06825,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3c410cad-ddec-445e-b736-9f3b533e0eb8",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "places"
+        },
+        {
+          "end": 0.64,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "real"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "The"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "room"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "is"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "in"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "eaves"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "of"
+        },
+        {
+          "end": 3.28,
+          "start": 2.96,
+          "text": "Saint"
+        },
+        {
+          "end": 3.76,
+          "start": 3.28,
+          "text": "Matthew's"
+        },
+        {
+          "end": 4.32,
+          "start": 3.76,
+          "text": "Church"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "on"
+        },
+        {
+          "end": 5.04,
+          "start": 4.56,
+          "text": "Brixton"
+        },
+        {
+          "end": 5.52,
+          "start": 5.04,
+          "text": "Green"
+        },
+        {
+          "end": 6.08,
+          "start": 5.76,
+          "text": "above"
+        },
+        {
+          "end": 6.16,
+          "start": 6.08,
+          "text": "the"
+        },
+        {
+          "end": 6.56,
+          "start": 6.16,
+          "text": "club"
+        },
+        {
+          "end": 6.88,
+          "start": 6.56,
+          "text": "called"
+        },
+        {
+          "end": 7.52,
+          "start": 6.88,
+          "text": "Mass"
+        },
+        {
+          "end": 8.08,
+          "start": 8.0,
+          "text": "The"
+        },
+        {
+          "end": 8.8,
+          "start": 8.08,
+          "text": "markets"
+        },
+        {
+          "end": 8.96,
+          "start": 8.8,
+          "text": "the"
+        },
+        {
+          "end": 9.52,
+          "start": 8.96,
+          "text": "vaults"
+        },
+        {
+          "end": 9.68,
+          "start": 9.6,
+          "text": "and"
+        },
+        {
+          "end": 9.76,
+          "start": 9.68,
+          "text": "the"
+        },
+        {
+          "end": 10.32,
+          "start": 9.76,
+          "text": "fire"
+        },
+        {
+          "end": 10.32,
+          "start": 10.32,
+          "text": "are"
+        },
+        {
+          "end": 11.28,
+          "start": 10.4,
+          "text": "Smithfield"
+        },
+        {
+          "end": 11.68,
+          "start": 11.52,
+          "text": "where"
+        },
+        {
+          "end": 12.24,
+          "start": 11.68,
+          "text": "Fabric"
+        },
+        {
+          "end": 12.4,
+          "start": 12.24,
+          "text": "is"
+        },
+        {
+          "end": 12.8,
+          "start": 12.4,
+          "text": "now"
+        },
+        {
+          "end": 13.44,
+          "start": 13.28,
+          "text": "The"
+        },
+        {
+          "end": 13.84,
+          "start": 13.44,
+          "text": "author"
+        },
+        {
+          "end": 14.16,
+          "start": 13.84,
+          "text": "left"
+        },
+        {
+          "end": 14.88,
+          "start": 14.16,
+          "text": "neurons"
+        },
+        {
+          "end": 15.2,
+          "start": 14.88,
+          "text": "in"
+        },
+        {
+          "end": 15.68,
+          "start": 15.2,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where Fabric is now. The author left neurons in both."
+    },
+    "ACK-PLACE-t05.wav": {
+      "duration": 15.8360625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "060a4995-f07c-47ff-934a-a07b5a67390b",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "places"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 1.12,
+          "start": 0.64,
+          "text": "real"
+        },
+        {
+          "end": 1.84,
+          "start": 1.76,
+          "text": "The"
+        },
+        {
+          "end": 2.16,
+          "start": 1.84,
+          "text": "room"
+        },
+        {
+          "end": 2.24,
+          "start": 2.16,
+          "text": "is"
+        },
+        {
+          "end": 2.4,
+          "start": 2.24,
+          "text": "in"
+        },
+        {
+          "end": 2.48,
+          "start": 2.4,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.56,
+          "text": "eaves"
+        },
+        {
+          "end": 3.04,
+          "start": 2.88,
+          "text": "of"
+        },
+        {
+          "end": 3.28,
+          "start": 3.04,
+          "text": "Saint"
+        },
+        {
+          "end": 3.76,
+          "start": 3.28,
+          "text": "Matthew's"
+        },
+        {
+          "end": 4.24,
+          "start": 3.76,
+          "text": "Church"
+        },
+        {
+          "end": 4.48,
+          "start": 4.32,
+          "text": "on"
+        },
+        {
+          "end": 4.96,
+          "start": 4.48,
+          "text": "Brixton"
+        },
+        {
+          "end": 5.36,
+          "start": 4.96,
+          "text": "Green"
+        },
+        {
+          "end": 5.92,
+          "start": 5.6,
+          "text": "above"
+        },
+        {
+          "end": 6.0,
+          "start": 5.92,
+          "text": "the"
+        },
+        {
+          "end": 6.4,
+          "start": 6.0,
+          "text": "club"
+        },
+        {
+          "end": 6.64,
+          "start": 6.4,
+          "text": "called"
+        },
+        {
+          "end": 7.28,
+          "start": 6.64,
+          "text": "Mass"
+        },
+        {
+          "end": 7.92,
+          "start": 7.84,
+          "text": "The"
+        },
+        {
+          "end": 8.64,
+          "start": 7.92,
+          "text": "markets"
+        },
+        {
+          "end": 8.8,
+          "start": 8.64,
+          "text": "the"
+        },
+        {
+          "end": 9.28,
+          "start": 8.8,
+          "text": "vaults"
+        },
+        {
+          "end": 9.44,
+          "start": 9.28,
+          "text": "and"
+        },
+        {
+          "end": 9.52,
+          "start": 9.44,
+          "text": "the"
+        },
+        {
+          "end": 10.08,
+          "start": 9.52,
+          "text": "fire"
+        },
+        {
+          "end": 10.08,
+          "start": 10.08,
+          "text": "are"
+        },
+        {
+          "end": 11.04,
+          "start": 10.16,
+          "text": "Smithfield"
+        },
+        {
+          "end": 11.36,
+          "start": 11.28,
+          "text": "where"
+        },
+        {
+          "end": 11.92,
+          "start": 11.36,
+          "text": "Fabric"
+        },
+        {
+          "end": 12.08,
+          "start": 11.92,
+          "text": "is"
+        },
+        {
+          "end": 12.48,
+          "start": 12.08,
+          "text": "now"
+        },
+        {
+          "end": 13.12,
+          "start": 13.04,
+          "text": "The"
+        },
+        {
+          "end": 13.52,
+          "start": 13.12,
+          "text": "author"
+        },
+        {
+          "end": 13.84,
+          "start": 13.52,
+          "text": "left"
+        },
+        {
+          "end": 14.56,
+          "start": 13.84,
+          "text": "neurons"
+        },
+        {
+          "end": 14.72,
+          "start": 14.56,
+          "text": "in"
+        },
+        {
+          "end": 15.2,
+          "start": 14.72,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where Fabric is now. The author left neurons in both."
+    },
+    "ACK-PLACE-t06.wav": {
+      "duration": 16.06825,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "6af61c6a-af34-4dc3-b94d-9a7cd58a9797",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "places"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.72,
+          "text": "real"
+        },
+        {
+          "end": 1.76,
+          "start": 1.68,
+          "text": "The"
+        },
+        {
+          "end": 2.08,
+          "start": 1.76,
+          "text": "room"
+        },
+        {
+          "end": 2.24,
+          "start": 2.08,
+          "text": "is"
+        },
+        {
+          "end": 2.32,
+          "start": 2.24,
+          "text": "in"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "the"
+        },
+        {
+          "end": 2.88,
+          "start": 2.48,
+          "text": "eaves"
+        },
+        {
+          "end": 2.96,
+          "start": 2.88,
+          "text": "of"
+        },
+        {
+          "end": 3.28,
+          "start": 2.96,
+          "text": "Saint"
+        },
+        {
+          "end": 3.76,
+          "start": 3.28,
+          "text": "Matthew's"
+        },
+        {
+          "end": 4.32,
+          "start": 3.76,
+          "text": "Church"
+        },
+        {
+          "end": 4.56,
+          "start": 4.32,
+          "text": "on"
+        },
+        {
+          "end": 5.04,
+          "start": 4.56,
+          "text": "Brixton"
+        },
+        {
+          "end": 5.52,
+          "start": 5.04,
+          "text": "Green"
+        },
+        {
+          "end": 6.16,
+          "start": 5.76,
+          "text": "above"
+        },
+        {
+          "end": 6.24,
+          "start": 6.16,
+          "text": "the"
+        },
+        {
+          "end": 6.64,
+          "start": 6.24,
+          "text": "club"
+        },
+        {
+          "end": 6.96,
+          "start": 6.64,
+          "text": "called"
+        },
+        {
+          "end": 7.6,
+          "start": 6.96,
+          "text": "Mass"
+        },
+        {
+          "end": 8.16,
+          "start": 8.08,
+          "text": "The"
+        },
+        {
+          "end": 8.88,
+          "start": 8.16,
+          "text": "markets"
+        },
+        {
+          "end": 9.04,
+          "start": 8.88,
+          "text": "the"
+        },
+        {
+          "end": 9.6,
+          "start": 9.04,
+          "text": "vaults"
+        },
+        {
+          "end": 9.76,
+          "start": 9.6,
+          "text": "and"
+        },
+        {
+          "end": 9.76,
+          "start": 9.76,
+          "text": "the"
+        },
+        {
+          "end": 10.32,
+          "start": 9.76,
+          "text": "fire"
+        },
+        {
+          "end": 10.32,
+          "start": 10.32,
+          "text": "are"
+        },
+        {
+          "end": 11.28,
+          "start": 10.4,
+          "text": "Smithfield"
+        },
+        {
+          "end": 11.68,
+          "start": 11.6,
+          "text": "where"
+        },
+        {
+          "end": 12.32,
+          "start": 11.68,
+          "text": "fabric"
+        },
+        {
+          "end": 12.4,
+          "start": 12.32,
+          "text": "is"
+        },
+        {
+          "end": 12.8,
+          "start": 12.4,
+          "text": "now"
+        },
+        {
+          "end": 13.44,
+          "start": 13.36,
+          "text": "The"
+        },
+        {
+          "end": 13.84,
+          "start": 13.44,
+          "text": "author"
+        },
+        {
+          "end": 14.16,
+          "start": 13.84,
+          "text": "left"
+        },
+        {
+          "end": 14.88,
+          "start": 14.16,
+          "text": "neurons"
+        },
+        {
+          "end": 15.04,
+          "start": 14.88,
+          "text": "in"
+        },
+        {
+          "end": 15.6,
+          "start": 15.04,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where fabric is now. The author left neurons in both."
+    },
+    "ACK-PLACE-t07.wav": {
+      "duration": 16.9970625,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ff744deb-7a38-4b1b-aa65-3f6ddb7ec2c2",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.56,
+          "start": 0.08,
+          "text": "places"
+        },
+        {
+          "end": 0.64,
+          "start": 0.56,
+          "text": "are"
+        },
+        {
+          "end": 1.2,
+          "start": 0.64,
+          "text": "real"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "The"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "room"
+        },
+        {
+          "end": 2.48,
+          "start": 2.32,
+          "text": "is"
+        },
+        {
+          "end": 2.64,
+          "start": 2.48,
+          "text": "in"
+        },
+        {
+          "end": 2.72,
+          "start": 2.64,
+          "text": "the"
+        },
+        {
+          "end": 3.12,
+          "start": 2.72,
+          "text": "eaves"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "of"
+        },
+        {
+          "end": 3.52,
+          "start": 3.2,
+          "text": "Saint"
+        },
+        {
+          "end": 4.0,
+          "start": 3.52,
+          "text": "Matthew's"
+        },
+        {
+          "end": 4.56,
+          "start": 4.0,
+          "text": "Church"
+        },
+        {
+          "end": 4.96,
+          "start": 4.8,
+          "text": "on"
+        },
+        {
+          "end": 5.52,
+          "start": 4.96,
+          "text": "Brixton"
+        },
+        {
+          "end": 5.92,
+          "start": 5.52,
+          "text": "Green"
+        },
+        {
+          "end": 6.56,
+          "start": 6.16,
+          "text": "above"
+        },
+        {
+          "end": 6.64,
+          "start": 6.56,
+          "text": "the"
+        },
+        {
+          "end": 7.04,
+          "start": 6.64,
+          "text": "club"
+        },
+        {
+          "end": 7.36,
+          "start": 7.04,
+          "text": "called"
+        },
+        {
+          "end": 8.0,
+          "start": 7.36,
+          "text": "Mass"
+        },
+        {
+          "end": 8.72,
+          "start": 8.64,
+          "text": "The"
+        },
+        {
+          "end": 9.52,
+          "start": 8.72,
+          "text": "markets"
+        },
+        {
+          "end": 9.76,
+          "start": 9.68,
+          "text": "the"
+        },
+        {
+          "end": 10.32,
+          "start": 9.76,
+          "text": "vaults"
+        },
+        {
+          "end": 10.48,
+          "start": 10.4,
+          "text": "and"
+        },
+        {
+          "end": 10.56,
+          "start": 10.48,
+          "text": "the"
+        },
+        {
+          "end": 11.12,
+          "start": 10.56,
+          "text": "fire"
+        },
+        {
+          "end": 11.12,
+          "start": 11.12,
+          "text": "are"
+        },
+        {
+          "end": 12.08,
+          "start": 11.2,
+          "text": "Smithfield"
+        },
+        {
+          "end": 12.48,
+          "start": 12.32,
+          "text": "where"
+        },
+        {
+          "end": 12.96,
+          "start": 12.48,
+          "text": "fabric"
+        },
+        {
+          "end": 13.12,
+          "start": 12.96,
+          "text": "is"
+        },
+        {
+          "end": 13.6,
+          "start": 13.12,
+          "text": "now"
+        },
+        {
+          "end": 14.32,
+          "start": 14.16,
+          "text": "The"
+        },
+        {
+          "end": 14.72,
+          "start": 14.32,
+          "text": "author"
+        },
+        {
+          "end": 15.04,
+          "start": 14.72,
+          "text": "left"
+        },
+        {
+          "end": 15.76,
+          "start": 15.04,
+          "text": "neurons"
+        },
+        {
+          "end": 16.0,
+          "start": 15.76,
+          "text": "in"
+        },
+        {
+          "end": 16.56,
+          "start": 16.0,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where fabric is now. The author left neurons in both."
+    },
+    "ACK-PLACE-t08.wav": {
+      "duration": 17.0435,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "4797abd0-3485-4190-822f-aa2b9bba5ced",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "places"
+        },
+        {
+          "end": 0.72,
+          "start": 0.64,
+          "text": "are"
+        },
+        {
+          "end": 1.28,
+          "start": 0.72,
+          "text": "real"
+        },
+        {
+          "end": 1.92,
+          "start": 1.84,
+          "text": "The"
+        },
+        {
+          "end": 2.32,
+          "start": 1.92,
+          "text": "room"
+        },
+        {
+          "end": 2.4,
+          "start": 2.32,
+          "text": "is"
+        },
+        {
+          "end": 2.56,
+          "start": 2.4,
+          "text": "in"
+        },
+        {
+          "end": 2.72,
+          "start": 2.56,
+          "text": "the"
+        },
+        {
+          "end": 3.12,
+          "start": 2.72,
+          "text": "eaves"
+        },
+        {
+          "end": 3.2,
+          "start": 3.12,
+          "text": "of"
+        },
+        {
+          "end": 3.6,
+          "start": 3.2,
+          "text": "Saint"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "Matthew's"
+        },
+        {
+          "end": 4.64,
+          "start": 4.08,
+          "text": "Church"
+        },
+        {
+          "end": 4.88,
+          "start": 4.72,
+          "text": "on"
+        },
+        {
+          "end": 5.44,
+          "start": 4.88,
+          "text": "Brixton"
+        },
+        {
+          "end": 5.92,
+          "start": 5.44,
+          "text": "Green"
+        },
+        {
+          "end": 6.56,
+          "start": 6.24,
+          "text": "above"
+        },
+        {
+          "end": 6.64,
+          "start": 6.56,
+          "text": "the"
+        },
+        {
+          "end": 7.04,
+          "start": 6.64,
+          "text": "club"
+        },
+        {
+          "end": 7.36,
+          "start": 7.04,
+          "text": "called"
+        },
+        {
+          "end": 8.08,
+          "start": 7.36,
+          "text": "Mass"
+        },
+        {
+          "end": 8.72,
+          "start": 8.64,
+          "text": "The"
+        },
+        {
+          "end": 9.52,
+          "start": 8.72,
+          "text": "markets"
+        },
+        {
+          "end": 9.6,
+          "start": 9.52,
+          "text": "the"
+        },
+        {
+          "end": 10.24,
+          "start": 9.6,
+          "text": "vaults"
+        },
+        {
+          "end": 10.4,
+          "start": 10.24,
+          "text": "and"
+        },
+        {
+          "end": 10.4,
+          "start": 10.4,
+          "text": "the"
+        },
+        {
+          "end": 11.04,
+          "start": 10.4,
+          "text": "fire"
+        },
+        {
+          "end": 11.12,
+          "start": 11.04,
+          "text": "are"
+        },
+        {
+          "end": 12.08,
+          "start": 11.12,
+          "text": "Smithfield"
+        },
+        {
+          "end": 12.48,
+          "start": 12.32,
+          "text": "where"
+        },
+        {
+          "end": 13.04,
+          "start": 12.48,
+          "text": "fabric"
+        },
+        {
+          "end": 13.2,
+          "start": 13.04,
+          "text": "is"
+        },
+        {
+          "end": 13.68,
+          "start": 13.2,
+          "text": "now"
+        },
+        {
+          "end": 14.32,
+          "start": 14.24,
+          "text": "The"
+        },
+        {
+          "end": 14.72,
+          "start": 14.32,
+          "text": "author"
+        },
+        {
+          "end": 15.12,
+          "start": 14.72,
+          "text": "left"
+        },
+        {
+          "end": 15.84,
+          "start": 15.12,
+          "text": "neurons"
+        },
+        {
+          "end": 16.08,
+          "start": 15.84,
+          "text": "in"
+        },
+        {
+          "end": 16.64,
+          "start": 16.08,
+          "text": "both"
+        }
+      ],
+      "text": "The places are real. The room is in the eaves of Saint Matthew's Church on Brixton Green, above the club called Mass. The markets, the vaults and the fire are Smithfield, where fabric is now. The author left neurons in both."
+    }
+  }
+}

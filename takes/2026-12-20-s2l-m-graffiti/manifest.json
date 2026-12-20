@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-20-s2l-m-graffiti",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "24.51753",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:35.154194+00:00",
+      "file": "S2L-GRAF-t01.wav",
+      "sha256": "d4492141ca7b8a998618658471f5c2b1f62271151fc307e73bca515ba426db34",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:36.929318+00:00",
+      "file": "S2L-GRAF-t02.wav",
+      "sha256": "2f19e16e738a0a7543045979eeea6a371ae044726aa75b888d718d6e2cf0606d",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:38.149843+00:00",
+      "file": "S2L-GRAF-t03.wav",
+      "sha256": "c30634dee7f4f88a86bfde43fb9eb3a5e1a29875c298736b5b8619b37ccd2af0",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:39.794221+00:00",
+      "file": "S2L-GRAF-t04.wav",
+      "sha256": "4fb945aeb9b00d25bb46b9cf7030d124fbf8b74bfe261a6383a9ff6301066ac5",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:41.026004+00:00",
+      "file": "S2L-GRAF-t05.wav",
+      "sha256": "c00b10e1d9e04d89e80e60f8f9cac94ccd476189ace4cc4f2039fcca71468b5b",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:42.488302+00:00",
+      "file": "S2L-GRAF-t06.wav",
+      "sha256": "3ed094dd7bf611c76574af21f70e16ad886c9b088a96e8f93a0cc1385b9141c3",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:44.462742+00:00",
+      "file": "S2L-GRAF-t07.wav",
+      "sha256": "4771d6fa7ddd3e188cf375eadc66d90fbd8538f835b654bf7469903a5746b179",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2L-GRAF",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[savouring the punchline] God is dead, signed Neecha. Neecha's dead, signed God.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-20T08:18:46.062962+00:00",
+      "file": "S2L-GRAF-t08.wav",
+      "sha256": "bc93361cddda9af157060eb257e910f5b03d400d6c265268505b2c7a039c9fe4",
+      "input_bytes": 80,
+      "cost_usd_estimated": 0.004,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "24.51753",
+    "package_balance": 250000
+  }
+}

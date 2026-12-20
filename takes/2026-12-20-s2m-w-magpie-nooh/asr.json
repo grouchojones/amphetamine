@@ -1,0 +1,107 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2M-W-MAGN-t01.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "1f6d628a-237c-41e4-886a-6126b7f2288e",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "magpie"
+        },
+        {
+          "end": 1.44,
+          "start": 0.64,
+          "text": "swoops"
+        }
+      ],
+      "text": "The magpie swoops."
+    },
+    "S2M-W-MAGN-t02.wav": {
+      "duration": 2.229125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "aac7ed59-b4ea-4748-a739-02cc06adc87a",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.72,
+          "start": 0.08,
+          "text": "magpie"
+        },
+        {
+          "end": 1.52,
+          "start": 0.72,
+          "text": "swoops"
+        }
+      ],
+      "text": "The magpie swoops."
+    },
+    "S2M-W-MAGN-t03.wav": {
+      "duration": 1.6254375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "15bf8032-6022-4dae-9889-ddffcf52e5e5",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "The"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "magpie"
+        },
+        {
+          "end": 1.28,
+          "start": 0.64,
+          "text": "swoops"
+        }
+      ],
+      "text": "The magpie swoops."
+    },
+    "S2M-W-MAGN-t04.wav": {
+      "duration": 2.043375,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "bff63966-82b3-497b-b8e4-fbb5d1217d50",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "The"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "magpie"
+        },
+        {
+          "end": 1.6,
+          "start": 0.72,
+          "text": "swoops"
+        }
+      ],
+      "text": "The magpie swoops."
+    }
+  }
+}
