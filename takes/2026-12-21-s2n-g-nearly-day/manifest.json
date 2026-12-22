@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-21-s2n-g-nearly-day",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "24.11873",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:23:58.061980+00:00",
+      "file": "S2N-DAY-t01.wav",
+      "sha256": "13f49a047b3fc74854408d22350597e7c3dc32442d1828360cd1c41b61efa961",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:23:59.778066+00:00",
+      "file": "S2N-DAY-t02.wav",
+      "sha256": "4cdc0cf6a714e3681163b2618d591fc48917be59c35fd91227d3c8a1ffad0c73",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:24:01.321011+00:00",
+      "file": "S2N-DAY-t03.wav",
+      "sha256": "628a0a75b66f242809a99d46e16bda60600e875ea5584f1815e0e65fdc2bf343",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:24:02.760839+00:00",
+      "file": "S2N-DAY-t04.wav",
+      "sha256": "18eb0b72ca2ff8491864f37e9fb1b33ff01c16375fdc39db7910c2f19dfd524b",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:24:04.366178+00:00",
+      "file": "S2N-DAY-t05.wav",
+      "sha256": "bed26931b1b787cee3bd10d8749580c9f60f64e82cca2a6f05332ee025a21df6",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:24:05.801260+00:00",
+      "file": "S2N-DAY-t06.wav",
+      "sha256": "14e0990d69657f6ccf738d7a78be815f3d82f1f1f4a2aef74e9316e8d7cd5584",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:24:07.409806+00:00",
+      "file": "S2N-DAY-t07.wav",
+      "sha256": "55661ea6cc9567380f4173732cc1f4a30bfe6ff1027be663a79576ed591f36ea",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "S2N-DAY",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[a low breathy murmur, close and intimate, half voice and half breath] [defeated, downbeat, flat, not looking at the street, half to himself] <soft>It's nearly day.</soft> [pause] [counting under his breath, downbeat, quick and natural, trailing away to nothing] <soft>One, one, two, three, five...</soft>",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T06:24:09.018799+00:00",
+      "file": "S2N-DAY-t08.wav",
+      "sha256": "1b810e2a89840d48bc0056ea4f4e1fdf9c8dde576b499ed797fe668bd5cab38a",
+      "input_bytes": 305,
+      "cost_usd_estimated": 0.01525,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "24.11873",
+    "package_balance": 250000
+  }
+}

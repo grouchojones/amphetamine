@@ -13,11 +13,11 @@ O = "takes/2026-12-18-render-pass-masters-b"; sr = 44100; TARGET, CEIL = -16.0, 
 H = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
 CG = json.load(open("takes/2026-12-18-render-pass-masters/loudness.json"))["episodes"]
 EP = {"E1": ("takes/2026-12-05-promo-k/promo.wav", "takes/2026-12-05-promo-k/transcript.srt", None, None),
-      "E2": ("takes/2026-12-20-ep1-free-party/amphetamine-ep1-master.wav", "takes/2026-12-20-ep1-free-party/transcript.srt", 251.1, 254.1),
-      "E3": ("takes/2026-12-18-ep2-master-p/amphetamine-ep2-master.wav", "takes/2026-12-17-ep2-master-o/transcript.srt", 164.18, 167.18),
-      "E4": ("takes/2026-12-17-e4-master-j/amphetamine-e4-master.wav", "takes/2026-12-17-e4-master-j/transcript.srt", 339.19, 342.19),
-      "E5": ("takes/2026-12-20-e5-assembly-l/e5-assembly.wav", "takes/2026-12-20-e5-assembly-l/transcript.srt", 527.81, 530.81),
-      "FULL": ("takes/2026-12-20-omnibus-c/omnibus-assembly.wav", "takes/2026-12-20-omnibus-c/transcript.srt", 1265.91, 1268.91)}   # E5 (2026-12-19): credits gain measured here, not in the old pass
+      "E2": ("takes/2026-12-21-ep1-free-party-b/amphetamine-ep1-master.wav", "takes/2026-12-21-ep1-free-party-b/transcript.srt", 251.1, 254.1),
+      "E3": ("takes/2026-12-21-ep2-master-q/amphetamine-ep2-master.wav", "takes/2026-12-21-ep2-master-q/transcript.srt", 161.2768, 164.2768),
+      "E4": ("takes/2026-12-21-e4-master-k/amphetamine-e4-master.wav", "takes/2026-12-21-e4-master-k/transcript.srt", 338.2223, 341.2223),
+      "E5": ("takes/2026-12-21-e5-assembly-n/e5-assembly.wav", "takes/2026-12-21-e5-assembly-n/transcript.srt", 530.49, 533.49),
+      "FULL": ("takes/2026-12-21-omnibus-e/omnibus-assembly.wav", "takes/2026-12-21-omnibus-e/transcript.srt", 1264.72, 1267.72)}   # E5 (2026-12-19): credits gain measured here, not in the old pass
 def eb(x, tag):
     p = f"{O}/seg/{tag}.wav"; sf.write(p, x.astype(np.float32), sr, subtype="FLOAT")
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", p, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
@@ -48,7 +48,7 @@ for ep, (src, sp, theme, cred) in EP.items():
     out = f"{O}/{ep}-master.wav"; sf.write(out, y, sr, subtype="PCM_16"); y, _ = sf.read(out)
     # check: the output is the source times the gain curve, nothing else
     sm = json.load(open(src.rsplit("/", 1)[0] + "/manifest.json")) if ep == "E3" else None
-    if sm: R["splice_vs_master_o"] = {"source_changed_span_s": sm["changed_span_s"], "line": "I remember I have an injury.", "db": -1.0}
+    if sm and "changed_span_s" in sm: R["splice_vs_master_o"] = {"source_changed_span_s": sm["changed_span_s"], "line": "I remember I have an injury.", "db": -1.0}
     G = curve * 10 ** (gain / 20); res = y - x * G[:, None]; lsb = 1 / 32767
     R.update(out=out, out_sha256=H(out), whole_gain_db=round(gain, 3), peak_limited=bool(gain < TARGET - pre["I"] - .05),
              check_max_abs_residual_lsb=round(float(np.abs(res).max() / lsb), 3), check_rms_residual_dbfs=round(float(10 * np.log10((res ** 2).mean() + 1e-30)), 1))
@@ -66,5 +66,8 @@ if not ONLY or "E2" in ONLY.split(","):
   print("E2 splice:", rep["E2"]["splice_vs_close_c"])
 D = json.load(open(f"{O}/masters.json")).get("decisions", {}) if os.path.exists(f"{O}/masters.json") else {}
 D["2026-12-18 E3 injury"] = "director: 'i remember i have an injury' a touch too loud -> scene 2d cue level -1 dB; E3 rebuilt from master-p (master-o + that line)"
+D["2026-12-21 notes"] = "director's notes 2026-12-21 (nine): E2 ghost-lift (the quote and the soliloquy +1.5 dB on the Ghost's own stems, an explicit exception to the no-per-line-gain rule); E3 master-q (captain Jack cut, Who are you gap closed, half a beat before the first line); E4 master-k (Kylie Minogue, half a beat before Unlike you); E5 assembly-m (nearly day, places cut, Pink Floyd); FULL omnibus-d"
+D["2026-12-21 free party"] = "director: 'A room, above a free party. 1998.' (illegal dropped), room-free-party-b take 1; E2 ep1-free-party-b = ghost-lift with the line swapped at the same gain. The bed tick at 1:50.34, newly exposed after 1998, left in by the director's call"
+D["2026-12-21 acks one pass"] = "director: re-record the acknowledgements in one go to get the same voice, one pass, no variations; ack-m-onepass t01 -> acks-i (\"i love that. it's authentic.\"); E5 assembly-n, FULL omnibus-e (also the free-party line) - the full play for narrow sharing"
 D["2026-12-18 E2 city"] = "director: 'the city, at night' too dramatic -> murmured S2-SOL-M-t02 (pick 1); E2 rebuilt from close-e"
 json.dump({"decisions": D, "tool": f"{O}/build/masters.py", "tool_sha256": H(__file__), "targets": {"integrated_lufs": TARGET, "true_peak_dbtp": CEIL}, "episodes": rep}, open(f"{O}/masters.json", "w"), indent=1)

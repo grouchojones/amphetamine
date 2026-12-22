@@ -1,27 +1,36 @@
 {
- "episode": 1,
- "podcast_episode": 2,
- "run": "takes/2026-12-20-ep1-free-party",
- "file": "takes/2026-12-18-render-pass-masters-b/E2-master.wav",
- "mp3": "takes/leaderboard/_PUBLISH/E2 - episode 1.mp3",
- "mp3_sha256": "04fc32dc4be4bf1f60bee02d38446e9b508147e493ba740c13cdcb7a99208b93",
- "master_sha256": "c96a5ad2072ca09ad2bf9b0a2cbf4e839f47bb0d9967d35f5886b74c7e1d4d8a",
- "source_play": "takes/2026-12-10-v5-stitch-x6c",
- "length_s": 293.7,
- "transcript": "takes/2026-12-20-ep1-free-party/transcript.txt and .srt (direction/ep1-transcript.json)",
- "status": "re-locked 2026-12-20: the opening line 'A room, above an illegal free party. 1998.' (room-free-party t06) in place of 'A room, in London. 1998.', laid into close-e (old take subtracted, new one at its loudness); then the render-pass master. director 2026-12-20: 'i accept' (the 'stage' peak in the opening line caps the gain: E2 0.9 dB, the full play 1.4 dB quieter than before; no per-line gain, no limiter).",
- "previous": {
-  "run": "takes/2026-12-16-ep1-close-c",
-  "file": "takes/2026-12-16-ep1-close-c/amphetamine-ep1-master.wav",
-  "master_sha256": "99e2898e52aceae0390d224f4cba19046ace4160c083dd2f165fc3a424130a49",
-  "mp3_sha256": "9d02e71a631c610b57ee78bbbf963dcbec1edfedec69290c0d5d4886aadf8a4a",
-  "status": "locked, director 2026-12-16: 'i'll keep that'. The dry version with (1) the Ghost's soliloquy, 'Can you hear it?' to '...the city at night.', as one take (S2-SOL-C-t05; 'all this needs to be in one voice. it's a soliloquy'; the weight on 'city', 'at night' a decay) and (2) her closing line, teasing (W2Z-TEA-t01). Scene 2a re-rendered (takes/2026-12-16-ep1-s2a-mix-m) and the difference added into the dry master; nothing else moved."
- },
- "podcast": {
-  "episode": "E2",
-  "title": "I May Be Dead, But I'm Smart",
-  "note": "director 2026-12-15: 'we just did the podcast's E2, I May Be Dead, But I'm Smart'. This project's 'Episode 1' is the podcast's E2."
- },
- "lufs": -16.9,
- "true_peak_dbtp": -1.0
+  "episode": 1,
+  "podcast_episode": 2,
+  "run": "takes/2026-12-21-ep1-free-party-b",
+  "file": "takes/2026-12-18-render-pass-masters-b/E2-master.wav",
+  "mp3": "takes/leaderboard/_PUBLISH/E2 - episode 1.mp3",
+  "mp3_sha256": "dd10492298086ccef13527bb48a281dcffb7030f407eff3f8d1d6f90b2b07d75",
+  "master_sha256": "426f257b729cdec6525c9f6c3f97e4d1422ba4f52abfe0e6dd1fcd70f3fef64d",
+  "source_play": "takes/2026-12-10-v5-stitch-x6c",
+  "length_s": 293.7,
+  "transcript": "takes/2026-12-21-ep1-free-party-b/transcript.txt and .srt; shelf: takes/leaderboard/_PUBLISH/E2 - episode 1 transcript.txt/.srt",
+  "status": "re-locked 2026-12-21: director's notes 2026-12-21 - the Ghost's quote and the 'Can you hear it?' soliloquy +1.5 dB on the Ghost's own stems (ep1-ghost-lift, the director's explicit exception to the no-per-line-gain rule); then 'A room, above a free party. 1998.' (room-free-party-b t01, laid at the old line's gain). Director: 'e2 is good except for that tick - excellent' (the bed tick at 1:50.34, exposed after '1998', left in), then 'i am happy with that cut'. One gain -0.65 dB (the new take's 'Enter' caps it), no limiter.",
+  "previous": {
+    "run": "takes/2026-12-20-ep1-free-party",
+    "file": "takes/2026-12-18-render-pass-masters-b/E2-master.wav",
+    "master_sha256": "c96a5ad2072ca09ad2bf9b0a2cbf4e839f47bb0d9967d35f5886b74c7e1d4d8a",
+    "mp3_sha256": "04fc32dc4be4bf1f60bee02d38446e9b508147e493ba740c13cdcb7a99208b93",
+    "length_s": 293.7,
+    "status": "re-locked 2026-12-20: the opening line 'A room, above an illegal free party. 1998.' (room-free-party t06) in place of 'A room, in London. 1998.', laid into close-e (old take subtracted, new one at its loudness); then the render-pass master. director 2026-12-20: 'i accept' (the 'stage' peak in the opening line caps the gain: E2 0.9 dB, the full play 1.4 dB quieter than before; no per-line gain, no limiter).",
+    "previous": {
+      "run": "takes/2026-12-16-ep1-close-c",
+      "file": "takes/2026-12-16-ep1-close-c/amphetamine-ep1-master.wav",
+      "master_sha256": "99e2898e52aceae0390d224f4cba19046ace4160c083dd2f165fc3a424130a49",
+      "mp3_sha256": "9d02e71a631c610b57ee78bbbf963dcbec1edfedec69290c0d5d4886aadf8a4a",
+      "status": "locked, director 2026-12-16: 'i'll keep that'. The dry version with (1) the Ghost's soliloquy, 'Can you hear it?' to '...the city at night.', as one take (S2-SOL-C-t05; 'all this needs to be in one voice. it's a soliloquy'; the weight on 'city', 'at night' a decay) and (2) her closing line, teasing (W2Z-TEA-t01). Scene 2a re-rendered (takes/2026-12-16-ep1-s2a-mix-m) and the difference added into the dry master; nothing else moved."
+    }
+  },
+  "podcast": {
+    "episode": "E2",
+    "title": "I May Be Dead, But I'm Smart",
+    "note": "director 2026-12-15: 'we just did the podcast's E2, I May Be Dead, But I'm Smart'. This project's 'Episode 1' is the podcast's E2."
+  },
+  "lufs": -17.3,
+  "true_peak_dbtp": -1.0,
+  "transistor": "audio replaced 2026-12-21 (director: \"please push what needs to be pushed to transistor\"); the director uploads the SRT"
 }

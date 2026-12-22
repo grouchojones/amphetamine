@@ -1,7 +1,16 @@
 {
-  "status": "locked, director 2026-12-05: 'utterly perfect'",
-  "run": "takes/2026-12-05-acks-c",
-  "audio_sha256": "f4b06495eb39f0cf44036c6ac9c80d60da651a001128a0fd8ae9c9c7e7465425",
-  "text": "script/acknowledgements.txt",
-  "direction": "direction/acknowledgements.json"
+  "status": "locked 2026-12-21: the Man's acknowledgements re-recorded in one pass, one take (director: 'one pass, no variations', then 'i love that. it's authentic.')",
+  "run": "takes/2026-12-21-acks-i",
+  "audio_sha256": "af0ebd03072ad817b06d826738130b2c1022c70caef613058c1a2368ee10f64a",
+  "take": "takes/2026-12-21-ack-m-onepass/ACK-M2-t01.wav",
+  "take_sha256": "d1b13c6d14f8f73f4f2468b826dc91eeef534fd7ab3523825b596e4194d2305d",
+  "text": "direction/acknowledgements-v2.json (script/acknowledgements.txt, as spoken)",
+  "direction": "direction/acknowledgements-v2.json",
+  "previous": {
+    "status": "locked, director 2026-12-05: 'utterly perfect'",
+    "run": "takes/2026-12-05-acks-c",
+    "audio_sha256": "f4b06495eb39f0cf44036c6ac9c80d60da651a001128a0fd8ae9c9c7e7465425",
+    "text": "script/acknowledgements.txt",
+    "direction": "direction/acknowledgements.json"
+  }
 }

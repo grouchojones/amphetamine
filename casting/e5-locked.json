@@ -1,33 +1,42 @@
 {
- "episode": "E5 (feed numbering; 'Episode 4 of 4')",
- "scenes": "2k-2n and the acknowledgements, from the storm to 'Built in Python.'",
- "run": "takes/2026-12-20-e5-assembly-l",
- "file": "takes/2026-12-18-render-pass-masters-b/E5-master.wav",
- "master_sha256": "963c43b08efdc59b7302df4aba192d9d8c962ed13c4982754840e9c4754cc8ad",
- "shelf": "takes/leaderboard/_PUBLISH/E5 - episode 4 master.wav (+ transcript .txt/.srt)",
- "length_s": 570.412,
- "lufs": -19.8,
- "true_peak_dbtp": -1.0,
- "mastering": "render-pass rule: credits gain-down -5.7 dB from theme-in, one gain 1.55 dB (capped by -1 dBTP), no limiter, no per-line gain",
- "source_play": "takes/2026-12-20-v5-stitch-x31 (w30 + acks-g)",
- "scenes_used": {
-  "2k": "takes/2026-12-20-e5-s2k-mix-p",
-  "2l": "takes/2026-12-20-e5-s2l-mix-i",
-  "2m": "takes/2026-12-20-e5-s2m-mix-f",
-  "2n": "takes/2026-12-20-e5-s2n-mix-q",
-  "acks": "takes/2026-12-20-acks-g"
- },
- "transcript": "takes/2026-12-20-e5-assembly-l/transcript.txt and .srt (direction/e5-transcript.json)",
- "status": "re-locked 2026-12-20 after the full play: \"He's off on one\" t07 (s2k-w-offonone), graffiti Nietzsche t02 (s2l-m-graffiti), resigned 'Ohhh... the magpie swoops' t02 (s2m-w-magpie-resigned), the places acknowledgement t01 (ack-places) after the Matrix one; director: 'rebuild. good work', director 2026-12-20: 'i accept' (the 'stage' peak in the opening line caps the gain: E2 0.9 dB, the full play 1.4 dB quieter than before; no per-line gain, no limiter). Transistor upload is the director's.",
- "previous_candidates": "E5-master-assembly-a to -k (kept beside the master): not chosen",
- "mp3": "takes/leaderboard/_PUBLISH/E5 - episode 4.mp3",
- "mp3_sha256": "af7acecc7f5d208904b3f2f6f6e25dcdc023c3a9c374240d67c006af002c8d41",
- "mp3_encoding": "ffmpeg libmp3lame 192k, tags title='Amphetamine - E5', artist=Groucho Jones, album=Amphetamine (as finals-publish)",
- "previous_lock": {
-  "run": "takes/2026-12-20-e5-assembly-k",
-  "master_sha256": "82f08b4ede206d6ae026a7f76e8d42d771e4dba84272072a530cbf577b020f71",
-  "mp3_sha256": "6f1c50d3d08f530e5f4fae5e831629085c1ef6c65399a065b29ad978a51d9fc1",
-  "length_s": 550.143,
-  "lufs": -20.2
- }
+  "episode": "E5 (feed numbering; 'Episode 4 of 4')",
+  "scenes": "2k-2n and the acknowledgements, from the storm to 'Built in Python.'",
+  "run": "takes/2026-12-21-e5-assembly-n",
+  "file": "takes/2026-12-18-render-pass-masters-b/E5-master.wav",
+  "master_sha256": "fda17e978d27c97af8f3c0f643478f21c3da982246052033ba8c9aa15234ac3b",
+  "shelf": "takes/leaderboard/_PUBLISH/E5 - episode 4 master.wav (+ transcript .txt/.srt)",
+  "length_s": 573.092,
+  "lufs": -19.8,
+  "true_peak_dbtp": -1.0,
+  "mastering": "render-pass rule: credits gain-down -5.7 dB from theme-in, one gain 1.55 dB (capped by -1 dBTP), no limiter, no per-line gain",
+  "source_play": "takes/2026-12-20-v5-stitch-x31 (w30 + acks-g)",
+  "scenes_used": {
+    "2k": "takes/2026-12-20-e5-s2k-mix-p",
+    "2l": "takes/2026-12-20-e5-s2l-mix-i",
+    "2m": "takes/2026-12-20-e5-s2m-mix-f",
+    "2n": "takes/2026-12-20-e5-s2n-mix-q",
+    "acks": "takes/2026-12-20-acks-g"
+  },
+  "transcript": "takes/2026-12-21-e5-assembly-n/transcript.txt and .srt; shelf: takes/leaderboard/_PUBLISH/E5 - episode 4 transcript.txt/.srt",
+  "status": "re-locked 2026-12-21: director's notes 2026-12-21 - 'It's nearly day.' (S2N-DAY-t04); then the acknowledgements re-recorded in one pass, one take (ack-m-onepass t01 -> acks-i; director: 'i love that. it's authentic.'), with the places and 'Meatpacking glitterati. / is from The Fletcher Memorial Home by Pink Floyd.'. Director: 'i am happy with that cut'.",
+  "previous_candidates": "E5-master-assembly-a to -k (kept beside the master): not chosen",
+  "mp3": "takes/leaderboard/_PUBLISH/E5 - episode 4.mp3",
+  "mp3_sha256": "2c007e5aba74c7412a64949248e4e794779d1cda1233aaa1fe0ca2c45023e39a",
+  "mp3_encoding": "ffmpeg libmp3lame 192k, tags title='Amphetamine - E5', artist=Groucho Jones, album=Amphetamine (as finals-publish)",
+  "previous": {
+    "run": "takes/2026-12-20-e5-assembly-l",
+    "file": "takes/2026-12-18-render-pass-masters-b/E5-master.wav",
+    "master_sha256": "963c43b08efdc59b7302df4aba192d9d8c962ed13c4982754840e9c4754cc8ad",
+    "mp3_sha256": "af7acecc7f5d208904b3f2f6f6e25dcdc023c3a9c374240d67c006af002c8d41",
+    "length_s": 570.412,
+    "status": "re-locked 2026-12-20 after the full play: \"He's off on one\" t07 (s2k-w-offonone), graffiti Nietzsche t02 (s2l-m-graffiti), resigned 'Ohhh... the magpie swoops' t02 (s2m-w-magpie-resigned), the places acknowledgement t01 (ack-places) after the Matrix one; director: 'rebuild. good work', director 2026-12-20: 'i accept' (the 'stage' peak in the opening line caps the gain: E2 0.9 dB, the full play 1.4 dB quieter than before; no per-line gain, no limiter). Transistor upload is the director's.",
+    "previous": {
+      "run": "takes/2026-12-20-e5-assembly-k",
+      "master_sha256": "82f08b4ede206d6ae026a7f76e8d42d771e4dba84272072a530cbf577b020f71",
+      "mp3_sha256": "6f1c50d3d08f530e5f4fae5e831629085c1ef6c65399a065b29ad978a51d9fc1",
+      "length_s": 550.143,
+      "lufs": -20.2
+    }
+  },
+  "transistor": "audio replaced 2026-12-21 (director: \"please push what needs to be pushed to transistor\"); the director uploads the SRT"
 }

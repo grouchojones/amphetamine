@@ -5,7 +5,7 @@
 Groucho Jones
 
 *Scene:*
-A room, above an illegal free party, somewhere in London.
+A room, above a free party, somewhere in London.
 
 
 
@@ -60,7 +60,7 @@ In London, before dawn, you can always hear the sound of distant house music.
 
 *(He gestures round the room.)*
 
-A room, above an illegal free party. 1998. Enter a girl from stage left.
+A room, above a free party. 1998. Enter a girl from stage left.
 
 
 
@@ -341,7 +341,7 @@ Have you taken drugs?
 
 WOMAN
 
-Me? No, I'm on a natural high. Me and captain Jack here.
+Me? No, I'm on a natural high.
 
 MAN
 
@@ -515,7 +515,7 @@ How about it, Banquo? Fancy a bit of Mahatma Gandhi? Some Marlon fucking Brando?
 
 Who would you be if you had your time over again?
 
-Kylie fucking Minogue?
+Kylie Minogue?
 
 WOMAN
 
@@ -1112,7 +1112,7 @@ GHOST
 
 *(Not looking at the street.)*
 
-It's nearly light.
+It's nearly day.
 
 WOMAN
 

@@ -1,29 +1,38 @@
 {
- "episode": 2,
- "podcast_episode": 3,
- "run": "takes/2026-12-17-ep2-master-o",
- "file": "takes/2026-12-17-ep2-master-o/amphetamine-ep2-master.wav",
- "mp3": "takes/2026-12-17-ep2-master-o/amphetamine-ep2.mp3",
- "mp3_sha256": "f2c60005d8c52141f52325b2b41ff9fda4622812fe24adb5562db530d8939c96",
- "master_sha256": "c4605d8c670a2b7c9da2c8eefac04d8c6268f7e3bfa888f5356d51cfccefba71",
- "source_play": "takes/2026-12-17-v5-stitch-x19c",
- "scenes": [
-  "2b (takes/2026-12-17-ep2-s2b-mix-f)",
-  "2c (takes/2026-12-16-ep2-s2c-mix-f)",
-  "2d (takes/2026-12-17-ep2-s2d-mix-i)"
- ],
- "length_s": 206.78,
- "lufs": -19.27,
- "true_peak_dbtp": -1.93,
- "transcript": "takes/2026-12-17-ep2-master-o/transcript.srt and transcript.txt (direction/ep2-transcript.json)",
- "credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav: Episode 1's approved credits with 'Built in Python.' (director: 'credits perfect')",
- "status": "locked, director 2026-12-17: 'lock'. Take l with 'Gangsters.' after 'And our boys are Yardies.' (non-UK listener via the director; S2B-GANG-t01 after a 0.8 s beat; 'it can't be louder than \"Yardies\"': its loudest 50 ms 3.4 dB under hers). Everything after it 2 s later; 2e on by whole beats; the end as take l.",
- "previous_candidates": "takes/2026-12-16-ep2-master (A, B), -b to -j, -m; takes/2026-12-17-ep2-master-m, -n: not chosen",
- "previous": {
-  "run": "takes/2026-12-16-ep2-master-l",
-  "mp3_sha256": "340ad1a4a230fdcd6f84f7bf6478625df8de47b3d1d20a223c73d4c0e0cafc37",
-  "master_sha256": "84beeb3357bc585ebbe15697e52f4d64738c42053ddd2c1d496c374e4f2f9429",
-  "length_s": 204.77,
-  "status": "locked, director 2026-12-16: 'l'. Take k with the end rebalanced on listener feedback ('the end credits are a bit flat and quiet. except for the music, which is a bit loud. it is the swell of loudness at the end'; director: 'by \"flat\" my listener meant quiet'): credits +2 dB; after the last word the theme rises to 4 dB under full (was full), then the same 10 s fade. Credits -14.6 LUFS, the loudest 3 s after them -19.4 (take k: -17.1 and -15.4). Alternative m (no rise) not chosen."
- }
+  "episode": 2,
+  "podcast_episode": 3,
+  "run": "takes/2026-12-21-ep2-master-q",
+  "file": "takes/2026-12-18-render-pass-masters-b/E3-master.wav",
+  "mp3": "takes/leaderboard/_PUBLISH/E3 - episode 2.mp3",
+  "mp3_sha256": "89e87c683682e7d353d10997b8a4d767fa1d8bb6b6abbbbe17efbbb7f58b25a4",
+  "master_sha256": "99dc6039cc5c91d42cb2a8e68bf065b2dff425cc26678cefd167e854ba3f5d8d",
+  "source_play": "takes/2026-12-17-v5-stitch-x19c",
+  "scenes": [
+    "2b (takes/2026-12-17-ep2-s2b-mix-f)",
+    "2c (takes/2026-12-16-ep2-s2c-mix-f)",
+    "2d (takes/2026-12-17-ep2-s2d-mix-i)"
+  ],
+  "length_s": 203.876,
+  "lufs": -19.6,
+  "true_peak_dbtp": -1.1,
+  "transcript": "takes/2026-12-21-ep2-master-q/transcript.txt and .srt; shelf: takes/leaderboard/_PUBLISH/E3 - episode 2 transcript.txt/.srt",
+  "credits": "takes/2026-12-16-ep2-credits-mix/ep2-credits.wav: Episode 1's approved credits with 'Built in Python.' (director: 'credits perfect')",
+  "status": "re-locked 2026-12-21: director's notes 2026-12-21 - 'Me and captain Jack here.' cut; the gap before 'She's made for this shit.' closed; half a beat less before the first 'What's going on down there?'. Director: 'i am happy with that cut'.",
+  "previous_candidates": "takes/2026-12-16-ep2-master (A, B), -b to -j, -m; takes/2026-12-17-ep2-master-m, -n: not chosen",
+  "previous": {
+    "run": "takes/2026-12-17-ep2-master-o",
+    "file": "takes/2026-12-17-ep2-master-o/amphetamine-ep2-master.wav",
+    "master_sha256": "c4605d8c670a2b7c9da2c8eefac04d8c6268f7e3bfa888f5356d51cfccefba71",
+    "mp3_sha256": "f2c60005d8c52141f52325b2b41ff9fda4622812fe24adb5562db530d8939c96",
+    "length_s": 206.78,
+    "status": "locked, director 2026-12-17: 'lock'. Take l with 'Gangsters.' after 'And our boys are Yardies.' (non-UK listener via the director; S2B-GANG-t01 after a 0.8 s beat; 'it can't be louder than \"Yardies\"': its loudest 50 ms 3.4 dB under hers). Everything after it 2 s later; 2e on by whole beats; the end as take l.",
+    "previous": {
+      "run": "takes/2026-12-16-ep2-master-l",
+      "mp3_sha256": "340ad1a4a230fdcd6f84f7bf6478625df8de47b3d1d20a223c73d4c0e0cafc37",
+      "master_sha256": "84beeb3357bc585ebbe15697e52f4d64738c42053ddd2c1d496c374e4f2f9429",
+      "length_s": 204.77,
+      "status": "locked, director 2026-12-16: 'l'. Take k with the end rebalanced on listener feedback ('the end credits are a bit flat and quiet. except for the music, which is a bit loud. it is the swell of loudness at the end'; director: 'by \"flat\" my listener meant quiet'): credits +2 dB; after the last word the theme rises to 4 dB under full (was full), then the same 10 s fade. Credits -14.6 LUFS, the loudest 3 s after them -19.4 (take k: -17.1 and -15.4). Alternative m (no rise) not chosen."
+    }
+  },
+  "transistor": "audio replaced 2026-12-21 (director: \"please push what needs to be pushed to transistor\"); the director uploads the SRT"
 }

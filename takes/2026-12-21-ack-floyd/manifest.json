@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-21-ack-floyd",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "23.98993",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:08:56.841220+00:00",
+      "file": "ACK-FLOYD-t01.wav",
+      "sha256": "8f98d38222e33bf0c7a2402a202f428fc5fe3a235a32a75056aaa25f9728351b",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:08:59.083057+00:00",
+      "file": "ACK-FLOYD-t02.wav",
+      "sha256": "b327d89c8da37d6e5e99a7b13f6ef064d09a671b5cbd0cf96122b4ad3d438e02",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:09:00.936368+00:00",
+      "file": "ACK-FLOYD-t03.wav",
+      "sha256": "f54219974dfa4ac2b4f6be170277816a576b882077743259e5f05d0a659d46be",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:09:03.011465+00:00",
+      "file": "ACK-FLOYD-t04.wav",
+      "sha256": "b5f7e7c7a56535632dca458cc26054c69c419ab0aef9381a658e833fd06c4328",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:09:08.309067+00:00",
+      "file": "ACK-FLOYD-t05.wav",
+      "sha256": "157781bfc60302c18fe5a9cc0b7cb61f269bc431ccf0175b450611e9f268e9a1",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:09:11.144019+00:00",
+      "file": "ACK-FLOYD-t06.wav",
+      "sha256": "201ba9528338c2c5b5f46446dbd708c70c4b9c6b8aba263626529a5e2fe6c3ce",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:09:13.184982+00:00",
+      "file": "ACK-FLOYD-t07.wav",
+      "sha256": "649d44defdaba198a5c8b6f99518e83172edcf2a4e02e8925e995e5c3fc2023d",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "ACK-FLOYD",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:man-t4>",
+      "voice_name": "man-t4",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[relaxed, natural, warm, his own voice, not playing a role any more, unhurried, easy, a little amused] The local meatpacking glitterati. [pause] is from The Fletcher Memorial Home, by Pink Floyd.",
+        "reference_id": "<fish-voice:man-t4>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T07:09:16.400839+00:00",
+      "file": "ACK-FLOYD-t08.wav",
+      "sha256": "3754ddde8822e0a5b0cfdbb4472ad4419f1de971fd6ae838c710300ced8c27ac",
+      "input_bytes": 195,
+      "cost_usd_estimated": 0.00975,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "23.98993",
+    "package_balance": 250000
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "S2N-DAY-t01.wav": {
+      "duration": 7.1053125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "38aae44e-433e-434b-8203-3b27a2f211c1",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "day"
+        },
+        {
+          "end": 2.32,
+          "start": 1.84,
+          "text": "One"
+        },
+        {
+          "end": 3.28,
+          "start": 2.88,
+          "text": "one"
+        },
+        {
+          "end": 4.32,
+          "start": 3.92,
+          "text": "two"
+        },
+        {
+          "end": 5.44,
+          "start": 4.88,
+          "text": "three"
+        },
+        {
+          "end": 6.56,
+          "start": 5.92,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    },
+    "S2N-DAY-t02.wav": {
+      "duration": 7.94125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "2105fd77-0be4-4c04-852b-a8b91137d0d2",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.48,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 0.96,
+          "start": 0.48,
+          "text": "day"
+        },
+        {
+          "end": 2.88,
+          "start": 2.24,
+          "text": "One"
+        },
+        {
+          "end": 4.0,
+          "start": 3.44,
+          "text": "one"
+        },
+        {
+          "end": 4.88,
+          "start": 4.4,
+          "text": "two"
+        },
+        {
+          "end": 5.92,
+          "start": 5.28,
+          "text": "three"
+        },
+        {
+          "end": 7.04,
+          "start": 6.4,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    },
+    "S2N-DAY-t03.wav": {
+      "duration": 8.545,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "29ab8e5f-8120-478d-b02e-c7647b414ace",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "day"
+        },
+        {
+          "end": 2.96,
+          "start": 2.4,
+          "text": "One"
+        },
+        {
+          "end": 4.08,
+          "start": 3.6,
+          "text": "one"
+        },
+        {
+          "end": 5.12,
+          "start": 4.64,
+          "text": "two"
+        },
+        {
+          "end": 6.4,
+          "start": 5.68,
+          "text": "three"
+        },
+        {
+          "end": 7.68,
+          "start": 6.88,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    },
+    "S2N-DAY-t04.wav": {
+      "duration": 9.288,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "30835522-dc73-45e0-b702-d13e0c0c191a",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "day"
+        },
+        {
+          "end": 3.04,
+          "start": 2.48,
+          "text": "One"
+        },
+        {
+          "end": 4.48,
+          "start": 3.84,
+          "text": "one"
+        },
+        {
+          "end": 5.76,
+          "start": 5.28,
+          "text": "two"
+        },
+        {
+          "end": 7.2,
+          "start": 6.56,
+          "text": "three"
+        },
+        {
+          "end": 8.56,
+          "start": 7.84,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    },
+    "S2N-DAY-t05.wav": {
+      "duration": 7.5233125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ec73f920-c03f-4345-b6ac-3bfaf9ed795b",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "day"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "One"
+        },
+        {
+          "end": 4.32,
+          "start": 3.76,
+          "text": "one"
+        },
+        {
+          "end": 5.12,
+          "start": 4.56,
+          "text": "two"
+        },
+        {
+          "end": 5.92,
+          "start": 5.28,
+          "text": "three"
+        },
+        {
+          "end": 6.64,
+          "start": 6.0,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    },
+    "S2N-DAY-t06.wav": {
+      "duration": 8.637875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "63fc733e-2511-4f7f-84c5-73c703ea7c34",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.04,
+          "start": 0.56,
+          "text": "day"
+        },
+        {
+          "end": 3.28,
+          "start": 2.72,
+          "text": "One"
+        },
+        {
+          "end": 4.32,
+          "start": 3.84,
+          "text": "one"
+        },
+        {
+          "end": 5.6,
+          "start": 5.04,
+          "text": "two"
+        },
+        {
+          "end": 6.72,
+          "start": 6.16,
+          "text": "three"
+        },
+        {
+          "end": 8.08,
+          "start": 7.44,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    },
+    "S2N-DAY-t07.wav": {
+      "duration": 8.6843125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "77c70066-7369-478c-a53f-b27e1fe9b8ab",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.08,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 0.96,
+          "start": 0.56,
+          "text": "day"
+        },
+        {
+          "end": 3.2,
+          "start": 2.56,
+          "text": "One"
+        },
+        {
+          "end": 4.16,
+          "start": 3.6,
+          "text": "one"
+        },
+        {
+          "end": 5.36,
+          "start": 4.8,
+          "text": "two"
+        },
+        {
+          "end": 6.56,
+          "start": 5.92,
+          "text": "three"
+        },
+        {
+          "end": 7.84,
+          "start": 7.2,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    },
+    "S2N-DAY-t08.wav": {
+      "duration": 6.78025,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "b053b125-7be2-47f2-886d-991f42485391",
+      "segments": [
+        {
+          "end": 0.24,
+          "start": 0.0,
+          "text": "It's"
+        },
+        {
+          "end": 0.56,
+          "start": 0.24,
+          "text": "nearly"
+        },
+        {
+          "end": 1.12,
+          "start": 0.56,
+          "text": "day"
+        },
+        {
+          "end": 2.88,
+          "start": 2.4,
+          "text": "One"
+        },
+        {
+          "end": 3.84,
+          "start": 3.2,
+          "text": "one"
+        },
+        {
+          "end": 4.64,
+          "start": 4.08,
+          "text": "two"
+        },
+        {
+          "end": 5.44,
+          "start": 4.8,
+          "text": "three"
+        },
+        {
+          "end": 6.4,
+          "start": 5.6,
+          "text": "five"
+        }
+      ],
+      "text": "It's nearly day. One, one, two, three, five."
+    }
+  }
+}

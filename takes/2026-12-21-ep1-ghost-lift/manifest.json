@@ -1,0 +1,126 @@
+{
+  "run": "2026-12-21-ep1-ghost-lift",
+  "what": "E2: the Ghost's quote and the 'Can you hear it?' soliloquy each lifted 1.5 dB (director's notes 2026-12-21, 1-2)",
+  "source": "takes/2026-12-20-ep1-free-party/amphetamine-ep1-master.wav",
+  "source_sha256": "c010f2326e983ad0f1e1ed37cc4b07f133742d50061e8e8d8ba52fe407d1f7cd",
+  "lift_db": 1.5,
+  "lines": [
+    {
+      "scene": "takes/2026-12-17-rp-lines-v5-scene1-ad",
+      "line": 3,
+      "file": "takes/2026-12-06-ep1-ghost-quote/S1-45-t01.wav",
+      "at_s": 132.257,
+      "len_s": 4.92,
+      "gain_in_master": 0.853,
+      "ncc": 0.781,
+      "master_minus_line_db": -4.1
+    },
+    {
+      "scene": "takes/2026-12-18-ep1-s2a-mix-o",
+      "line": 0,
+      "file": "takes/2026-12-16-ep1-soliloquy-city-stress/S2-SOL-C-t05.wav",
+      "at_s": 198.933,
+      "len_s": 1.58,
+      "gain_in_master": 0.8534,
+      "ncc": 0.35,
+      "master_minus_line_db": -0.6
+    },
+    {
+      "scene": "takes/2026-12-18-ep1-s2a-mix-o",
+      "line": 1,
+      "file": "takes/2026-12-16-ep1-soliloquy-city-stress/S2-SOL-C-t05.wav",
+      "at_s": 201.613,
+      "len_s": 3.34,
+      "gain_in_master": 0.8534,
+      "ncc": 0.652,
+      "master_minus_line_db": -2.4
+    },
+    {
+      "scene": "takes/2026-12-18-ep1-s2a-mix-o",
+      "line": 2,
+      "file": "takes/2026-12-16-ep1-soliloquy-city-stress/S2-SOL-C-t05.wav",
+      "at_s": 205.953,
+      "len_s": 1.9,
+      "gain_in_master": 0.8534,
+      "ncc": 0.615,
+      "master_minus_line_db": -2.1
+    },
+    {
+      "scene": "takes/2026-12-18-ep1-s2a-mix-o",
+      "line": 3,
+      "file": "takes/2026-12-16-ep1-soliloquy-city-stress/S2-SOL-C-t05.wav",
+      "at_s": 208.853,
+      "len_s": 2.85,
+      "gain_in_master": 0.8534,
+      "ncc": 0.815,
+      "master_minus_line_db": -4.7
+    },
+    {
+      "scene": "takes/2026-12-18-ep1-s2a-mix-o",
+      "line": 4,
+      "file": "takes/2026-12-16-ep1-soliloquy-city-stress/S2-SOL-C-t05.wav",
+      "at_s": 211.153,
+      "len_s": 3.04,
+      "gain_in_master": 0.8534,
+      "ncc": 0.831,
+      "master_minus_line_db": -5.1
+    },
+    {
+      "scene": "takes/2026-12-18-ep1-s2a-mix-o",
+      "line": 5,
+      "file": "takes/2026-12-16-ep1-soliloquy-city-stress/S2-SOL-C-t05.wav",
+      "at_s": 215.593,
+      "len_s": 2.46,
+      "gain_in_master": 0.8534,
+      "ncc": 0.888,
+      "master_minus_line_db": -6.7
+    },
+    {
+      "scene": "takes/2026-12-18-ep1-s2a-mix-o",
+      "line": 6,
+      "file": "takes/2026-12-18-ep1-soliloquy-murmur/S2-SOL-M-t02.wav",
+      "at_s": 218.953,
+      "len_s": 3.79,
+      "gain_in_master": 0.8534,
+      "ncc": 0.778,
+      "master_minus_line_db": -4.0
+    }
+  ],
+  "differs_s": [
+    [
+      132.26,
+      133.78
+    ],
+    [
+      134.84,
+      137.17
+    ],
+    [
+      198.94,
+      200.02
+    ],
+    [
+      201.69,
+      204.53
+    ],
+    [
+      205.96,
+      207.29
+    ],
+    [
+      208.86,
+      213.81
+    ],
+    [
+      215.64,
+      217.64
+    ],
+    [
+      219.0,
+      222.18
+    ]
+  ],
+  "tool": "takes/2026-12-21-ep1-ghost-lift/build/lift.py",
+  "tool_sha256": "af7049c38decb194945cf5cf2c44f52dc11f143803dcc8d3ca6d826a1bdbc6d5",
+  "output_sha256": "bd165d70c878938d3a4df8a37ebb693c1d103f2d325a0d87adac0f63294fa9a0"
+}

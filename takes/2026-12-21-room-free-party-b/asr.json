@@ -1,0 +1,603 @@
+{
+  "endpoint": "POST https://api.fish.audio/v1/asr",
+  "model": "transcribe-1-pro",
+  "params": {
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "false"
+  },
+  "results": {
+    "B7-FREE2-t01.wav": {
+      "duration": 7.5233125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "031010a4-195a-4c92-956d-b0cd849098e2",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.36,
+          "start": 1.12,
+          "text": "above"
+        },
+        {
+          "end": 1.44,
+          "start": 1.36,
+          "text": "a"
+        },
+        {
+          "end": 1.68,
+          "start": 1.44,
+          "text": "free"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "party"
+        },
+        {
+          "end": 4.08,
+          "start": 2.96,
+          "text": "1998"
+        },
+        {
+          "end": 5.36,
+          "start": 5.04,
+          "text": "Enter"
+        },
+        {
+          "end": 5.44,
+          "start": 5.36,
+          "text": "a"
+        },
+        {
+          "end": 5.76,
+          "start": 5.44,
+          "text": "girl"
+        },
+        {
+          "end": 6.0,
+          "start": 5.76,
+          "text": "from"
+        },
+        {
+          "end": 6.4,
+          "start": 6.0,
+          "text": "stage"
+        },
+        {
+          "end": 6.88,
+          "start": 6.4,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above a free party. 1998. Enter a girl from stage left."
+    },
+    "B7-FREE2-t02.wav": {
+      "duration": 7.6161875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "12c15414-abbb-44b0-9da4-8d95075e0927",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.28,
+          "start": 1.04,
+          "text": "above"
+        },
+        {
+          "end": 1.36,
+          "start": 1.28,
+          "text": "a"
+        },
+        {
+          "end": 1.68,
+          "start": 1.36,
+          "text": "free"
+        },
+        {
+          "end": 2.24,
+          "start": 1.68,
+          "text": "party"
+        },
+        {
+          "end": 4.08,
+          "start": 2.96,
+          "text": "1998"
+        },
+        {
+          "end": 5.28,
+          "start": 4.96,
+          "text": "Enter"
+        },
+        {
+          "end": 5.36,
+          "start": 5.28,
+          "text": "a"
+        },
+        {
+          "end": 5.76,
+          "start": 5.36,
+          "text": "girl"
+        },
+        {
+          "end": 5.92,
+          "start": 5.76,
+          "text": "from"
+        },
+        {
+          "end": 6.4,
+          "start": 5.92,
+          "text": "stage"
+        },
+        {
+          "end": 6.88,
+          "start": 6.4,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above a free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE2-t03.wav": {
+      "duration": 7.291125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "345f51e0-282f-4f38-8235-826a564130ca",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.2,
+          "start": 0.88,
+          "text": "above"
+        },
+        {
+          "end": 1.2,
+          "start": 1.2,
+          "text": "a"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "free"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "party"
+        },
+        {
+          "end": 3.92,
+          "start": 2.8,
+          "text": "1998"
+        },
+        {
+          "end": 5.12,
+          "start": 4.8,
+          "text": "Enter"
+        },
+        {
+          "end": 5.2,
+          "start": 5.12,
+          "text": "a"
+        },
+        {
+          "end": 5.52,
+          "start": 5.2,
+          "text": "girl"
+        },
+        {
+          "end": 5.76,
+          "start": 5.52,
+          "text": "from"
+        },
+        {
+          "end": 6.16,
+          "start": 5.76,
+          "text": "stage"
+        },
+        {
+          "end": 6.64,
+          "start": 6.16,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above a free party. 1998. Enter a girl from stage left."
+    },
+    "B7-FREE2-t04.wav": {
+      "duration": 7.15175,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "0c8c7549-b8f5-4c54-bd24-7a60c4eeaaa2",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "above"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "a"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "free"
+        },
+        {
+          "end": 2.0,
+          "start": 1.44,
+          "text": "party"
+        },
+        {
+          "end": 3.68,
+          "start": 2.56,
+          "text": "1998"
+        },
+        {
+          "end": 4.8,
+          "start": 4.48,
+          "text": "Enter"
+        },
+        {
+          "end": 4.88,
+          "start": 4.8,
+          "text": "a"
+        },
+        {
+          "end": 5.2,
+          "start": 4.88,
+          "text": "girl"
+        },
+        {
+          "end": 5.44,
+          "start": 5.2,
+          "text": "from"
+        },
+        {
+          "end": 5.84,
+          "start": 5.44,
+          "text": "stage"
+        },
+        {
+          "end": 6.32,
+          "start": 5.84,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above a free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE2-t05.wav": {
+      "duration": 7.1053125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "d3f60398-f327-4ca2-8f89-82c2c6bad7cf",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.72,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.28,
+          "start": 0.96,
+          "text": "above"
+        },
+        {
+          "end": 1.28,
+          "start": 1.28,
+          "text": "a"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "free"
+        },
+        {
+          "end": 2.16,
+          "start": 1.6,
+          "text": "party"
+        },
+        {
+          "end": 3.84,
+          "start": 2.72,
+          "text": "1998"
+        },
+        {
+          "end": 5.04,
+          "start": 4.72,
+          "text": "Enter"
+        },
+        {
+          "end": 5.04,
+          "start": 5.04,
+          "text": "a"
+        },
+        {
+          "end": 5.44,
+          "start": 5.04,
+          "text": "girl"
+        },
+        {
+          "end": 5.6,
+          "start": 5.44,
+          "text": "from"
+        },
+        {
+          "end": 6.08,
+          "start": 5.6,
+          "text": "stage"
+        },
+        {
+          "end": 6.48,
+          "start": 6.08,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above a free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE2-t06.wav": {
+      "duration": 7.15175,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "3beaae6c-6920-46a4-9cbd-4345cc8d27e5",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.08,
+          "text": "A"
+        },
+        {
+          "end": 0.8,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.2,
+          "start": 0.96,
+          "text": "above"
+        },
+        {
+          "end": 1.28,
+          "start": 1.2,
+          "text": "a"
+        },
+        {
+          "end": 1.6,
+          "start": 1.28,
+          "text": "free"
+        },
+        {
+          "end": 2.08,
+          "start": 1.6,
+          "text": "party"
+        },
+        {
+          "end": 3.84,
+          "start": 2.64,
+          "text": "1998"
+        },
+        {
+          "end": 4.96,
+          "start": 4.64,
+          "text": "Enter"
+        },
+        {
+          "end": 5.04,
+          "start": 4.96,
+          "text": "a"
+        },
+        {
+          "end": 5.36,
+          "start": 5.04,
+          "text": "girl"
+        },
+        {
+          "end": 5.6,
+          "start": 5.36,
+          "text": "from"
+        },
+        {
+          "end": 6.08,
+          "start": 5.6,
+          "text": "stage"
+        },
+        {
+          "end": 6.56,
+          "start": 6.08,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above a free party, 1998. Enter a girl from stage left."
+    },
+    "B7-FREE2-t07.wav": {
+      "duration": 7.1053125,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "ea4dcc76-ee5e-43ef-b947-75e4e08f3f0e",
+      "segments": [
+        {
+          "end": 0.08,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.08,
+          "text": "room"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "above"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "a"
+        },
+        {
+          "end": 1.52,
+          "start": 1.2,
+          "text": "free"
+        },
+        {
+          "end": 2.08,
+          "start": 1.52,
+          "text": "party"
+        },
+        {
+          "end": 3.84,
+          "start": 2.72,
+          "text": "1998"
+        },
+        {
+          "end": 4.96,
+          "start": 4.64,
+          "text": "Enter"
+        },
+        {
+          "end": 4.96,
+          "start": 4.96,
+          "text": "a"
+        },
+        {
+          "end": 5.36,
+          "start": 4.96,
+          "text": "girl"
+        },
+        {
+          "end": 5.6,
+          "start": 5.36,
+          "text": "from"
+        },
+        {
+          "end": 6.0,
+          "start": 5.6,
+          "text": "stage"
+        },
+        {
+          "end": 6.48,
+          "start": 6.0,
+          "text": "left"
+        }
+      ],
+      "text": "A room, above a free party. 1998. Enter a girl from stage left."
+    },
+    "B7-FREE2-t08.wav": {
+      "duration": 7.1981875,
+      "language": "English",
+      "language_code": "en",
+      "request_id": "a2de718d-d12c-4f0d-8ce9-2e8c8db80d2f",
+      "segments": [
+        {
+          "end": 0.16,
+          "start": 0.0,
+          "text": "A"
+        },
+        {
+          "end": 0.64,
+          "start": 0.16,
+          "text": "room"
+        },
+        {
+          "end": 1.12,
+          "start": 0.88,
+          "text": "above"
+        },
+        {
+          "end": 1.2,
+          "start": 1.12,
+          "text": "a"
+        },
+        {
+          "end": 1.44,
+          "start": 1.2,
+          "text": "free"
+        },
+        {
+          "end": 2.08,
+          "start": 1.44,
+          "text": "party"
+        },
+        {
+          "end": 3.76,
+          "start": 2.64,
+          "text": "1998"
+        },
+        {
+          "end": 4.96,
+          "start": 4.64,
+          "text": "Enter"
+        },
+        {
+          "end": 4.96,
+          "start": 4.96,
+          "text": "a"
+        },
+        {
+          "end": 5.36,
+          "start": 4.96,
+          "text": "girl"
+        },
+        {
+          "end": 5.52,
+          "start": 5.36,
+          "text": "from"
+        },
+        {
+          "end": 6.0,
+          "start": 5.52,
+          "text": "stage"
+        },
+        {
+          "end": 6.48,
+          "start": 6.0,
+          "text": "left"
+        }
+      ],
+      "text": "A room above a free party. 1998. Enter a girl from stage left."
+    }
+  }
+}
