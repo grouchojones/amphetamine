@@ -50,6 +50,8 @@ for c in C["cues"]:
             if "match" in o:   # a turn from another take: its level set against the turn it replaces, plus an offset
                 m0, m1 = o["match"]; g = gx * act(x[int(m0 * sr):int(m1 * sr)]) / act(y) * 10 ** (o.get("offset_db", 0) / 20)
             g *= 10 ** (o.get("gain_db", 0) / 20)   # 2n: a whole side as one take; per-voice trim, its dynamics kept
+            for c0, c1 in sorted(o.get("cut", []), reverse=True):   # 2026-12-21: words cut out in the edit, after the gain is set on the whole turn; 5 ms ramps either side of the join
+                i0, i1 = int((c0 - t0) * sr), int((c1 - t0) * sr); q = sr // 200; y[i0 - q:i0] *= np.linspace(1, 0, q); y[i1:i1 + q] *= np.linspace(0, 1, q); y = np.concatenate([y[:i0], y[i1:]])
             at += o.get("gap_before", 0)
             voice.append((at, place(y, v, gain=g, space=o.get("space")))); rows.append({"voice": v, "file": src, "sha256": H(src), "span_s": [t0, t1], "at_s": round(at, 2), **{k: v_ for k, v_ in o.items() if k != "file"}})
             at += len(y) / sr

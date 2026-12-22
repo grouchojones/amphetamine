@@ -1,0 +1,296 @@
+{
+  "run": "2026-12-21-room-free-party-b",
+  "endpoint": "POST https://api.fish.audio/v1/tts",
+  "direction_script_sha256": "09be3214d53cb584111795e66cd13982e7e76bdf3d1779917335ea2e3c8f31d4",
+  "note": "The API exposes no seed: rerunning reproduces the request, not the samples.",
+  "wallet_before": {
+    "api_credit": "23.62903",
+    "package_balance": 250000
+  },
+  "takes": [
+    {
+      "take": 1,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:17.540889+00:00",
+      "file": "B7-FREE2-t01.wav",
+      "sha256": "3cf16d193c8aa9f3ceada2b8543e5deff85964b78382dbb0dedd75c0fa02ff7c",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 2,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:19.310558+00:00",
+      "file": "B7-FREE2-t02.wav",
+      "sha256": "aee2c949d2e572bcb506959f7ccb4c6aa50e75f07c3e164cf21423ff1d774deb",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 3,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:20.787191+00:00",
+      "file": "B7-FREE2-t03.wav",
+      "sha256": "495f79fffd8763b81db6d0cd072c1488d1c9e7fbb7b9df17da881af3cc83e639",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 4,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:22.266151+00:00",
+      "file": "B7-FREE2-t04.wav",
+      "sha256": "713aa7249b1c7bd9d900b081021c3616bcc817f294cde0c919156b708ae2b7d9",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 5,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:23.970791+00:00",
+      "file": "B7-FREE2-t05.wav",
+      "sha256": "2bc41d10c7053d9ac0c82bf28d958f2af00ef0f9ca35cb13984ddcbc84f6c6b3",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 6,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:25.616967+00:00",
+      "file": "B7-FREE2-t06.wav",
+      "sha256": "86bf8d4594be10345d6241bcff367f75b43b38b2d38beb4a565d1562356b72d6",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 7,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:27.184052+00:00",
+      "file": "B7-FREE2-t07.wav",
+      "sha256": "2c5a718e03ae2c45c5539b48ad7889c6c52bd312cbaafdf93ad70a7f64713cd3",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    },
+    {
+      "take": 8,
+      "unit": "B7-FREE2",
+      "text": "",
+      "direction": "",
+      "model": "drama-3",
+      "voice_id": "<fish-voice:ghost-ref-a>",
+      "voice_name": "ghost-ref-a",
+      "request_headers": {
+        "model": "drama-3"
+      },
+      "request_body": {
+        "text": "[three flat declaratives, evenly spaced, telegraphic. Low, settled, liturgical calm. The last sentence a quiet command â€” not announced, effected.] A room, above a free party. 1998. Enter a girl from stage left.",
+        "reference_id": "<fish-voice:ghost-ref-a>",
+        "temperature": 0.7,
+        "top_p": 0.7,
+        "repetition_penalty": 1.2,
+        "chunk_length": 300,
+        "normalize": true,
+        "latency": "normal",
+        "format": "wav",
+        "sample_rate": 44100,
+        "prosody": {
+          "speed": 1.0,
+          "volume": 0,
+          "normalize_loudness": false
+        }
+      },
+      "generated_at": "2026-12-21T13:10:28.743594+00:00",
+      "file": "B7-FREE2-t08.wav",
+      "sha256": "f46803435ba8d780d8449cef571ee94fb73a6bf038c51a178a1dff3de1cad071",
+      "input_bytes": 217,
+      "cost_usd_estimated": 0.01085,
+      "usd_per_million_bytes": 50.0
+    }
+  ],
+  "wallet_after": {
+    "api_credit": "23.62903",
+    "package_balance": 250000
+  }
+}

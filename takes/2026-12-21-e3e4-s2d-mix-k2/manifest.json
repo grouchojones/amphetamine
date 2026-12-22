@@ -1,0 +1,443 @@
+{
+  "run": "2026-12-21-e3e4-s2d-mix-k2",
+  "tool": "pipeline/scene2a.py",
+  "tool_sha256": "6c8ba373f603b91def2d15560295f9722b1ddb1d0d5b9f809563f70f208463cc",
+  "sfx_sha256": "feddb19885a3d44563b52e402f02962905d6bcf9e6490590f3ab6251fa773edd",
+  "cues_file": "direction/scene2d-cues.json",
+  "cues": {
+    "_source": "Scene 2d (amnesia), take b. Director on mix-a: Ghost in his whisper throughout (his approved window voice: picked by nearness to S2-06 'no rain falling' from the whisper and soft recipes; the exact recipe for 01, 07, 09 because line notes tipped it into full whisper); the Man did not sound like himself (measured: nearer the Ghost model), so his and her lines come from a Man+Woman exchange without the Ghost (s2d-xb t08: every line in the right voice, every Man line clearly himself; her darkest, gentlest delivery); Man at his cockiest, ironic; Woman at her most solicitous; a strange, contemplative, Kafkaesque scene, metaphysical banter; the pace liquid, not necessarily the speech: even gaps (0.65 s, 0.7 s before the Ghost), no snaps. The Man's '(Pause.)' before 'Good question': 1.3 s. 2026-12-03, director on mix-c: 'Why am I here?' slightly more whispery (u01-t01: 62% voiced against 83%, still dark, soft recipe + 'more breath than voice'); her last line resigned, defeated, not angry (single-voice W2DS-t02: quietest, lowest, falling, no stress on 'nothing'; 1.5 dB under the turn it replaces). 2026-12-03, director on mix-d: a short beat before 'We get some right villains' (0.45 s, cut at 34.56 s). 2026-12-03, director on mix-e: 'It doesn't matter what's in it...' still too accusatory, gentler (single-voice W2DG-t02: coaxing, as to a lost child; darker, narrower, slower than the take it replaces; 1 dB under it). 2026-12-03, director on mix-f: 'What about your wallet? You got a phone?' gentler, resigned, almost a sigh (single-voice W2DW-t05: lowest and flattest of 8, dark, breathier; 1.5 dB under the take it replaces). 2026-12-03, director on mix-g: the wallet line gentler again (W2DW-t03 from a 'very gentle, tender, barely above a murmur' batch: the softest-spoken take, low; 3 dB under the original turn so the murmur stays a murmur). 2026-12-16, director on Episode 2: 'Why am I here?' 'slightly more downbeat' (S2D-01D-t01: the same whisper recipe plus 'downbeat, beaten, empty, the pitch sinking'; median pitch 89 Hz against 116, ending 89 Hz, 68% voiced against 62%). 2026-12-16, director on Episode 2 take b: 'less space between why am i here and good question' (the Man's '(Pause.)': 1.3 -> 0.65 s, the scene's even gap); 'the whispered \"whereof one cannot speak\" is a bit too hammy, a stage whisper. make it softer, uncertain.' (the whole line re-recorded in one take, S2D-03U-t07: the g03 recipe without the <whisper> tag, 'uncertain, groping for a half-remembered quotation, never theatrical, not a stage whisper', in <soft>; 60% voiced against 41%, 98 Hz, the second half 1.5 dB under the first where the old take rose; runner-up t05); 'less space between \"i know it\" and \"shut up\"' (0.65 -> 0.3 s). Tail 2.8084 s, not 3.0: with it, 2b-2d are exactly seven beats (124 bpm) shorter than the locked scenes, so the continuous beat meets 2e-2n where the director approved it. 2026-12-16, director on take c: 'now there is a discontinuity between \"Whereof one cannot speak, thereof one must be silent.\" and \"How can I know what I don't remember?\"' (levels in the mix were within 0.1 dB and the timbre matched, so the break was the performance: a new reading against an old one). The Ghost's two lines are now one take, S2D-0304-t07: the same recipe, then 'a genuine, almost naive question, rising at the end'; sentence 1 matches S2D-03U-t07 (60% voiced, 99 Hz), +1.2 dB into the question, which rises 16.1 st (old line 7.7); its own 1.28 s pause between them; runner-up t08 (rise 8.7 st). Tail 3.0284 s: 2b-2d exactly 7 beats (124 bpm) shorter than the locked scenes, so the beat meets 2e-2n where approved. 2026-12-16, director on take d: 'make this more downbeat' (Whereof.../How can I know...: a first downbeat batch came back higher and louder; S2D-0304E-t02 from 'low, slow, heavy... the pitch sinking throughout, the question asked of no one, sinking, not rising': the question falls 3.5 st where take d's rose 14.9; same length and level, 104 Hz against 100); 'change \"...Do you remember your name?\" to \"...It matters if you can *remember* it. Who *are* you.\"' (S2D-WHO-t03: the gentle recipe with <emphasis> on remember and are; 'are' 2.2 dB over 'Who', the line falls 4.9 st, not a question; script v5 changed); 'softly highlight the last word, \"all\"' (S2D-ALL-t07: the resigned recipe with a soft <emphasis> on all; 'all' 3.1 dB over 'nothing', no pitch jump; runner-up t05, subtler). Each level-matched to the turn it replaces with its old offset. Tail 2.9977 s: 2b-2d exactly 6 beats (124 bpm) shorter than the locked scenes. 2026-12-16, director: 'the ghost's voice changes line to line... could i choose a registry line? and we smooth around that?' and 'the registry line I would choose is \"nothing\" - it is so defeated. i do not mind the re-recording work.' The Ghost's whole side of Episode 2 recorded as one take (takes/2026-12-16-ep2-ghost-side, the 'Nothing.' recipe throughout, each line's notes as inline directions), cut into turns: GHOST-EP2-t06, whose lines spread 5.8 in pick_like distance (the separate takes spread 8.0); every question rises, 'Why am I here?' and 'How can I know...' sink. 'You live above your own party?' from t01 of the same run (+0.7 st, flat; t06's rose 6.2). One gain for the side (-4.1 dB against the exchange level: the old Ghost lines' mean, -21.0), its own dynamics kept. His 'Nothing.' (S2D-09-t01), the reference, unchanged. Gap: no long take came back as breathy or low as 'Nothing.' (side takes 80-90% voiced, 108-127 Hz; 'Nothing.' 52%, 85 Hz), even when asked for it throughout (takes/2026-12-16-ep2-ghost-side-b). Her last line, director: 'the end \"Shut up, you know nothing at all\" has become unnatural. can we cut the at all? and make \"nothing\" the knife.' S2D-COLD-t02: 'Shut up, you know nothing.', quiet, cold and final, <emphasis> on nothing: 'nothing' 2.7 dB over 'know' and 2.3 over 'Shut', no pitch jump (a first 'knife' recipe came back angry in 8 of 8); runner-up COLD-t04 (a 7.5 st lift); script v5 changed. Tail 2.9217 s: 2b-2d exactly 4 beats (124 bpm) shorter than the locked scenes. 2026-12-16, director on take f: 'the ghost's voice has gone wrong. he sound's like he has woken up' and 'the original cut was quite good'. The one-take Ghost side is withdrawn; his lines are back to take e's (this list restored from the cues stored in the take e mix manifest). Her last line stays 'Shut up, you know nothing.' (COLD-t02) until the next note is in. Director on COLD-t02: 'the \"nothing\" is very good. although a bit too emphatic. it sounds like a slur, not a refutation'. Now S2D-FACT-t06 ([quiet, low, tired, matter-of-fact, simply correcting him, no contempt, the last word carries the line but lightly], no <emphasis>): 'nothing' +0.5 dB over 'know' (COLD-t02 +2.7), 0.64 s (0.80), same fall; runners-up FACT2-t02, FACT2-t04 (flatter). Tail 2.8925 s: 2b-2d exactly 9 beats shorter than the locked scenes. 2026-12-16, director on take g, Ghost: 'have you taken drugs is the right register', 'i remember i have an injury is good', '\"nothing\" is good'; 'you live above your own party' anomalous, 'why am i here' a different voice, different intensity, 'whereof' a different voice again and 'needs a beat in front', 'what's in a name' a different voice again. Re-recorded with the plain recipe of his approved lines ([a low breathy murmur, close and intimate, defeated, plain, half voice and half breath, normal pace, <light note>] <soft>...</soft>), the heavier directions dropped; the director picked by ear from takes/2026-12-16-ep2-ghost-audition (party 3rd = S2C-03S-t04, sent with '.'; why 4th = S2D-01P-t08; whereof 3rd = S2D-0304P-t08; name 4th = S2D-05P-t07). Each set to the loudness (LUFS) of the line it replaces. A beat (1.0 s) added before 'Whereof'. Tail 2.8764 s: 2b-2d exactly 8 beats shorter than the locked scenes. Director on take h: 'the whereof needs to be more defeated. it is likely the most downbeat line in the play. apart from \"nothing\". it is of a piece with that'. Now S2D-0304Q-t05 (plain recipe + 'quoting, half to himself, beaten, given up, the question asked of no one'), the director's pick (no. 1) from takes/2026-12-16-ep2-ghost-audition/5-whereof-defeated.wav; set to the loudness of S2D-0304P-t08. Tail 3.0064 s: 2b-2d exactly 8 beats shorter than the locked scenes. 2026-12-17: tail 2.9349 s (with 'Gangsters.' in 2b): 2b-2d exactly 4 beats shorter than the locked scenes. 2026-12-18, director on E3: \"'i remember i have an injury' is just a touch too loud\": its level -21.7 -> -22.7 (1 dB, set in the cue list as every line's level is; not a mastering gain). 2026-12-21, director's notes: the gap between 'Who are you.' and 'She's made for this shit.' closed (note 4): her turn ends 0.15 s after 'you' (was 0.58), 0.05 s before his turn (was 0.65); about 0.35 s of silence between the words (was 1.36). Tail 2.9352: the notes' scenes together exactly 6 beats shorter than before them, so what follows stays on the beat.",
+    "lead": 1.5,
+    "tail": 2.935166257040443,
+    "gain": 0.79,
+    "ambience": "takes/2026-11-30-ambience-c",
+    "bed_offset": 100.0,
+    "ghost_room": 1.0,
+    "ghost_away": false,
+    "mute_bed": [
+      "music",
+      "bass"
+    ],
+    "levels": {
+      "G": -23.0,
+      "W": -18.6,
+      "M": -16.7,
+      "X": -16.9
+    },
+    "cues": [
+      [
+        "sfx",
+        "doof_under",
+        -6.5,
+        -32
+      ],
+      [
+        "G",
+        "takes/2026-12-16-ep2-s2d-why-plain/S2D-01P-t08.wav",
+        0.65,
+        -21.2
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "M",
+            0,
+            8.02
+          ]
+        ],
+        1.7
+      ],
+      [
+        "G",
+        "takes/2026-12-16-ep2-s2d-whereof-beaten/S2D-0304Q-t05.wav",
+        0.65,
+        -21.2
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "M",
+            8.28,
+            9.94
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "W",
+            10.12,
+            14.34
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-16-ep2-s2d-name-plain/S2D-05P-t07.wav",
+        0.65,
+        -21.3
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "W",
+            0.0,
+            6.1,
+            {
+              "file": "takes/2026-12-16-ep2-s2d-who-are-you/S2D-WHO-t03.wav",
+              "match": [
+                15.08,
+                21.54
+              ],
+              "offset_db": -1.0
+            }
+          ]
+        ],
+        0.05
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "M",
+            21.64,
+            25.46
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "W",
+            25.8,
+            27.94
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2d-w07/S2D-07-t04.wav",
+        0.65,
+        -22.7
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "M",
+            27.96,
+            34.56
+          ],
+          [
+            "M",
+            34.56,
+            36.82,
+            {
+              "gap_before": 0.45
+            }
+          ]
+        ],
+        0.65
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "W",
+            0.04,
+            2.17,
+            {
+              "file": "takes/2026-12-03-s2d-woman-wallet-b/W2DW-t03.wav",
+              "match": [
+                37.0,
+                39.3
+              ],
+              "offset_db": -3.0
+            }
+          ]
+        ],
+        0.7
+      ],
+      [
+        "G",
+        "takes/2026-12-03-s2d-h09/S2D-09-t01.wav",
+        0.65,
+        -18.8
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "M",
+            39.56,
+            41.86
+          ]
+        ],
+        0.3
+      ],
+      [
+        "X",
+        "takes/2026-12-03-s2d-xb/X-t08.wav",
+        [
+          [
+            "W",
+            0.0,
+            2.276,
+            {
+              "file": "takes/2026-12-16-ep2-s2d-nothing-fact/S2D-FACT-t06.wav",
+              "match": [
+                41.96,
+                44.26
+              ],
+              "offset_db": -1.5
+            }
+          ]
+        ],
+        0.65
+      ]
+    ],
+    "ghost_picks": {
+      "01": {
+        "file": "takes/2026-12-03-s2d-h01/S2D-01-t04.wav",
+        "distance": 5.34,
+        "end_rise_st": -2.1,
+        "level": -21.5,
+        "candidates": 20
+      },
+      "03": {
+        "file": "takes/2026-12-03-s2d-g03/S2D-03-t06.wav",
+        "distance": 2.13,
+        "end_rise_st": -0.5,
+        "level": -21.2,
+        "candidates": 12
+      },
+      "04": {
+        "file": "takes/2026-12-03-s2d-g04/S2D-04-t01.wav",
+        "distance": 4.86,
+        "end_rise_st": 7.7,
+        "level": -21.0,
+        "candidates": 12
+      },
+      "05": {
+        "file": "takes/2026-12-03-s2d-g05/S2D-05-t02.wav",
+        "distance": 2.61,
+        "end_rise_st": -0.8,
+        "level": -22.1,
+        "candidates": 12
+      },
+      "07": {
+        "file": "takes/2026-12-03-s2d-w07/S2D-07-t04.wav",
+        "distance": 2.47,
+        "end_rise_st": -2.8,
+        "level": -21.7,
+        "candidates": 20
+      },
+      "09": {
+        "file": "takes/2026-12-03-s2d-h09/S2D-09-t01.wav",
+        "distance": 2.64,
+        "end_rise_st": -0.8,
+        "level": -18.8,
+        "candidates": 28
+      }
+    }
+  },
+  "lines": [
+    {
+      "voice": "G",
+      "file": "takes/2026-12-16-ep2-s2d-why-plain/S2D-01P-t08.wav",
+      "sha256": "773e3aedf9b83a47c08f3b01740cd1f08a90882a43c975de12ede23f8145acdd",
+      "at_s": 1.5,
+      "sample": 66150
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        0,
+        8.02
+      ],
+      "at_s": 3.29,
+      "sample": 145089
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-16-ep2-s2d-whereof-beaten/S2D-0304Q-t05.wav",
+      "sha256": "6d68a3b0bdd74c3700a5402a7e03813e628b3cecdfe66abf7760c8428e39ca4f",
+      "at_s": 13.01,
+      "sample": 573740
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        8.28,
+        9.94
+      ],
+      "at_s": 20.48,
+      "sample": 903167
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        10.12,
+        14.34
+      ],
+      "at_s": 22.79,
+      "sample": 1005038
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-16-ep2-s2d-name-plain/S2D-05P-t07.wav",
+      "sha256": "ba3085adff49b2d51b6bd9450c98837309e9120a1a4b1d71cfe01cf3971c31ae",
+      "at_s": 27.71,
+      "sample": 1222011
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-16-ep2-s2d-who-are-you/S2D-WHO-t03.wav",
+      "sha256": "eda01f794c3f950bc023a5b0614e6a909eef655dc57a7171b31bf12051f9d146",
+      "span_s": [
+        0.0,
+        6.1
+      ],
+      "at_s": 29.31,
+      "match": [
+        15.08,
+        21.54
+      ],
+      "offset_db": -1.0,
+      "sample": 1292571
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        21.64,
+        25.46
+      ],
+      "at_s": 35.46,
+      "sample": 1563786
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        25.8,
+        27.94
+      ],
+      "at_s": 39.93,
+      "sample": 1760913
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2d-w07/S2D-07-t04.wav",
+      "sha256": "de8a6b26f1bc34750a6f3f5497b4db3fba59429502f82c7a5f21cb4bbdedc056",
+      "at_s": 42.77,
+      "sample": 1886157
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        27.96,
+        34.56
+      ],
+      "at_s": 45.46,
+      "sample": 2004786
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        34.56,
+        36.82
+      ],
+      "at_s": 52.51,
+      "gap_before": 0.45,
+      "sample": 2315691
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-03-s2d-woman-wallet-b/W2DW-t03.wav",
+      "sha256": "ab870138eb9de27c5c2782c9c4f9648db533e13ed0b3bc56b2b54a74e47819b6",
+      "span_s": [
+        0.04,
+        2.17
+      ],
+      "at_s": 55.42,
+      "match": [
+        37.0,
+        39.3
+      ],
+      "offset_db": -3.0,
+      "sample": 2444022
+    },
+    {
+      "voice": "G",
+      "file": "takes/2026-12-03-s2d-h09/S2D-09-t01.wav",
+      "sha256": "6350e445dd9954c9139c251828abccaee06b0c7435540521930262b9ef16f478",
+      "at_s": 58.25,
+      "sample": 2568826
+    },
+    {
+      "voice": "M",
+      "file": "takes/2026-12-03-s2d-xb/X-t08.wav",
+      "sha256": "91b7554db43a6b2a833be0b68ac5bf2532a37241497a865020ac3037820fdaa3",
+      "span_s": [
+        39.56,
+        41.86
+      ],
+      "at_s": 59.77,
+      "sample": 2635858
+    },
+    {
+      "voice": "W",
+      "file": "takes/2026-12-16-ep2-s2d-nothing-fact/S2D-FACT-t06.wav",
+      "sha256": "05817ed5690bdc1921e1118c2a5737dc6e34141c5ee94c05b30b4ae9de5c4e28",
+      "span_s": [
+        0.0,
+        2.276
+      ],
+      "at_s": 62.37,
+      "match": [
+        41.96,
+        44.26
+      ],
+      "offset_db": -1.5,
+      "sample": 2750517
+    }
+  ],
+  "sfx": [
+    {
+      "cue": "doof_under",
+      "at_s": -5.0,
+      "db": -32
+    }
+  ],
+  "final_gain": 0.79
+}

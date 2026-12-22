@@ -1,0 +1,14 @@
+{
+ "note": "E2: 'A room, above a free party. 1998.' (director 2026-12-21, take 1 of room-free-party-b, picked from the in-place reel).\nSource: ep1-ghost-lift. The current line (room-free-party B7-FREE-t06, laid from its start at 105.9 s) is found by cross-correlation,\nsubtracted at its recorded gain (ep1-free-party manifest new_gain); B7-FREE2-t01 is laid from its start at the same place and the same gain\n(the reel used the fitted 0.72187, 0.016 dB away). Nothing else changes; checked: outside the line's span the output equals the source.",
+ "source": "takes/2026-12-21-ep1-ghost-lift/amphetamine-ep1-master.wav",
+ "removed": "takes/2026-12-20-room-free-party/B7-FREE-t06.wav",
+ "laid": "takes/2026-12-21-room-free-party-b/B7-FREE2-t01.wav",
+ "at_s": 105.9,
+ "gain": 0.72321,
+ "changed_span_s": [
+  105.9,
+  113.795
+ ],
+ "subtype": "PCM_16",
+ "sha256": "b073c6df8babe50867c20c112c2d0ae48d694dcafbd720c0577d7089bc0ddce6"
+}
